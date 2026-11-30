@@ -31,3 +31,5 @@
 - [**API Listar Usuários do Quadro**  [Todas]](../api/api-listar-usuarios-do-quadro.md)
 - [**API Obter os Quadros de um Usuário**  [Todas]](../api/api-obter-os-quadros-de-um-usuario.md)
 - [**API Atualizar os Quadros de um Usuário**  [Todas]](../api/api-atualizar-os-quadros-de-um-usuario.md)
+- [**API Conferir Quem Recebe a Mensagem a Todos os Atendimentos de um Atendente**  [Todas]](../api/api-conferir-quem-recebe-a-mensagem-a-todos-os-atendimentos-de-um-atendente.md)
+- [**API Enviar Mensagem a Todos os Atendimentos de um Atendente**  [Todas]](../api/api-enviar-mensagem-a-todos-os-atendimentos-de-um-atendente.md)

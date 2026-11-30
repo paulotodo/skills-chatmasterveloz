@@ -48,6 +48,12 @@ Adicionar Observações dessa Conversa
 
 Ações de Mensagem
 
+## As abas da lista de atendimentos
+
+Cada aba da lista de atendimentos mostra, ao lado do nome, quantos atendimentos tem — como **Atendendo**, **Aguardando** e **Aguardando (MEUS)**.
+
+🔘 **O número muda na hora:** quando um atendimento chega, é aceito ou é encerrado, o total de cada aba acompanha, sem recarregar a página.
+
 ## A busca da lista de atendimentos
 
 No topo da lista de atendimentos, o campo de busca mostra *"Nome, número, CPF ou e-mail..."*. A dica do campo resume o que ele procura: *"Busque pelo nome, número, nº do atendimento, CPF/CNPJ, e-mail ou campos do contato. O texto das mensagens fica na Busca avançada."*
@@ -67,6 +73,20 @@ No rodapé de cada mensagem aparecem a **data** e a **hora** em que ela foi envi
 🔘 **Aparelho do cliente:** nas mensagens recebidas pelo WhatsApp, um ícone ao lado da data mostra de onde a pessoa escreveu: uma **maçã** quando foi do iPhone e um **monitor** quando foi do computador.
 
 ⚠️ Nem toda mensagem traz o ícone, e as mensagens antigas podem aparecer sem ele.
+
+Na mensagem que a empresa enviou, a linha da data diz também de onde ela veio:
+
+🔘 **Nome de quem atendeu:** a mensagem escrita na conversa por alguém da equipe mostra o nome dessa pessoa antes da data, como *"Ana em 25/11/2026 07:45"*.
+
+🔘 **Enviado externamente em …:** a mensagem enviada por fora da tela de atendimento, por um sistema externo pela API ou pelo celular da Conexão, que leva também o ícone de celular. Por exemplo: *"Enviado externamente em 25/11/2026 às 07:45"*.
+
+🔘 **Enviado automaticamente em …:** os avisos que a plataforma manda sozinha, como a posição na fila, a mensagem de conclusão ao encerrar o atendimento e as mensagens de um fluxo automático. Por exemplo: *"Enviado automaticamente em 25/11/2026 às 07:52"*.
+
+🔘 **(IA) (pela conta de …):** a mensagem escrita por um assistente de IA em nome de alguém da equipe mostra o nome do assistente com *(IA)* e a pessoa em nome de quem ele escreveu, como *"Assistente (IA) (pela conta de Ana) em 25/11/2026 08:30"*. O avatar ao lado do balão diz **IA**.
+
+🔘 **Nota interna:** mostra só a data e a hora, sem marca.
+
+No **Espiar**, as mensagens mostram as mesmas marcas, e todo perfil as vê do mesmo jeito. As mensagens mais antigas continuam com a marca que tinham: um aviso automático antigo pode aparecer como *Enviado externamente*.
 
 ## Editar uma mensagem enviada
 
@@ -91,3 +111,9 @@ Na mensagem que a equipe enviou ao cliente pelo WhatsApp por QR Code, o menu da 
 > **Consigo achar o atendimento de um cliente pelo CPF ou pelo e-mail na lista de atendimentos?** Sim. No campo de busca do topo da lista, digite o CPF ou o CNPJ, com ou sem pontuação, o e-mail ou o valor de uma informação adicional do cadastro do contato.
 >
 > **A busca da lista de atendimentos acha uma frase que o cliente escreveu?** Não. O campo de busca procura nos dados do contato e do atendimento. Para achar um texto dentro das mensagens, use o botão **Busca Avançada**, ao lado do campo.
+>
+> **O número das abas da lista de atendimentos parece desatualizado. Preciso recarregar a página?** Não. O total de cada aba muda sozinho quando um atendimento chega, é aceito ou é encerrado.
+>
+> **O que quer dizer Enviado externamente embaixo de uma mensagem?** Que a mensagem foi enviada por fora da tela de atendimento: por um sistema externo, pela API, ou pelo celular da Conexão, com o ícone de celular ao lado. Os avisos que a plataforma manda sozinha aparecem como **Enviado automaticamente**.
+>
+> **Uma mensagem aparece com (IA) (pela conta de …). Quem enviou?** Um assistente de IA, em nome da pessoa citada depois de *pela conta de*. O nome antes de *(IA)* é o do assistente, e o avatar ao lado do balão diz **IA**.

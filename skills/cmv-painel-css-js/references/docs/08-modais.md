@@ -1,8 +1,8 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.215.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.293.0 -->
 
 # Modais
 
-378 modais. Todos carregam também `custom-css-modal`, então `.custom-css-modal { border-radius: 12px; }` pega os 378 de uma vez.
+411 modais. Todos carregam também `custom-css-modal`, então `.custom-css-modal { border-radius: 12px; }` pega os 411 de uma vez.
 
 - `.custom-css-modal-accept-ticket`
 - `.custom-css-modal-acessos-do-usuario`
@@ -12,8 +12,10 @@
 - `.custom-css-modal-amqp-message`
 - `.custom-css-modal-announcement`
 - `.custom-css-modal-announcement-alert`
+- `.custom-css-modal-announcement-stats`
 - `.custom-css-modal-announcements-popover`
 - `.custom-css-modal-avisos-da-tarefa`
+- `.custom-css-modal-avisos-das-parcelas`
 - `.custom-css-modal-avisos-do-projeto`
 - `.custom-css-modal-botfile`
 - `.custom-css-modal-botfile-previa`
@@ -137,7 +139,9 @@
 - `.custom-css-modal-contact-summary`
 - `.custom-css-modal-contacts`
 - `.custom-css-modal-contato-consultorio-cobranca`
+- `.custom-css-modal-convidado`
 - `.custom-css-modal-convidados-externos`
+- `.custom-css-modal-copiar-roteiro`
 - `.custom-css-modal-copilot`
 - `.custom-css-modal-copilot-historico`
 - `.custom-css-modal-crm-acao-em-massa`
@@ -159,14 +163,17 @@
 - `.custom-css-modal-dashboard-settings`
 - `.custom-css-modal-dashboard-visao`
 - `.custom-css-modal-descricao-cheia`
+- `.custom-css-modal-despesa-do-projeto`
 - `.custom-css-modal-docker-code`
 - `.custom-css-modal-docker-perfil`
+- `.custom-css-modal-documento-do-projeto`
 - `.custom-css-modal-editor-de-imagem`
 - `.custom-css-modal-email-account`
 - `.custom-css-modal-email-compose`
 - `.custom-css-modal-encerramento`
 - `.custom-css-modal-encerrar-com-filtro`
 - `.custom-css-modal-enderecos-do-cliente`
+- `.custom-css-modal-enviar-convites`
 - `.custom-css-modal-erro-meta`
 - `.custom-css-modal-espiar-conversa`
 - `.custom-css-modal-facebook-aini`
@@ -230,7 +237,10 @@
 - `.custom-css-modal-flowbuilder`
 - `.custom-css-modal-fluxo-recuperar`
 - `.custom-css-modal-fluxo-restaurar`
+- `.custom-css-modal-fornecedor`
+- `.custom-css-modal-fornecedores`
 - `.custom-css-modal-forward-message`
+- `.custom-css-modal-gamificacao-config`
 - `.custom-css-modal-gerar-proposta`
 - `.custom-css-modal-gravacoes-espiar`
 - `.custom-css-modal-grupo-criar`
@@ -241,19 +251,24 @@
 - `.custom-css-modal-grupo-participantes`
 - `.custom-css-modal-gupshup`
 - `.custom-css-modal-hybrid-mode`
+- `.custom-css-modal-identidade-da-pagina`
 - `.custom-css-modal-import-progress`
 - `.custom-css-modal-import-session`
+- `.custom-css-modal-importar-convidados`
 - `.custom-css-modal-incoming-call`
 - `.custom-css-modal-information`
 - `.custom-css-modal-information-mensagem-aviso`
 - `.custom-css-modal-instagram-aini`
+- `.custom-css-modal-instagram-metricas-post`
 - `.custom-css-modal-instagram-portal`
 - `.custom-css-modal-invite-operators`
 - `.custom-css-modal-invoices`
+- `.custom-css-modal-item-do-roteiro`
 - `.custom-css-modal-kanban`
 - `.custom-css-modal-kanban-team`
 - `.custom-css-modal-knowledge-base`
 - `.custom-css-modal-lancar-na-mesa`
+- `.custom-css-modal-link-da-parcela`
 - `.custom-css-modal-link-de-agendamento`
 - `.custom-css-modal-lista-por-aniversario`
 - `.custom-css-modal-lista-por-conexao`
@@ -272,7 +287,13 @@
 - `.custom-css-modal-migra-itens-usuario`
 - `.custom-css-modal-migracao-empresa`
 - `.custom-css-modal-migrate-tickets`
+- `.custom-css-modal-minha-evolucao-estrutura`
+- `.custom-css-modal-minha-evolucao-metas`
+- `.custom-css-modal-minha-evolucao-painel`
+- `.custom-css-modal-minha-evolucao-pedidos`
+- `.custom-css-modal-minha-evolucao-premios`
 - `.custom-css-modal-modal-users`
+- `.custom-css-modal-modelos-de-contrato`
 - `.custom-css-modal-new-connection`
 - `.custom-css-modal-new-ticket-modal-ticket`
 - `.custom-css-modal-new-ticket-modal-ticket-alternativa`
@@ -282,10 +303,20 @@
 - `.custom-css-modal-notificame-connection`
 - `.custom-css-modal-oportunidade-motivo-perda`
 - `.custom-css-modal-oportunidades`
+- `.custom-css-modal-pagar-despesa`
+- `.custom-css-modal-pagar-parcela`
+- `.custom-css-modal-pagina-propria-do-convite`
+- `.custom-css-modal-pagina-propria-do-documento`
+- `.custom-css-modal-pagina-propria-do-portal`
+- `.custom-css-modal-pagina-propria-do-roteiro`
 - `.custom-css-modal-paircode`
+- `.custom-css-modal-papeis-da-equipe`
+- `.custom-css-modal-parcela-do-projeto`
 - `.custom-css-modal-passkey-pair`
 - `.custom-css-modal-pipeline-etapas`
+- `.custom-css-modal-plano-de-parcelas`
 - `.custom-css-modal-pontos-de-iamanager`
+- `.custom-css-modal-portal-do-cliente`
 - `.custom-css-modal-product`
 - `.custom-css-modal-product-import`
 - `.custom-css-modal-projeto`
@@ -297,6 +328,7 @@
 - `.custom-css-modal-proxy-diagnostic`
 - `.custom-css-modal-qrcode`
 - `.custom-css-modal-quadro-disparo`
+- `.custom-css-modal-quadro-tags`
 - `.custom-css-modal-queue`
 - `.custom-css-modal-queue-category`
 - `.custom-css-modal-quick-message`
@@ -335,6 +367,7 @@
 - `.custom-css-modal-servicos-ordem`
 - `.custom-css-modal-servicos-pagamento`
 - `.custom-css-modal-servicos-prova`
+- `.custom-css-modal-sessao-do-projeto`
 - `.custom-css-modal-short-link`
 - `.custom-css-modal-sip-dialer`
 - `.custom-css-modal-sip-receiver`

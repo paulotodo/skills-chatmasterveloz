@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/adicionar-whatsapp-qrcode
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Adicionar WhatsApp QRCode
+- **Menu:** Conexões › WhatsApp QR Code › Adicionar WhatsApp QRCode
 
 ---
 
@@ -26,7 +26,7 @@ Ideal para:
 >
 > ➡️ Preencha o **Nome** e, na aba **Setores & Tempos**, marque um Setor. Salve.
 >
-> ➡️ No card, clique em **Ver QR Code** e leia com o celular do número: no WhatsApp, **Aparelhos conectados** e **Conectar um aparelho**.
+> ➡️ Em alguns segundos, o card passa sozinho de **Desconectado** para **QR Code**, sem recarregar a página. Clique em **Ver QR Code** e leia com o celular do número: no WhatsApp, **Aparelhos conectados** e **Conectar um aparelho**.
 >
 > ➡️ O card muda para **Conectado**. Pronto.
 
@@ -60,11 +60,13 @@ São cinco abas. Só a primeira precisa estar preenchida para criar a conexão; 
 
 ### ⚡ Mensagens
 
-São os textos automáticos que saem por esta conexão. Todos são opcionais, e cada um dispara num momento diferente.
+São os textos automáticos enviados por esta conexão e a regra da despedida. Os textos são opcionais, e cada um dispara num momento diferente.
 
 🔘 **Mensagem de saudação:** quando a conversa começa.
 
-🔘 **Mensagem de conclusão:** quando o atendimento é encerrado com mensagem de encerramento.
+🔘 **Despedida ao encerrar:** a regra da despedida nos atendimentos desta conexão. **Seguir a da empresa** deixa a decisão para a empresa; **Sempre enviar a despedida (obrigatória)** faz o atendente só encerrar com a despedida; **Nunca enviar despedida** encerra sem enviar a despedida ao cliente. A regra do atendente e a do Setor vêm antes: nas palavras da tela, *"Vale a primeira que não segue: a do usuário, a do setor, a da conexão; sem nenhuma, a da empresa (Opções)."*
+
+🔘 **Mensagem de conclusão:** quando o atendimento é encerrado com mensagem de encerramento e nem o atendente nem o Setor têm uma despedida própria.
 
 🔘 **Mensagem de fora de expediente:** quando o cliente escreve fora do horário.
 
@@ -79,6 +81,8 @@ São os textos automáticos que saem por esta conexão. Todos são opcionais, e 
 ### ⚡ Setores & Tempos
 
 🔘 **Setores:** para onde as conversas desta conexão vão. **É o campo mais importante do cadastro.** Sem Setor, o atendimento entra e não aparece para ninguém.
+
+🔘 **Setor padrão para grupos:** fica logo abaixo de **Setores**. É o Setor em que os atendimentos de grupo desta conexão entram, em **Aguardando**. Nas palavras da tela: *"Os atendimentos em grupo desta conexão entram em Aguardando neste setor — os novos, os que voltam a falar e os que estão sem setor. Vazio: os grupos seguem como hoje."* Com **Nenhum (como hoje)**, a conexão não define um Setor para os grupos.
 
 🔘 **Após** e **Mover:** transferem para outro Setor o cliente que ficou esperando tempo demais. O **Após** vai até quarenta minutos.
 
@@ -132,6 +136,10 @@ Faz a sessão desta conexão sair por um servidor intermediário, em vez de sair
 
 🔘 **Pausar conexão:** interrompe o tráfego sem desconectar. O que fazer com isso está no artigo da visão geral de Conexões.
 
+🔘 **Clonar conexão:** cria uma conexão nova com todas as configurações desta, o mesmo nome e o mesmo token da API, passa os atendimentos para ela e apaga esta. A nova começa desconectada, esperando a leitura do QR Code. O botão também aparece com a conexão desconectada.
+
+⚠️ **Clonar apaga a conexão atual, e não dá para desfazer.** A janela **Clonar a conexão** mostra antes tudo o que vai para a nova; o **CANCELAR** fecha sem mudar nada.
+
 ⚠️ **Sem proxy configurado, o diagnóstico mostra "Falha".** Não é defeito: repare na linha **Configurado**, que dirá **Não**. É o estado normal de quem nunca preencheu a aba, e a conexão funciona assim.
 
 ## Quando a conexão cai
@@ -150,7 +158,7 @@ O card volta para **Desconectado** ou **QR Code**. Três botões resolvem:
 >
 > #### Dúvidas Comuns
 >
-> **O QR Code não aparece.** Aguarde o card carregar e clique em **Ver QR Code** de novo. Se a conexão está em **Desconectado**, use **Novo QR**.
+> **O QR Code não aparece.** Logo depois de criar a conexão, o card fica alguns segundos em **Desconectado** e passa sozinho para **QR Code**, sem recarregar a página. Espere essa troca e clique em **Ver QR Code**. Se o card continuar em **Desconectado**, use **Novo QR**.
 >
 > **Li o código e o card continua em QR Code.** O código expirou antes de terminar. Gere outro e leia com o celular já na tela de **Conectar um aparelho**.
 >
@@ -161,6 +169,8 @@ O card volta para **Desconectado** ou **QR Code**. Três botões resolvem:
 > **O celular precisa ficar ligado?** Sim, com internet. É ele que mantém a sessão de pé.
 >
 > **Onde vinculo o Setor depois de criar a conexão?** No card, no lápis de editar, aba **Setores & Tempos**.
+>
+> **Como escolho o Setor dos grupos de WhatsApp desta conexão?** No lápis de editar, aba **Setores & Tempos**, campo **Setor padrão para grupos**: os atendimentos de grupo desta conexão entram em **Aguardando** no Setor escolhido.
 >
 > **O diagnóstico de proxy deu Falha e eu não uso proxy. Tem problema?** Não. Sem proxy preenchido é isso que aparece. A linha **Configurado** dirá **Não**, e é essa que importa.
 

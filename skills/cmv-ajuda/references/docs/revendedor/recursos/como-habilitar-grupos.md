@@ -16,4 +16,6 @@
 >
 > ➡️ Mantenha **Ignorar Mensagens de Grupos** desativado no menu **Configurações  ›  Opções  ›  Atendimento**, seção **Gerenciamento de Grupos**.
 >
-> ⚠️ São duas opções em telas diferentes, e as duas precisam estar liberadas. Uma delas bloqueando já faz o grupo não aparecer.
+> ➡️ Em cada Conexão que vai receber grupos, deixe **Bloquear Grupos** desmarcado no menu **Conexões  ›  editar a Conexão  ›  aba Geral**.
+>
+> ⚠️ São três opções em telas diferentes, e as três precisam estar liberadas. Uma delas bloqueando já faz o grupo não aparecer.

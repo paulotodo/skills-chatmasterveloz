@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-10-19
 - **Categoria:** Recursos
-- **Menu:** Atualizações › Outubro 2026 › 19/10/2026
+- **Menu:** Atualizações › Atualizações 10/2026 › 19/10/2026
 
 ---
 

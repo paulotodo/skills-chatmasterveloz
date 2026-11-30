@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/avisos-da-meta-na-conexao
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Avisos da Meta na Conexão
+- **Menu:** Conexões › WhatsApp Oficial › Avisos da Meta na Conexão
 
 ---
 

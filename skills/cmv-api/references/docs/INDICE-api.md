@@ -1,4 +1,4 @@
-# Índice — APIs (357 artigos)
+# Índice — APIs (371 artigos)
 
 Na ordem e na hierarquia do menu do site.
 
@@ -130,9 +130,21 @@ Na ordem e na hierarquia do menu do site.
     - [API Listar Usuários do Quadro](api/api-listar-usuarios-do-quadro.md)
     - [API Obter os Quadros de um Usuário](api/api-obter-os-quadros-de-um-usuario.md)
     - [API Atualizar os Quadros de um Usuário](api/api-atualizar-os-quadros-de-um-usuario.md)
+    - [API Conferir Quem Recebe a Mensagem a Todos os Atendimentos de um Atendente](api/api-conferir-quem-recebe-a-mensagem-a-todos-os-atendimentos-de-um-atendente.md)
+    - [API Enviar Mensagem a Todos os Atendimentos de um Atendente](api/api-enviar-mensagem-a-todos-os-atendimentos-de-um-atendente.md)
   - [Respostas Rápidas](api/api-respostas-rapidas.md)
     - [API Criar Resposta Rápida](api/api-criar-resposta-rapida.md)
     - [API Listar Respostas Rápidas](api/api-listar-respostas-rapidas.md)
+  - [Publicações](api/api-publicacoes.md)
+    - [API Listar Contas do Instagram](api/api-listar-contas-do-instagram.md)
+    - [API Criar Publicação no Instagram](api/api-criar-publicacao-no-instagram.md)
+    - [API Listar Publicações do Instagram](api/api-listar-publicacoes-do-instagram.md)
+    - [API Obter uma Publicação do Instagram](api/api-obter-uma-publicacao-do-instagram.md)
+    - [API Atualizar Publicação do Instagram](api/api-atualizar-publicacao-do-instagram.md)
+    - [API Deletar Publicação do Instagram](api/api-deletar-publicacao-do-instagram.md)
+    - [API Publicar Agora no Instagram](api/api-publicar-agora-no-instagram.md)
+    - [API Enviar Mídia para Publicação do Instagram](api/api-enviar-midia-para-publicacao-do-instagram.md)
+    - [API Gerar Legenda do Instagram com IA](api/api-gerar-legenda-do-instagram-com-ia.md)
   - [Agendamentos](api/api-agendamentos.md)
     - [API Criar Agendamento](api/api-criar-agendamento.md)
     - [API Listar Agendamentos](api/api-listar-agendamentos.md)
@@ -359,3 +371,5 @@ Na ordem e na hierarquia do menu do site.
   - [Webhook das Reservas](api/webhook-das-reservas.md)
   - [Webhook Triggers](api/webhook-triggers.md)
   - [Webhook do Mail Marketing](api/webhook-do-mail-marketing.md)
+  - [Webhook dos Serviços](api/webhook-dos-servicos.md)
+  - [Webhook do MCP](api/webhook-do-mcp.md)

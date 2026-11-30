@@ -1,4 +1,4 @@
-# Índice — Recursos (80 artigos)
+# Índice — Recursos (84 artigos)
 
 Na ordem e na hierarquia do menu do site.
 
@@ -19,6 +19,7 @@ Na ordem e na hierarquia do menu do site.
   - [Coexistência](recursos/como-habilitar-coexistencia.md)
   - [Concatenador de Mensagens](recursos/como-habilitar-concatenador-de-mensagens.md)
   - [Consultório](recursos/como-habilitar-consultorio.md)
+  - [Convidados Externos](recursos/como-habilitar-convidados-externos.md)
   - [Copiloto do CRM](recursos/como-habilitar-copiloto-do-crm.md)
   - [CRM](recursos/como-habilitar-crm.md)
   - [CRM com Múltiplos Funis](recursos/como-habilitar-crm-com-multiplos-funis.md)
@@ -42,6 +43,7 @@ Na ordem e na hierarquia do menu do site.
   - [Ligações WhatsApp QR Code](recursos/como-habilitar-ligacoes-whatsapp-qr-code.md)
   - [Loja digital](recursos/como-habilitar-loja-digital.md)
   - [Mail Marketing](recursos/como-habilitar-mail-marketing.md)
+  - [MCP (assistentes de IA)](recursos/como-habilitar-mcp-assistentes-de-ia.md)
   - [Modo Híbrido (Coex + QR CODE)](recursos/como-habilitar-modo-hibrido.md)
   - [PDV](recursos/como-habilitar-pdv.md)
   - [Pixel Meta](recursos/como-habilitar-pixel-meta.md)
@@ -50,6 +52,7 @@ Na ordem e na hierarquia do menu do site.
   - [Quadro de atendimentos](recursos/como-habilitar-quadro-de-atendimentos.md)
   - [Recuperação de Senha](recursos/como-habilitar-recuperacao-de-senha.md)
   - [Reservas](recursos/como-habilitar-reservas.md)
+  - [Serviços](recursos/como-habilitar-servicos.md)
   - [Sugestão de resposta IA](recursos/como-habilitar-sugestao-de-resposta-ia.md)
   - [Transcrição de Áudio](recursos/como-habilitar-transcricao-de-audio.md)
   - [Transcrição de Áudio Automática](recursos/como-habilitar-transcricao-de-audio-automatica.md)
@@ -71,6 +74,7 @@ Na ordem e na hierarquia do menu do site.
   - [Taxas do PDV em Configurações](recursos/taxas-do-pdv-em-configuracoes.md)
   - [Cadastrar Empresa em Configurações](recursos/configuracoes-cadastrar-empresa.md)
   - [Planos em Configurações](recursos/configuracoes-planos.md)
+  - [Monte seu plano em Configurações](recursos/monte-seu-plano-em-configuracoes.md)
   - [Ajuda em Configurações](recursos/configuracoes-ajuda.md)
   - [Cores em Configurações](recursos/configuracoes-cores.md)
   - [Logotipos / Ícones em Configurações](recursos/configuracoes-logotipos-icones.md)

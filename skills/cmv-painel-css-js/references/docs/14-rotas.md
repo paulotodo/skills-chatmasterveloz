@@ -1,6 +1,6 @@
-<!-- gerado por _gerar.py · fonte: bundle WS-30.215.0 -->
+<!-- gerado por _gerar.py · fonte: bundle WS-30.293.0 -->
 
-# Rotas (URLs) do frontend (157)
+# Rotas (URLs) do frontend (164)
 
 Lidas do roteador do bundle, na ordem em que são declaradas. Servem para o JS decidir pela `location.pathname`. O catálogo **não** publica qual `#custom-css-<página>` pertence a qual rota: confirme inspecionando a tela. `:param` é parâmetro; `?` no fim é opcional.
 
@@ -15,6 +15,7 @@ Lidas do roteador do bundle, na ordem em que são declaradas. Servem para o JS d
 | `/forgotpassword` | não |
 | `/embed/ticket/:ticketId` | não |
 | `/sala/:codigo` | não |
+| `/proposta/:codigo` | não |
 | `/rastreio/:codigo` | não |
 | `/painel-consultorio/:codigo` | não |
 | `/documento/:codigo` | não |
@@ -25,7 +26,9 @@ Lidas do roteador do bundle, na ordem em que são declaradas. Servem para o JS d
 | `/loja/:slug/p/:produto` | não |
 | `/reservas/:slug` | não |
 | `/agendar/:codigo` | não |
+| `/live/:codigo` | não |
 | `/convidado/:token` | não |
+| `/gravacao/:codigo` | não |
 | `/reservas/:slug/minha/:codigo` | não |
 | `/os/:token` | não |
 | `/agendar-servico/:slug` | não |
@@ -54,6 +57,7 @@ Lidas do roteador do bundle, na ordem em que são declaradas. Servem para o JS d
 | `/bot-files` | sim |
 | `/schedules` | sim |
 | `/todolist` | sim |
+| `/minha-agenda` | sim |
 | `/waba-templates` | sim |
 | `/flowbuilders` | sim |
 | `/flowcategories` | sim |
@@ -123,6 +127,8 @@ Lidas do roteador do bundle, na ordem em que são declaradas. Servem para o JS d
 | `/integrations` | sim |
 | `/products` | sim |
 | `/servicos` | sim |
+| `/lives` | sim |
+| `/lives/:id/estudio` | sim |
 | `/servicos/ordens/:ordemId` | sim |
 | `/groups` | sim |
 | `/amqp-messages` | sim |
@@ -139,6 +145,7 @@ Lidas do roteador do bundle, na ordem em que são declaradas. Servem para o JS d
 | `/avaliacao-ia` | sim |
 | `/mail-marketing` | sim |
 | `/meus-numeros` | sim |
+| `/meu-dia` | sim |
 | `/guia-do-mcp` | sim |
 | `/atividade-do-mcp` | sim |
 | `/cardapio-digital` | sim |

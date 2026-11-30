@@ -114,6 +114,12 @@ No fim da tela, **Toques nos últimos 30 dias** mostra o total e uma tabela por 
 
 Enquanto ninguém tocar em nada, a tela mostra *"Nenhum toque ainda."*
 
+## O Link na Bio no Pixel da Meta e no Google Analytics
+
+O Link na Bio pode ser medido no Pixel da Meta e no Google Analytics 4. Os dois ficam no menu **Configurações  ›  Opções  ›  Integrações e segurança**, nas seções **Pixel da Meta** e **Google Analytics nas páginas externas**, cada uma com a sua lista de páginas: **Páginas que rastreiam**, no Pixel, e **Páginas que medem**, no Google Analytics. Com o **Link na Bio** desmarcado numa lista, o Link na Bio fica fora daquela medição.
+
+Cada visita à página do Link na Bio conta no Pixel como *PageView* e no Google Analytics como *page_view*. Cada toque num botão conta como contato: no Pixel, *Lead*, e no Google Analytics, *generate_lead*, com o texto do botão.
+
 ## Aparência do Link na Bio
 
 O bloco **Aparência (CSS e JavaScript)** personaliza a página. O código roda isolado na página pública, e cada campo aceita até **200 KB**.
@@ -203,6 +209,8 @@ Os dois eventos trazem também `companyId`, o número da empresa, `enviadoEm`, a
 > **Troquei o Endereço da página do Link na Bio. O endereço antigo continua abrindo?** Não. O endereço antigo sai do ar na hora, e os toques continuam nos botões.
 >
 > **Tirar o Link na Bio do ar apaga os toques?** Não. Quando **Página no ar** é ligada de novo, a página volta com os mesmos toques.
+>
+> **Os toques nos botões do Link na Bio aparecem no Pixel da Meta?** Aparecem, com o **Link na Bio** marcado em **Páginas que rastreiam**: cada toque conta como *Lead*, com o texto do botão. No Google Analytics, com o **Link na Bio** marcado em **Páginas que medem**, o mesmo toque conta como *generate_lead*.
 
 > **[ERROS]**
 >

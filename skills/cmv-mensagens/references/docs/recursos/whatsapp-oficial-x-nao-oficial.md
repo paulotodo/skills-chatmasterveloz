@@ -1,8 +1,8 @@
-# Oficial x Não Oficial
+# WhatsApp Oficial x Não Oficial
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/whatsapp-oficial-x-nao-oficial
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Oficial x Não Oficial
+- **Menu:** Conexões › WhatsApp Oficial x Não Oficial
 
 ---
 
@@ -76,9 +76,9 @@ Com a cobrança por mensagem enviada, o número de mensagens que o atendimento e
 
 🔘 **Ligar o Concatenador.** Três mensagens curtas seguidas custam três; a mesma informação numa só custa uma. O botão **Concatenador** no card da conexão oficial junta as mensagens que o atendente escreve em sequência e entrega uma só. Você escolhe entre juntar os textos como foram escritos ou deixar a inteligência artificial reescrever tudo como uma mensagem, e define quantos segundos esperar antes de enviar. Vale mais que pedir disciplina ao atendente.
 
-⚠️ O Concatenador funciona **apenas para texto**. Mídia, áudio e resposta a uma mensagem específica saem na hora.
+⚠️ O Concatenador funciona **apenas para texto**. Mídia, áudio e resposta a uma mensagem específica são enviados na hora.
 
-🔘 **Acompanhar o volume pela própria conexão.** O botão **Limitador de Mensagens**, no mesmo card, mostra quantas mensagens saíram no ciclo contra a quantidade que você definiu, separando template de conversa livre, e guarda o histórico dos ciclos anteriores. Notas internas não entram na conta. É onde você descobre que passou da franquia antes de a fatura contar.
+🔘 **Acompanhar o volume pela própria conexão.** O botão **Limitador de Mensagens**, no mesmo card, mostra quantas mensagens foram enviadas no ciclo contra a quantidade que você definiu, separando template de conversa livre, e guarda o histórico dos ciclos anteriores. Notas internas não entram na conta. É onde você descobre que passou da franquia antes de a fatura contar.
 
 ⚠️ O Limitador **só informa** — ele nunca bloqueia um envio. Serve para você enxergar o consumo, não para conter o time.
 
@@ -94,7 +94,7 @@ Com a cobrança por mensagem enviada, o número de mensagens que o atendimento e
 >
 > **Existe uma quantidade gratuita por mês?** Sim: **1.000 mensagens de serviço por número, por mês**, definidas pela Meta. A cobrança começa depois dessa marca, e o que sobra não acumula para o mês seguinte.
 >
-> **As mensagens que meu cliente me manda também serão cobradas?** Não. O que o cliente envia é gratuito, antes e depois da mudança. A cobrança é sobre o que sai da sua conta.
+> **As mensagens que meu cliente me manda também serão cobradas?** Não. O que o cliente envia é gratuito, antes e depois da mudança. A cobrança é sobre o que a sua conta envia.
 >
 > **Trocar atendente humano por automação reduz o custo?** Não. A cobrança é por mensagem enviada e não muda conforme quem escreveu — atendente, chatbot ou inteligência artificial pagam igual. O que reduz é o número de mensagens.
 >

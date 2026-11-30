@@ -10,7 +10,7 @@
 
 Acesse o menu **Quadro de atendimentos  ›  Configurar quadros**.
 
-As colunas valem para a visão por **Colunas** do quadro. Na visão por **Tags**, as colunas são as tags dos atendimentos, e esta configuração não muda nada nela.
+As colunas valem para a visão por **Colunas** do quadro. Na visão por **Tags**, as colunas são as tags dos atendimentos, e esta configuração não muda nada nela. Na visão por **Atendentes**, as colunas são as pessoas da equipe, uma por pessoa.
 
 ## As duas colunas que todo quadro tem
 
@@ -56,7 +56,7 @@ Testado: um atendimento classificado numa coluna própria voltou para **Atendend
 
 ## Como nomear bem uma coluna
 
-➡️ **Nomeie a espera, não a pessoa.** *Aguardando peça*, *Enviado ao financeiro*, *Retornar amanhã* dizem por que o atendimento está parado. *João* e *Equipe 2* não — para isso existe o filtro de Usuários.
+➡️ **Nomeie a espera, não a pessoa.** *Aguardando peça*, *Enviado ao financeiro*, *Retornar amanhã* dizem por que o atendimento está parado. *João* e *Equipe 2* não — para ver o quadro por pessoa existe a visão por **Atendentes**, e para filtrar, o filtro de Usuários.
 
 ➡️ **Uma coluna por motivo de parada.** Se ninguém consegue dizer o que diferencia duas colunas, elas são a mesma.
 

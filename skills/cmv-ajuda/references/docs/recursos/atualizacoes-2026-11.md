@@ -1,11 +1,16 @@
-# Novembro 2026
+# Atualizações 11/2026
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11
 - **Categoria:** Recursos
-- **Menu:** Atualizações › Novembro 2026
+- **Menu:** Atualizações › Atualizações 11/2026
 
 ---
 
+- [**Atualizações 30/11/2026** Ver conteúdo](../recursos/atualizacoes-2026-11-30.md)
+- [**Atualizações 29/11/2026** Ver conteúdo](../recursos/atualizacoes-2026-11-29.md)
+- [**Atualizações 28/11/2026** Ver conteúdo](../recursos/atualizacoes-2026-11-28.md)
+- [**Atualizações 27/11/2026** Ver conteúdo](../recursos/atualizacoes-2026-11-27.md)
+- [**Atualizações 26/11/2026** Ver conteúdo](../recursos/atualizacoes-2026-11-26.md)
 - [**Atualizações 25/11/2026** Ver conteúdo](../recursos/atualizacoes-2026-11-25.md)
 - [**Atualizações 24/11/2026** Ver conteúdo](../recursos/atualizacoes-2026-11-24.md)
 - [**Atualizações 23/11/2026** Ver conteúdo](../recursos/atualizacoes-2026-11-23.md)

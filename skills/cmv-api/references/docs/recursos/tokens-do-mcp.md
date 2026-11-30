@@ -1,0 +1,89 @@
+# - Tokens do MCP
+
+- **Fonte:** https://clihelper.chatmasterveloz.com/docs/tokens-do-mcp
+- **Categoria:** Recursos
+- **Menu:** Configurações › Integrações e segurança em Configurações › - Tokens do MCP
+
+---
+
+🧩 O token é a credencial de um assistente que não entra com login: um agente próprio, uma automação ou um cliente como o Cursor e o VS Code. Quem gera é o administrador, sempre para um usuário da equipe, e o token age com as permissões desse usuário.
+
+> **[RESUMO]**
+>
+> #### Resumo Prático
+>
+> ➡️ Acesse o menu **Configurações  ›  Opções  ›  Integrações e segurança** e desça até a seção **MCP (assistentes de IA)**.
+>
+> ➡️ Preencha **Nome do token**, escolha o **Usuário** e marque **Pode agir** se o assistente também for responder clientes.
+>
+> ➡️ Clique em **Gerar token**, copie o token e clique em **Já copiei**.
+
+## Como gerar um token
+
+🔘 **Nome do token:** o nome que identifica quem usa o token, por exemplo *"Claude do João"*. É por ele que você reconhece o acesso na lista e na **Atividade do MCP**.
+
+🔘 **Usuário:** a pessoa da equipe em nome de quem o assistente age. Nas palavras da tela: *"O assistente terá exatamente as permissões deste usuário. Usuário desativado: o token para de valer na hora."*
+
+🔘 **Pode agir:** sem ela, o token só lê: atendimentos, conversas, contatos, tarefas, oportunidades e reservas. Marcada, *"além de ler, o assistente responde clientes, transfere e encerra atendimentos, cria contatos, tarefas, oportunidades e reservas — sempre com as permissões deste usuário, e tudo fica na Auditoria."*
+
+🔘 **Definir limites para este token:** abre os limites do acesso — Setores, Conexões, mensagens por dia, horário e aprovação antes de enviar. Os mesmos limites podem ser mudados depois, pelo botão **Limites** da lista.
+
+🔘 **Gerar token:** fica desligado enquanto falta o nome ou o usuário, ou enquanto um limite está inválido.
+
+## O token aparece uma vez só
+
+Gerado o token, a seção mostra o card *"Token «nome» criado"*, com o aviso *"Copie agora: por segurança, o token não aparece de novo. Se perder, revogue e gere outro."* No card estão:
+
+➡️ **Token:** o token inteiro, para copiar.
+
+➡️ **No Claude Code (terminal):** o comando `claude mcp add` já montado com o endereço e o token.
+
+➡️ **Em clientes que aceitam JSON (Cursor, VS Code, Claude Desktop com servidor remoto):** o bloco `mcpServers` já montado.
+
+Ao clicar em **Já copiei**, o card some. Depois disso, a lista mostra só o começo do token.
+
+## A lista de acessos
+
+Cada token e cada assistente conectado pelo login tem uma linha:
+
+🔘 **Nome** e **Usuário:** o nome do acesso e a pessoa em nome de quem ele age.
+
+🔘 **Origem:** **Token**, para o que foi gerado aqui, ou **OAuth**, para o assistente conectado pelo login.
+
+🔘 **Pode:** **Ler**, ou **Ler · Agir**.
+
+🔘 **Limites:** o resumo dos limites, como *"1 setor(es) · 1 conexão(ões) · 5 msg/dia · com aprovação"*, ou **Sem limites**.
+
+🔘 **Token:** só o começo dele, para reconhecer.
+
+🔘 **Último uso** e **Usos:** quando o acesso foi usado pela última vez e quantas vezes.
+
+🔘 **Situação:** **Ativo**, ou **Revogado em** com a data e a hora.
+
+## Revogar um token
+
+Clique em **Revogar** na linha do token. A janela pergunta *"Revogar o token «nome»?"* e avisa: *"O assistente que usa este token perde o acesso na hora. Não dá para desfazer: para voltar, gere um token novo."* Com **OK**, a tela confirma *"Token revogado."* e a linha passa a mostrar **Revogado em**. O mesmo botão revoga um assistente conectado pelo login.
+
+⚠️ Revogar não tem volta. Para o assistente voltar a funcionar, gere outro token e troque no assistente.
+
+> **[DUVIDAS]**
+>
+> #### Dúvidas Comuns
+>
+> **Perdi o token do MCP logo depois de gerar. Consigo ver de novo?** Não. O token aparece uma vez só. Revogue o antigo na lista e gere outro.
+>
+> **Posso gerar um token do MCP em nome de um atendente?** Pode. O token age com as permissões do atendente escolhido em **Usuário**: o assistente alcança só os atendimentos dele.
+>
+> **O token do MCP sem Pode agir consegue responder um cliente?** Não. Sem **Pode agir**, o token só lê: atendimentos, conversas, contatos, tarefas, oportunidades e reservas. Com **Pode agir**, ele também responde clientes e cuida dos cadastros, sempre com as permissões do usuário escolhido.
+>
+> **O que acontece com o token quando o usuário é desativado?** Pela própria tela, o token para de valer na hora.
+>
+> **Qual a diferença entre Token e OAuth na coluna Origem?** **Token** é o acesso gerado nesta seção pelo administrador. **OAuth** é o assistente que a própria pessoa conectou pelo login, no claude.ai, no ChatGPT ou no Claude Code.
+
+> **[ERROS]**
+>
+> #### Erros Comuns
+>
+> **O botão Gerar token não liga:** falta o **Nome do token**, falta o **Usuário** ou um limite está inválido. **Solução:** preencha os dois campos e confira os limites.
+>
+> **"A empresa já tem 50 tokens ativos":** a tela recusa um token novo com *"A empresa já tem 50 tokens ativos. Revogue os que não usa mais antes de gerar outro."* **Solução:** revogue na lista os acessos que ninguém usa mais.

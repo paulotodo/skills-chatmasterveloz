@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/template-recusado-pausado-ou-desabilitado
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Template Recusado, Pausado ou Desabilitado
+- **Menu:** Conexões › WhatsApp Oficial › Template Recusado, Pausado ou Desabilitado
 
 ---
 

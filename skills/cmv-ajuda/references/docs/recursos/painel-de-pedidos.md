@@ -96,7 +96,7 @@ A largura da bobina e quantas vias da cozinha e do cliente são impressas ficam 
 
 ## O que mais tem no topo
 
-🔘 **Setor:** aparece quando a empresa tem setores de produção ativos, como *Cozinha* e *Bar*, criados no menu **PDV  ›  Produtos  ›  Setores**. Em **Todos os setores**, o card mostra o pedido inteiro, com o nome do setor ao lado de cada item. Escolhendo um setor, o card mostra só os itens daquele setor e avisa quando o pedido tem item de outro, como *"+1 item(ns) de outros setores"*. **Sem setor** mostra os itens das categorias que ainda não têm setor de produção.
+🔘 **Setor:** aparece quando a empresa tem setores de produção ativos, como *Cozinha* e *Bar*, criados no menu **PDV  ›  Produtos  ›  Mais ações  ›  Setores**. Em **Todos os setores**, o card mostra o pedido inteiro, com o nome do setor ao lado de cada item. Escolhendo um setor, o card mostra só os itens daquele setor e avisa quando o pedido tem item de outro, como *"+1 item(ns) de outros setores"*. **Sem setor** mostra os itens das categorias que ainda não têm setor de produção.
 
 🔘 **Mapa dos entregadores:** os entregadores na rua num mapa, cada um com a hora da última localização e os pedidos que leva. Sem ninguém na rua, mostra *"Nenhum entregador com entrega na rua agora."*
 
@@ -134,7 +134,7 @@ A largura da bobina e quantas vias da cozinha e do cliente são impressas ficam 
 >
 > **Por que o Painel de pedidos fica apitando?** O aviso sonoro repete a cada 30 segundos enquanto houver pedido em **Novo** esperando o **Aceitar**, em toda aba do navegador com o painel aberto.
 >
-> **Como faço a tela do bar mostrar só as bebidas no Painel de pedidos?** Escolha o setor do bar no filtro **Setor**, no topo do **Painel de pedidos**. Os itens de outros setores ficam fora do card, que avisa quantos são. O setor de cada categoria se escolhe no **Editar categoria**, no menu **PDV  ›  Produtos  ›  Categorias**.
+> **Como faço a tela do bar mostrar só as bebidas no Painel de pedidos?** Escolha o setor do bar no filtro **Setor**, no topo do **Painel de pedidos**. Os itens de outros setores ficam fora do card, que avisa quantos são. O setor de cada categoria se escolhe no **Editar categoria**, no menu **PDV  ›  Produtos  ›  Mais ações  ›  Categorias**.
 >
 > **Como saio do Modo TV do Painel de pedidos?** Aperte a tecla **Esc**: o painel volta ao normal, com o menu e a barra do topo.
 >

@@ -1,6 +1,7 @@
-# Artigos incluídos nesta skill (87)
+# Artigos incluídos nesta skill (96)
 
 - [Aba Avisos em Reservas](recursos/aba-avisos-em-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-reservas>
+- [Aba Avisos em Serviços](recursos/aba-avisos-em-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-servicos>
 - [Aba Confirmação em Cadastros do Consultório](recursos/aba-confirmacao-em-cadastros-do-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-confirmacao-em-cadastros-do-consultorio>
 - [Aba Horários em Setores & Chatbot](recursos/aba-horarios-em-setores-e-chatbot.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-horarios-em-setores-e-chatbot>
 - [Aba Mensagens em Setores & Chatbot](recursos/aba-mensagens-em-setores-e-chatbot.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-mensagens-em-setores-e-chatbot>
@@ -8,16 +9,22 @@
 - [Adicionar WhatsApp Oficial](recursos/adicionar-whatsapp-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/adicionar-whatsapp-oficial>
 - [Adicionar WhatsApp QRCode](recursos/adicionar-whatsapp-qrcode.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/adicionar-whatsapp-qrcode>
 - [Agenda de reservas](recursos/agenda-de-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/agenda-de-reservas>
+- [Agenda dos Serviços](recursos/agenda-dos-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/agenda-dos-servicos>
 - [Agendamentos](recursos/agendamentos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/agendamentos>
 - [Atualizações 17/11/2026](recursos/atualizacoes-2026-11-17.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-17>
 - [Atualizações 20/11/2026](recursos/atualizacoes-2026-11-20.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-20>
 - [Atualizações 21/11/2026](recursos/atualizacoes-2026-11-21.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-21>
 - [Atualizações 22/11/2026](recursos/atualizacoes-2026-11-22.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-22>
 - [Atualizações 23/11/2026](recursos/atualizacoes-2026-11-23.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-23>
-- [Atualizações 24/11/2026](recursos/atualizacoes-2026-11-24.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-24>
 - [Atualizações 25/11/2026](recursos/atualizacoes-2026-11-25.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-25>
+- [Atualizações 26/11/2026](recursos/atualizacoes-2026-11-26.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-26>
+- [Atualizações 27/11/2026](recursos/atualizacoes-2026-11-27.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-27>
+- [Atualizações 29/11/2026](recursos/atualizacoes-2026-11-29.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-29>
+- [Atualizações 30/11/2026](recursos/atualizacoes-2026-11-30.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-30>
+- [Automações do Instagram](recursos/automacoes-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/automacoes-do-instagram>
 - [Avaliações em Configurações](recursos/avaliacoes-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avaliacoes-em-configuracoes>
 - [Avaliações](recursos/avaliacoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avaliacoes>
+- [Avisos ao Cliente em Projetos](recursos/avisos-ao-cliente-em-projetos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avisos-ao-cliente-em-projetos>
 - [Avisos ao Cliente em Tarefas](recursos/avisos-ao-cliente-em-tarefas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avisos-ao-cliente-em-tarefas>
 - [Template](recursos/bloco-template.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-template>
 - [Campanhas de E-mail](recursos/campanhas-de-e-mail.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/campanhas-de-e-mail>
@@ -61,6 +68,8 @@
 - [Permissões Consultório](recursos/permissoes-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-consultorio>
 - [Permissões Mail Marketing](recursos/permissoes-mail-marketing.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-mail-marketing>
 - [Permissões Reservas](recursos/permissoes-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-reservas>
+- [Permissões Respostas Rápidas](recursos/permissoes-respostas-rapidas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-respostas-rapidas>
+- [Prova da Arte nos Serviços](recursos/prova-da-arte-nos-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/prova-da-arte-nos-servicos>
 - [Qualidade do Número e Limite de Envio](recursos/qualidade-do-numero-e-limite-de-envio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/qualidade-do-numero-e-limite-de-envio>
 - [Relatório da Campanha de E-mail](recursos/relatorio-da-campanha-de-e-mail.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/relatorio-da-campanha-de-e-mail>
 - [Remarketing em Tags](recursos/remarketing-em-tags.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/remarketing-em-tags>
@@ -76,7 +85,7 @@
 - [Visão Geral Respostas Rápidas](recursos/visao-geral-respostas-rapidas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-respostas-rapidas>
 - [Modo Híbrido (Coex + QR CODE)](recursos/whatsapp-modo-hibrido-oficial-e-qrcode.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/whatsapp-modo-hibrido-oficial-e-qrcode>
 - [Gestão de Templates](recursos/whatsapp-oficial-gestao-de-templates.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/whatsapp-oficial-gestao-de-templates>
-- [Oficial x Não Oficial](recursos/whatsapp-oficial-x-nao-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/whatsapp-oficial-x-nao-oficial>
+- [WhatsApp Oficial x Não Oficial](recursos/whatsapp-oficial-x-nao-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/whatsapp-oficial-x-nao-oficial>
 - [Agendamentos](revendedor/recursos/como-habilitar-agendamentos.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-agendamentos>
 - [Campanhas](revendedor/recursos/como-habilitar-campanhas.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-campanhas>
 - [Mail Marketing](revendedor/recursos/como-habilitar-mail-marketing.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-mail-marketing>

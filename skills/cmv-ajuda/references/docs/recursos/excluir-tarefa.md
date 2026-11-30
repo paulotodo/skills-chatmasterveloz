@@ -36,6 +36,8 @@ Pelos dois caminhos, a plataforma pergunta *"Excluir tarefa?"* e avisa: *"A tare
 
 A tarefa sai da lista e vai para **Excluídas**, com os comentários e os anexos. O **Histórico** da tarefa ganha a linha *Excluiu a tarefa (foi para a lixeira)*, com quem fez e quando.
 
+Só quem tem acesso à tarefa a exclui. Para as outras pessoas, a tarefa não abre, nem pelo link copiado: a tela avisa *"Você não tem acesso a esta tarefa. Peça a quem criou para compartilhá-la com você."*
+
 ## Excluir várias tarefas de uma vez
 
 Na lista de **Tarefas**, marque a caixa **Marcar tarefa** de cada tarefa, ou **Selecionar esta página** para marcar as tarefas da página. Com a página marcada, **Selecionar todas as N tarefas do filtro** marca todas as que o filtro mostra, também nas outras páginas.
@@ -64,7 +66,7 @@ A janela **Tarefas excluídas** mostra cada tarefa com quem excluiu e quando, no
 >
 > **Dá para excluir várias tarefas de uma vez?** Dá. Na lista de **Tarefas**, marque as tarefas (ou **Selecionar esta página**) e clique em **Excluir selecionadas**. Todas vão para **Excluídas**, de onde podem ser restauradas.
 >
-> **Quem pode excluir uma tarefa?** Quem tem acesso a ela. Já o **Excluir de vez**, que apaga para sempre, é do administrador.
+> **Quem pode excluir uma tarefa?** Quem tem acesso a ela: quem criou, quem é responsável, também entre os **Outros responsáveis**, quem recebeu a tarefa pelo **Compartilhar**, e o supervisor e o administrador. Para as outras pessoas, a tarefa não abre, nem pelo link, e não pode ser excluída. Já o **Excluir de vez**, que apaga para sempre, é do administrador.
 >
 > **Onde vejo quem excluiu uma tarefa?** Na janela **Excluídas**, no topo da tela de **Tarefas**: cada tarefa mostra quem excluiu e quando.
 >

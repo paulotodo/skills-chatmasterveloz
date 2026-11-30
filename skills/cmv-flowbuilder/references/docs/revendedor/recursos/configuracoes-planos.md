@@ -18,7 +18,7 @@
 >
 > ➡️ Para alterar um plano que já existe, clique no **lápis** no começo da linha.
 >
-> ⚠️ O formulário de um plano novo já vem com **WhatsApp**, **Campanhas**, **Agendamentos**, **Chat Interno**, **API Externa**, **Kanban** e **Uso Interno** marcados. Confira cada um antes de salvar — o **Uso Interno** decide se o plano aparece na lista da página de cadastro.
+> ⚠️ O formulário de um plano novo já vem com **WhatsApp**, **Campanhas**, **Agendamentos**, **Chat Interno**, **API Externa**, **Kanban**, **Tarefas** e **Uso Interno** marcados. Confira cada um antes de salvar — o **Uso Interno** decide se o plano aparece na lista da página de cadastro.
 
 ## Dados do Plano
 
@@ -27,6 +27,8 @@
 🔘 **Usuários** e **Setores:** as quantidades máximas.
 
 🔘 **Conexões:** o limite geral de conexões, que vale **para cada canal**, e não como total. Nas palavras da tela: *"Um plano com Conexões = 1 permite 1 WhatsApp e 1 Instagram e 1 Facebook, e assim por diante. Para impedir um canal, escreva 0 nele."*
+
+🔘 **Convidados:** quantos convidados externos a empresa pode ter ao mesmo tempo, somando os das tarefas e os dos projetos. Nas palavras da tela: *"Quantos convidados externos (o link de acompanhamento da tarefa ou do projeto) a empresa pode ter ao mesmo tempo. 0: o plano não inclui."* Com **0**, a janela **Convidados externos** da tarefa e do projeto avisa *"O plano da sua empresa não inclui convidados externos. Fale com o suporte para liberar."* Com todas as vagas em uso, avisa *"Todas as vagas do plano estão em uso. Remova um convidado para convidar outro."*
 
 🔘 **Valor:** o valor do plano.
 
@@ -78,6 +80,10 @@ Define os canais que deseja habilitar ou desabilitar no Plano:
 
 🔘 **Reservas:** a agenda de quem trabalha com hora marcada ou por diária — profissionais, mesas, salas, quartos e equipamentos. Traz os menus **Agenda de reservas**, para toda a equipe, e **Reservas**, para o administrador da empresa, com a página em que o cliente reserva sozinho, os avisos ao cliente, a lista de espera, os pacotes e o relatório. Sem a opção **Reservas**, as telas das Reservas avisam *"As Reservas não fazem parte do plano da sua empresa. Fale com o suporte para liberar."*
 
+🔘 **Serviços (assistência técnica):** a ordem de serviço das assistências técnicas e oficinas — o catálogo de peças e serviços com estoque, o orçamento que o cliente aprova pelo link, os pagamentos, os comprovantes, a agenda dos técnicos e os avisos ao cliente. Traz o menu **Serviços**, com as abas **Ordens de serviço**, **Agenda** e **Peças e serviços** para toda a equipe e **Configuração**, **Avisos** e **Webhook** para o administrador da empresa. Sem a opção **Serviços (assistência técnica)**, as telas dos Serviços avisam *"Os Serviços não fazem parte do plano da sua empresa. Fale com o suporte para liberar."*
+
+🔘 **MCP (assistentes de IA):** a seção **MCP (assistentes de IA)** no menu **Configurações  ›  Opções  ›  Integrações e segurança**, para o administrador da empresa: os acessos que ligam o Claude, o ChatGPT ou um agente de IA próprio aos dados da empresa, com limites e aprovação antes de enviar ao cliente, a página **Atividade do MCP**, o **Webhook do MCP** e os **Servidores MCP da empresa**, que a IA do atendimento consulta. Sem a opção **MCP (assistentes de IA)**, as páginas do MCP avisam *"O plano da empresa não inclui o MCP. Fale com o suporte para liberar."*
+
 🔘 **E-mail:** o cliente de e-mail integrado.
 
 🔘 **Notificame HUB:** os canais do hub — API Oficial, Instagram, Telegram e outros.
@@ -106,7 +112,9 @@ Define os recursos que deseja habilitar ou desabilitar no Plano:
 
 🔘 **CRM:** o CRM — Board e oportunidades; com múltiplos funis quando a empresa está na versão 2.
 
-🔘 **Projetos:** o módulo Projetos — o trabalho de cada cliente em etapas e tarefas, com equipe, prazo, checklist e modelos.
+🔘 **Tarefas:** o menu **Tarefas** da empresa. Sem a opção **Tarefas**, saem do menu da empresa as **Tarefas**, os **Links de agendamento** e os **Projetos**.
+
+🔘 **Projetos:** o módulo Projetos — o trabalho de cada cliente em etapas e tarefas, com equipe, prazo, checklist e modelos. Só liga junto com as **Tarefas**: nas palavras da plataforma, *"Para ligar os Projetos, ligue também as Tarefas no plano: os projetos são feitos de tarefas."* Sem a opção **Projetos**, a tela dos Projetos avisa *"O módulo Projetos não está no plano da sua empresa. Fale com o suporte para liberar."*
 
 🔘 **Avaliação pela IA:** o módulo Avaliação pela IA — a nota de 0 a 10 dos atendimentos encerrados, o relatório e as aulas dos atendentes. Depois do plano, o administrador da empresa liga a avaliação no menu **Configurações  ›  Opções  ›  Automação**, seção **Avaliações**, opção **Avaliar os atendimentos pela IA**. Sem a opção, a página da avaliação avisa *"A avaliação pela IA não faz parte do seu plano."*
 
@@ -172,19 +180,7 @@ O **lápis** abre o plano para edição e exclusão do plano.
 
 ## Monte seu plano
 
-O bloco **Monte seu plano**, na tela de **Planos**, é a tabela de preços da página em que o próprio cliente escolhe o plano. Nas palavras da tela: *"A tabela de preços da página em que o cliente monta o próprio plano: o plano base, o valor de cada usuário, conexão e setor a mais, os módulos à venda e as taxas de implantação. Quem se cadastra por ela ganha um plano só da empresa dele."*
-
-🔘 **Página ligada:** liga a página em que o cliente monta o plano, no endereço da plataforma terminado em `/monte-seu-plano`. Com a página desligada, quem abre esse endereço vê *"Página indisponível — A montagem de planos pelo site não está disponível no momento."*
-
-🔘 **Plano base:** o **Valor mensal do plano base**, quantos **Usuários**, **Conexões** e **Setores** ele já inclui e os **Módulos que já vêm no plano base**.
-
-🔘 **Adicionais e limites:** o valor de cada usuário, conexão e Setor adicional, e o máximo de usuários, conexões e Setores que o cliente pode escolher.
-
-🔘 **Módulos à venda:** os módulos que o cliente pode somar ao plano. **Adicionar módulo** inclui mais um na lista.
-
-🔘 **Taxa de implantação:** nas palavras da tela, *"Cobrada uma vez, na primeira fatura, junto com a primeira mensalidade. Deixe 0 para não cobrar."*
-
-O bloco **Monte seu plano** grava pelo próprio botão, **Salvar tabela**.
+Na tela de **Planos** fica também o bloco **Monte seu plano**, a tabela de preços da página em que o próprio cliente monta o plano pelo site. O bloco grava pelo próprio botão, **Salvar tabela**: o **Salvar** do plano não grava a tabela. Os campos da tabela e a página do cliente estão no artigo **Monte seu plano em Configurações**.
 
 > **[DUVIDAS]**
 >
@@ -203,5 +199,7 @@ O bloco **Monte seu plano** grava pelo próprio botão, **Salvar tabela**.
 > **Cliquei em Gerar novo link no Link de cadastro. Preciso mandar o endereço de novo?** Precisa: ao gerar, a tela avisa *"Novo link gerado. O link anterior deixou de valer."* Mande o endereço novo a quem tinha o antigo.
 >
 > **Desmarquei o PDV no plano e ele não salva.** O **Cardápio digital** e a **Loja digital** só funcionam junto com o **PDV**. Desmarque os três e salve.
+>
+> **Marquei os Projetos no plano e ele não salva.** Os **Projetos** só funcionam junto com as **Tarefas**: marque também a opção **Tarefas** e salve.
 >
 > **Devo criar um plano por cliente?** Não tem necessidade. O plano é o pacote; o que é de uma empresa (vencimento, recorrência, franquia de voz, bloqueios) fica no card dela.

@@ -6,7 +6,7 @@
 
 ---
 
-🧩 A aba **Permissões** afina o que a pessoa pode fazer dentro do que o perfil dela já libera. São opções de **SIM** ou **NÃO**, que ligam e desligam ações sem abrir nenhum menu que o perfil fechou, mais a lista de colegas cuja agenda a pessoa acompanha, o seletor de notificações e a restrição por endereço IP.
+🧩 A aba **Permissões** afina o que a pessoa pode fazer dentro do que o perfil dela já libera. São opções de **SIM** ou **NÃO**, que ligam e desligam ações sem abrir nenhum menu que o perfil fechou, mais a lista de colegas cuja agenda a pessoa acompanha, o seletor de notificações, a busca das respostas rápidas e a restrição por endereço IP.
 
 Não confunda com a seção **Atendimento e operador** do menu **Configurações  ›  Opções  ›  Atendimento**: aquela vale para todos os atendentes da empresa de uma vez. Esta é por pessoa.
 
@@ -20,7 +20,7 @@ Não confunda com a seção **Atendimento e operador** do menu **Configurações
 
 ## Para quem vale cada opção
 
-**Sempre:** o perfil já tem, e a opção não muda nada para ele. **Configurável:** vale o que estiver marcado no cadastro da pessoa.                                                                                                                        
+**Sempre:** o perfil já tem, e a opção não muda nada para ele. **Configurável:** vale o que estiver marcado no cadastro da pessoa.                                                                                                                              
 
 | Opção | Admin | Supervisor | User |
 |---|---|---|---|
@@ -41,6 +41,7 @@ Não confunda com a seção **Atendimento e operador** do menu **Configurações
 | **Ver a agenda de** | vê todas | vê todas | configurável |
 | **Receber Notificações** e os três **Notificar** | configurável | configurável | configurável |
 | **Alertas da Avaliação pela IA** | configurável | configurável | configurável, sem **Todos os atendentes** |
+| **Busca das respostas rápidas** | configurável | configurável | configurável |
 | **Restrição por IP (CIDR)** | configurável | configurável | configurável |
 
 ➡️ **Ver a agenda de** só aparece no cadastro do perfil **User**: administrador e supervisor já acompanham as tarefas de todos.
@@ -105,6 +106,10 @@ O aviso de mensagem é a notificação do navegador — *Mensagem de* e o nome d
 
 🔘 **Alertas da Avaliação pela IA:** quais avisos da **Avaliação pela IA** a pessoa recebe no sino da plataforma — nota baixa ou atendimento fora do processo. **Padrão do perfil**: o administrador e o supervisor recebem os da equipe, menos os que falam deles mesmos, e os outros perfis não recebem. **Todos os atendentes**, **Só os meus** e **Nenhum** trocam esse padrão para a pessoa. Nas palavras da tela, *"Todos" vale só para administrador e supervisor*.
 
+## Respostas Rápidas
+
+🔘 **Busca das respostas rápidas:** como a barra **/** do campo de mensagem acha as respostas rápidas para esta pessoa. **No texto todo (atalho, categoria e mensagem)**, o padrão: por um pedaço do atalho, por uma palavra da mensagem ou pelo nome da categoria. **Só pelo começo do atalho**: só as respostas rápidas cujo atalho começa com o que ela digitou depois da **/** — com um pedaço do meio do atalho, uma palavra da mensagem ou o nome da categoria, a lista fica vazia, sem aviso. A própria pessoa também troca a busca no **Perfil**, no ícone 👤 do canto superior direito, na aba **Permissões** — para o atendente, o único campo dessa aba no próprio perfil.
+
 ## Restrição por IP
 
 🔘 **Restrição por IP (CIDR):** os endereços IP ou faixas CIDR de onde esta pessoa pode entrar. Digite o endereço ou a faixa — por exemplo *192.168.1.0/24* — e use **Adicionar IP**; cada um vira um item que dá para remover. Em branco, o acesso é livre de qualquer lugar — a própria tela escreve *sem restrição de IP, acesso permitido de qualquer lugar*. Serve para prender o acesso de alguém à rede do escritório ou à VPN da empresa.
@@ -142,6 +147,8 @@ O aviso de mensagem é a notificação do navegador — *Mensagem de* e o nome d
 > **O atendente escreve num atendimento em Aguardando e nada é enviado.** **Pode responder sem aceitar** está em **NÃO**: ele precisa aceitar o atendimento antes. Ligue a opção para quem deve responder sem assumir a conversa.
 >
 > **Marquei colegas em Ver a agenda de e a pessoa continua vendo só as tarefas dela.** No menu **Tarefas**, o filtro **Responsável** abre em **Minhas tarefas**; ela precisa marcar os colegas ali para ver a agenda deles. Se o filtro nem aparece para ela, a lista de **Ver a agenda de** está em branco.
+>
+> **O atendente digita / e uma palavra da mensagem, e a lista de respostas rápidas fica vazia.** A **Busca das respostas rápidas** dele está em **Só pelo começo do atalho**: a barra **/** só acha pelo começo do atalho. Para achar também pela mensagem e pela categoria, escolha **No texto todo (atalho, categoria e mensagem)** no cadastro dele, ou peça a ele que troque no próprio **Perfil**, na aba **Permissões**.
 >
 > **Restringi o IP e a pessoa ficou sem entrar de casa.** É o efeito esperado: com **Restrição por IP (CIDR)** preenchida, só os endereços listados entram. Inclua o IP de casa ou a faixa da VPN, ou deixe o campo em branco.
 

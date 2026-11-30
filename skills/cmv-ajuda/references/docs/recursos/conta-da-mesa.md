@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/conta-da-mesa
 - **Categoria:** Recursos
-- **Menu:** PDV › Conta da Mesa
+- **Menu:** PDV › Mesas e Comandas › Conta da Mesa
 
 ---
 

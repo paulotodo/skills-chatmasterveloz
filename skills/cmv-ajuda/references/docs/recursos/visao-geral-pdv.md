@@ -20,6 +20,8 @@
 >
 > ➡️ Venda pelo botão **Pedido**, no topo da conversa, ou no menu **PDV  ›  Balcão**.
 
+#### ![image.png](https://clihelper.chatmasterveloz.com/docs-imagem/ed-6b09946a7506f.png)
+
 ## O que tem no menu
 
 🔘 **Pedidos:** a lista dos pedidos, com busca e filtros, de onde cada pedido é aberto.

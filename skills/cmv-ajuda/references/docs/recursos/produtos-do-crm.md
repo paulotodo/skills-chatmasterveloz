@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id CsVdiUdHygzKoE2LwEMgzK1GxS0_Ex8iLuCNaBQjEI4vxnh5W, tipo v]  
+
 🧩 O catálogo de **Produtos** guarda o que a sua empresa vende, com preço e descrição. Escolhido numa oportunidade, o produto já traz o preço; numa proposta, leva a descrição para o PDF.
 
 Com o catálogo montado, ninguém precisa digitar o mesmo produto de jeitos diferentes. E, com o **SKU** (o código de cada produto), dá para cadastrar e atualizar o catálogo inteiro de uma vez, por planilha.
@@ -21,10 +23,6 @@ Com o catálogo montado, ninguém precisa digitar o mesmo produto de jeitos dife
 > ➡️ Preencha pelo menos **Nome do Produto** e **Preço** e clique em **Adicionar**.
 >
 > ➡️ Para cadastrar muitos produtos de uma vez, clique em **Mais ações** e em **Baixar modelo**, preencha a planilha e, no mesmo botão, clique em **Importar planilha**.
-
-## Vídeo Tutorial
-
-[Vídeo Voomly — id CsVdiUdHygzKoE2LwEMgzK1GxS0_Ex8iLuCNaBQjEI4vxnh5W, tipo v]  
 
 ## Os campos do produto
 

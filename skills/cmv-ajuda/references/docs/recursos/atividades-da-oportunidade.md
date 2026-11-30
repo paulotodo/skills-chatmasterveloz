@@ -52,6 +52,10 @@ A próxima atividade da oportunidade aparece também no card do Board, para a eq
 
 Cada atividade aparece também no menu **Tarefas**, como tarefa. Aberta por lá, a reunião traz os mesmos **Entrar na reunião** e **Copiar link**, sem precisar abrir a oportunidade.
 
+No atendimento, a atividade aparece também no bloco **Tarefas** do painel do contato da oportunidade, com o nome da oportunidade entre o prazo e o responsável.
+
+Aberta pela conversa ou pelo link da tarefa, a janela da tarefa mostra no alto **Oportunidade** e o nome da oportunidade de onde a atividade veio, para quem cuida da tarefa saber de que negociação ela é.
+
 ⚠️ Excluir a oportunidade não apaga as atividades dela: elas continuam no menu **Tarefas**.
 
 ## Atividades no Google Agenda
@@ -69,6 +73,8 @@ Quando a empresa integra o **Google Calendar** no menu **Integrações**, as ati
 > **Quando o link da reunião da oportunidade é gerado?** Ao salvar a atividade, em **Criar Atividade**. Depois disso, o **Histórico de Atividades** mostra **Entrar na reunião** e **Copiar link**.
 >
 > **Onde vejo a próxima atividade sem abrir a oportunidade?** No card do Board.
+>
+> **A atividade da oportunidade aparece na conversa com o cliente?** Aparece. No atendimento, o bloco **Tarefas** do painel do contato lista a atividade com o nome da oportunidade, e o clique abre a tarefa com **Oportunidade** e o nome da oportunidade no alto.
 >
 > **Concluí uma atividade por engano. Como desfaço?** Clique em **Reabrir**, no lugar do **Concluir**.
 

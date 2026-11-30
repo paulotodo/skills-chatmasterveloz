@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id gDve82xLJELjH1Vs6QVDBuQQIVBTb3YTsa9RORoMPUqDJgz0d, tipo v]  
+
 🧩 O **Board** é o quadro do funil: cada etapa vira uma coluna, e cada oportunidade é um card que anda da esquerda para a direita, do primeiro contato até a venda ganha ou perdida. Num olhar, a equipe visualiza onde cada negociação parou e quanto vale o que está em jogo.
 
 > **[RESUMO]**
@@ -21,10 +23,6 @@
 > ➡️ Arraste os cards de uma etapa para outra conforme a negociação avança.
 >
 > ➡️ Clique duas vezes num card para abrir a oportunidade.
-
-## Vídeo Tutorial
-
-[Vídeo Voomly — id gDve82xLJELjH1Vs6QVDBuQQIVBTb3YTsa9RORoMPUqDJgz0d, tipo v]  
 
 ## O topo do Board
 

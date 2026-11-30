@@ -1,4 +1,4 @@
-# Artigos incluídos nesta skill (82)
+# Artigos incluídos nesta skill (87)
 
 - [API Criar Fluxo](api/api-criar-fluxo.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-fluxo>
 - [Aba Geral em Setores & Chatbot](recursos/aba-geral-em-setores-e-chatbot.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-geral-em-setores-e-chatbot>
@@ -9,6 +9,11 @@
 - [Atualizações 22/11/2026](recursos/atualizacoes-2026-11-22.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-22>
 - [Atualizações 23/11/2026](recursos/atualizacoes-2026-11-23.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-23>
 - [Atualizações 25/11/2026](recursos/atualizacoes-2026-11-25.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-25>
+- [Atualizações 26/11/2026](recursos/atualizacoes-2026-11-26.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-26>
+- [Atualizações 27/11/2026](recursos/atualizacoes-2026-11-27.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-27>
+- [Atualizações 28/11/2026](recursos/atualizacoes-2026-11-28.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-28>
+- [Atualizações 29/11/2026](recursos/atualizacoes-2026-11-29.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-29>
+- [Automações do Instagram](recursos/automacoes-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/automacoes-do-instagram>
 - [Automações Rápidas](recursos/automacoes-rapidas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/automacoes-rapidas>
 - [Asaas](recursos/bloco-asaas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-asaas>
 - [Avaliação do Atendimento](recursos/bloco-avaliacao-do-atendimento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-avaliacao-do-atendimento>

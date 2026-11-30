@@ -92,7 +92,11 @@ def filtrar(itens, palavras=(), metodo=None, conexao=None, exato=False):
 def autoteste():
     itens = carregar()
     admin = [it for it in itens if it["artigo"].startswith("revendedor/")]
-    assert len(itens) - len(admin) == 309, f"esperava 309 endpoints no índice, achei {len(itens) - len(admin)}"
+    # O total esperado vem do título do próprio índice ("# Endpoints da API (320)"): com o número fixo aqui,
+    # cada endpoint novo na documentação derrubava a atualização diária de todas as skills.
+    titulo = (DOCS / "INDICE-api-endpoints.md").read_text(encoding="utf-8").splitlines()[0]
+    declarado = int(re.search(r"\((\d+)\)", titulo).group(1))
+    assert len(itens) - len(admin) == declarado, f"o índice declara {declarado} endpoints, li {len(itens) - len(admin)}"
     assert admin, "não achei as APIs administrativas (references/docs/revendedor/INDICE-api-endpoints.md)"
     faltando = [it["artigo"] for it in itens if not (DOCS / it["artigo"]).exists()]
     assert not faltando, f"artigos do índice que não existem: {faltando}"
@@ -107,6 +111,8 @@ def autoteste():
     assert "api/api-enviar-audio-por-url-pro.md" in arquivos(palavras=["audio", "URL"], conexao="pro")
     assert "api/api-criar-ticket.md" in arquivos(palavras=["criar", "ticket"], conexao="pro")
     assert "api/api-criar-ticket.md" not in arquivos(palavras=["criar", "ticket"], conexao="pro", exato=True)
+    assert "api/api-criar-publicacao-no-instagram.md" in arquivos(palavras=["publicação"], metodo="post", conexao="instagram", exato=True)
+    assert "api/api-criar-publicacao-no-instagram.md" not in arquivos(palavras=["publicação"], conexao="oficial")
     assert all(it["metodo"] == "DELETE" for it in filtrar(itens, metodo="delete"))
     criar_empresa = "revendedor/api/api-admin-criar-empresa.md"
     assert criar_empresa in arquivos(palavras=["criar", "empresa"])

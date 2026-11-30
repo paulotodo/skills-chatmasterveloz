@@ -16,7 +16,7 @@
 
 🔘 **Buscar tarefas:** campo de texto que procura a tarefa pelo nome e pelo que está ligado a ela, com ou sem acento. Ao parar o mouse sobre o campo, a tela explica: *"Busca no título, na descrição, no contato, na oportunidade e no projeto da tarefa (sem diferença de acento). O número do atendimento também vale."*
 
-🔘 **Visualização:** alterne entre **Card**, **Lista** e **Calendário**.
+🔘 **Visualização:** alterne entre **Card**, **Lista** e **Calendário**. No **Calendário**, cada tarefa fica no dia do vencimento, e a tarefa concluída que não tem vencimento fica no dia em que foi concluída. O filtro **Status** vale também no **Calendário**: com **Pendentes**, as concluídas não aparecem.
 
 🔲 **AVISOS AO CLIENTE:** só para o administrador. Abre os textos das mensagens que o cliente recebe pelo WhatsApp quando a tarefa liga o aviso: ao ser criada e antes do horário.
 
@@ -52,7 +52,7 @@
 
 **🔘 Tipo:** **Lembrete**, **Reunião**, **Ligação**, **E-mail**, **Visita** ou **Tarefa**. **Todos os tipos** mostra tudo.
 
-**🔘 Responsável:** abre em **Minhas tarefas**. Marque um ou mais colegas para ver a agenda deles junto com a sua. Esse filtro só existe para quem tem colegas liberados pela administração no menu **Equipe  ›  editar usuário  ›  Permissões  ›  Ver a agenda de** — quem não tem nenhum vê os cinco filtros anteriores.
+**🔘 Responsável:** abre em **Minhas tarefas**. Marque um ou mais colegas para ver a agenda deles junto com a sua. A primeira opção, **Sem responsável**, mostra as tarefas que ainda não têm responsável e pode ser marcada junto com as pessoas. Marcando uma pessoa, a lista traz só as tarefas de que ela é responsável, também como **Outros responsáveis**, e não as que ela criou para outras pessoas. Esse filtro só existe para quem tem colegas liberados pela administração no menu **Equipe  ›  editar usuário  ›  Permissões  ›  Ver a agenda de** — quem não tem nenhum vê os cinco filtros anteriores.
 
 ⚡ **Lista de Tarefas:** cada box representa uma tarefa cadastrada no sistema, sendo composta por:
 
@@ -63,6 +63,8 @@
 ◽ **Ícone Conclusão:** círculo vazio indica tarefa pendente, círculo com check verde indica tarefa concluída. Reabrir a tarefa concluída é só do administrador: para o atendente, o círculo da tarefa concluída fica desativado.
 
 ◽ **Situação:** a etiqueta **Pendente**, **Atrasada** ou **Concluída**, a mesma que aparece no título da tarefa aberta.
+
+◽ **Iniciar:** o cronômetro da tarefa, ao lado da situação na visão **Lista**. Rodando, a linha mostra *Em execução* com o tempo e os botões **Pausar** e **Finalizar**.
 
 ◽ **Marcar tarefa:** a caixa para escolher a tarefa nas ações em massa, explicadas abaixo.
 
@@ -109,3 +111,7 @@ Durante a ação, a tela mostra o andamento, como *"Concluindo tarefas… 0 de 5
 ## Fora do menu
 
 🔘 **Tarefas**, no painel do contato: no atendimento, as tarefas daquele contato que ainda não foram concluídas, com o prazo, o responsável e a situação, o botão **Nova tarefa** e, nas reuniões, **Entrar na reunião**. **Ver concluídas** mostra também as já concluídas.
+
+🔘 **Tarefas em execução**, no topo da tela: o ícone de cronômetro mostra quantas tarefas estão rodando agora e abre o painel com cada uma, quem está com ela e o tempo. No painel, o **Somando agora** soma o tempo das tarefas em execução e cresce ao vivo, para quem está com a tarefa rodando e para quem só acompanha.
+
+🔘 **Link da tarefa:** na janela da tarefa, **Copiar link da tarefa** copia o endereço dela, que abre a tarefa direto. O link só abre para quem tem acesso à tarefa; para as outras pessoas, a tela avisa *"Você não tem acesso a esta tarefa. Peça a quem criou para compartilhá-la com você."*

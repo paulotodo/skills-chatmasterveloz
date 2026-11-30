@@ -7,7 +7,12 @@ plataforma:recursos/visao-geral-tags.md  # onde aparece o ID da tag (campo sec d
 plataforma:recursos/transferir-ticket.md  # como o atendente transfere um atendimento (teste do robô)
 plataforma:recursos/atualizacoes-2026-11-22.md  # Minutos para o retorno vazio vale 30 minutos (teste do robô)
 plataforma:recursos/atualizacoes-2026-11-23.md  # rodízio desativado, pesquisa da avaliação no Chat Externo, assistente de IA monta fluxo como rascunho
-plataforma:recursos/atualizacoes-2026-11-25.md  # tela Automações do Instagram, registro do rodízio, marca Enviado automaticamente (teste do robô)
+plataforma:recursos/atualizacoes-2026-11-25.md  # registro do rodízio, marca Enviado automaticamente (teste do robô), assistente de IA e rascunho
+plataforma:recursos/atualizacoes-2026-11-26.md  # automação do Instagram que inicia fluxo e as variáveis dela, Rodízio no bloco Oportunidade, remarketing da tag com template, assistente de IA sobe arquivos para os blocos
+plataforma:recursos/atualizacoes-2026-11-27.md  # card do fluxo mostra Setor e Conexões, busca por Setor e Conexão, aviso ao sair do editor sem salvar, Logs de Remarketing, resposta rápida com fluxo sem campo Mensagem
+plataforma:recursos/atualizacoes-2026-11-28.md  # variáveis na Msg Interna, campos próprios do formulário do WebChat que viram variável do fluxo
+plataforma:recursos/atualizacoes-2026-11-29.md  # respostas rápidas das Automações do Instagram que iniciam fluxo, autenticação do Webhooks | Triggers
+plataforma:recursos/automacoes-do-instagram.md  # a tela Automações do Instagram: modelos e os passos Quando, Faça e Ajustes
 plataforma:api/api-criar-fluxo.md  # única descrição oficial da estrutura do arquivo: nodes e connections
 plataforma:recursos/aguardando-x-atendendo.md  # estados do atendimento; o fluxo atende no Aguardando
 # Documentação do revendedor (Super Admin): a opção FLOW do plano e os blocos que dependem de outras opções.

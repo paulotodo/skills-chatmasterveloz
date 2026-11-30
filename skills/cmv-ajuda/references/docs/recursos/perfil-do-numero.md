@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/perfil-do-numero
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Perfil do Número
+- **Menu:** Conexões › WhatsApp QR Code › Perfil do Número
 
 ---
 

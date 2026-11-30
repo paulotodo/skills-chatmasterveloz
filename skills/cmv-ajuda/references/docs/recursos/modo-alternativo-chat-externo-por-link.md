@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/modo-alternativo-chat-externo-por-link
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Modo Alternativo (chat externo por link)
+- **Menu:** Conexões › WhatsApp Oficial › Modo Alternativo (chat externo por link)
 
 ---
 

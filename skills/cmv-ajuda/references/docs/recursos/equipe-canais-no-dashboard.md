@@ -54,7 +54,13 @@ O **Ranking de Agentes** lista toda a equipe da empresa, inclusive quem não ate
 
 🔘 **Taxa:** a parte dos atendimentos da pessoa que ela resolveu, em porcentagem.
 
+🔘 **Mensagens enviadas** e **Msgs por atendimento:** quantas mensagens a pessoa enviou pela **API Oficial** no período e a média por atendimento. Sem conexão da **API Oficial** na empresa, essas duas colunas não aparecem no ranking.
+
 🔘 **Status:** se a pessoa está online agora.
+
+Cada linha mostra a foto do perfil da pessoa; quem não tem foto aparece com as iniciais do nome.
+
+O botão **Ver os detalhes e o mapa de calor**, em cada linha, abre embaixo dela os números da pessoa — **Resolvidos**, **Atendimentos com mensagem**, **Mensagens enviadas**, **Mensagens por atendimento** e **Templates enviados (marketing · utilidade)** — e o mapa de calor das mensagens que ela enviou pela API Oficial: no título, *Mapa de calor de*, o nome e as datas; no quadro, uma linha por dia e uma coluna por hora; no resumo, a hora de mais movimento e o total de mensagens enviadas nos 7 dias. Sem mensagem, o mapa diz *Nenhuma mensagem enviada nos 7 dias*. O botão vira **Fechar os detalhes**. Sem conexão da **API Oficial** na empresa, o botão não aparece.
 
 ## Estatísticas por Canal
 
@@ -81,6 +87,10 @@ Um card por conexão, com o nome, o tipo de canal e a situação (**Conectado**,
 > **Apareceu o alerta Clientes Sem Resposta no Dashboard. O que eu faço?** Clique em *Responder os clientes que estão esperando*: a lista traz os atendimentos em que o cliente escreveu por último e ficou sem resposta, do que espera há mais tempo para o mais novo, com **Abrir conversa** e **Transferir**. O tempo que conta como sem resposta fica em **Metas e limites**, no campo **Sem resposta há mais de (minutos)**.
 >
 > **Como ordeno o Ranking de Agentes por outra coluna?** Clique no título da coluna — por exemplo, **1ª resposta** ou **% no SLA**.
+>
+> **O que mostra o mapa de calor do Ranking de Agentes?** Em que dias e horas a pessoa enviou mensagens pela API Oficial nos 7 dias do título: cada linha é um dia, cada coluna é uma hora, e o resumo diz a hora de mais movimento. Abra com **Ver os detalhes e o mapa de calor**, na linha da pessoa.
+>
+> **As colunas Mensagens enviadas e Msgs por atendimento não aparecem no Ranking de Agentes. Por quê?** Porque a empresa não tem conexão da **API Oficial**. As duas colunas contam só as mensagens enviadas pela API Oficial; sem uma conexão dela, o **Ranking de Agentes** fica sem essas colunas e sem o botão **Ver os detalhes e o mapa de calor**.
 >
 > **Por que o ranking do Dashboard mostra pessoas que não atendem mais?** O **Ranking de Agentes** lista todos os usuários da empresa, inclusive os inativos, com zero onde não houve atendimento.
 >

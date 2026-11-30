@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-21
 - **Categoria:** Recursos
-- **Menu:** Atualizações › Novembro 2026 › Atualizações 21/11/2026
+- **Menu:** Atualizações › Atualizações 11/2026 › Atualizações 21/11/2026
 
 ---
 
@@ -78,11 +78,11 @@ No menu **Quadro de atendimentos**, na visão **Atendentes**, a coluna de cada p
 
 ## Transferir pelo Quadro
 
-➡️ Na visão **Atendentes** do **Quadro de atendimentos**, arrastar o card até a coluna de alguém abre a pergunta **Transferir para …?**: o atendimento passa para a pessoa, no mesmo Setor, e fica aguardando que ela aceite, como o **Transferir** da conversa.
+➡️ Na visão **Atendentes** do **Quadro de atendimentos**, arrastar o card até a coluna de alguém abre a pergunta **Transferir para …?**: o atendimento passa para a pessoa, no mesmo Setor, e fica aguardando que ela aceite, como o **Transferir** da conversa quando a empresa liga **Aguardando com dono: só ele vê?** e **Transferência para operador deixa no Aguardando (MEUS)?**.
 
 ➡️ Confirmado, o card vai na hora para a coluna da pessoa, com o selo **Aguardando aceitar**.
 
-➡️ A pessoa vê o atendimento em **Aguardando (meus)**. Ao aceitar, o atendimento abre com ela, e o selo some. Nada é enviado ao cliente na transferência pelo Quadro.
+➡️ A pessoa vê o atendimento em **Aguardando (MEUS)**, a aba que aparece com **Aguardando com dono: só ele vê?** ligada; sem essa opção, ele fica no **Aguardando** dela. Ao aceitar, o atendimento abre com ela, e o selo some. Nada é enviado ao cliente na transferência pelo Quadro.
 
 ## Finalizar pelo card
 

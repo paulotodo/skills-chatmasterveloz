@@ -25,6 +25,8 @@ Ideal para:
 > ➡️ Clique em **Buscar Atendimentos**.
 >
 > ➡️ Para levar o resultado para uma planilha, use **Download dos Resultados**.
+>
+> ➡️ Para o PDF de toda a conversa com um contato, clique em **Ver relatório** na linha do atendimento.
 
 ## Os filtros
 
@@ -58,13 +60,29 @@ Os filtros em uso aparecem acima do resultado, e **Limpar filtros** tira todos d
 
 🔘 **A tabela:** o protocolo (com Receptivo ou Ativo), o número do atendimento, o contato, a conexão, o atendente, as datas de criação, início e fim, os tempos de espera e de atendimento, o setor inicial, as transferências, as tags, a avaliação, o motivo de encerramento e o valor.
 
-🔘 **Ações:** **Ver relatório** e **Ver atendimento**.
+🔘 **Ações:** **Ver relatório**, que abre o relatório do atendimento com os botões de PDF, e **Ver atendimento**.
 
 🔘 **Rodapé de vendas:** a quantidade de atendimentos e de vendas encontrados e o *Total no filtro*, a soma dos valores registrados ao encerrar.
 
 ⚠️ A coluna **Atendente** mostra quem atendeu o protocolo. A venda registrada no encerramento fica com quem estava com o atendimento na hora de encerrar — depois de uma transferência, podem ser pessoas diferentes.
 
 ⚠️ Setor apagado aparece como *SETOR EXCLUÍDO*. Com a tag de encerramento apagada, a coluna do motivo fica vazia, mas o valor da venda continua.
+
+## PDF de toda a conversa com o contato
+
+**Ver relatório**, na linha do atendimento, abre o relatório daquele atendimento. Ao lado de **EXPORTAR PDF** fica o botão **PDF DE TODA A CONVERSA COM O CONTATO**, que gera um PDF com o histórico inteiro do contato: todos os atendimentos dele, de todas as conexões em que ele conversou com a empresa, num arquivo só. Enquanto o arquivo é montado, o botão mostra *"Gerando PDF..."*; depois, o PDF é baixado.
+
+🔘 **Cabeçalho:** o título *"Histórico de Conversas"*, a numeração das páginas e, na faixa do topo, um quadro com o **contato**, o **telefone**, o **operador** e a **conexão**. O **operador** é quem atendeu, também nos atendimentos já encerrados, com o mesmo nome que o **EXPORTAR PDF** mostra. Quando o contato passou por mais de um operador ou por mais de uma conexão, o quadro mostra um nome seguido de quantos mais, como *"e mais 3"*.
+
+🔘 **Resumo:** a linha *"Todos os atendimentos (N)"*, com a data e a hora da primeira e da última mensagem do contato. O número entre parênteses conta os protocolos do contato.
+
+🔘 **Conversas:** as mensagens de todos os atendimentos numa sequência só, em ordem de tempo, com a hora de cada uma. Cada vez que a sequência passa para outro atendimento, entra um cabeçalho com a data e o número do protocolo — o mesmo número que o **EXPORTAR PDF** daquele atendimento mostra —, como *"20/11/2026 · ATENDIMENTO #1398"*. Por isso o mesmo atendimento pode aparecer mais de uma vez, entre os outros, quando a conversa voltou a ele depois. Dentro de um mesmo atendimento, a troca de dia aparece só como uma linha com a data. Um atendimento sem nenhuma mensagem não entra no PDF de toda a conversa.
+
+🔘 **O que cada mensagem mostra:** só o texto, com a hora. Arquivo aparece pelo tipo e pelo nome, como *"[Documento]"* ou *"[Imagem]"* seguido do nome do arquivo.
+
+⚠️ As notas internas da equipe também entram no PDF, no meio das mensagens. Antes de mandar o arquivo para alguém de fora da empresa, confira o que ele traz.
+
+🔘 **Rodapé:** *"Todos os atendimentos (N) · Gerado em"*, com a data e a hora em que o PDF foi gerado.
 
 ## Download dos Resultados
 
@@ -93,3 +111,9 @@ A planilha de **Atendimentos** é sempre do período que está na tabela. Mudou 
 > **Baixei a planilha de Atendimentos e ela veio com outro período. Por quê?** A planilha é do período que está na tabela, e não das datas digitadas nos filtros. Clique em **Buscar Atendimentos** com as datas novas e baixe de novo.
 >
 > **Dá para achar os atendimentos de um cliente pelo CPF ou pelo e-mail na Pesquisa?** Sim. No **Filtro por Contato**, digite o CPF ou o CNPJ, com ou sem pontuação, o e-mail ou o valor de uma informação adicional do cadastro, escolha o contato na lista e clique em **Buscar Atendimentos**.
+>
+> **Como baixo num PDF toda a conversa de um cliente, com todos os atendimentos?** No menu **Pesquisar**, ache um atendimento do cliente, clique em **Ver relatório** e, no relatório, em **PDF DE TODA A CONVERSA COM O CONTATO**. O PDF junta todos os atendimentos do contato num arquivo só, em ordem de tempo.
+>
+> **No PDF de toda a conversa com o contato, o mesmo atendimento aparece mais de uma vez. Por quê?** O PDF segue a ordem de tempo das mensagens. Quando a conversa voltou a um atendimento antigo depois de outros, o cabeçalho dele, com a data e o número do protocolo, aparece de novo nesse ponto.
+>
+> **O número no cabeçalho de cada atendimento do PDF é o protocolo?** Sim. O **EXPORTAR PDF** e o **PDF DE TODA A CONVERSA COM O CONTATO** mostram o mesmo número para o mesmo atendimento: o do protocolo.

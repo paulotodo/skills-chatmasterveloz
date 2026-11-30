@@ -6,7 +6,7 @@
 
 ---
 
-🧩 Os números do **Dashboard** dizem quantos; as listas dizem **quais**. Clicar num número abre uma janela com os atendimentos que ele contou — o contato, quem atende, o Setor e há quanto tempo — e dali dá para abrir a conversa, transferir um ou vários atendimentos de uma vez e exportar a lista para Excel, sem sair do painel.
+🧩 Os números do **Dashboard** dizem quantos; as listas dizem **quais**. Clicar num número abre uma janela com os atendimentos que ele contou — o contato, quem atende, o Setor e há quanto tempo — e dali dá para espiar ou abrir a conversa, transferir um ou vários atendimentos de uma vez e exportar a lista para Excel, sem sair do painel.
 
 É também o caminho para a dúvida mais comum de quem lê o painel, *"esse número não bate com o que eu vejo"*: a lista mostra, um por um, os atendimentos por trás do número.
 
@@ -28,7 +28,7 @@ Ideal para:
 >
 > ➡️ Clique num número que abre lista — por exemplo, o card **Aguardando**, no topo.
 >
-> ➡️ Na janela, use **Abrir conversa** ou **Transferir** em cada linha, e **Fechar** para voltar ao painel.
+> ➡️ Na janela, use **Espiar** para ler a conversa sem sair do painel, **Abrir conversa** ou **Transferir** em cada linha, e **Fechar** para voltar ao painel.
 >
 > ➡️ Para agir em vários de uma vez, marque as caixas das linhas e use **Transferir marcados** ou **Distribuir entre os online**. Para levar a lista a uma planilha, clique em **Exportar para Excel**.
 
@@ -80,7 +80,11 @@ A lista do alerta **Clientes Sem Resposta** traz os atendimentos já aceitos em 
 
 No painel **Abandono e reabertura**, **Desistiram antes da resposta** e **Reabertos** abrem a lista dos atendimentos que cada número contou, com **Contato**, **Atendente**, **Setor** e **Há quanto tempo**. São listas de atendimentos já encerrados: têm só **Abrir conversa** e **Exportar para Excel**.
 
-## Abrir a conversa e transferir
+## Espiar, abrir a conversa e transferir
+
+🔘 **Espiar:** abre a conversa numa janela por cima da lista, só para ler — o cabeçalho do atendimento, com quem está atribuído, e as mensagens. A janela tem um botão só, **Fechar**, e nenhuma caixa de mensagem: ninguém assume o atendimento, e ele continua como estava, no mesmo Setor e com a mesma pessoa.
+
+O botão **Espiar** aparece nas listas dos alertas de **Equipe & Canais** — **SLA Próximo do Vencimento**, **Atendentes Sobrecarregados**, **Tickets Sem Atendente** e **Clientes Sem Resposta** —, antes de **Abrir conversa** e **Transferir**.
 
 🔘 **Abrir conversa:** leva ao atendimento na mesma aba do navegador e fecha a lista. Para voltar ao painel, use o menu **Dashboard**.
 
@@ -88,7 +92,7 @@ No painel **Abandono e reabertura**, **Desistiram antes da resposta** e **Reaber
 
 O botão **Transferir** aparece nas listas de atendimentos que ainda estão abertos — **Atendendo**, **Aguardando** e as listas dos alertas. As listas de **Fechados**, **Total de Tickets**, **Protocolos Resolvidos**, **Desistiram antes da resposta** e **Reabertos** têm só **Abrir conversa**.
 
-⚠️ Abrir uma lista não muda nada. Já o **Transferir** da lista muda o atendimento de verdade, como a transferência feita dentro da conversa.
+⚠️ Abrir uma lista ou espiar uma conversa não muda nada. Já o **Transferir** da lista muda o atendimento de verdade, como a transferência feita dentro da conversa.
 
 ## Marcar vários e agir de uma vez
 
@@ -127,6 +131,8 @@ Toda lista tem o botão **Exportar para Excel**, no alto — também as de atend
 > **A lista do Dashboard mostra só 100 atendimentos?** Mostra 100 por vez. Use **Próxima** e **Anterior**, no rodapé da janela, para ver os outros. O **Exportar para Excel** leva a lista inteira.
 >
 > **Abri uma conversa pela lista do Dashboard. Como volto?** **Abrir conversa** usa a mesma aba e fecha a lista. Volte pelo menu **Dashboard**.
+>
+> **Dá para ler a conversa de um atendimento pela lista do Dashboard sem assumir o atendimento?** Dá, nas listas dos alertas de **Equipe & Canais**: o botão **Espiar** abre a conversa só para leitura, com **Fechar**. O atendimento continua como estava — sem atendente, ou com quem já atendia, e no mesmo Setor.
 
 > **[ERROS]**
 >

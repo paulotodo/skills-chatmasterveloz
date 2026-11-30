@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/categorias-do-pdv
 - **Categoria:** Recursos
-- **Menu:** PDV › Categorias do PDV
+- **Menu:** PDV › Produtos e Estoque do PDV › Categorias do PDV
 
 ---
 
@@ -14,7 +14,7 @@ A ordem das categorias é a mesma do **Balcão** e do pedido pelo fluxo, e cada 
 >
 > #### Resumo Prático
 >
-> ➡️ Acesse o menu **PDV  ›  Produtos** e clique em **Categorias**.
+> ➡️ Acesse o menu **PDV  ›  Produtos**, clique em **Mais ações** e escolha **Categorias**.
 >
 > ➡️ Em **Nova categoria**, digite o nome, escolha a cor e clique em **Criar**.
 >
@@ -22,7 +22,7 @@ A ordem das categorias é a mesma do **Balcão** e do pedido pelo fluxo, e cada 
 
 ## Como criar as categorias
 
-Acesse o menu **PDV  ›  Produtos  ›  Categorias**
+Acesse o menu **PDV  ›  Produtos  ›  Mais ações  ›  Categorias**
 
 A janela **Categorias de produto** lista as categorias na ordem do **Balcão** e do fluxo, cada uma com quantos produtos tem.
 
@@ -58,7 +58,7 @@ O **Editar categoria** tem mais dois campos:
 
 🔘 **Imagem:** **Escolher imagem** põe a foto da categoria, com a ajuda *"JPG, PNG ou WEBP, até 1,5 MB. Aparece no Cardápio e na Loja, ao lado do nome da categoria."* Imagem maior é recusada com *"A imagem passa de 1,5 MB. Escolha uma menor."*. **Tirar imagem**, depois de **Salvar**, deixa a categoria sem imagem. No **Balcão**, os botões de categoria continuam sem a imagem.
 
-🔘 **Setor de produção:** quem prepara os produtos da categoria, como *Cozinha* ou *Bar*, entre **Nenhum setor** e os setores criados no botão **Setores**, em **Produtos**. A lista de categorias mostra o setor ao lado do nome, e a subcategoria segue o setor da categoria de cima.
+🔘 **Setor de produção:** quem prepara os produtos da categoria, como *Cozinha* ou *Bar*, entre **Nenhum setor** e os setores criados em **Setores**, no botão **Mais ações** da lista de **Produtos**. A lista de categorias mostra o setor ao lado do nome, e a subcategoria segue o setor da categoria de cima.
 
 ## Como pôr o produto numa categoria
 
@@ -98,4 +98,4 @@ Na lista de **Produtos**, cada produto mostra a categoria na cor dela, com o cam
 >
 > **Apaguei uma categoria do PDV. O que acontece com os produtos?** Os produtos ficam sem categoria e continuam no cadastro.
 >
-> **Para que serve o Setor de produção no Editar categoria?** Ele diz quem prepara os produtos daquela categoria, como a cozinha ou o bar. Com o setor escolhido, a tela daquele setor no **Painel de pedidos** mostra só os itens dele. Os setores são criados no botão **Setores**, no menu **PDV  ›  Produtos**.
+> **Para que serve o Setor de produção no Editar categoria?** Ele diz quem prepara os produtos daquela categoria, como a cozinha ou o bar. Com o setor escolhido, a tela daquele setor no **Painel de pedidos** mostra só os itens dele. Os setores são criados no menu **PDV  ›  Produtos  ›  Mais ações  ›  Setores**.

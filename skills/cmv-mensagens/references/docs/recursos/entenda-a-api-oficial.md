@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/entenda-a-api-oficial
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Entenda a API Oficial
+- **Menu:** Conexões › WhatsApp Oficial › Entenda a API Oficial
 
 ---
 

@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/janela-de-atendimento
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Janela de Atendimento
+- **Menu:** Conexões › WhatsApp Oficial › Janela de Atendimento
 
 ---
 

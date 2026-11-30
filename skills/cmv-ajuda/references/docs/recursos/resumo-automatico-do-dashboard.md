@@ -76,11 +76,11 @@ Em seguida, estes números:
 
 ➡️ **Atendimentos**, **Resolvidos** e **Taxa de resolução**.
 
-➡️ **Primeira resposta (média)**, em minutos, e **Resolução (média)**, em horas.
+➡️ **Primeira resposta (média)** e **Resolução (média)**, em minutos quando a média fica abaixo de uma hora e em horas acima disso — por exemplo, *0,4 min* ou *1,0 h*.
 
 ➡️ **Conformidade SLA** e **Avaliação (NPS)**.
 
-Cada número do Resumo automático vem com a comparação entre parênteses: o valor do período de mesma duração logo antes do resumido e a diferença, com uma seta — por exemplo, *Atendimentos: 36 (antes: 91; -55 ▼)*. Quando o número não mudou, a comparação diz *igual*: *Conformidade SLA: 100,0% (antes: 100,0%, igual)*.
+Cada número do Resumo automático vem com a comparação entre parênteses: o valor do período de mesma duração logo antes do resumido e a diferença, com uma seta — por exemplo, *Atendimentos: 36 (antes: 91; -55 ▼)*. Nas duas médias de tempo, o valor de antes e a diferença também vêm com a unidade: *Primeira resposta (média): 1,0 h (antes: 11,8 h; -10,8 h ▲)*. Quando o número não mudou, a comparação diz *igual*: *Conformidade SLA: 100,0% (antes: 100,0%, igual)*.
 
 Quando o período anterior não teve atendimento, os números chegam sem a comparação, e uma linha antes deles avisa *Período anterior: sem atendimentos.*
 
@@ -109,6 +109,8 @@ O botão **Resumo automático** é do administrador. O supervisor não tem o bot
 > #### Dúvidas Comuns
 >
 > **O resumo diário do Dashboard traz os números de hoje?** Não. O **Diário** envia o resumo de ontem, todo dia na hora escolhida. O **Semanal** envia os 7 dias até ontem, e o **Mensal**, o mês passado.
+>
+> **Por que a Primeira resposta do Resumo automático veio em horas?** A média passou de uma hora. As duas médias de tempo, **Primeira resposta (média)** e **Resolução (média)**, chegam em minutos quando ficam abaixo de uma hora e em horas acima disso, e a diferença entre parênteses vem com a unidade — *1,0 h (antes: 11,8 h; -10,8 h ▲)*.
 >
 > **Dá para receber o Resumo automático do Dashboard só de um Setor?** Dá. Escolha o Setor em **Filtros Avançados**, clique em **Aplicar Filtros**, abra o **Resumo automático** e clique em **Usar os filtros que estão na tela agora** antes de salvar. A janela passa a mostrar quantos filtros estão salvos.
 >

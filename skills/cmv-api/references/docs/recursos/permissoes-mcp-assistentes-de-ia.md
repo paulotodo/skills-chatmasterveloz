@@ -1,0 +1,46 @@
+# - Permissões MCP (assistentes de IA)
+
+- **Fonte:** https://clihelper.chatmasterveloz.com/docs/permissoes-mcp-assistentes-de-ia
+- **Categoria:** Recursos
+- **Menu:** Configurações › Integrações e segurança em Configurações › - Permissões MCP (assistentes de IA)
+
+---
+
+🧩 O MCP não é igual para toda a equipe. O **perfil** decide quem gera os acessos e acompanha os assistentes, e o assistente de cada pessoa alcança só o que ela alcança no painel.
+
+## O que cada perfil vê na tela                                                
+
+|  | Administrador | Supervisor | Atendente |
+|---|---|---|---|
+| Seção **MCP (assistentes de IA)** nas Opções: gerar e revogar tokens, servidores MCP da empresa | sim | não | não |
+| Campo **Webhook do MCP** | sim | não | não |
+| **Guia do MCP** | sim | sim, pelo endereço `/guia-do-mcp` do painel | sim, pelo endereço `/guia-do-mcp` do painel |
+| **Atividade do MCP** | as ações da empresa | as ações da empresa | não vê as ações feitas com os acessos dos outros |
+| Aprovar ou recusar em **Aguardando aprovação** | sim | sim | — |
+| Conectar o próprio assistente pelo login | sim | sim | sim |
+
+O supervisor e o atendente não têm a seção nas Opções nem os botões que abrem as páginas: o **Guia do MCP** abre pelo endereço `/guia-do-mcp` e a **Atividade do MCP** pelo endereço `/atividade-do-mcp`, no mesmo painel.
+
+## O que o assistente alcança
+
+➡️ **Cada acesso age como o usuário dono dele.** O assistente vê e faz o que essa pessoa vê e faz no painel. O acesso do administrador alcança os atendimentos da empresa; o do atendente, só os dele. Num atendimento de outra pessoa, o assistente do atendente recebe *"Atendimento não encontrado, ou fora do que o usuário deste token enxerga."*
+
+➡️ **O perfil também decide as ferramentas.** O assistente do administrador tem todas. O do supervisor não cria nem mexe em Conexões, não monta fluxos e não altera Setores, tags, respostas rápidas nem as permissões da equipe. O do atendente, além disso, não consulta Conexões, fluxos, Setores, tags nem webhooks.
+
+➡️ **Acesso Limitado.** O atendente com **Acesso Limitado** no cadastro fica com ainda menos ferramentas de consulta.
+
+➡️ **Só ler vale por cima do perfil.** O acesso que só lê não envia nem altera nada, qualquer que seja o perfil da pessoa.
+
+➡️ **Usuário desativado.** A tela avisa que, com o usuário desativado, o token dele para de valer na hora.
+
+> **[DUVIDAS]**
+>
+> #### Dúvidas Comuns
+>
+> **O atendente pode gerar um token do MCP?** Não. Só o administrador gera tokens, e ele escolhe para qual usuário. Cada pessoa da equipe pode conectar o próprio assistente pelo login.
+>
+> **O supervisor vê o que os assistentes fizeram na Atividade do MCP?** Sim. A **Atividade do MCP** mostra ao supervisor as ações da empresa, e ele pode aprovar ou recusar o que espera aprovação.
+>
+> **Por que o assistente do atendente não acha um atendimento que eu, administrador, vejo?** Porque o acesso age como o atendente: ele alcança os atendimentos do atendente, como no painel dele.
+>
+> **O assistente do supervisor não consegue criar uma Conexão. Falta configurar algo?** Não. Criar e mexer em Conexões, montar fluxos e mudar Setores, tags e permissões são ferramentas só do acesso do administrador.

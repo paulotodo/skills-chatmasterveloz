@@ -20,7 +20,9 @@
 
 ## O topo do relatório
 
-O título traz o nome e a situação da campanha. Logo abaixo ficam o progresso, como *"4 de 4 e-mails processados"*, e as datas: *"Agendada para"* enquanto a campanha espera a hora, e *"Começou em"* e *"concluída em"* depois do envio.
+O título traz o nome e a situação da campanha. Logo abaixo ficam o progresso, como *"4 de 4 e-mails processados"*, e as datas: *"Agendada para 01/03/27 10:00"* enquanto a campanha espera a hora, e *"Começou em 19/11/26 08:45 · concluída em 19/11/26 08:45"* depois do envio.
+
+A campanha cancelada mostra também quando foi cancelada: *"Agendada para 01/03/27 10:00 · cancelada em 20/11/26 09:28"*, ou só *"cancelada em 20/11/26 09:28"* quando era um rascunho.
 
 Antes de a campanha começar, a lista de e-mails avisa: *"Os e-mails aparecem aqui quando a campanha começar."*
 
@@ -46,7 +48,7 @@ A tabela **Links mais clicados** mostra cada link do e-mail com o número de **C
 
 ## Os e-mails da campanha
 
-A lista **E-mails da campanha** mostra cada pessoa com o **E-mail** e o nome, a **Situação**, **Enviado em**, **Aberto em** e **Clicado em**. Entre parênteses, depois da data, vem o número de aberturas ou de cliques daquela pessoa. Quem se descadastrou ganha o selo **descadastrou** ao lado da situação, e o e-mail que falhou aparece como **Falhou**, com o motivo embaixo.
+A lista **E-mails da campanha** mostra cada pessoa com o **E-mail** e o nome, a **Situação**, **Enviado em**, **Aberto em** e **Clicado em**. Entre parênteses, depois da data, vem o número de aberturas ou de cliques daquela pessoa, como *"19/11/26 08:45 (2)"*. Quem se descadastrou ganha o selo **descadastrou** ao lado da situação, e o e-mail que falhou aparece como **Falhou**, com o motivo embaixo, em palavras e com o que conferir, como *"Não foi possível encontrar o servidor de envio da conta de e-mail. Confira o endereço do SMTP em Contas de E-mail."*
 
 🔘 **Mostrar:** filtra a lista por **Todos**, **Enviados**, **Na fila**, **Falharam**, **Não enviados**, **Abriram**, **Não abriram**, **Clicaram** ou **Descadastraram**.
 
@@ -70,7 +72,7 @@ O botão **Atualizar** traz os números mais recentes, e **Fechar** volta para a
 >
 > **Como baixo só quem abriu o e-mail da campanha do Mail Marketing?** No relatório, em **Mostrar**, escolha **Abriram** e clique em **Exportar CSV**. O arquivo traz só o que está filtrado na tela.
 >
-> **O relatório do Mail Marketing mostra e-mails com Falhou. O que faço?** Leia o motivo embaixo de cada **Falhou**, confira a conta de e-mail que envia no menu **Contas de E-mail** e, com o problema resolvido, clique em **Reenviar as falhas**.
+> **O relatório do Mail Marketing mostra e-mails com Falhou. O que faço?** Leia o motivo embaixo de cada **Falhou**, que diz o que conferir, ajuste a conta de e-mail que envia no menu **Contas de E-mail** e, com o problema resolvido, clique em **Reenviar as falhas**.
 >
 > **O teste aparece no relatório da campanha do Mail Marketing?** Não. O relatório mostra só os e-mails da campanha enviados às listas; o e-mail de teste fica de fora.
 >

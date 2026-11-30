@@ -116,13 +116,15 @@ Todo atendimento que vem pela página traz três sinais:
 
 📌 **Cada entrada por um navegador novo abre um atendimento novo**, com protocolo próprio, mesmo que o telefone seja o mesmo.
 
-## Bloquear e encerrar
+## Bloquear, encerrar e reabrir
 
 🔘 **Bloquear conversa:** fica nas ações do atendimento. A plataforma pergunta *"Bloquear esta conversa?"* e explica que o cliente não consegue mais escrever nem reagir pela página, mas continua vendo a conversa. Para ele, a página mostra *"Esta conversa foi encerrada pelo atendimento."* e a caixa de mensagem fica travada.
 
 🔘 **Desbloquear conversa:** o mesmo botão, depois do bloqueio. Libera na hora, sem pedir confirmação.
 
 🔘 **Encerrar:** pelo **Resolver**, com ou sem mensagem de encerramento. O cliente visualiza *"Atendimento encerrado. Envie uma mensagem para começar outro."* e, se escrever, o atendimento volta para **Aguardando** com um protocolo novo.
+
+🔘 **Reabrir:** quem abre a conversa encerrada encontra o botão **Reabrir** no topo. O atendimento volta na hora, sem pergunta, **no mesmo Setor em que estava** quando foi encerrado — mesmo que seja um Setor que não está na conexão — e fica em atendimento **com quem reabriu**. A reabertura fica registrada no menu **Registro de Atividades**, em **Logs de Auditoria**, com o nome de quem reabriu.
 
 > **[DUVIDAS]**
 >
@@ -143,6 +145,8 @@ Todo atendimento que vem pela página traz três sinais:
 > **Bloqueei a conversa. O cliente ainda visualiza as mensagens?** Sim. Ele continua vendo a conversa, mas não consegue escrever nem reagir até você desbloquear.
 >
 > **O cliente pode voltar depois que o atendimento foi encerrado?** Pode. Ele escreve na mesma página e o atendimento volta para Aguardando, com protocolo novo.
+>
+> **Encerrei um atendimento do Chat Externo e preciso voltar a falar com o cliente. Dá para reabrir?** Dá. Abra a conversa encerrada e clique em **Reabrir**, no topo: o atendimento volta no mesmo Setor em que estava e fica com você.
 
 > **[ERROS]**
 >

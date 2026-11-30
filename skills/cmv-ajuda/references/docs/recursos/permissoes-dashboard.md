@@ -8,7 +8,7 @@
 
 🧩 O **Dashboard** é uma tela de gestão: aparece para o administrador e para o supervisor. O administrador enxerga os números da empresa inteira; o supervisor também, ou só os dos Setores dele, conforme o cadastro. O atendente não abre o Dashboard, mas pode ganhar a página **Meus números**, só com os números dele, quando o administrador liga essa opção.
 
-## Quem vê o Dashboard                                                                                          
+## Quem vê o Dashboard                                                                                                      
 
 |  | Admin | Supervisor | User |
 |---|---|---|---|
@@ -22,6 +22,8 @@
 | **Aviso dos alertas** | ✔️ | ❌ | — |
 | **Visões** | ✔️ as dele | ✔️ as dele | — |
 | **Modo TV** | ✔️ | ✔️ | — |
+| Bloco **API Oficial: envios e custo**, com conexão da API Oficial | ✔️ | ✔️ | ❌ |
+| **Ver os detalhes e o mapa de calor**, no **Ranking de Agentes** | ✔️ | ✔️ | — |
 | **Transferir marcados** e **Distribuir entre os online**, nas listas | ✔️ | ✔️ | — |
 | **Meus números** no menu | ❌ | ❌ | com **Atendente vê os próprios números** em **Sim**, também com **Acesso Limitado** |
 | **Meus números** pelo endereço | — | ✔️ | com a opção em **Sim**, também com **Acesso Limitado** |
@@ -30,7 +32,7 @@
 
 Os dois perfis têm o **Dashboard** no menu, no grupo Principal. O administrador enxerga os números de toda a empresa: todos os Setores, todas as conexões e toda a equipe. O supervisor enxerga o mesmo enquanto a restrição de setores estiver desligada no cadastro dele, com ou sem Setor marcado.
 
-Quase tudo o que o Dashboard oferece vale igual para os dois perfis: filtros, painéis, listas e as ações delas (**Transferir**, **Transferir marcados** e **Distribuir entre os online**), relatórios de qualquer pessoa da equipe, a exportação para Excel, as **Visões** e o **Modo TV**. Três coisas são só do administrador:
+Quase tudo o que o Dashboard oferece vale igual para os dois perfis: filtros, painéis, listas e as ações delas (**Transferir**, **Transferir marcados** e **Distribuir entre os online**), relatórios de qualquer pessoa da equipe, a exportação para Excel, as **Visões**, o **Modo TV**, o mapa de calor de cada pessoa no **Ranking de Agentes** e, quando a empresa tem conexão da API Oficial, o bloco **API Oficial: envios e custo**. Três coisas são só do administrador:
 
 ➡️ **Metas e limites:** o supervisor abre a janela e vê os valores, mas os campos ficam travados, com o aviso *Só o administrador altera as metas.*
 
@@ -70,6 +72,8 @@ Os contatos não se dividem por Setor: o **Total de Contatos** e os **Novos Cont
 
 O perfil User não tem o **Dashboard** no menu. Quem digita o endereço da tela é levado de volta aos **Chats**, com o aviso *Você não possui permissão para acessar essa página! Estamos lhe redirecionando.* O mesmo vale para o atendente com **Acesso Limitado**.
 
+Os números da API Oficial também ficam fechados para ele: a plataforma recusa ao perfil User os números do bloco **API Oficial: envios e custo**.
+
 O que o atendente pode ganhar é a página **Meus números**: quando o administrador liga **Atendente vê os próprios números**, no menu **Configurações  ›  Opções  ›  Atendimento**, o item **Meus números** aparece no menu dele, com os atendimentos encerrados, os tempos de primeira resposta e de resolução e as avaliações dele — só os dele. Com a opção em **Não**, a página mostra *O administrador ainda não liberou esta página.*
 
 O atendente com **Acesso Limitado** também ganha o item: com a opção em **Sim**, o menu dele traz os **Chats** e o **Meus números**; com a opção em **Não**, só os **Chats**. O supervisor não tem o item no menu e abre a página pelo endereço.
@@ -91,6 +95,8 @@ Sem escolha, em **Padrão (Chats)**, o login abre os Chats para todos os perfis.
 > **O supervisor pode programar o Resumo automático do Dashboard?** Não. O botão **Resumo automático** aparece só para o administrador.
 >
 > **O supervisor pode configurar o Aviso dos alertas do Dashboard?** Não. O botão **Aviso dos alertas** aparece só para o administrador.
+>
+> **O supervisor vê o bloco API Oficial: envios e custo do Dashboard?** Vê, como o administrador, quando a empresa tem conexão da API Oficial. O atendente não: a plataforma recusa a ele os números do bloco.
 >
 > **As Visões do Dashboard são da equipe toda?** Não. Cada pessoa tem as próprias **Visões**: a visão salva pelo administrador não aparece para o supervisor.
 >

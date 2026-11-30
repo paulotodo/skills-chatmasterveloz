@@ -52,15 +52,21 @@
 
 🔘 **Retornar ao mesmo atendente:** fica na tela logo depois de **Tempo de Escala**. Com a opção ligada, o atendimento encerrado neste Setor volta para quem o atendia quando o cliente responde dentro do prazo de **Minutos para o retorno** — um "ok", um "obrigado". Ele volta em **Atendendo**, com o mesmo atendente e no mesmo Setor, sem a saudação e sem a posição na fila de espera, e o atendimento ganha uma nota para o atendente: *"↩️ O cliente respondeu logo depois do encerramento: o atendimento voltou para Maria, no Setor "Vendas", sem passar pelo fluxo."* Nas palavras da tela: *"Encerrado neste Setor, se o cliente responder dentro do tempo abaixo (um "ok", um "obrigado"), o atendimento volta para quem o atendia, sem passar pelo fluxo — e o atendente é avisado no atendimento."*
 
-Se o atendente que o atendia estiver **offline** quando o cliente responde, o atendimento não volta para ele: segue o que estiver escolhido em **Setor de transbordo (atendente offline)**.
+Se o atendente que o atendia estiver **offline** quando o cliente responde, o atendimento não volta para ele: segue o que estiver escolhido em **Setor de transbordo (atendente offline)**. O atendente em **Ausente** conta como offline.
 
-🔘 **Minutos para o retorno:** aparece quando **Retornar ao mesmo atendente** está ligado. É o prazo, contado do encerramento, em que a resposta do cliente traz o atendimento de volta para o mesmo atendente: de 1 a 10.080 minutos (7 dias). Passado o prazo, ou com a opção desligada, a resposta do cliente segue o caminho de sempre de um atendimento encerrado.
+🔘 **Minutos para o retorno:** aparece quando **Retornar ao mesmo atendente** está ligado. É o prazo, contado do encerramento, em que a resposta do cliente traz o atendimento de volta para o mesmo atendente: de 1 a 10.080 minutos (7 dias). Com o campo vazio, a tela mostra *"Vazio, vale o padrão de 30 minutos."* e, ao salvar, avisa: *"Minutos para o retorno" ficou vazio: o Setor ficou com o padrão de 30 minutos.* Passado o prazo, ou com a opção desligada, a resposta do cliente segue o caminho de sempre de um atendimento encerrado. Quando o prazo termina sem o cliente responder, nada muda no atendimento nem na conversa, e o fim do prazo é avisado ao webhook da Conexão e à **URL do Webhook** do Setor, em até um minuto.
 
 🔘 **Setor de transbordo (atendente offline):** aparece logo abaixo de **Minutos para o retorno**, também só com **Retornar ao mesmo atendente** ligado. Nas palavras da tela: *"Se o cliente responder dentro do tempo, mas o atendente estiver offline, o atendimento vai para este Setor, sem passar pelo fluxo."* A lista traz *"Nenhum — fica na fila deste Setor"* e os outros Setores da empresa.
 
-Com um **Setor de transbordo** escolhido, a resposta do cliente dentro do prazo, com o atendente offline, leva o atendimento para esse Setor, em **Aguardando** e sem atendente, sem a saudação e sem a posição na fila de espera. O atendimento ganha a nota *"↩️ O cliente respondeu logo depois do encerramento, mas Maria está offline: o atendimento foi para o Setor de transbordo "Suporte", sem passar pelo fluxo."*
+Com um **Setor de transbordo** escolhido, a resposta do cliente dentro do prazo, com o atendente offline, leva o atendimento para esse Setor, em **Aguardando** e sem atendente, sem a saudação e sem a posição na fila de espera. O atendimento ganha a nota *"↩️ O cliente respondeu logo depois do encerramento, mas Maria está offline: o atendimento foi para o Setor de transbordo "Suporte", sem passar pelo fluxo."* Quando o atendente estava em **Ausente**, a nota diz *"↩️ O cliente respondeu logo depois do encerramento, mas Maria está ausente: o atendimento foi para o Setor de transbordo "Suporte", sem passar pelo fluxo."*
 
 Com **Nenhum** no **Setor de transbordo**, o atendimento fica em **Aguardando** na fila do próprio Setor, sem atendente e sem a saudação, com a nota *"↩️ O cliente respondeu logo depois do encerramento, mas Maria está offline: o atendimento ficou na fila do Setor "Vendas", sem atendente e sem passar pelo fluxo."* Nos dois casos, nada é enviado ao cliente.
+
+## Grupo do Setor no Chat Interno
+
+🔘 **Criar grupo no chat interno com o mesmo nome:** serve à empresa que usa o **Chat Interno**. Fica na tela entre os campos de **Retornar ao mesmo atendente** e o **Mover**. Nas palavras da tela: *"O Setor ganha um grupo no chat interno com o mesmo nome. Quem tem acesso ao Setor entra no grupo sozinho, e quem perde o acesso sai. Desligar não apaga o grupo."*
+
+O grupo do Setor nasce quando o Setor é salvo com a opção ligada, e muda de nome junto com o Setor. Desligar a opção não apaga o grupo: ele fica com quem já estava e deixa de acompanhar quem entra e sai do Setor. Religada, a opção volta a usar o mesmo grupo e acerta os participantes pelo acesso ao Setor.
 
 ## Comportamento do atendimento
 
@@ -122,7 +128,9 @@ Com **Nenhum** no **Setor de transbordo**, o atendimento fica em **Aguardando** 
 >
 > **Com Retornar ao mesmo atendente ligado, o cliente que responde dias depois também volta para o mesmo atendente?** Só dentro do prazo de **Minutos para o retorno**, que vai até 10.080 minutos (7 dias). Passado o prazo, a resposta segue o caminho de sempre de um atendimento encerrado.
 >
-> **O cliente respondeu logo depois do encerramento e o atendimento foi para outro Setor, sem atendente. Por quê?** O atendente que o atendia estava offline, e o Setor tem um **Setor de transbordo (atendente offline)** escolhido na aba **Geral**: a resposta dentro do prazo de **Minutos para o retorno** leva o atendimento para esse Setor, em **Aguardando**, com uma nota que explica o caminho. Com **Nenhum**, o atendimento fica na fila do próprio Setor, sem atendente.
+> **Deixei vazio o campo Minutos para o retorno. Qual prazo vale?** O de 30 minutos. Com o campo vazio, a tela mostra *"Vazio, vale o padrão de 30 minutos."* e, ao salvar, avisa que o Setor ficou com o padrão de 30 minutos.
+>
+> **O cliente respondeu logo depois do encerramento e o atendimento foi para outro Setor, sem atendente. Por quê?** O atendente que o atendia estava offline ou em **Ausente**, e o Setor tem um **Setor de transbordo (atendente offline)** escolhido na aba **Geral**: a resposta dentro do prazo de **Minutos para o retorno** leva o atendimento para esse Setor, em **Aguardando**, com uma nota que explica o caminho e diz se o atendente estava offline ou ausente. Com **Nenhum**, o atendimento fica na fila do próprio Setor, sem atendente.
 
 > **[ERROS]**
 >

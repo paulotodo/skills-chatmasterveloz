@@ -60,11 +60,21 @@ Abaixo vem a lista, do mais recente para o mais antigo. Cada registro é um card
 
 Quando um atendimento encerrado é reaberto — por exemplo, porque o cliente voltou a escrever —, o **Registro de Atividades** ganha um registro **TICKET_REOPENED**, em nome do **Sistema**. Esse registro entra mesmo com a opção **Registrar Logs de Ação dos Atendimentos?** em **Não**.
 
+Quando quem reabre é alguém da equipe, pelo botão **Reabrir** da conversa encerrada, o registro **TICKET_REOPENED** fica no nome dessa pessoa, com o e-mail dela e a etiqueta **TELA** no lugar do tipo da requisição, e o **Ver payload** traz a origem *tela*. **Sistema** aparece só quando ninguém da equipe agiu.
+
 O **Ver payload** da reabertura traz:  
 - `ticketId` — o número do atendimento.
-- `de` e `para` — a situação antes e depois: de `closed` (encerrado) para `pending` (aguardando), ou para `open` (em atendimento), quando o atendimento volta direto para o atendente.
-- `origem` — o que reabriu o atendimento, como *mensagem recebida*, quando foi o cliente que voltou a escrever.
+- `de` e `para` — a situação antes e depois: de `closed` (encerrado) para `pending` (aguardando), ou para `open` (em atendimento), quando o atendimento volta direto para um atendente — no retorno ao mesmo atendente ou no **Reabrir** de alguém da equipe.
+- `origem` — o que reabriu o atendimento: *mensagem recebida*, quando foi o cliente que voltou a escrever, ou *tela*, quando alguém da equipe reabriu pelo botão **Reabrir**.
 - `emMassa` — se a reabertura foi feita em massa (`true`) ou não (`false`).
+
+## As ações dos assistentes de IA
+
+Se a sua empresa usa o MCP, o que os assistentes de IA fazem pela empresa também entra no **Registro de Atividades**:
+
+➡️ **MCP_ACAO:** cada ação de um assistente — responder um cliente, encerrar um atendimento, criar uma tarefa —, no nome da pessoa dona do acesso, com a etiqueta **TELA**. O **Ver payload** traz a ferramenta usada, o acesso e o alvo.
+
+➡️ **MCP_EXTERNO:** cada consulta da IA do atendimento a um servidor MCP da empresa.
 
 ## Os filtros
 
@@ -108,4 +118,6 @@ O **Ver payload** da reabertura traz:
 >
 > **Quem é o Sistema que aparece no Registro de Atividades?** É a própria plataforma: **Sistema** aparece nos registros feitos por ela, como a reabertura de um atendimento quando o cliente volta a escrever (**TICKET_REOPENED**). Nesses registros, a etiqueta é **SISTEMA**, e o **Endereço IP** e o **User Agent** dizem *sistema*.
 >
-> **Como vejo quando um atendimento encerrado foi reaberto?** No filtro **Ação**, escolha **TICKET_REOPENED**. Cada registro mostra quando o atendimento voltou, e o **Ver payload** traz o número do atendimento, de qual situação para qual ele foi e a origem, como *mensagem recebida*.
+> **Como vejo quando um atendimento encerrado foi reaberto?** No filtro **Ação**, escolha **TICKET_REOPENED**. Cada registro mostra quando o atendimento voltou, e o **Ver payload** traz o número do atendimento, de qual situação para qual ele foi e a origem: *mensagem recebida*, quando o cliente voltou a escrever, ou *tela*, quando alguém da equipe usou o **Reabrir**.
+>
+> **Como sei quem reabriu um atendimento?** Pelo registro **TICKET_REOPENED** no **Registro de Atividades**. Quando foi alguém da equipe, pelo botão **Reabrir** da conversa, o registro mostra o nome e o e-mail da pessoa, com a etiqueta **TELA**, e o **Ver payload** traz a origem *tela*. Quando foi o cliente voltando a escrever, o registro fica em nome do **Sistema**.

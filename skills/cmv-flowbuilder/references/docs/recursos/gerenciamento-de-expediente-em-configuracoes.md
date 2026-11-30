@@ -40,6 +40,8 @@ O subtítulo **Expediente dos usuários** aparece só para o administrador. É o
 
 🔘 **Status automático pelo expediente:** nas palavras da tela: *"Ligado: fora do expediente (fim do dia, intervalo, folga), o atendente fica offline sozinho; no começo do expediente, volta a online se estiver com o painel aberto. Desligado: o status é o que cada um escolhe."*
 
+Com o **Status automático pelo expediente** ligado, o status muda sem o atendente recarregar a tela e sem aviso: vira **Offline** logo depois do fim do horário — com o expediente até as 18:00, às 18:01 — e volta a **Online** no começo, se o painel estiver aberto. Com o painel fechado, o atendente continua **Offline**.
+
 🔘 **SALVAR EXPEDIENTE:** grava o horário padrão e o status automático, com o aviso *"Expediente salvo."*
 
 Fora do horário padrão, o atendente que tenta entrar recebe o aviso *"Acesso fora do horário permitido!"*. Quem já estava com o painel aberto continua dentro: o horário barra a entrada, não derruba quem está trabalhando.
@@ -57,5 +59,7 @@ Fora do horário padrão, o atendente que tenta entrar recebe o aviso *"Acesso f
 > **Onde escolho o fuso horário do expediente?** No **Fuso horário da empresa**, na seção **Empresa e região**, na mesma aba **Geral**. Esse fuso vale também para agendamentos e campanhas, não só para o expediente: ajuste antes de programar envios.
 >
 > **Liguei o Horário padrão para todos os usuários. Quem tem horário próprio no cadastro muda?** Não. Nas palavras da tela, *"Quem tem, continua com o seu"*: o horário padrão vale só para quem não tem horário próprio.
+>
+> **Liguei o Status automático pelo expediente. O atendente precisa recarregar a tela para o status mudar?** Não. No fim do horário, o status vira **Offline** sozinho, e no começo volta a **Online**, se o painel estiver aberto.
 >
 > **O horário padrão acabou e o atendente estava trabalhando. Ele cai?** Não. O horário barra a entrada: quem já estava com o painel aberto continua; fora do horário, o atendente que tenta entrar recebe *"Acesso fora do horário permitido!"*.

@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/whatsapp-modo-hibrido-oficial-e-qrcode
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Modo Híbrido (Coex + QR CODE)
+- **Menu:** Conexões › WhatsApp Oficial › Modo Híbrido (Coex + QR CODE)
 
 ---
 

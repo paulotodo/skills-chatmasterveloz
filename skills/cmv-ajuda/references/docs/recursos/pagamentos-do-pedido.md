@@ -58,6 +58,8 @@ O **pagamento online** é gerado no próprio pedido e enviado ao cliente na conv
 
 Com o Asaas, o Mercado Pago e o PagSeguro conectados ao mesmo tempo, você escolhe na hora de cobrar qual link gerar.
 
+No pedido feito numa conversa, com um meio de pagamento online conectado, a janela do pedido ganha também o botão **Confirmar e enviar só o link**. Os avisos dele dizem *"Pedido confirmado e link de pagamento enviado ao cliente."* e, quando o link não é enviado, *"Pedido confirmado, mas o link não foi enviado. Gere o link em Pagamentos."*
+
 ⚠️ O pagamento online não entra no esperado do caixa: o dinheiro cai na conta do provedor. O resumo do caixa mostra o link à parte, em **Recebido online (fora do caixa)**.
 
 ⚠️ O pagamento online cobra em reais. Com a **Moeda** da empresa em outra moeda, no menu **Configurações  ›  Opções  ›  Geral**, seção **Empresa e região**, a parte de pagamentos do pedido avisa *"O pagamento online cobra em reais e fica indisponível na moeda da empresa."*

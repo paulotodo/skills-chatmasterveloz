@@ -1,10 +1,10 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.215.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.293.0 -->
 
 # Âncoras específicas, por área
 
 Partes de tela com alvo próprio — o balão da mensagem, o cartão do funil, a barra de ações. Âncora usada em mais de uma área aparece em todas.
 
-Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abaixo.
+Formato: um título `###` por **Área** (413 itens), com os campos Âncoras abaixo.
 
 ### `AcoesEmMassaDasTarefas`
 
@@ -12,7 +12,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `AgendarPublico`
 
-- **Âncoras:** `.custom-css-agendar-publico` · `.custom-css-agendar-publico-confirmada` · `.custom-css-agendar-publico-dias` · `.custom-css-agendar-publico-dias-anteriores` · `.custom-css-agendar-publico-endereco` · `.custom-css-agendar-publico-erro` · `.custom-css-agendar-publico-formulario` · `.custom-css-agendar-publico-horarios` · `.custom-css-agendar-publico-locais` · `.custom-css-agendar-publico-local-marcado` · `.custom-css-agendar-publico-mais-dias` · `.custom-css-agendar-publico-marcar` · `.custom-css-agendar-publico-recusa` · `.custom-css-agendar-publico-titulo`
+- **Âncoras:** `.custom-css-agendar-publico` · `.custom-css-agendar-publico-confirmacao` · `.custom-css-agendar-publico-confirmada` · `.custom-css-agendar-publico-dias` · `.custom-css-agendar-publico-dias-anteriores` · `.custom-css-agendar-publico-endereco` · `.custom-css-agendar-publico-erro` · `.custom-css-agendar-publico-formulario` · `.custom-css-agendar-publico-horarios` · `.custom-css-agendar-publico-locais` · `.custom-css-agendar-publico-local-marcado` · `.custom-css-agendar-publico-mais-dias` · `.custom-css-agendar-publico-marcar` · `.custom-css-agendar-publico-onde-sera` · `.custom-css-agendar-publico-outro-numero` · `.custom-css-agendar-publico-pagina-propria` · `.custom-css-agendar-publico-receber-codigo` · `.custom-css-agendar-publico-recusa` · `.custom-css-agendar-publico-reenviar-codigo` · `.custom-css-agendar-publico-titulo`
 
 ### `AgendasVisiveisSelect`
 
@@ -28,7 +28,11 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `Annoucements`
 
-- **Âncoras:** `.custom-css-btn-open-form`
+- **Âncoras:** `.custom-css-announcement-stats-open` · `.custom-css-btn-open-form`
+
+### `AnnouncementAlertModal`
+
+- **Âncoras:** `.custom-css-announcement-dont-show` · `.custom-css-announcement-understood`
 
 ### `AnnouncementHistory`
 
@@ -38,6 +42,10 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 - **Âncoras:** `.custom-css-popover` · `.custom-css-popover-informativos` · `.custom-css-popover-paper`
 
+### `AnnouncementStatsModal`
+
+- **Âncoras:** `.custom-css-announcement-stat` · `.custom-css-announcement-stats-analitico` · `.custom-css-announcement-stats-csv` · `.custom-css-announcement-stats-filtros` · `.custom-css-announcement-stats-por-empresa` · `.custom-css-announcement-stats-sintetico`
+
 ### `AnswerFromIABar`
 
 - **Âncoras:** `.custom-css-answer-from-ia` · `.custom-css-answer-from-ia-actions` · `.custom-css-answer-from-ia-bar` · `.custom-css-answer-from-ia-card` · `.custom-css-answer-from-ia-header` · `.custom-css-answer-from-ia-points` · `.custom-css-answer-from-ia-text` · `.custom-css-button` · `.custom-css-button-answer-from-ia-dismiss` · `.custom-css-button-answer-from-ia-improve` · `.custom-css-button-answer-from-ia-regenerate` · `.custom-css-button-answer-from-ia-suggest` · `.custom-css-button-answer-from-ia-toggle` · `.custom-css-button-answer-from-ia-use`
@@ -45,6 +53,10 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 ### `AnswerFromIASettings`
 
 - **Âncoras:** `.custom-css-button` · `.custom-css-button-answer-from-ia-save` · `.custom-css-page` · `.custom-css-page-answer-from-ia`
+
+### `ApiUrlHint`
+
+- **Âncoras:** `.custom-css-conexao-url-api` · `.custom-css-conexao-url-api-valor`
 
 ### `App`
 
@@ -54,13 +66,17 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 - **Âncoras:** `.custom-css-assistente-ajuda` · `.custom-css-assistente-boas-vindas` · `.custom-css-assistente-conversa` · `.custom-css-assistente-enviar` · `.custom-css-assistente-envio` · `.custom-css-assistente-exportar` · `.custom-css-assistente-item` · `.custom-css-assistente-limpar` · `.custom-css-assistente-mensagem` · `.custom-css-assistente-pensando` · `.custom-css-assistente-sugestao` · `.custom-css-assistente-tabela` · `.custom-css-assistente-tabela-do-texto` · `.custom-css-assistente-texto` · `.custom-css-page-assistente`
 
+### `AtalhoDasOpcoes`
+
+- **Âncoras:** `.custom-css-atalho-das-opcoes`
+
 ### `AtendimentoReport`
 
 - **Âncoras:** `.custom-css-atendimento-report-pdf` · `.custom-css-atendimento-report-pdf-conversa`
 
 ### `Atendimentos`
 
-- **Âncoras:** `.custom-css-atendimentos-buscar` · `.custom-css-atendimentos-carregando` · `.custom-css-atendimentos-cartao` · `.custom-css-atendimentos-filtro` · `.custom-css-atendimentos-filtro-data-final` · `.custom-css-atendimentos-filtro-data-inicial` · `.custom-css-atendimentos-filtro-data-por` · `.custom-css-atendimentos-filtro-protocolo` · `.custom-css-atendimentos-filtro-texto` · `.custom-css-atendimentos-filtro-transferencias` · `.custom-css-atendimentos-filtro-valor-minimo` · `.custom-css-atendimentos-filtros` · `.custom-css-atendimentos-linha` · `.custom-css-atendimentos-paginacao` · `.custom-css-atendimentos-resumo` · `.custom-css-atendimentos-rodape-vendas` · `.custom-css-atendimentos-tabela` · `.custom-css-atendimentos-valor` · `.custom-css-atendimentos-vazio` · `.custom-css-stat-card` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
+- **Âncoras:** `.custom-css-atendimentos-buscar` · `.custom-css-atendimentos-carregando` · `.custom-css-atendimentos-cartao` · `.custom-css-atendimentos-filtro` · `.custom-css-atendimentos-filtro-data-final` · `.custom-css-atendimentos-filtro-data-inicial` · `.custom-css-atendimentos-filtro-data-por` · `.custom-css-atendimentos-filtro-protocolo` · `.custom-css-atendimentos-filtro-texto` · `.custom-css-atendimentos-filtro-transferencias` · `.custom-css-atendimentos-filtro-valor-minimo` · `.custom-css-atendimentos-filtros` · `.custom-css-atendimentos-filtros-ativos` · `.custom-css-atendimentos-filtros-botao` · `.custom-css-atendimentos-linha` · `.custom-css-atendimentos-origem` · `.custom-css-atendimentos-paginacao` · `.custom-css-atendimentos-par` · `.custom-css-atendimentos-resumo` · `.custom-css-atendimentos-rodape-vendas` · `.custom-css-atendimentos-tabela` · `.custom-css-atendimentos-valor` · `.custom-css-atendimentos-vazio` · `.custom-css-stat-card` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
 
 ### `AtividadeDoMcp`
 
@@ -73,6 +89,10 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 ### `AuditLogs`
 
 - **Âncoras:** `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-stat-card` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
+
+### `AutenticacaoDoWebhook`
+
+- **Âncoras:** `.custom-css-webhook-autenticacao` · `.custom-css-webhook-autenticacao-exemplo` · `.custom-css-webhook-autenticacao-faltas` · `.custom-css-webhook-autenticacao-gerar` · `.custom-css-webhook-autenticacao-nova-url` · `.custom-css-webhook-autenticacao-novo-token` · `.custom-css-webhook-autenticacao-salvar` · `.custom-css-webhook-autenticacao-segredo` · `.custom-css-webhook-autenticacao-tipo` · `.custom-css-webhook-confirma-nova-url`
 
 ### `AutorizarMcp`
 
@@ -126,6 +146,10 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 - **Âncoras:** `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo`
 
+### `BuscaGlobal`
+
+- **Âncoras:** `.custom-css-busca-global` · `.custom-css-busca-global-botao` · `.custom-css-busca-global-dica` · `.custom-css-busca-global-grupo` · `.custom-css-busca-global-inicio` · `.custom-css-busca-global-lista` · `.custom-css-busca-global-resultado` · `.custom-css-busca-global-vazio`
+
 ### `BuscaNoSelect`
 
 - **Âncoras:** `.custom-css-busca-no-select` · `.custom-css-busca-no-select-vazia`
@@ -154,6 +178,10 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 - **Âncoras:** `.custom-css-campo-com-mencao` · `.custom-css-campo-com-mencao-lista`
 
+### `CamposDoProjeto`
+
+- **Âncoras:** `.custom-css-campo-do-projeto` · `.custom-css-campo-do-projeto-sim` · `.custom-css-campos-do-projeto` · `.custom-css-projeto-campo-leitura` · `.custom-css-projeto-campos-leitura` · `.custom-css-projeto-link-de-entrega`
+
 ### `CamposExtras`
 
 - **Âncoras:** `.custom-css-setor-campo-extra-1` · `.custom-css-setor-campo-extra-1-rotulo` · `.custom-css-setor-campo-extra-2` · `.custom-css-setor-campo-extra-2-rotulo` · `.custom-css-setor-campos-extras` · `.custom-css-usuario-campo-extra-1` · `.custom-css-usuario-campo-extra-1-rotulo` · `.custom-css-usuario-campo-extra-2` · `.custom-css-usuario-campo-extra-2-rotulo` · `.custom-css-usuario-campos-extras`
@@ -169,6 +197,10 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 ### `CardapioPublico`
 
 - **Âncoras:** `.custom-css-cardapio-publico` · `.custom-css-cardapio-publico-carregando` · `.custom-css-cardapio-publico-fora` · `.custom-css-cardapio-publico-loja`
+
+### `CarrosselDeFotos`
+
+- **Âncoras:** `.custom-css-carrossel` · `.custom-css-carrossel-foto` · `.custom-css-carrossel-ponto` · `.custom-css-carrossel-seta`
 
 ### `CategoriasDoPdvModal`
 
@@ -196,7 +228,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `ChecklistDaTarefa`
 
-- **Âncoras:** `.custom-css-checklist-responsavel`
+- **Âncoras:** `.custom-css-checklist-editar-item` · `.custom-css-checklist-responsavel` · `.custom-css-checklist-texto-do-item`
 
 ### `ClientesDoPdv`
 
@@ -228,7 +260,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `CompaniesManager`
 
-- **Âncoras:** `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-titulo`
+- **Âncoras:** `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-titulo` · `.custom-css-entrar-na-empresa-botao`
 
 ### `CompanyCustomization`
 
@@ -237,6 +269,10 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 ### `CompanyReport`
 
 - **Âncoras:** `.custom-css-stat-card` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
+
+### `CompartilharGravacao`
+
+- **Âncoras:** `.custom-css-gravacoes-compartilhar` · `.custom-css-gravacoes-compartilhar-desativar` · `.custom-css-gravacoes-compartilhar-gerar` · `.custom-css-gravacoes-compartilhar-link` · `.custom-css-gravacoes-compartilhar-sem-baixar`
 
 ### `CompartilharRegistro`
 
@@ -268,7 +304,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `Consultorio`
 
-- **Âncoras:** `.custom-css-consultorio-abas` · `.custom-css-consultorio-adicionar-convenio` · `.custom-css-consultorio-adicionar-painel` · `.custom-css-consultorio-adicionar-profissional` · `.custom-css-consultorio-adicionar-sala` · `.custom-css-consultorio-adicionar-servico` · `.custom-css-consultorio-convenio` · `.custom-css-consultorio-convenios` · `.custom-css-consultorio-paineis` · `.custom-css-consultorio-painel` · `.custom-css-consultorio-profissionais` · `.custom-css-consultorio-profissional` · `.custom-css-consultorio-publicar-termo` · `.custom-css-consultorio-sala` · `.custom-css-consultorio-salas` · `.custom-css-consultorio-salvar-webhook` · `.custom-css-consultorio-servico` · `.custom-css-consultorio-servicos` · `.custom-css-consultorio-termo` · `.custom-css-consultorio-versoes` · `.custom-css-consultorio-webhook` · `.custom-css-consultorio-webhook-bloqueado` · `.custom-css-consultorio-webhook-entrega` · `.custom-css-page-consultorio`
+- **Âncoras:** `.custom-css-consultorio-abas` · `.custom-css-consultorio-adicionar-convenio` · `.custom-css-consultorio-adicionar-painel` · `.custom-css-consultorio-adicionar-profissional` · `.custom-css-consultorio-adicionar-sala` · `.custom-css-consultorio-adicionar-servico` · `.custom-css-consultorio-convenio` · `.custom-css-consultorio-convenios` · `.custom-css-consultorio-front-proprio` · `.custom-css-consultorio-pagina-da-verificacao` · `.custom-css-consultorio-pagina-do-painel` · `.custom-css-consultorio-paineis` · `.custom-css-consultorio-painel` · `.custom-css-consultorio-profissionais` · `.custom-css-consultorio-profissional` · `.custom-css-consultorio-publicar-termo` · `.custom-css-consultorio-sala` · `.custom-css-consultorio-salas` · `.custom-css-consultorio-salvar-webhook` · `.custom-css-consultorio-servico` · `.custom-css-consultorio-servicos` · `.custom-css-consultorio-termo` · `.custom-css-consultorio-versoes` · `.custom-css-consultorio-webhook` · `.custom-css-consultorio-webhook-bloqueado` · `.custom-css-consultorio-webhook-entrega` · `.custom-css-page-consultorio`
 
 ### `ConsultorioAcessos`
 
@@ -388,7 +424,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `Contacts`
 
-- **Âncoras:** `.custom-css-btn-open-form` · `.custom-css-contact-status` · `.custom-css-contacts-avatar` · `.custom-css-contacts-avatar-icone` · `.custom-css-contacts-carteira` · `.custom-css-contacts-coluna-carteira` · `.custom-css-contacts-coluna-email` · `.custom-css-contacts-email` · `.custom-css-contacts-import-progress` · `.custom-css-contacts-nome` · `.custom-css-contacts-table` · `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-titulo` · `.custom-css-menu-contato-acoes` · `.custom-css-menu-contatos-importar-exportar` · `.custom-css-page-menu` · `.custom-css-stat-card` · `.custom-css-stat-card-detalhe` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
+- **Âncoras:** `.custom-css-btn-open-form` · `.custom-css-contact-status` · `.custom-css-contacts-avatar` · `.custom-css-contacts-avatar-icone` · `.custom-css-contacts-canal` · `.custom-css-contacts-carteira` · `.custom-css-contacts-coluna-carteira` · `.custom-css-contacts-coluna-email` · `.custom-css-contacts-coluna-numero` · `.custom-css-contacts-coluna-ultima-interacao` · `.custom-css-contacts-email` · `.custom-css-contacts-import-progress` · `.custom-css-contacts-nome` · `.custom-css-contacts-numero` · `.custom-css-contacts-stats-cards` · `.custom-css-contacts-table` · `.custom-css-contacts-ultima-interacao` · `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-titulo` · `.custom-css-menu-contato-acoes` · `.custom-css-menu-contatos-importar-exportar` · `.custom-css-page-menu` · `.custom-css-stat-card` · `.custom-css-stat-card-detalhe` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
 
 ### `ContactsDuplicates`
 
@@ -420,11 +456,15 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `ConvidadoPublico`
 
-- **Âncoras:** `.custom-css-convidado-carregando` · `.custom-css-convidado-cartao` · `.custom-css-convidado-checklist` · `.custom-css-convidado-checklist-item` · `.custom-css-convidado-comentario` · `.custom-css-convidado-comentarios` · `.custom-css-convidado-descricao` · `.custom-css-convidado-detalhes` · `.custom-css-convidado-empresa` · `.custom-css-convidado-etapa` · `.custom-css-convidado-etapas` · `.custom-css-convidado-fora` · `.custom-css-convidado-prioridade` · `.custom-css-convidado-progresso` · `.custom-css-convidado-rodape` · `.custom-css-convidado-saudacao` · `.custom-css-convidado-situacao` · `.custom-css-convidado-tarefa` · `.custom-css-convidado-titulo` · `.custom-css-empty-state` · `.custom-css-page-convidado`
+- **Âncoras:** `.custom-css-convidado-carregando` · `.custom-css-convidado-cartao` · `.custom-css-convidado-checklist` · `.custom-css-convidado-checklist-item` · `.custom-css-convidado-comentario` · `.custom-css-convidado-comentarios` · `.custom-css-convidado-descricao` · `.custom-css-convidado-detalhes` · `.custom-css-convidado-empresa` · `.custom-css-convidado-etapa` · `.custom-css-convidado-etapas` · `.custom-css-convidado-fora` · `.custom-css-convidado-pagina-propria` · `.custom-css-convidado-prioridade` · `.custom-css-convidado-progresso` · `.custom-css-convidado-rodape` · `.custom-css-convidado-saudacao` · `.custom-css-convidado-situacao` · `.custom-css-convidado-tarefa` · `.custom-css-convidado-titulo` · `.custom-css-empty-state` · `.custom-css-page-convidado`
+
+### `ConvidadosDoProjeto`
+
+- **Âncoras:** `.custom-css-convidado-checkin` · `.custom-css-convidado-novo` · `.custom-css-convidado-situacao` · `.custom-css-convidados-enviar-todos` · `.custom-css-convidados-importar` · `.custom-css-convidados-pagina-propria` · `.custom-css-convidados-resumo` · `.custom-css-projeto-convidado` · `.custom-css-projeto-convidados`
 
 ### `ConvidadosExternos`
 
-- **Âncoras:** `.custom-css-convidados-externos-acessos` · `.custom-css-convidados-externos-ajuda` · `.custom-css-convidados-externos-confirma-remover` · `.custom-css-convidados-externos-convidar` · `.custom-css-convidados-externos-form` · `.custom-css-convidados-externos-linha` · `.custom-css-convidados-externos-lista` · `.custom-css-convidados-externos-sem-vaga` · `.custom-css-convidados-externos-titulo` · `.custom-css-convidados-externos-uso` · `.custom-css-empty-state`
+- **Âncoras:** `.custom-css-convidados-externos-acessos` · `.custom-css-convidados-externos-ajuda` · `.custom-css-convidados-externos-confirma-remover` · `.custom-css-convidados-externos-convidar` · `.custom-css-convidados-externos-form` · `.custom-css-convidados-externos-front-proprio` · `.custom-css-convidados-externos-linha` · `.custom-css-convidados-externos-lista` · `.custom-css-convidados-externos-pagina-propria` · `.custom-css-convidados-externos-sem-vaga` · `.custom-css-convidados-externos-titulo` · `.custom-css-convidados-externos-uso` · `.custom-css-empty-state`
 
 ### `CopilotDaRaiaModal`
 
@@ -444,31 +484,43 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `CrmV2Board`
 
-- **Âncoras:** `.custom-css-crm-board-card` · `.custom-css-crm-board-copilot` · `.custom-css-crm-board-filtrar` · `.custom-css-crm-board-filtros` · `.custom-css-crm-board-funil` · `.custom-css-crm-board-mes-vigente` · `.custom-css-crm-board-nova` · `.custom-css-crm-board-raia` · `.custom-css-crm-board-raia-sem-etapa` · `.custom-css-crm-board-raias` · `.custom-css-crm-board-refresh` · `.custom-css-crm-board-ver-mais` · `.custom-css-crm-card-auditoria` · `.custom-css-crm-motivo-perda` · `.custom-css-lixeira-abrir`
+- **Âncoras:** `.custom-css-crm-board-aplicar` · `.custom-css-crm-board-card` · `.custom-css-crm-board-card-contato` · `.custom-css-crm-board-card-indicadores` · `.custom-css-crm-board-card-titulo` · `.custom-css-crm-board-card-valor` · `.custom-css-crm-board-conteudo` · `.custom-css-crm-board-copilot` · `.custom-css-crm-board-filtrar` · `.custom-css-crm-board-filtros` · `.custom-css-crm-board-funil` · `.custom-css-crm-board-mes-vigente` · `.custom-css-crm-board-nova` · `.custom-css-crm-board-numero` · `.custom-css-crm-board-numero-rotulo` · `.custom-css-crm-board-numero-valor` · `.custom-css-crm-board-numeros` · `.custom-css-crm-board-raia` · `.custom-css-crm-board-raia-cabecalho` · `.custom-css-crm-board-raia-contagem` · `.custom-css-crm-board-raia-corpo` · `.custom-css-crm-board-raia-nome` · `.custom-css-crm-board-raia-sem-etapa` · `.custom-css-crm-board-raia-total` · `.custom-css-crm-board-raias` · `.custom-css-crm-board-refresh` · `.custom-css-crm-board-ver-mais` · `.custom-css-crm-card-auditoria` · `.custom-css-crm-motivo-perda` · `.custom-css-lixeira-abrir`
+
+### `CrmV2Cadastros`
+
+- **Âncoras:** `.custom-css-crm-cadastro-cartao` · `.custom-css-crm-cadastro-novo`
 
 ### `CrmV2Funis`
 
-- **Âncoras:** `.custom-css-crm-funil` · `.custom-css-crm-funil-modal` · `.custom-css-crm-funis-novo` · `.custom-css-crm-importar` · `.custom-css-crm-importar-modal` · `.custom-css-crm-quem-acessa` · `.custom-css-crm-quem-acessa-modal` · `.custom-css-crm-raia` · `.custom-css-crm-raia-encadeamentos` · `.custom-css-crm-raia-encadeia` · `.custom-css-crm-raia-modal` · `.custom-css-crm-regra-encadeamento` · `.custom-css-crm-regra-projeto-copiar-da-venda` · `.custom-css-crm-regra-projeto-ocultar-valor` · `.custom-css-crm-regra-projeto-responsavel`
+- **Âncoras:** `.custom-css-crm-funil` · `.custom-css-crm-funil-modal` · `.custom-css-crm-funis-novo` · `.custom-css-crm-importar` · `.custom-css-crm-importar-modal` · `.custom-css-crm-nova-etapa` · `.custom-css-crm-quem-acessa` · `.custom-css-crm-quem-acessa-modal` · `.custom-css-crm-raia` · `.custom-css-crm-raia-cor` · `.custom-css-crm-raia-encadeamentos` · `.custom-css-crm-raia-encadeia` · `.custom-css-crm-raia-modal` · `.custom-css-crm-raia-nome` · `.custom-css-crm-raia-probabilidade` · `.custom-css-crm-raia-tipo` · `.custom-css-crm-regra-encadeamento` · `.custom-css-crm-regra-projeto-copiar-da-venda` · `.custom-css-crm-regra-projeto-ocultar-valor` · `.custom-css-crm-regra-projeto-responsavel`
 
 ### `CrmV2Ranking`
 
-- **Âncoras:** `.custom-css-crm-metas-modal` · `.custom-css-crm-ranking-conversao` · `.custom-css-crm-ranking-fila` · `.custom-css-crm-ranking-funil-encerramento` · `.custom-css-crm-ranking-linha` · `.custom-css-crm-ranking-linha-conversao` · `.custom-css-crm-ranking-metas` · `.custom-css-crm-ranking-modo-tv-barra` · `.custom-css-crm-ranking-modo-tv-botao` · `.custom-css-crm-ranking-opcao-encerramento` · `.custom-css-crm-ranking-perfil` · `.custom-css-crm-ranking-visao` · `.custom-css-stat-card` · `.custom-css-stat-card-detalhe` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
+- **Âncoras:** `.custom-css-crm-metas-modal` · `.custom-css-crm-ranking-abas` · `.custom-css-crm-ranking-conversao` · `.custom-css-crm-ranking-fila` · `.custom-css-crm-ranking-filtros` · `.custom-css-crm-ranking-funil-encerramento` · `.custom-css-crm-ranking-linha` · `.custom-css-crm-ranking-linha-conversao` · `.custom-css-crm-ranking-metas` · `.custom-css-crm-ranking-modo-tv-barra` · `.custom-css-crm-ranking-modo-tv-botao` · `.custom-css-crm-ranking-opcao-encerramento` · `.custom-css-crm-ranking-perfil` · `.custom-css-crm-ranking-totais` · `.custom-css-crm-ranking-visao` · `.custom-css-stat-card` · `.custom-css-stat-card-detalhe` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
 
 ### `CuponsDoCardapio`
 
 - **Âncoras:** `.custom-css-cardapio-cupom` · `.custom-css-cardapio-cupons` · `.custom-css-cupom-clientes` · `.custom-css-cupom-no-carrinho`
 
+### `CustoMetaDoTicket`
+
+- **Âncoras:** `.custom-css-custo-meta` · `.custom-css-custo-meta-detalhe`
+
 ### `Dashboard`
 
-- **Âncoras:** `.custom-css-aniversariantes` · `.custom-css-aniversariantes-conversar` · `.custom-css-atendente-avaliacao` · `.custom-css-dashboard-abandono` · `.custom-css-dashboard-abandono-numero` · `.custom-css-dashboard-api-oficial` · `.custom-css-dashboard-api-oficial-cartao` · `.custom-css-dashboard-api-oficial-partes` · `.custom-css-dashboard-api-oficial-sem-preco` · `.custom-css-dashboard-api-oficial-variacao` · `.custom-css-dashboard-atendente-cartao` · `.custom-css-dashboard-atendente-detalhe` · `.custom-css-dashboard-atendente-mapa` · `.custom-css-dashboard-atendente-mapa-celula` · `.custom-css-dashboard-automacao` · `.custom-css-dashboard-automacao-numero` · `.custom-css-dashboard-aviso-alertas` · `.custom-css-dashboard-aviso-botao` · `.custom-css-dashboard-legado-barra` · `.custom-css-dashboard-lista-acoes` · `.custom-css-dashboard-lista-atendente` · `.custom-css-dashboard-lista-espiar` · `.custom-css-dashboard-lista-linha` · `.custom-css-dashboard-lista-sla` · `.custom-css-dashboard-metas-botao` · `.custom-css-dashboard-metas-falta` · `.custom-css-dashboard-metas-por-setor` · `.custom-css-dashboard-metas-sem-expediente` · `.custom-css-dashboard-pico` · `.custom-css-dashboard-pico-celula` · `.custom-css-dashboard-ranking-detalhe` · `.custom-css-dashboard-ranking-linha` · `.custom-css-dashboard-recorte` · `.custom-css-dashboard-resumo-botao` · `.custom-css-dashboard-resumo-filtros` · `.custom-css-dashboard-resumo-ultimo` · `.custom-css-dashboard-visoes-botao` · `.custom-css-dashboard-visoes-menu` · `.custom-css-kpi-tendencia` · `.custom-css-page-header` · `.custom-css-relatorio-operador-pdf` · `.custom-css-relatorio-periodo-pdf` · `.custom-css-stat-card` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
+- **Âncoras:** `.custom-css-aniversariantes` · `.custom-css-aniversariantes-conversar` · `.custom-css-atendente-avaliacao` · `.custom-css-dashboard-abandono` · `.custom-css-dashboard-abandono-numero` · `.custom-css-dashboard-alertas` · `.custom-css-dashboard-api-oficial` · `.custom-css-dashboard-api-oficial-cartao` · `.custom-css-dashboard-api-oficial-partes` · `.custom-css-dashboard-api-oficial-sem-preco` · `.custom-css-dashboard-api-oficial-variacao` · `.custom-css-dashboard-atendente-cartao` · `.custom-css-dashboard-atendente-detalhe` · `.custom-css-dashboard-atendente-mapa` · `.custom-css-dashboard-atendente-mapa-celula` · `.custom-css-dashboard-automacao` · `.custom-css-dashboard-automacao-numero` · `.custom-css-dashboard-aviso-alertas` · `.custom-css-dashboard-aviso-botao` · `.custom-css-dashboard-canais` · `.custom-css-dashboard-grafico` · `.custom-css-dashboard-grafico-titulo` · `.custom-css-dashboard-interruptor` · `.custom-css-dashboard-kpi` · `.custom-css-dashboard-kpi-detalhe` · `.custom-css-dashboard-kpi-icone` · `.custom-css-dashboard-kpi-rotulo` · `.custom-css-dashboard-kpi-valor` · `.custom-css-dashboard-legado-barra` · `.custom-css-dashboard-lista-acoes` · `.custom-css-dashboard-lista-atendente` · `.custom-css-dashboard-lista-espiar` · `.custom-css-dashboard-lista-linha` · `.custom-css-dashboard-lista-sla` · `.custom-css-dashboard-lista-subtitulo` · `.custom-css-dashboard-metas-botao` · `.custom-css-dashboard-metas-falta` · `.custom-css-dashboard-metas-por-setor` · `.custom-css-dashboard-metas-sem-expediente` · `.custom-css-dashboard-pico` · `.custom-css-dashboard-pico-celula` · `.custom-css-dashboard-ranking` · `.custom-css-dashboard-ranking-detalhe` · `.custom-css-dashboard-ranking-linha` · `.custom-css-dashboard-recorte` · `.custom-css-dashboard-resumo-botao` · `.custom-css-dashboard-resumo-filtros` · `.custom-css-dashboard-resumo-ultimo` · `.custom-css-dashboard-visoes-botao` · `.custom-css-dashboard-visoes-menu` · `.custom-css-dialog-intro` · `.custom-css-kpi-tendencia` · `.custom-css-page-header` · `.custom-css-relatorio-operador-pdf` · `.custom-css-relatorio-periodo-pdf` · `.custom-css-stat-card` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
 
 ### `DashboardNew`
 
-- **Âncoras:** `.custom-css-dash-card` · `.custom-css-dashboard-modo-tv-barra` · `.custom-css-dashboard-modo-tv-botao` · `.custom-css-dashboard-painel` · `.custom-css-dashboard-relatorio-secao` · `.custom-css-dashboard-relatorio-titulo` · `.custom-css-dashboard-relatorios-em-secoes` · `.custom-css-dashboard-secao` · `.custom-css-dashboard-ver-tudo` · `.custom-css-page-header` · `.custom-css-page-header-icone` · `.custom-css-page-title` · `.custom-css-stat-card` · `.custom-css-stat-card-detalhe` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
+- **Âncoras:** `.custom-css-dash-card` · `.custom-css-dashboard-atualizar-botao` · `.custom-css-dashboard-modo-tv-barra` · `.custom-css-dashboard-modo-tv-botao` · `.custom-css-dashboard-painel` · `.custom-css-dashboard-relatorio-secao` · `.custom-css-dashboard-relatorio-titulo` · `.custom-css-dashboard-relatorios-em-secoes` · `.custom-css-dashboard-secao` · `.custom-css-dashboard-ver-tudo` · `.custom-css-page-header` · `.custom-css-page-header-icone` · `.custom-css-page-title` · `.custom-css-stat-card` · `.custom-css-stat-card-detalhe` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
+
+### `DespesasDoProjeto`
+
+- **Âncoras:** `.custom-css-despesa-nova` · `.custom-css-despesas-fornecedores` · `.custom-css-despesas-margem` · `.custom-css-despesas-por-categoria` · `.custom-css-despesas-resumo` · `.custom-css-fornecedor` · `.custom-css-projeto-despesa` · `.custom-css-projeto-despesa-situacao` · `.custom-css-projeto-despesas`
 
 ### `DisparoDoAtendenteModal`
 
-- **Âncoras:** `.custom-css-quadro-disparo-filtros` · `.custom-css-quadro-disparo-previa` · `.custom-css-quadro-disparo-resultado`
+- **Âncoras:** `.custom-css-quadro-disparo-filtros` · `.custom-css-quadro-disparo-previa` · `.custom-css-quadro-disparo-resultado` · `.custom-css-quadro-disparo-titulo`
 
 ### `DocumentacaoApi`
 
@@ -478,9 +530,13 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 - **Âncoras:** `.custom-css-documentacao-css-aviso` · `.custom-css-documentacao-css-busca` · `.custom-css-documentacao-css-classes` · `.custom-css-documentacao-css-codigo` · `.custom-css-documentacao-css-codigo-em-linha` · `.custom-css-documentacao-css-conteudo` · `.custom-css-documentacao-css-copiado` · `.custom-css-documentacao-css-copiar` · `.custom-css-documentacao-css-copiar-codigo` · `.custom-css-documentacao-css-dica` · `.custom-css-documentacao-css-estado` · `.custom-css-documentacao-css-historico` · `.custom-css-documentacao-css-historico-versao` · `.custom-css-documentacao-css-idioma` · `.custom-css-documentacao-css-limpar` · `.custom-css-documentacao-css-paragrafo` · `.custom-css-documentacao-css-passos` · `.custom-css-documentacao-css-resultados` · `.custom-css-documentacao-css-secao` · `.custom-css-documentacao-css-secao-titulo` · `.custom-css-documentacao-css-subtitulo` · `.custom-css-documentacao-css-sumario` · `.custom-css-documentacao-css-sumario-item` · `.custom-css-documentacao-css-tabela` · `.custom-css-documentacao-css-titulo` · `.custom-css-documentacao-css-topo` · `.custom-css-documentacao-css-vazio` · `.custom-css-documentacao-css-versao` · `.custom-css-empty-state` · `.custom-css-empty-state-acao` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo`
 
+### `DocumentosDoProjeto`
+
+- **Âncoras:** `.custom-css-documento-novo` · `.custom-css-documentos-modelos` · `.custom-css-documentos-pagina-propria` · `.custom-css-modelo-de-contrato` · `.custom-css-modelo-de-contrato-novo` · `.custom-css-projeto-documento` · `.custom-css-projeto-documento-situacao` · `.custom-css-projeto-documentos`
+
 ### `DocumentoVerificado`
 
-- **Âncoras:** `.custom-css-documento-verificado` · `.custom-css-documento-verificado-situacao` · `.custom-css-documento-verificado-validade` · `.custom-css-page-documento-verificado`
+- **Âncoras:** `.custom-css-documento-verificado` · `.custom-css-documento-verificado-pagina-propria` · `.custom-css-documento-verificado-situacao` · `.custom-css-documento-verificado-validade` · `.custom-css-page-documento-verificado`
 
 ### `EditorDeImagem`
 
@@ -513,6 +569,10 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 ### `EnderecosDoClienteModal`
 
 - **Âncoras:** `.custom-css-endereco-do-cliente` · `.custom-css-endereco-do-cliente-form` · `.custom-css-endereco-do-cliente-novo` · `.custom-css-endereco-do-cliente-salvar` · `.custom-css-enderecos-do-cliente-lista` · `.custom-css-enderecos-do-cliente-vazio`
+
+### `EntrarNaEmpresa`
+
+- **Âncoras:** `.custom-css-entrar-na-empresa` · `.custom-css-entrar-na-empresa-copiar` · `.custom-css-entrar-na-empresa-entrar` · `.custom-css-entrar-na-empresa-usuario`
 
 ### `ErrorLogs`
 
@@ -552,7 +612,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `FlowBuilder`
 
-- **Âncoras:** `.custom-css-btn-flow-importar` · `.custom-css-btn-flow-templates` · `.custom-css-btn-open-form` · `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-flow-card` · `.custom-css-flow-card-acoes` · `.custom-css-flow-card-categoria` · `.custom-css-flow-card-etiquetas` · `.custom-css-flow-card-icone` · `.custom-css-flow-card-nome` · `.custom-css-flow-card-status` · `.custom-css-menu-fluxo-acoes` · `.custom-css-page-menu`
+- **Âncoras:** `.custom-css-btn-flow-importar` · `.custom-css-btn-flow-templates` · `.custom-css-btn-open-form` · `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-flow-card` · `.custom-css-flow-card-acoes` · `.custom-css-flow-card-campanha` · `.custom-css-flow-card-categoria` · `.custom-css-flow-card-conexao` · `.custom-css-flow-card-etiquetas` · `.custom-css-flow-card-icone` · `.custom-css-flow-card-ligacoes` · `.custom-css-flow-card-nome` · `.custom-css-flow-card-padrao` · `.custom-css-flow-card-sem-ligacao` · `.custom-css-flow-card-setor` · `.custom-css-flow-card-setor-sem-conexao` · `.custom-css-flow-card-status` · `.custom-css-menu-fluxo-acoes` · `.custom-css-page-menu`
 
 ### `FlowBuilderButtonModal`
 
@@ -566,6 +626,10 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 - **Âncoras:** `.custom-css-flow-external-chat-link-continuar`
 
+### `FlowBuilderInternalModal`
+
+- **Âncoras:** `.custom-css-flow-internal-variaveis`
+
 ### `FlowBuilderIntervalModal`
 
 - **Âncoras:** `.custom-css-flow-intervalo-ao-responder` · `.custom-css-flow-intervalo-janela` · `.custom-css-flow-intervalo-tempo`
@@ -576,7 +640,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `FlowBuilderOportunidadeModal`
 
-- **Âncoras:** `.custom-css-fluxo-oportunidade-unidades`
+- **Âncoras:** `.custom-css-fluxo-oportunidade-responsavel` · `.custom-css-fluxo-oportunidade-rodizio` · `.custom-css-fluxo-oportunidade-unidades`
 
 ### `FlowBuilderPixelModal`
 
@@ -610,6 +674,10 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 - **Âncoras:** `.custom-css-copyright` · `.custom-css-forgotpassword-card` · `.custom-css-forgotpassword-email` · `.custom-css-forgotpassword-email-input` · `.custom-css-forgotpassword-email-label` · `.custom-css-forgotpassword-link` · `.custom-css-forgotpassword-links` · `.custom-css-forgotpassword-logo` · `.custom-css-forgotpassword-title` · `.custom-css-reset-password-toggle`
 
+### `FrontProprioDaPagina`
+
+- **Âncoras:** `.custom-css-front-proprio` · `.custom-css-front-proprio-codigo` · `.custom-css-front-proprio-confirma-volta` · `.custom-css-front-proprio-confirma-volta-sim` · `.custom-css-front-proprio-previa` · `.custom-css-front-proprio-recuperar` · `.custom-css-front-proprio-situacao` · `.custom-css-front-proprio-voltar`
+
 ### `GerarPropostaDialog`
 
 - **Âncoras:** `.custom-css-gerar-proposta-agrupar` · `.custom-css-gerar-proposta-confirmar` · `.custom-css-gerar-proposta-origem` · `.custom-css-gerar-proposta-pronta` · `.custom-css-gerar-proposta-texto`
@@ -626,9 +694,13 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 - **Âncoras:** `.custom-css-prompt-modelo-do-provedor`
 
+### `GravacaoPublica`
+
+- **Âncoras:** `.custom-css-gravacao-publica` · `.custom-css-gravacao-publica-carregando` · `.custom-css-gravacao-publica-indisponivel` · `.custom-css-gravacao-publica-pagina`
+
 ### `Gravacoes`
 
-- **Âncoras:** `.custom-css-gravacoes-ata` · `.custom-css-gravacoes-baixar` · `.custom-css-gravacoes-escutas` · `.custom-css-gravacoes-espiar-botao` · `.custom-css-gravacoes-filtro-pessoa` · `.custom-css-gravacoes-tamanho` · `.custom-css-page-gravacoes`
+- **Âncoras:** `.custom-css-gravacoes-ata` · `.custom-css-gravacoes-baixar` · `.custom-css-gravacoes-escutas` · `.custom-css-gravacoes-espiar-botao` · `.custom-css-gravacoes-filtro-pessoa` · `.custom-css-gravacoes-pagina-publica-botao` · `.custom-css-gravacoes-tamanho` · `.custom-css-page-gravacoes`
 
 ### `GroupManagement`
 
@@ -636,7 +708,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `GuiaDoMcp`
 
-- **Âncoras:** `.custom-css-guia-mcp-acesso` · `.custom-css-guia-mcp-claude-code` · `.custom-css-guia-mcp-codigo` · `.custom-css-guia-mcp-endereco` · `.custom-css-guia-mcp-evento` · `.custom-css-guia-mcp-exemplo` · `.custom-css-guia-mcp-ferramenta` · `.custom-css-guia-mcp-fora-da-plataforma` · `.custom-css-guia-mcp-grupo` · `.custom-css-guia-mcp-indice` · `.custom-css-guia-mcp-intro` · `.custom-css-guia-mcp-json` · `.custom-css-guia-mcp-secao` · `.custom-css-guia-mcp-webhook-assinatura` · `.custom-css-guia-mcp-webhook-exemplo` · `.custom-css-page-guia-do-mcp`
+- **Âncoras:** `.custom-css-guia-mcp-acesso` · `.custom-css-guia-mcp-atalho` · `.custom-css-guia-mcp-claude-code` · `.custom-css-guia-mcp-codigo` · `.custom-css-guia-mcp-endereco` · `.custom-css-guia-mcp-erro` · `.custom-css-guia-mcp-evento` · `.custom-css-guia-mcp-exemplo` · `.custom-css-guia-mcp-ferramenta` · `.custom-css-guia-mcp-fora-da-plataforma` · `.custom-css-guia-mcp-grupo` · `.custom-css-guia-mcp-indice` · `.custom-css-guia-mcp-intro` · `.custom-css-guia-mcp-json` · `.custom-css-guia-mcp-secao` · `.custom-css-guia-mcp-tecnico-exemplo` · `.custom-css-guia-mcp-tecnico-item` · `.custom-css-guia-mcp-webhook-assinatura` · `.custom-css-guia-mcp-webhook-exemplo` · `.custom-css-page-guia-do-mcp`
 
 ### `GupshupModal`
 
@@ -658,17 +730,25 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 - **Âncoras:** `.custom-css-horario-local-da-faixa`
 
+### `IdentidadeDaPagina`
+
+- **Âncoras:** `.custom-css-identidade-da-pagina` · `.custom-css-identidade-da-pagina-abrir` · `.custom-css-identidade-da-pagina-enviar` · `.custom-css-identidade-da-pagina-previa` · `.custom-css-identidade-da-pagina-salvar`
+
 ### `ImagemDaContaDeEmail`
 
 - **Âncoras:** `.custom-css-email-account-imagem` · `.custom-css-email-account-imagem-escolher` · `.custom-css-email-account-imagem-tirar` · `.custom-css-email-conta-imagem`
 
 ### `InstagramAutomacoes`
 
-- **Âncoras:** `.custom-css-ig-automacao-aviso` · `.custom-css-ig-automacao-card` · `.custom-css-ig-automacao-editor` · `.custom-css-ig-automacao-erro` · `.custom-css-ig-automacao-metricas` · `.custom-css-ig-automacao-midias` · `.custom-css-ig-automacao-modelos` · `.custom-css-ig-automacao-nova` · `.custom-css-ig-automacao-passo` · `.custom-css-ig-automacao-previa` · `.custom-css-ig-automacao-resumo` · `.custom-css-ig-automacao-toggle` · `.custom-css-ig-automacoes-abas`
+- **Âncoras:** `.custom-css-ig-automacao-aviso` · `.custom-css-ig-automacao-botao-como-link` · `.custom-css-ig-automacao-botao-de-link` · `.custom-css-ig-automacao-botao-do-direct` · `.custom-css-ig-automacao-botoes-de-link` · `.custom-css-ig-automacao-card` · `.custom-css-ig-automacao-editor` · `.custom-css-ig-automacao-erro` · `.custom-css-ig-automacao-fluxo` · `.custom-css-ig-automacao-fluxo-escolhido` · `.custom-css-ig-automacao-instrucoes-da-ia` · `.custom-css-ig-automacao-metricas` · `.custom-css-ig-automacao-midias` · `.custom-css-ig-automacao-modelos` · `.custom-css-ig-automacao-modo-da-resposta` · `.custom-css-ig-automacao-nova` · `.custom-css-ig-automacao-passo` · `.custom-css-ig-automacao-previa` · `.custom-css-ig-automacao-previa-botao` · `.custom-css-ig-automacao-previa-respostas` · `.custom-css-ig-automacao-resposta-rapida` · `.custom-css-ig-automacao-respostas-contador` · `.custom-css-ig-automacao-respostas-rapidas` · `.custom-css-ig-automacao-resumo` · `.custom-css-ig-automacao-toggle` · `.custom-css-ig-automacao-toques` · `.custom-css-ig-automacoes-abas`
+
+### `InstagramMetricas`
+
+- **Âncoras:** `.custom-css-instagram-metricas` · `.custom-css-instagram-metricas-cartao` · `.custom-css-instagram-metricas-cartoes` · `.custom-css-instagram-metricas-grafico` · `.custom-css-instagram-metricas-historico` · `.custom-css-instagram-metricas-periodo` · `.custom-css-instagram-metricas-permissao` · `.custom-css-instagram-metricas-post` · `.custom-css-instagram-metricas-posts` · `.custom-css-instagram-metricas-publico` · `.custom-css-instagram-metricas-reconectar` · `.custom-css-instagram-metricas-recorte` · `.custom-css-instagram-metricas-stories` · `.custom-css-instagram-metricas-story`
 
 ### `InstagramPosts`
 
-- **Âncoras:** `.custom-css-instagram-comment-reply` · `.custom-css-instagram-comment-reply-toggle`
+- **Âncoras:** `.custom-css-instagram-comment-reply` · `.custom-css-instagram-comment-reply-toggle` · `.custom-css-instagram-posts-abas` · `.custom-css-instagram-posts-metricas-do-cartao` · `.custom-css-instagram-posts-ordem`
 
 ### `InteresseDaLoja`
 
@@ -676,19 +756,19 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `Kanban`
 
-- **Âncoras:** `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-kanban-board` · `.custom-css-kanban-btn-empty-lanes` · `.custom-css-kanban-btn-filters` · `.custom-css-kanban-btn-load-more` · `.custom-css-kanban-btn-refresh` · `.custom-css-kanban-btn-tag-filter` · `.custom-css-kanban-card` · `.custom-css-kanban-card-id` · `.custom-css-kanban-card-status` · `.custom-css-kanban-card-tag` · `.custom-css-kanban-col` · `.custom-css-kanban-col-body` · `.custom-css-kanban-col-header` · `.custom-css-kanban-col-load-more` · `.custom-css-kanban-col-title` · `.custom-css-kanban-conteudo` · `.custom-css-kanban-filters` · `.custom-css-kanban-lanes` · `.custom-css-kanban-search` · `.custom-css-kanban-stat-card` · `.custom-css-kanban-stats` · `.custom-css-page-title` · `.custom-css-stat-card` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
+- **Âncoras:** `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-kanban-board` · `.custom-css-kanban-btn-empty-lanes` · `.custom-css-kanban-btn-filters` · `.custom-css-kanban-btn-load-more` · `.custom-css-kanban-btn-refresh` · `.custom-css-kanban-btn-tag-filter` · `.custom-css-kanban-card` · `.custom-css-kanban-card-id` · `.custom-css-kanban-card-operador` · `.custom-css-kanban-card-previa` · `.custom-css-kanban-card-status` · `.custom-css-kanban-card-tag` · `.custom-css-kanban-col` · `.custom-css-kanban-col-body` · `.custom-css-kanban-col-header` · `.custom-css-kanban-col-load-more` · `.custom-css-kanban-col-title` · `.custom-css-kanban-col-vazia` · `.custom-css-kanban-conteudo` · `.custom-css-kanban-filters` · `.custom-css-kanban-lanes` · `.custom-css-kanban-search` · `.custom-css-kanban-stat-card` · `.custom-css-kanban-stats` · `.custom-css-kanban-tags-contagem` · `.custom-css-kanban-topo` · `.custom-css-page-title` · `.custom-css-stat-card` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
 
 ### `KanbanFilas`
 
-- **Âncoras:** `.custom-css-kanban-card-id` · `.custom-css-kanban-card-status` · `.custom-css-kanban-filas-board` · `.custom-css-kanban-filas-btn-empty-lanes` · `.custom-css-kanban-filas-btn-filters` · `.custom-css-kanban-filas-btn-load-more` · `.custom-css-kanban-filas-btn-refresh` · `.custom-css-kanban-filas-card` · `.custom-css-kanban-filas-col` · `.custom-css-kanban-filas-col-body` · `.custom-css-kanban-filas-col-header` · `.custom-css-kanban-filas-col-load-more` · `.custom-css-kanban-filas-col-title` · `.custom-css-kanban-filas-filters` · `.custom-css-kanban-filas-lanes` · `.custom-css-kanban-filas-search` · `.custom-css-kanban-filas-stat-card` · `.custom-css-kanban-filas-stats` · `.custom-css-page-title` · `.custom-css-stat-card` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
+- **Âncoras:** `.custom-css-kanban-card-id` · `.custom-css-kanban-card-operador` · `.custom-css-kanban-card-previa` · `.custom-css-kanban-card-status` · `.custom-css-kanban-filas-board` · `.custom-css-kanban-filas-btn-empty-lanes` · `.custom-css-kanban-filas-btn-filters` · `.custom-css-kanban-filas-btn-load-more` · `.custom-css-kanban-filas-btn-refresh` · `.custom-css-kanban-filas-card` · `.custom-css-kanban-filas-col` · `.custom-css-kanban-filas-col-body` · `.custom-css-kanban-filas-col-header` · `.custom-css-kanban-filas-col-load-more` · `.custom-css-kanban-filas-col-title` · `.custom-css-kanban-filas-col-vazia` · `.custom-css-kanban-filas-filters` · `.custom-css-kanban-filas-lanes` · `.custom-css-kanban-filas-search` · `.custom-css-kanban-filas-stat-card` · `.custom-css-kanban-filas-stats` · `.custom-css-kanban-filas-topo` · `.custom-css-page-title` · `.custom-css-stat-card` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
 
 ### `KanbanGrupos`
 
-- **Âncoras:** `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-kanban-card-id` · `.custom-css-kanban-card-status` · `.custom-css-kanban-grupos-board` · `.custom-css-kanban-grupos-btn-empty-lanes` · `.custom-css-kanban-grupos-btn-filters` · `.custom-css-kanban-grupos-btn-load-more` · `.custom-css-kanban-grupos-btn-refresh` · `.custom-css-kanban-grupos-card` · `.custom-css-kanban-grupos-col` · `.custom-css-kanban-grupos-col-body` · `.custom-css-kanban-grupos-col-header` · `.custom-css-kanban-grupos-col-load-more` · `.custom-css-kanban-grupos-col-title` · `.custom-css-kanban-grupos-filters` · `.custom-css-kanban-grupos-lanes` · `.custom-css-kanban-grupos-search` · `.custom-css-kanban-grupos-stat-card` · `.custom-css-kanban-grupos-stats` · `.custom-css-page-title` · `.custom-css-stat-card` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
+- **Âncoras:** `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-kanban-card-id` · `.custom-css-kanban-card-operador` · `.custom-css-kanban-card-previa` · `.custom-css-kanban-card-status` · `.custom-css-kanban-grupos-board` · `.custom-css-kanban-grupos-btn-empty-lanes` · `.custom-css-kanban-grupos-btn-filters` · `.custom-css-kanban-grupos-btn-load-more` · `.custom-css-kanban-grupos-btn-refresh` · `.custom-css-kanban-grupos-card` · `.custom-css-kanban-grupos-col` · `.custom-css-kanban-grupos-col-body` · `.custom-css-kanban-grupos-col-header` · `.custom-css-kanban-grupos-col-load-more` · `.custom-css-kanban-grupos-col-title` · `.custom-css-kanban-grupos-col-vazia` · `.custom-css-kanban-grupos-filters` · `.custom-css-kanban-grupos-lanes` · `.custom-css-kanban-grupos-search` · `.custom-css-kanban-grupos-stat-card` · `.custom-css-kanban-grupos-stats` · `.custom-css-kanban-grupos-topo` · `.custom-css-page-title` · `.custom-css-stat-card` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
 
 ### `KanbanTeam`
 
-- **Âncoras:** `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-kanban-card-id` · `.custom-css-kanban-card-status` · `.custom-css-kanban-card-tag` · `.custom-css-kanban-team-board` · `.custom-css-kanban-team-btn-empty-lanes` · `.custom-css-kanban-team-btn-filters` · `.custom-css-kanban-team-btn-load-more` · `.custom-css-kanban-team-btn-refresh` · `.custom-css-kanban-team-btn-tag-filter` · `.custom-css-kanban-team-card` · `.custom-css-kanban-team-col` · `.custom-css-kanban-team-col-body` · `.custom-css-kanban-team-col-header` · `.custom-css-kanban-team-col-load-more` · `.custom-css-kanban-team-col-title` · `.custom-css-kanban-team-filters` · `.custom-css-kanban-team-lanes` · `.custom-css-kanban-team-search` · `.custom-css-kanban-team-stat-card` · `.custom-css-kanban-team-stats` · `.custom-css-page-title` · `.custom-css-stat-card` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
+- **Âncoras:** `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-kanban-card-id` · `.custom-css-kanban-card-operador` · `.custom-css-kanban-card-previa` · `.custom-css-kanban-card-status` · `.custom-css-kanban-card-tag` · `.custom-css-kanban-tags-contagem` · `.custom-css-kanban-team-board` · `.custom-css-kanban-team-btn-empty-lanes` · `.custom-css-kanban-team-btn-filters` · `.custom-css-kanban-team-btn-load-more` · `.custom-css-kanban-team-btn-refresh` · `.custom-css-kanban-team-btn-tag-filter` · `.custom-css-kanban-team-card` · `.custom-css-kanban-team-col` · `.custom-css-kanban-team-col-body` · `.custom-css-kanban-team-col-header` · `.custom-css-kanban-team-col-load-more` · `.custom-css-kanban-team-col-title` · `.custom-css-kanban-team-col-vazia` · `.custom-css-kanban-team-filters` · `.custom-css-kanban-team-lanes` · `.custom-css-kanban-team-search` · `.custom-css-kanban-team-stat-card` · `.custom-css-kanban-team-stats` · `.custom-css-kanban-team-topo` · `.custom-css-page-title` · `.custom-css-stat-card` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
 
 ### `KnowledgeBaseModal`
 
@@ -704,7 +784,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `layout`
 
-- **Âncoras:** `.custom-css-appbar-menu` · `.custom-css-appbar-toolbar` · `.custom-css-dark` · `.custom-css-greeting` · `.custom-css-greeting-company` · `.custom-css-greeting-duedate` · `.custom-css-greeting-name` · `.custom-css-icon` · `.custom-css-logo` · `.custom-css-menu-busca` · `.custom-css-menu-busca-resultados` · `.custom-css-menu-busca-vazia` · `.custom-css-menu-favorito-novo` · `.custom-css-menu-group` · `.custom-css-menu-group-chevron` · `.custom-css-menu-grupo-caixa` · `.custom-css-menu-grupo-itens` · `.custom-css-menu-item` · `.custom-css-menu-lista` · `.custom-css-menu-secao` · `.custom-css-menu-secao-titulo` · `.custom-css-menu-status` · `.custom-css-menu-usuario` · `.custom-css-sidebar` · `.custom-css-topbar-actions`
+- **Âncoras:** `.custom-css-appbar-menu` · `.custom-css-appbar-toolbar` · `.custom-css-dark` · `.custom-css-greeting` · `.custom-css-greeting-company` · `.custom-css-greeting-duedate` · `.custom-css-greeting-name` · `.custom-css-icon` · `.custom-css-logo` · `.custom-css-menu-busca` · `.custom-css-menu-busca-resultados` · `.custom-css-menu-busca-vazia` · `.custom-css-menu-favorito` · `.custom-css-menu-favorito-novo` · `.custom-css-menu-group` · `.custom-css-menu-group-chevron` · `.custom-css-menu-grupo-caixa` · `.custom-css-menu-grupo-itens` · `.custom-css-menu-item` · `.custom-css-menu-lista` · `.custom-css-menu-secao` · `.custom-css-menu-secao-titulo` · `.custom-css-menu-status` · `.custom-css-menu-usuario` · `.custom-css-sidebar` · `.custom-css-topbar-actions`
 
 ### `LeadsDoAnuncioModal`
 
@@ -716,11 +796,11 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `LinkDeAgendamentoModal`
 
-- **Âncoras:** `.custom-css-link-de-agendamento-adicionar-local` · `.custom-css-link-de-agendamento-automacao` · `.custom-css-link-de-agendamento-aviso` · `.custom-css-link-de-agendamento-aviso-novo` · `.custom-css-link-de-agendamento-aviso-tirar` · `.custom-css-link-de-agendamento-crm` · `.custom-css-link-de-agendamento-horario` · `.custom-css-link-de-agendamento-locais` · `.custom-css-link-de-agendamento-local` · `.custom-css-link-de-agendamento-ocupam` · `.custom-css-link-de-agendamento-salvar` · `.custom-css-link-de-agendamento-tags` · `.custom-css-link-de-agendamento-variaveis`
+- **Âncoras:** `.custom-css-link-de-agendamento-adicionar-local` · `.custom-css-link-de-agendamento-automacao` · `.custom-css-link-de-agendamento-aviso` · `.custom-css-link-de-agendamento-aviso-novo` · `.custom-css-link-de-agendamento-aviso-tirar` · `.custom-css-link-de-agendamento-confirmar-telefone` · `.custom-css-link-de-agendamento-crm` · `.custom-css-link-de-agendamento-horario` · `.custom-css-link-de-agendamento-locais` · `.custom-css-link-de-agendamento-local` · `.custom-css-link-de-agendamento-ocupam` · `.custom-css-link-de-agendamento-salvar` · `.custom-css-link-de-agendamento-tags` · `.custom-css-link-de-agendamento-variaveis`
 
 ### `LinkNaBio`
 
-- **Âncoras:** `.custom-css-link-na-bio-abrir` · `.custom-css-link-na-bio-apagar-pagina` · `.custom-css-link-na-bio-aviso-subpagina` · `.custom-css-link-na-bio-botao` · `.custom-css-link-na-bio-botoes` · `.custom-css-link-na-bio-cliques` · `.custom-css-link-na-bio-codigo` · `.custom-css-link-na-bio-nova-pagina` · `.custom-css-link-na-bio-nova-principal` · `.custom-css-link-na-bio-nova-subpagina` · `.custom-css-link-na-bio-novo-botao` · `.custom-css-link-na-bio-pagina` · `.custom-css-link-na-bio-pagina-opcao` · `.custom-css-link-na-bio-paginas` · `.custom-css-link-na-bio-salvar` · `.custom-css-page-link-na-bio`
+- **Âncoras:** `.custom-css-link-na-bio-abrir` · `.custom-css-link-na-bio-apagar-pagina` · `.custom-css-link-na-bio-aviso-subpagina` · `.custom-css-link-na-bio-botao` · `.custom-css-link-na-bio-botoes` · `.custom-css-link-na-bio-cliques` · `.custom-css-link-na-bio-codigo` · `.custom-css-link-na-bio-cores` · `.custom-css-link-na-bio-enviar-foto` · `.custom-css-link-na-bio-estilo` · `.custom-css-link-na-bio-estilo-padrao` · `.custom-css-link-na-bio-foto-atual` · `.custom-css-link-na-bio-nova-pagina` · `.custom-css-link-na-bio-nova-principal` · `.custom-css-link-na-bio-nova-subpagina` · `.custom-css-link-na-bio-novo-botao` · `.custom-css-link-na-bio-pagina` · `.custom-css-link-na-bio-pagina-opcao` · `.custom-css-link-na-bio-paginas` · `.custom-css-link-na-bio-previa` · `.custom-css-link-na-bio-previa-botao` · `.custom-css-link-na-bio-salvar` · `.custom-css-link-na-bio-sem-estilo` · `.custom-css-link-na-bio-tema` · `.custom-css-link-na-bio-temas` · `.custom-css-link-na-bio-tirar-foto` · `.custom-css-page-link-na-bio`
 
 ### `LinkNaBioPublico`
 
@@ -728,7 +808,23 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `LinksDeAgendamento`
 
-- **Âncoras:** `.custom-css-link-de-agendamento` · `.custom-css-link-de-agendamento-copiar` · `.custom-css-link-de-agendamento-incorporar` · `.custom-css-links-de-agendamento-adicionar` · `.custom-css-links-de-agendamento-lista` · `.custom-css-links-de-agendamento-webhook` · `.custom-css-links-de-agendamento-webhook-salvar` · `.custom-css-page-links-de-agendamento`
+- **Âncoras:** `.custom-css-link-de-agendamento` · `.custom-css-link-de-agendamento-copiar` · `.custom-css-link-de-agendamento-incorporar` · `.custom-css-links-de-agendamento-adicionar` · `.custom-css-links-de-agendamento-front-proprio` · `.custom-css-links-de-agendamento-lista` · `.custom-css-links-de-agendamento-pagina-publica` · `.custom-css-links-de-agendamento-webhook` · `.custom-css-links-de-agendamento-webhook-salvar` · `.custom-css-page-links-de-agendamento`
+
+### `LiveEstudio`
+
+- **Âncoras:** `.custom-css-live-estudio-comecar` · `.custom-css-live-estudio-conectar` · `.custom-css-live-estudio-controles` · `.custom-css-live-estudio-encerrar` · `.custom-css-live-estudio-mensagens` · `.custom-css-live-estudio-numeros` · `.custom-css-live-estudio-palco` · `.custom-css-live-estudio-situacao` · `.custom-css-live-reacao-voando` · `.custom-css-page-live-estudio`
+
+### `LiveModal`
+
+- **Âncoras:** `.custom-css-live-modal` · `.custom-css-live-modal-botao` · `.custom-css-live-modal-confirmar-telefone` · `.custom-css-live-modal-faltas` · `.custom-css-live-modal-modelo` · `.custom-css-live-modal-salvar` · `.custom-css-live-modal-sugestao` · `.custom-css-live-modal-whatsapp`
+
+### `LivePublica`
+
+- **Âncoras:** `.custom-css-live-publica` · `.custom-css-live-publica-acoes` · `.custom-css-live-publica-chat` · `.custom-css-live-publica-confirmacao` · `.custom-css-live-publica-entrada` · `.custom-css-live-publica-entrar` · `.custom-css-live-publica-erro` · `.custom-css-live-publica-interesse` · `.custom-css-live-publica-mensagem` · `.custom-css-live-publica-mensagens` · `.custom-css-live-publica-outro-numero` · `.custom-css-live-publica-ouvir` · `.custom-css-live-publica-pagina-propria` · `.custom-css-live-publica-palco` · `.custom-css-live-publica-reacoes` · `.custom-css-live-publica-reenviar-codigo` · `.custom-css-live-publica-selo` · `.custom-css-live-publica-titulo`
+
+### `Lives`
+
+- **Âncoras:** `.custom-css-live` · `.custom-css-live-copiar` · `.custom-css-live-participante` · `.custom-css-live-participantes` · `.custom-css-live-participantes-exportar` · `.custom-css-live-participantes-modal` · `.custom-css-lives-adicionar` · `.custom-css-lives-front-proprio` · `.custom-css-lives-lista` · `.custom-css-lives-pagina-publica` · `.custom-css-lives-sem-servidor` · `.custom-css-page-lives`
 
 ### `LixeiraModal`
 
@@ -764,7 +860,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `MensagemInterativa`
 
-- **Âncoras:** `.custom-css-msg-botao` · `.custom-css-msg-interativa-botoes` · `.custom-css-msg-interativa-cabecalho` · `.custom-css-msg-interativa-rodape` · `.custom-css-msg-lista-item`
+- **Âncoras:** `.custom-css-msg-botao` · `.custom-css-msg-interativa-botoes` · `.custom-css-msg-interativa-cabecalho` · `.custom-css-msg-interativa-rodape` · `.custom-css-msg-lista` · `.custom-css-msg-lista-item` · `.custom-css-msg-lista-item-descricao` · `.custom-css-msg-lista-item-titulo`
 
 ### `MesasDoGarcom`
 
@@ -780,7 +876,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `MessagesList`
 
-- **Âncoras:** `.custom-css-conversation-bar` · `.custom-css-conversation-bar-active` · `.custom-css-conversation-bar-btn-template` · `.custom-css-conversation-bar-expired` · `.custom-css-conversation-bar-human-agent` · `.custom-css-conversation-bar-text` · `.custom-css-mensagem-assistente-pela-conta` · `.custom-css-mensagem-enviada-automaticamente` · `.custom-css-mensagem-enviada-externamente` · `.custom-css-mensagem-reenvio` · `.custom-css-mensagem-transcricao` · `.custom-css-message-aguardando` · `.custom-css-message-cancelar-envio` · `.custom-css-message-cancelar-todas` · `.custom-css-message-chat-externo` · `.custom-css-messages` · `.custom-css-msg-bubble` · `.custom-css-msg-sticker` · `.custom-css-resposta-na-volta-aviso`
+- **Âncoras:** `.custom-css-conversation-bar` · `.custom-css-conversation-bar-active` · `.custom-css-conversation-bar-btn-template` · `.custom-css-conversation-bar-expired` · `.custom-css-conversation-bar-human-agent` · `.custom-css-conversation-bar-text` · `.custom-css-mensagem-assistente-pela-conta` · `.custom-css-mensagem-enviada-automaticamente` · `.custom-css-mensagem-enviada-externamente` · `.custom-css-mensagem-reenvio` · `.custom-css-mensagem-transcricao` · `.custom-css-message-aguardando` · `.custom-css-message-cancelar-envio` · `.custom-css-message-cancelar-todas` · `.custom-css-message-chat-externo` · `.custom-css-messages` · `.custom-css-msg-bubble` · `.custom-css-msg-sticker` · `.custom-css-resposta-na-volta-aviso` · `.custom-css-transcricao-no-audio`
 
 ### `MessagesListGhost`
 
@@ -798,17 +894,29 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 - **Âncoras:** `.custom-css-meta-template-divergencias` · `.custom-css-meta-template-erro` · `.custom-css-meta-template-json`
 
+### `MeuDia`
+
+- **Âncoras:** `.custom-css-meu-dia-aba` · `.custom-css-meu-dia-abas` · `.custom-css-meu-dia-atalho` · `.custom-css-meu-dia-atalhos` · `.custom-css-meu-dia-atualizar` · `.custom-css-meu-dia-mencao` · `.custom-css-meu-dia-mencoes` · `.custom-css-meu-dia-nova-tarefa` · `.custom-css-meu-dia-numero` · `.custom-css-meu-dia-numeros` · `.custom-css-meu-dia-oportunidade` · `.custom-css-meu-dia-oportunidades` · `.custom-css-meu-dia-oportunidades-totais` · `.custom-css-meu-dia-prioridade` · `.custom-css-meu-dia-resumo` · `.custom-css-meu-dia-tarefa` · `.custom-css-meu-dia-tarefas` · `.custom-css-meu-dia-vazio` · `.custom-css-meu-dia-ver-todas` · `.custom-css-page-meu-dia`
+
 ### `MeusNumeros`
 
 - **Âncoras:** `.custom-css-meus-numeros-comparacao` · `.custom-css-meus-numeros-numero` · `.custom-css-page-meus-numeros`
+
+### `MidiaDoChat`
+
+- **Âncoras:** `.custom-css-chat-midia-baixar`
 
 ### `MigrateTicketsModal`
 
 - **Âncoras:** `.custom-css-migrar-escolha` · `.custom-css-migrar-escolha-titulo` · `.custom-css-migrar-junto` · `.custom-css-migrar-vai-junto`
 
+### `MinhaAgenda`
+
+- **Âncoras:** `.custom-css-minha-agenda-antes` · `.custom-css-minha-agenda-depois` · `.custom-css-minha-agenda-dia` · `.custom-css-minha-agenda-hoje` · `.custom-css-minha-agenda-lista` · `.custom-css-minha-agenda-mapa` · `.custom-css-minha-agenda-papel` · `.custom-css-minha-agenda-sessao` · `.custom-css-minha-agenda-tarefa` · `.custom-css-page-minha-agenda`
+
 ### `MinhaEvolucao`
 
-- **Âncoras:** `.custom-css-gamificacao-campanha` · `.custom-css-gamificacao-campanha-form` · `.custom-css-gamificacao-campanhas` · `.custom-css-gamificacao-config` · `.custom-css-gamificacao-regra` · `.custom-css-minha-evolucao-atualizar` · `.custom-css-minha-evolucao-campanhas` · `.custom-css-minha-evolucao-config` · `.custom-css-minha-evolucao-contagem` · `.custom-css-minha-evolucao-degrau` · `.custom-css-minha-evolucao-extrato` · `.custom-css-minha-evolucao-imagem` · `.custom-css-minha-evolucao-imagem-equipe` · `.custom-css-minha-evolucao-imagem-escolher` · `.custom-css-minha-evolucao-imagem-tirar` · `.custom-css-minha-evolucao-imagem-unidade` · `.custom-css-minha-evolucao-meta` · `.custom-css-minha-evolucao-movimento` · `.custom-css-minha-evolucao-movimento-alvo` · `.custom-css-minha-evolucao-movimento-causa` · `.custom-css-minha-evolucao-movimento-pontos` · `.custom-css-minha-evolucao-nivel` · `.custom-css-minha-evolucao-saldo-dos-premios` · `.custom-css-minha-evolucao-vendedor` · `.custom-css-minha-evolucao-vendido` · `.custom-css-minha-evolucao-vendido-periodo` · `.custom-css-minha-evolucao-vendo-vendedor` · `.custom-css-page-header` · `.custom-css-page-title` · `.custom-css-stat-card` · `.custom-css-stat-card-detalhe` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
+- **Âncoras:** `.custom-css-gamificacao-campanha` · `.custom-css-gamificacao-campanha-form` · `.custom-css-gamificacao-campanhas` · `.custom-css-gamificacao-config` · `.custom-css-gamificacao-regra` · `.custom-css-minha-evolucao-atualizar` · `.custom-css-minha-evolucao-campanhas` · `.custom-css-minha-evolucao-config` · `.custom-css-minha-evolucao-contagem` · `.custom-css-minha-evolucao-degrau` · `.custom-css-minha-evolucao-extrato` · `.custom-css-minha-evolucao-imagem` · `.custom-css-minha-evolucao-imagem-equipe` · `.custom-css-minha-evolucao-imagem-escolher` · `.custom-css-minha-evolucao-imagem-tirar` · `.custom-css-minha-evolucao-imagem-unidade` · `.custom-css-minha-evolucao-meta` · `.custom-css-minha-evolucao-movimento` · `.custom-css-minha-evolucao-movimento-alvo` · `.custom-css-minha-evolucao-movimento-causa` · `.custom-css-minha-evolucao-movimento-pontos` · `.custom-css-minha-evolucao-niveis` · `.custom-css-minha-evolucao-nivel` · `.custom-css-minha-evolucao-numeros` · `.custom-css-minha-evolucao-saldo-dos-premios` · `.custom-css-minha-evolucao-vendedor` · `.custom-css-minha-evolucao-vendido` · `.custom-css-minha-evolucao-vendido-periodo` · `.custom-css-minha-evolucao-vendo-vendedor` · `.custom-css-page-header` · `.custom-css-page-title` · `.custom-css-stat-card` · `.custom-css-stat-card-detalhe` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
 
 ### `MinhasEntregas`
 
@@ -872,7 +980,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `Oportunidades`
 
-- **Âncoras:** `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-titulo` · `.custom-css-lixeira-abrir` · `.custom-css-oportunidade-card` · `.custom-css-oportunidades-cartao-editar` · `.custom-css-oportunidades-cartao-excluir` · `.custom-css-oportunidades-linha` · `.custom-css-oportunidades-linha-editar` · `.custom-css-oportunidades-linha-excluir` · `.custom-css-oportunidades-lista-compacta` · `.custom-css-oportunidades-nova` · `.custom-css-oportunidades-situacao` · `.custom-css-oportunidades-tabela` · `.custom-css-oportunidades-tabela-rolagem` · `.custom-css-view-toggle`
+- **Âncoras:** `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-titulo` · `.custom-css-lixeira-abrir` · `.custom-css-oportunidade-card` · `.custom-css-oportunidade-card-contato` · `.custom-css-oportunidade-card-funil` · `.custom-css-oportunidade-card-icone` · `.custom-css-oportunidade-card-nome` · `.custom-css-oportunidade-card-responsavel` · `.custom-css-oportunidade-card-situacao` · `.custom-css-oportunidade-card-valor` · `.custom-css-oportunidades-cartao-editar` · `.custom-css-oportunidades-cartao-excluir` · `.custom-css-oportunidades-linha` · `.custom-css-oportunidades-linha-editar` · `.custom-css-oportunidades-linha-excluir` · `.custom-css-oportunidades-lista-compacta` · `.custom-css-oportunidades-nova` · `.custom-css-oportunidades-situacao` · `.custom-css-oportunidades-tabela` · `.custom-css-oportunidades-tabela-rolagem` · `.custom-css-view-toggle`
 
 ### `OportunidadesDoContato`
 
@@ -880,7 +988,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `OportunidadesModal`
 
-- **Âncoras:** `.custom-css-crm-motivo-perda` · `.custom-css-crm-motivo-perda-confirmar` · `.custom-css-crm-motivo-perda-escolha` · `.custom-css-oportunidade-aba-historico` · `.custom-css-oportunidade-abas` · `.custom-css-oportunidade-acoes-do-topo` · `.custom-css-oportunidade-agrupar-por-cobranca` · `.custom-css-oportunidade-alterar-conexao` · `.custom-css-oportunidade-anexos` · `.custom-css-oportunidade-btn-excluir` · `.custom-css-oportunidade-btn-fechar` · `.custom-css-oportunidade-btn-proposta` · `.custom-css-oportunidade-campo-livre-1` · `.custom-css-oportunidade-campo-livre-2` · `.custom-css-oportunidade-campo-livre-3` · `.custom-css-oportunidade-campo-livre-4` · `.custom-css-oportunidade-campos-livres` · `.custom-css-oportunidade-campos-livres-titulo` · `.custom-css-oportunidade-cancelar-conexao` · `.custom-css-oportunidade-comentarios-lateral` · `.custom-css-oportunidade-confirmar-conexao` · `.custom-css-oportunidade-data-alterar` · `.custom-css-oportunidade-data-do-fechamento` · `.custom-css-oportunidade-data-resumo` · `.custom-css-oportunidade-data-valor` · `.custom-css-oportunidade-item` · `.custom-css-oportunidade-item-alca` · `.custom-css-oportunidade-item-arrastando` · `.custom-css-oportunidade-lado-a-lado` · `.custom-css-oportunidade-nova-conexao` · `.custom-css-oportunidade-origem` · `.custom-css-oportunidade-propostas-grid` · `.custom-css-oportunidade-responsavel` · `.custom-css-oportunidade-tabela-dos-itens` · `.custom-css-oportunidade-troca-de-conexao` · `.custom-css-oportunidade-unidade-chip` · `.custom-css-oportunidade-unidades` · `.custom-css-oportunidade-unidades-ajuda` · `.custom-css-oportunidade-unidades-limpar` · `.custom-css-oportunidade-unidades-todas` · `.custom-css-oportunidade-vinculo`
+- **Âncoras:** `.custom-css-crm-motivo-perda` · `.custom-css-crm-motivo-perda-confirmar` · `.custom-css-crm-motivo-perda-escolha` · `.custom-css-dialog-subtitle` · `.custom-css-dialog-title` · `.custom-css-oportunidade-aba-historico` · `.custom-css-oportunidade-abas` · `.custom-css-oportunidade-acoes-do-topo` · `.custom-css-oportunidade-agrupar-por-cobranca` · `.custom-css-oportunidade-alterar-conexao` · `.custom-css-oportunidade-anexos` · `.custom-css-oportunidade-btn-excluir` · `.custom-css-oportunidade-btn-fechar` · `.custom-css-oportunidade-btn-proposta` · `.custom-css-oportunidade-campo-livre-1` · `.custom-css-oportunidade-campo-livre-2` · `.custom-css-oportunidade-campo-livre-3` · `.custom-css-oportunidade-campo-livre-4` · `.custom-css-oportunidade-campos-livres` · `.custom-css-oportunidade-campos-livres-titulo` · `.custom-css-oportunidade-cancelar-conexao` · `.custom-css-oportunidade-comentarios-lateral` · `.custom-css-oportunidade-confirmar-conexao` · `.custom-css-oportunidade-data-alterar` · `.custom-css-oportunidade-data-do-fechamento` · `.custom-css-oportunidade-data-resumo` · `.custom-css-oportunidade-data-valor` · `.custom-css-oportunidade-item` · `.custom-css-oportunidade-item-alca` · `.custom-css-oportunidade-item-arrastando` · `.custom-css-oportunidade-lado-a-lado` · `.custom-css-oportunidade-nova-conexao` · `.custom-css-oportunidade-origem` · `.custom-css-oportunidade-propostas-grid` · `.custom-css-oportunidade-responsavel` · `.custom-css-oportunidade-tabela-dos-itens` · `.custom-css-oportunidade-troca-de-conexao` · `.custom-css-oportunidade-unidade-chip` · `.custom-css-oportunidade-unidades` · `.custom-css-oportunidade-unidades-ajuda` · `.custom-css-oportunidade-unidades-limpar` · `.custom-css-oportunidade-unidades-todas` · `.custom-css-oportunidade-vinculo`
 
 ### `OrigemDoLinkNaBio`
 
@@ -890,13 +998,25 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 - **Âncoras:** `.custom-css-pagina-em-iframe` · `.custom-css-pagina-em-iframe-quadro`
 
+### `PaginaPublicaDaGravacao`
+
+- **Âncoras:** `.custom-css-gravacoes-pagina-publica` · `.custom-css-gravacoes-pagina-publica-codigo` · `.custom-css-gravacoes-pagina-publica-previa`
+
 ### `PainelConsultorio`
 
-- **Âncoras:** `.custom-css-page-painel-consultorio` · `.custom-css-painel-consultorio-anterior` · `.custom-css-painel-consultorio-ativar-som` · `.custom-css-painel-consultorio-atual` · `.custom-css-painel-consultorio-destaque` · `.custom-css-painel-consultorio-historico` · `.custom-css-painel-consultorio-nome` · `.custom-css-painel-consultorio-sala` · `.custom-css-painel-consultorio-topo`
+- **Âncoras:** `.custom-css-page-painel-consultorio` · `.custom-css-painel-consultorio-anterior` · `.custom-css-painel-consultorio-ativar-som` · `.custom-css-painel-consultorio-atual` · `.custom-css-painel-consultorio-destaque` · `.custom-css-painel-consultorio-historico` · `.custom-css-painel-consultorio-nome` · `.custom-css-painel-consultorio-pagina-propria` · `.custom-css-painel-consultorio-sala` · `.custom-css-painel-consultorio-topo`
 
 ### `PainelDePedidos`
 
 - **Âncoras:** `.custom-css-page-painel-de-pedidos` · `.custom-css-painel-cancelar` · `.custom-css-painel-controles` · `.custom-css-painel-de-pedidos-aceite` · `.custom-css-painel-de-pedidos-setor` · `.custom-css-painel-item-setor` · `.custom-css-painel-menu-impressao` · `.custom-css-painel-outros-setores` · `.custom-css-painel-sair-do-modo-tv`
+
+### `PapeisDaEquipeModal`
+
+- **Âncoras:** `.custom-css-papel-da-equipe` · `.custom-css-papel-da-equipe-novo`
+
+### `ParcelasDoProjeto`
+
+- **Âncoras:** `.custom-css-link-da-parcela` · `.custom-css-parcela-nova` · `.custom-css-parcelas-avisos` · `.custom-css-parcelas-plano` · `.custom-css-parcelas-resumo` · `.custom-css-projeto-parcela` · `.custom-css-projeto-parcela-situacao` · `.custom-css-projeto-parcelas`
 
 ### `PedidoDoPdvModal`
 
@@ -938,6 +1058,10 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 - **Âncoras:** `.custom-css-button` · `.custom-css-button-answer-from-ia-credit` · `.custom-css-pontos-de-ia`
 
+### `PortalDoClienteModal`
+
+- **Âncoras:** `.custom-css-portal-do-cliente-link` · `.custom-css-portal-pagina-propria`
+
 ### `PresencaDoUsuarioMenu`
 
 - **Âncoras:** `.custom-css-user-btn-presenca` · `.custom-css-user-menu-presenca`
@@ -956,7 +1080,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `Products`
 
-- **Âncoras:** `.custom-css-btn-open-form` · `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-titulo` · `.custom-css-product-card` · `.custom-css-product-card-marca` · `.custom-css-produtos-ativo-no-cardapio` · `.custom-css-produtos-exportar` · `.custom-css-produtos-filtro-marca` · `.custom-css-produtos-mais-acoes` · `.custom-css-produtos-menu-de-acoes` · `.custom-css-produtos-setores` · `.custom-css-produtos-substituir`
+- **Âncoras:** `.custom-css-btn-open-form` · `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-titulo` · `.custom-css-product-card` · `.custom-css-product-card-descricao` · `.custom-css-product-card-foto` · `.custom-css-product-card-marca` · `.custom-css-product-card-nome` · `.custom-css-product-card-preco` · `.custom-css-product-card-sku` · `.custom-css-produtos-ativo-no-cardapio` · `.custom-css-produtos-exportar` · `.custom-css-produtos-filtro-marca` · `.custom-css-produtos-importar` · `.custom-css-produtos-mais-acoes` · `.custom-css-produtos-menu-de-acoes` · `.custom-css-produtos-modelo` · `.custom-css-produtos-setores` · `.custom-css-produtos-substituir`
 
 ### `ProdutosDaOportunidade`
 
@@ -968,15 +1092,15 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `ProjetoModal`
 
-- **Âncoras:** `.custom-css-projeto-modal-anexar` · `.custom-css-projeto-modal-anexo` · `.custom-css-projeto-modal-anexo-novo` · `.custom-css-projeto-modal-anexos` · `.custom-css-projeto-modal-descricao` · `.custom-css-projeto-ocultar-valor`
+- **Âncoras:** `.custom-css-projeto-modal-anexar` · `.custom-css-projeto-modal-anexo` · `.custom-css-projeto-modal-anexo-novo` · `.custom-css-projeto-modal-anexos` · `.custom-css-projeto-modal-descricao` · `.custom-css-projeto-modal-link-de-entrega` · `.custom-css-projeto-ocultar-valor`
 
 ### `ProjetoModelosModal`
 
-- **Âncoras:** `.custom-css-projeto-modelo-copiar-da-venda` · `.custom-css-projeto-modelo-etapa` · `.custom-css-projeto-modelo-etapa-descricao` · `.custom-css-projeto-modelo-ocultar-valor` · `.custom-css-projeto-modelo-produtos` · `.custom-css-projeto-modelo-produtos-ajuda` · `.custom-css-projeto-modelo-responsavel` · `.custom-css-projeto-modelos-vazio`
+- **Âncoras:** `.custom-css-projeto-modelo-campo` · `.custom-css-projeto-modelo-campo-novo` · `.custom-css-projeto-modelo-campo-variavel` · `.custom-css-projeto-modelo-campos` · `.custom-css-projeto-modelo-copiar-da-venda` · `.custom-css-projeto-modelo-etapa` · `.custom-css-projeto-modelo-etapa-descricao` · `.custom-css-projeto-modelo-ocultar-valor` · `.custom-css-projeto-modelo-produtos` · `.custom-css-projeto-modelo-produtos-ajuda` · `.custom-css-projeto-modelo-responsavel` · `.custom-css-projeto-modelo-sessao` · `.custom-css-projeto-modelo-sessao-papel` · `.custom-css-projeto-modelos-eventos` · `.custom-css-projeto-modelos-eventos-criar` · `.custom-css-projeto-modelos-papeis` · `.custom-css-projeto-modelos-vazio`
 
 ### `Projetos`
 
-- **Âncoras:** `.custom-css-page-projetos` · `.custom-css-projetos-avisos` · `.custom-css-projetos-cartao` · `.custom-css-projetos-cartao-produtos` · `.custom-css-projetos-cartao-responsavel` · `.custom-css-projetos-cartao-situacao` · `.custom-css-projetos-coluna` · `.custom-css-projetos-filtro-responsavel` · `.custom-css-projetos-filtro-situacao` · `.custom-css-projetos-quadro` · `.custom-css-projetos-situacoes` · `.custom-css-projetos-visao` · `.custom-css-view-toggle`
+- **Âncoras:** `.custom-css-page-projetos` · `.custom-css-projetos-avisos` · `.custom-css-projetos-cartao` · `.custom-css-projetos-cartao-produtos` · `.custom-css-projetos-cartao-responsavel` · `.custom-css-projetos-cartao-situacao` · `.custom-css-projetos-coluna` · `.custom-css-projetos-filtro-responsavel` · `.custom-css-projetos-filtro-situacao` · `.custom-css-projetos-portal` · `.custom-css-projetos-quadro` · `.custom-css-projetos-situacoes` · `.custom-css-projetos-visao` · `.custom-css-view-toggle`
 
 ### `ProjetosDoContato`
 
@@ -994,13 +1118,17 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 - **Âncoras:** `.custom-css-proposta-config-agrupar` · `.custom-css-proposta-config-btn-logo` · `.custom-css-proposta-config-modal` · `.custom-css-proposta-config-nova-pronta` · `.custom-css-proposta-config-pronta` · `.custom-css-proposta-config-prontas` · `.custom-css-proposta-config-remover-pronta`
 
+### `PropostaPublica`
+
+- **Âncoras:** `.custom-css-page-proposta-publica` · `.custom-css-proposta-publica-aceitar` · `.custom-css-proposta-publica-acoes` · `.custom-css-proposta-publica-apresentacao` · `.custom-css-proposta-publica-confirmar-aceite` · `.custom-css-proposta-publica-confirmar-recusa` · `.custom-css-proposta-publica-itens` · `.custom-css-proposta-publica-motivo` · `.custom-css-proposta-publica-nao-encontrada` · `.custom-css-proposta-publica-pagina-propria` · `.custom-css-proposta-publica-pdf` · `.custom-css-proposta-publica-recusar` · `.custom-css-proposta-publica-situacao` · `.custom-css-proposta-publica-topo` · `.custom-css-proposta-publica-totais`
+
 ### `Propostas`
 
-- **Âncoras:** `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-page-title` · `.custom-css-propostas-btn-config` · `.custom-css-propostas-btn-delete` · `.custom-css-propostas-btn-download` · `.custom-css-propostas-btn-enviar` · `.custom-css-propostas-btn-pdf` · `.custom-css-propostas-search` · `.custom-css-propostas-table`
+- **Âncoras:** `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-page-title` · `.custom-css-propostas-btn-config` · `.custom-css-propostas-btn-delete` · `.custom-css-propostas-btn-download` · `.custom-css-propostas-btn-enviar` · `.custom-css-propostas-btn-pagina-propria` · `.custom-css-propostas-btn-pdf` · `.custom-css-propostas-front-proprio` · `.custom-css-propostas-search` · `.custom-css-propostas-table`
 
 ### `PropostasDaOportunidade`
 
-- **Âncoras:** `.custom-css-oportunidade-propostas`
+- **Âncoras:** `.custom-css-oportunidade-proposta-abrir-pagina` · `.custom-css-oportunidade-proposta-apresentacao` · `.custom-css-oportunidade-proposta-copiar-link` · `.custom-css-oportunidade-proposta-motivo` · `.custom-css-oportunidade-proposta-nova-oportunidade` · `.custom-css-oportunidade-proposta-remover-apresentacao` · `.custom-css-oportunidade-propostas`
 
 ### `ProvaDaArteDoCliente`
 
@@ -1016,7 +1144,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `PublicacoesInstagram`
 
-- **Âncoras:** `.custom-css-instagram-publicacao` · `.custom-css-instagram-publicacao-erro` · `.custom-css-instagram-publicacao-ia` · `.custom-css-instagram-publicacao-janela` · `.custom-css-instagram-publicacao-midias` · `.custom-css-instagram-publicacao-quando` · `.custom-css-instagram-publicacao-tipos` · `.custom-css-instagram-publicacoes`
+- **Âncoras:** `.custom-css-instagram-publicacao` · `.custom-css-instagram-publicacao-erro` · `.custom-css-instagram-publicacao-ia` · `.custom-css-instagram-publicacao-janela` · `.custom-css-instagram-publicacao-metricas` · `.custom-css-instagram-publicacao-midias` · `.custom-css-instagram-publicacao-quando` · `.custom-css-instagram-publicacao-tipos` · `.custom-css-instagram-publicacoes`
 
 ### `PushPermissionBanner`
 
@@ -1036,7 +1164,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `Queues`
 
-- **Âncoras:** `.custom-css-btn-open-form` · `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-titulo` · `.custom-css-queue-card` · `.custom-css-queue-card-chatbot`
+- **Âncoras:** `.custom-css-btn-open-form` · `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-titulo` · `.custom-css-queue-card` · `.custom-css-queue-card-chatbot` · `.custom-css-queue-card-cor` · `.custom-css-queue-card-descricao` · `.custom-css-queue-card-etiquetas` · `.custom-css-queue-card-icone` · `.custom-css-queue-card-id` · `.custom-css-queue-card-nome` · `.custom-css-queue-card-prioridade` · `.custom-css-queue-card-usuario` · `.custom-css-queue-card-usuarios`
 
 ### `QueueSelect`
 
@@ -1048,11 +1176,11 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `QuickMessageDialog`
 
-- **Âncoras:** `.custom-css-quick-message-etapa` · `.custom-css-quick-message-etapas` · `.custom-css-quick-message-tipo` · `.custom-css-quick-message-tipos`
+- **Âncoras:** `.custom-css-quick-message-aviso-do-fluxo` · `.custom-css-quick-message-etapa` · `.custom-css-quick-message-etapas` · `.custom-css-quick-message-tipo` · `.custom-css-quick-message-tipos`
 
 ### `QuickMessages`
 
-- **Âncoras:** `.custom-css-btn-open-form` · `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-titulo` · `.custom-css-quickmessage-card` · `.custom-css-quickmessage-favorita`
+- **Âncoras:** `.custom-css-btn-open-form` · `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-titulo` · `.custom-css-quickmessage-card` · `.custom-css-quickmessage-card-descricao` · `.custom-css-quickmessage-card-etiquetas` · `.custom-css-quickmessage-card-icone` · `.custom-css-quickmessage-card-nome` · `.custom-css-quickmessage-favorita`
 
 ### `RankingDosGrupos`
 
@@ -1064,7 +1192,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `Rastreio`
 
-- **Âncoras:** `.custom-css-page-rastreio`
+- **Âncoras:** `.custom-css-page-rastreio` · `.custom-css-rastreio-pagina-propria`
 
 ### `RatingModal`
 
@@ -1104,7 +1232,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `RelatorioVendas`
 
-- **Âncoras:** `.custom-css-relatorio-vendas-csv` · `.custom-css-relatorio-vendas-filtros` · `.custom-css-relatorio-vendas-linha` · `.custom-css-relatorio-vendas-origem` · `.custom-css-relatorio-vendas-perdas` · `.custom-css-relatorio-vendas-produto` · `.custom-css-relatorio-vendas-tabela` · `.custom-css-relatorio-vendas-totais` · `.custom-css-relatorio-vendas-truncado` · `.custom-css-relatorio-vendas-vendedor` · `.custom-css-relatorio-vendas-visao-geral` · `.custom-css-stat-card` · `.custom-css-stat-card-detalhe` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
+- **Âncoras:** `.custom-css-relatorio-vendas-abas` · `.custom-css-relatorio-vendas-csv` · `.custom-css-relatorio-vendas-filtros` · `.custom-css-relatorio-vendas-linha` · `.custom-css-relatorio-vendas-origem` · `.custom-css-relatorio-vendas-perdas` · `.custom-css-relatorio-vendas-produto` · `.custom-css-relatorio-vendas-tabela` · `.custom-css-relatorio-vendas-totais` · `.custom-css-relatorio-vendas-truncado` · `.custom-css-relatorio-vendas-vendedor` · `.custom-css-relatorio-vendas-visao-geral` · `.custom-css-stat-card` · `.custom-css-stat-card-detalhe` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor`
 
 ### `RemarketingLogs`
 
@@ -1112,11 +1240,11 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `Reservas`
 
-- **Âncoras:** `.custom-css-page-reservas` · `.custom-css-reservas-abas` · `.custom-css-reservas-adicionar-bloqueio` · `.custom-css-reservas-adicionar-oferta` · `.custom-css-reservas-adicionar-pacote` · `.custom-css-reservas-adicionar-recurso` · `.custom-css-reservas-bloqueio` · `.custom-css-reservas-bloqueios` · `.custom-css-reservas-oferta` · `.custom-css-reservas-ofertas` · `.custom-css-reservas-pacote` · `.custom-css-reservas-pacotes` · `.custom-css-reservas-pagina` · `.custom-css-reservas-pagina-confirmacao` · `.custom-css-reservas-pagina-no-ar` · `.custom-css-reservas-pagina-prazo-do-sinal` · `.custom-css-reservas-pagina-salvar` · `.custom-css-reservas-pagina-sinal-obrigatorio` · `.custom-css-reservas-recurso` · `.custom-css-reservas-recursos` · `.custom-css-reservas-salvar-webhook` · `.custom-css-reservas-webhook` · `.custom-css-reservas-webhook-bloqueado`
+- **Âncoras:** `.custom-css-page-reservas` · `.custom-css-reservas-abas` · `.custom-css-reservas-adicionar-bloqueio` · `.custom-css-reservas-adicionar-oferta` · `.custom-css-reservas-adicionar-pacote` · `.custom-css-reservas-adicionar-recurso` · `.custom-css-reservas-bloqueio` · `.custom-css-reservas-bloqueios` · `.custom-css-reservas-front-proprio` · `.custom-css-reservas-oferta` · `.custom-css-reservas-ofertas` · `.custom-css-reservas-pacote` · `.custom-css-reservas-pacotes` · `.custom-css-reservas-pagina` · `.custom-css-reservas-pagina-cancelamento-pelo-cliente` · `.custom-css-reservas-pagina-confirmacao` · `.custom-css-reservas-pagina-no-ar` · `.custom-css-reservas-pagina-prazo-do-sinal` · `.custom-css-reservas-pagina-propria` · `.custom-css-reservas-pagina-salvar` · `.custom-css-reservas-pagina-sinal-obrigatorio` · `.custom-css-reservas-pagina-valor-cheio` · `.custom-css-reservas-recurso` · `.custom-css-reservas-recurso-link` · `.custom-css-reservas-recursos` · `.custom-css-reservas-salvar-webhook` · `.custom-css-reservas-webhook` · `.custom-css-reservas-webhook-bloqueado`
 
 ### `ReservasAgenda`
 
-- **Âncoras:** `.custom-css-page-reservas-agenda` · `.custom-css-reservas-agenda-barra` · `.custom-css-reservas-agenda-bloqueio` · `.custom-css-reservas-agenda-canceladas` · `.custom-css-reservas-agenda-coluna` · `.custom-css-reservas-agenda-dia` · `.custom-css-reservas-agenda-hoje` · `.custom-css-reservas-agenda-nova` · `.custom-css-reservas-agenda-pacotes` · `.custom-css-reservas-agenda-periodo` · `.custom-css-reservas-agenda-reserva` · `.custom-css-reservas-agenda-semana` · `.custom-css-reservas-agenda-vagas` · `.custom-css-reservas-agenda-visao` · `.custom-css-reservas-agenda-visao-lista`
+- **Âncoras:** `.custom-css-page-reservas-agenda` · `.custom-css-reservas-agenda-barra` · `.custom-css-reservas-agenda-bloqueio` · `.custom-css-reservas-agenda-canceladas` · `.custom-css-reservas-agenda-coluna` · `.custom-css-reservas-agenda-dia` · `.custom-css-reservas-agenda-hoje` · `.custom-css-reservas-agenda-nova` · `.custom-css-reservas-agenda-pacotes` · `.custom-css-reservas-agenda-periodo` · `.custom-css-reservas-agenda-reserva` · `.custom-css-reservas-agenda-semana` · `.custom-css-reservas-agenda-vagas` · `.custom-css-reservas-agenda-visao` · `.custom-css-reservas-agenda-visao-gestor` · `.custom-css-reservas-agenda-visao-lista`
 
 ### `ReservasAvisos`
 
@@ -1129,6 +1257,10 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 ### `ReservasDaMesa`
 
 - **Âncoras:** `.custom-css-reservas-da-mesa` · `.custom-css-reservas-da-mesa-acoes` · `.custom-css-reservas-da-mesa-cancelar` · `.custom-css-reservas-da-mesa-dia` · `.custom-css-reservas-da-mesa-janela` · `.custom-css-reservas-da-mesa-reserva` · `.custom-css-reservas-da-mesa-situacao` · `.custom-css-reservas-da-mesa-vazio`
+
+### `ReservasGestor`
+
+- **Âncoras:** `.custom-css-reservas-gestor` · `.custom-css-reservas-gestor-abas` · `.custom-css-reservas-gestor-acao` · `.custom-css-reservas-gestor-barra` · `.custom-css-reservas-gestor-bloqueio` · `.custom-css-reservas-gestor-busca` · `.custom-css-reservas-gestor-linha` · `.custom-css-reservas-gestor-lista` · `.custom-css-reservas-gestor-mapa` · `.custom-css-reservas-gestor-mes` · `.custom-css-reservas-gestor-modo` · `.custom-css-reservas-gestor-pedido`
 
 ### `ReservasGradeDaSemana`
 
@@ -1156,15 +1288,19 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `ReservasPagamentoDaReserva`
 
-- **Âncoras:** `.custom-css-reservas-reserva-pagamento` · `.custom-css-reservas-reserva-pagamento-cancelar` · `.custom-css-reservas-reserva-pagamento-conferir` · `.custom-css-reservas-reserva-pagamento-estornar` · `.custom-css-reservas-reserva-pagamento-formulario` · `.custom-css-reservas-reserva-pagamento-gerar` · `.custom-css-reservas-reserva-pagamento-gerar-agora` · `.custom-css-reservas-reserva-pagamento-linha` · `.custom-css-reservas-reserva-pagamento-link` · `.custom-css-reservas-reserva-pagamento-prazo` · `.custom-css-reservas-reserva-pagamento-provedor` · `.custom-css-reservas-reserva-pagamento-registrar` · `.custom-css-reservas-reserva-pagamento-salvar` · `.custom-css-reservas-reserva-pagamento-situacao` · `.custom-css-reservas-reserva-pagamento-valores`
+- **Âncoras:** `.custom-css-reservas-reserva-pagamento` · `.custom-css-reservas-reserva-pagamento-cancelar` · `.custom-css-reservas-reserva-pagamento-cheio` · `.custom-css-reservas-reserva-pagamento-conferir` · `.custom-css-reservas-reserva-pagamento-estornar` · `.custom-css-reservas-reserva-pagamento-formulario` · `.custom-css-reservas-reserva-pagamento-gerar` · `.custom-css-reservas-reserva-pagamento-gerar-agora` · `.custom-css-reservas-reserva-pagamento-linha` · `.custom-css-reservas-reserva-pagamento-link` · `.custom-css-reservas-reserva-pagamento-prazo` · `.custom-css-reservas-reserva-pagamento-provedor` · `.custom-css-reservas-reserva-pagamento-registrar` · `.custom-css-reservas-reserva-pagamento-restante` · `.custom-css-reservas-reserva-pagamento-salvar` · `.custom-css-reservas-reserva-pagamento-situacao` · `.custom-css-reservas-reserva-pagamento-valores`
+
+### `ReservasPaginasExtras`
+
+- **Âncoras:** `.custom-css-reservas-pagina-extra` · `.custom-css-reservas-pagina-extra-copiar` · `.custom-css-reservas-pagina-extra-faltas` · `.custom-css-reservas-pagina-extra-modal` · `.custom-css-reservas-pagina-extra-recurso` · `.custom-css-reservas-pagina-extra-salvar` · `.custom-css-reservas-pagina-extra-servico` · `.custom-css-reservas-paginas-extras` · `.custom-css-reservas-paginas-extras-adicionar`
 
 ### `ReservasPublica`
 
-- **Âncoras:** `.custom-css-page-reservas-publica` · `.custom-css-reservas-publica-cabecalho` · `.custom-css-reservas-publica-cancelar` · `.custom-css-reservas-publica-codigo` · `.custom-css-reservas-publica-confirmar-cancelamento` · `.custom-css-reservas-publica-dia` · `.custom-css-reservas-publica-erro` · `.custom-css-reservas-publica-espera` · `.custom-css-reservas-publica-espera-entrar` · `.custom-css-reservas-publica-espera-erro` · `.custom-css-reservas-publica-espera-feita` · `.custom-css-reservas-publica-estadia` · `.custom-css-reservas-publica-feita` · `.custom-css-reservas-publica-horario` · `.custom-css-reservas-publica-horarios` · `.custom-css-reservas-publica-mais-dias` · `.custom-css-reservas-publica-minha` · `.custom-css-reservas-publica-nao-encontrada` · `.custom-css-reservas-publica-noite` · `.custom-css-reservas-publica-noites` · `.custom-css-reservas-publica-noites-antes` · `.custom-css-reservas-publica-noites-depois` · `.custom-css-reservas-publica-oferta` · `.custom-css-reservas-publica-outra` · `.custom-css-reservas-publica-passos` · `.custom-css-reservas-publica-reservar` · `.custom-css-reservas-publica-resumo` · `.custom-css-reservas-publica-sinal` · `.custom-css-reservas-publica-sinal-atualizar` · `.custom-css-reservas-publica-sinal-erro` · `.custom-css-reservas-publica-sinal-forma` · `.custom-css-reservas-publica-sinal-ir` · `.custom-css-reservas-publica-sinal-pago` · `.custom-css-reservas-publica-sinal-pix` · `.custom-css-reservas-publica-sinal-prazo` · `.custom-css-reservas-publica-situacao` · `.custom-css-reservas-publica-vagas` · `.custom-css-reservas-publica-vazia` · `.custom-css-reservas-publica-ver-minha`
+- **Âncoras:** `.custom-css-page-reservas-publica` · `.custom-css-reservas-publica-cabecalho` · `.custom-css-reservas-publica-cancelar` · `.custom-css-reservas-publica-codigo` · `.custom-css-reservas-publica-confirmar-cancelamento` · `.custom-css-reservas-publica-dia` · `.custom-css-reservas-publica-empresa` · `.custom-css-reservas-publica-erro` · `.custom-css-reservas-publica-espera` · `.custom-css-reservas-publica-espera-entrar` · `.custom-css-reservas-publica-espera-erro` · `.custom-css-reservas-publica-espera-feita` · `.custom-css-reservas-publica-estadia` · `.custom-css-reservas-publica-feita` · `.custom-css-reservas-publica-horario` · `.custom-css-reservas-publica-horarios` · `.custom-css-reservas-publica-mais-dias` · `.custom-css-reservas-publica-minha` · `.custom-css-reservas-publica-nao-encontrada` · `.custom-css-reservas-publica-noite` · `.custom-css-reservas-publica-noites` · `.custom-css-reservas-publica-noites-antes` · `.custom-css-reservas-publica-noites-depois` · `.custom-css-reservas-publica-oferta` · `.custom-css-reservas-publica-outra` · `.custom-css-reservas-publica-pagina-propria` · `.custom-css-reservas-publica-passos` · `.custom-css-reservas-publica-pedido-enviado` · `.custom-css-reservas-publica-recurso` · `.custom-css-reservas-publica-recurso-escolher` · `.custom-css-reservas-publica-recursos` · `.custom-css-reservas-publica-reservar` · `.custom-css-reservas-publica-resumo` · `.custom-css-reservas-publica-sinal` · `.custom-css-reservas-publica-sinal-atualizar` · `.custom-css-reservas-publica-sinal-erro` · `.custom-css-reservas-publica-sinal-escolha` · `.custom-css-reservas-publica-sinal-forma` · `.custom-css-reservas-publica-sinal-ir` · `.custom-css-reservas-publica-sinal-pago` · `.custom-css-reservas-publica-sinal-pix` · `.custom-css-reservas-publica-sinal-prazo` · `.custom-css-reservas-publica-situacao` · `.custom-css-reservas-publica-vagas` · `.custom-css-reservas-publica-vazia` · `.custom-css-reservas-publica-ver-minha`
 
 ### `ReservasRecursoModal`
 
-- **Âncoras:** `.custom-css-reservas-recurso-agenda-google` · `.custom-css-reservas-recurso-agenda-google-agenda` · `.custom-css-reservas-recurso-agenda-google-conta` · `.custom-css-reservas-recurso-agenda-google-erro` · `.custom-css-reservas-recurso-agenda-google-estado` · `.custom-css-reservas-recurso-agenda-google-motivo` · `.custom-css-reservas-recurso-agenda-google-sincronia` · `.custom-css-reservas-recurso-agenda-google-sincronizar` · `.custom-css-reservas-recurso-salvar`
+- **Âncoras:** `.custom-css-reservas-recurso-agenda-google` · `.custom-css-reservas-recurso-agenda-google-agenda` · `.custom-css-reservas-recurso-agenda-google-conta` · `.custom-css-reservas-recurso-agenda-google-erro` · `.custom-css-reservas-recurso-agenda-google-estado` · `.custom-css-reservas-recurso-agenda-google-motivo` · `.custom-css-reservas-recurso-agenda-google-sincronia` · `.custom-css-reservas-recurso-agenda-google-sincronizar` · `.custom-css-reservas-recurso-galeria` · `.custom-css-reservas-recurso-galeria-enviar` · `.custom-css-reservas-recurso-galeria-foto` · `.custom-css-reservas-recurso-galeria-pendentes` · `.custom-css-reservas-recurso-salvar`
 
 ### `ReservasRelatorio`
 
@@ -1172,15 +1308,19 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `ReservasReservaDetalhe`
 
-- **Âncoras:** `.custom-css-reservas-cancelar-escopo` · `.custom-css-reservas-reserva-acao` · `.custom-css-reservas-reserva-aviso` · `.custom-css-reservas-reserva-avisos` · `.custom-css-reservas-reserva-confirmar-cancelamento` · `.custom-css-reservas-reserva-editar` · `.custom-css-reservas-reserva-origem` · `.custom-css-reservas-reserva-pacote-usado` · `.custom-css-reservas-reserva-serie` · `.custom-css-reservas-reserva-situacao`
+- **Âncoras:** `.custom-css-reservas-cancelar-escopo` · `.custom-css-reservas-cancelar-estorno` · `.custom-css-reservas-reserva-acao` · `.custom-css-reservas-reserva-acao-do-gestor` · `.custom-css-reservas-reserva-aviso` · `.custom-css-reservas-reserva-avisos` · `.custom-css-reservas-reserva-chegada` · `.custom-css-reservas-reserva-confirmar-cancelamento` · `.custom-css-reservas-reserva-editar` · `.custom-css-reservas-reserva-estorno` · `.custom-css-reservas-reserva-observacao-interna` · `.custom-css-reservas-reserva-origem` · `.custom-css-reservas-reserva-pacote-usado` · `.custom-css-reservas-reserva-pedido-de-cancelamento` · `.custom-css-reservas-reserva-saida` · `.custom-css-reservas-reserva-saldo` · `.custom-css-reservas-reserva-serie` · `.custom-css-reservas-reserva-situacao` · `.custom-css-reservas-reserva-situacoes`
 
 ### `ReservasReservaModal`
 
-- **Âncoras:** `.custom-css-reservas-reserva-esperar-sinal` · `.custom-css-reservas-reserva-estadia` · `.custom-css-reservas-reserva-horario` · `.custom-css-reservas-reserva-horarios` · `.custom-css-reservas-reserva-pacote` · `.custom-css-reservas-reserva-repetir` · `.custom-css-reservas-reserva-saida` · `.custom-css-reservas-reserva-salvar` · `.custom-css-reservas-reserva-vagas` · `.custom-css-reservas-serie-data` · `.custom-css-reservas-serie-datas` · `.custom-css-reservas-serie-frequencia` · `.custom-css-reservas-serie-pular` · `.custom-css-reservas-serie-ver-datas` · `.custom-css-reservas-serie-vezes`
+- **Âncoras:** `.custom-css-reservas-reserva-adultos` · `.custom-css-reservas-reserva-criancas` · `.custom-css-reservas-reserva-esperar-sinal` · `.custom-css-reservas-reserva-estadia` · `.custom-css-reservas-reserva-horario` · `.custom-css-reservas-reserva-horarios` · `.custom-css-reservas-reserva-observacao-interna` · `.custom-css-reservas-reserva-pacote` · `.custom-css-reservas-reserva-repetir` · `.custom-css-reservas-reserva-saida` · `.custom-css-reservas-reserva-salvar` · `.custom-css-reservas-reserva-vagas` · `.custom-css-reservas-serie-data` · `.custom-css-reservas-serie-datas` · `.custom-css-reservas-serie-frequencia` · `.custom-css-reservas-serie-pular` · `.custom-css-reservas-serie-ver-datas` · `.custom-css-reservas-serie-vezes`
+
+### `RoteiroDoProjeto`
+
+- **Âncoras:** `.custom-css-projeto-roteiro` · `.custom-css-projeto-roteiro-item` · `.custom-css-roteiro-copiar` · `.custom-css-roteiro-desligar-link` · `.custom-css-roteiro-feito` · `.custom-css-roteiro-link` · `.custom-css-roteiro-novo` · `.custom-css-roteiro-pagina-propria` · `.custom-css-roteiro-situacao`
 
 ### `SalaDoConvidado`
 
-- **Âncoras:** `.custom-css-chamada-ativar-som` · `.custom-css-chamada-aviso` · `.custom-css-chamada-botao` · `.custom-css-chamada-controles` · `.custom-css-chamada-gravando` · `.custom-css-chamada-ruido-botao` · `.custom-css-chamada-sair` · `.custom-css-chamada-tela-cheia-botao` · `.custom-css-page-sala-convidado` · `.custom-css-sala-convidado-aguardando` · `.custom-css-sala-convidado-aguardando-anfitriao` · `.custom-css-sala-convidado-cartao` · `.custom-css-sala-convidado-cedo` · `.custom-css-sala-convidado-liberacao` · `.custom-css-sala-convidado-na-chamada` · `.custom-css-sala-convidado-recusado` · `.custom-css-sala-convidado-sala` · `.custom-css-sala-seu-nome`
+- **Âncoras:** `.custom-css-chamada-ativar-som` · `.custom-css-chamada-aviso` · `.custom-css-chamada-botao` · `.custom-css-chamada-controles` · `.custom-css-chamada-gravando` · `.custom-css-chamada-ruido-botao` · `.custom-css-chamada-sair` · `.custom-css-chamada-tela-cheia-botao` · `.custom-css-page-sala-convidado` · `.custom-css-sala-convidado-aguardando` · `.custom-css-sala-convidado-aguardando-anfitriao` · `.custom-css-sala-convidado-cartao` · `.custom-css-sala-convidado-cedo` · `.custom-css-sala-convidado-indo` · `.custom-css-sala-convidado-liberacao` · `.custom-css-sala-convidado-na-chamada` · `.custom-css-sala-convidado-recusado` · `.custom-css-sala-convidado-sala` · `.custom-css-sala-seu-nome`
 
 ### `SalaoDaMesa`
 
@@ -1208,11 +1348,11 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `Servicos`
 
-- **Âncoras:** `.custom-css-page-servicos` · `.custom-css-servicos-abas` · `.custom-css-servicos-adicionar-peca` · `.custom-css-servicos-adicionar-servico` · `.custom-css-servicos-catalogo` · `.custom-css-servicos-catalogo-estoque-baixo` · `.custom-css-servicos-catalogo-filtros` · `.custom-css-servicos-configuracao` · `.custom-css-servicos-configuracao-aprovacao` · `.custom-css-servicos-configuracao-aprovacao-pelo-link` · `.custom-css-servicos-configuracao-numero` · `.custom-css-servicos-configuracao-pagamento` · `.custom-css-servicos-configuracao-salvar` · `.custom-css-servicos-configuracao-segmento` · `.custom-css-servicos-item` · `.custom-css-servicos-item-estoque-chip` · `.custom-css-servicos-nova-ordem` · `.custom-css-servicos-ordem-na-lista` · `.custom-css-servicos-ordens` · `.custom-css-servicos-ordens-atrasadas` · `.custom-css-servicos-ordens-filtro` · `.custom-css-servicos-ordens-mais` · `.custom-css-servicos-ordens-minhas` · `.custom-css-servicos-ordens-situacoes` · `.custom-css-servicos-salvar-webhook` · `.custom-css-servicos-segmento` · `.custom-css-servicos-situacao` · `.custom-css-servicos-webhook` · `.custom-css-servicos-webhook-bloqueado`
+- **Âncoras:** `.custom-css-page-servicos` · `.custom-css-servicos-abas` · `.custom-css-servicos-adicionar-peca` · `.custom-css-servicos-adicionar-servico` · `.custom-css-servicos-catalogo` · `.custom-css-servicos-catalogo-estoque-baixo` · `.custom-css-servicos-catalogo-filtros` · `.custom-css-servicos-configuracao` · `.custom-css-servicos-configuracao-aprovacao` · `.custom-css-servicos-configuracao-aprovacao-pelo-link` · `.custom-css-servicos-configuracao-numero` · `.custom-css-servicos-configuracao-pagamento` · `.custom-css-servicos-configuracao-pagina-da-ordem` · `.custom-css-servicos-configuracao-salvar` · `.custom-css-servicos-configuracao-segmento` · `.custom-css-servicos-item` · `.custom-css-servicos-item-estoque-chip` · `.custom-css-servicos-nova-ordem` · `.custom-css-servicos-ordem-front-proprio` · `.custom-css-servicos-ordem-na-lista` · `.custom-css-servicos-ordens` · `.custom-css-servicos-ordens-atrasadas` · `.custom-css-servicos-ordens-filtro` · `.custom-css-servicos-ordens-mais` · `.custom-css-servicos-ordens-minhas` · `.custom-css-servicos-ordens-situacoes` · `.custom-css-servicos-salvar-webhook` · `.custom-css-servicos-segmento` · `.custom-css-servicos-situacao` · `.custom-css-servicos-webhook` · `.custom-css-servicos-webhook-bloqueado`
 
 ### `ServicosAgenda`
 
-- **Âncoras:** `.custom-css-servicos-agenda` · `.custom-css-servicos-agenda-anterior` · `.custom-css-servicos-agenda-configurar` · `.custom-css-servicos-agenda-link-publico` · `.custom-css-servicos-agenda-novo` · `.custom-css-servicos-agenda-proximo` · `.custom-css-servicos-agendamento` · `.custom-css-servicos-agendamento-abrir-ordem` · `.custom-css-servicos-agendamento-acao` · `.custom-css-servicos-agendamento-cancelar-confirmar` · `.custom-css-servicos-agendamento-remarcar` · `.custom-css-servicos-agendamento-ver-ordem`
+- **Âncoras:** `.custom-css-servicos-agenda` · `.custom-css-servicos-agenda-anterior` · `.custom-css-servicos-agenda-configurar` · `.custom-css-servicos-agenda-front-proprio` · `.custom-css-servicos-agenda-link-publico` · `.custom-css-servicos-agenda-novo` · `.custom-css-servicos-agenda-pagina-publica` · `.custom-css-servicos-agenda-proximo` · `.custom-css-servicos-agendamento` · `.custom-css-servicos-agendamento-abrir-ordem` · `.custom-css-servicos-agendamento-acao` · `.custom-css-servicos-agendamento-cancelar-confirmar` · `.custom-css-servicos-agendamento-remarcar` · `.custom-css-servicos-agendamento-ver-ordem`
 
 ### `ServicosAgendaConfigModal`
 
@@ -1224,11 +1364,11 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `ServicosAgendamentoPublico`
 
-- **Âncoras:** `.custom-css-page-servicos-agendamento-publico` · `.custom-css-servicos-agendamento-publico-cancelar` · `.custom-css-servicos-agendamento-publico-cartao` · `.custom-css-servicos-agendamento-publico-confirmacao` · `.custom-css-servicos-agendamento-publico-confirmar` · `.custom-css-servicos-agendamento-publico-nao-encontrado` · `.custom-css-servicos-agendamento-publico-remarcar` · `.custom-css-servicos-agendamento-publico-situacao`
+- **Âncoras:** `.custom-css-page-servicos-agendamento-publico` · `.custom-css-servicos-agendamento-publico-cancelar` · `.custom-css-servicos-agendamento-publico-cartao` · `.custom-css-servicos-agendamento-publico-confirmacao` · `.custom-css-servicos-agendamento-publico-confirmar` · `.custom-css-servicos-agendamento-publico-nao-encontrado` · `.custom-css-servicos-agendamento-publico-pagina-propria` · `.custom-css-servicos-agendamento-publico-remarcar` · `.custom-css-servicos-agendamento-publico-situacao`
 
 ### `ServicosAgendaPublica`
 
-- **Âncoras:** `.custom-css-page-servicos-agenda-publica` · `.custom-css-servicos-agenda-publica-erro` · `.custom-css-servicos-agenda-publica-form` · `.custom-css-servicos-agenda-publica-horario` · `.custom-css-servicos-agenda-publica-horarios` · `.custom-css-servicos-agenda-publica-marcado` · `.custom-css-servicos-agenda-publica-marcar` · `.custom-css-servicos-agenda-publica-nao-encontrada` · `.custom-css-servicos-agenda-publica-sem-horario` · `.custom-css-servicos-agenda-publica-servicos` · `.custom-css-servicos-agenda-publica-ver`
+- **Âncoras:** `.custom-css-page-servicos-agenda-publica` · `.custom-css-servicos-agenda-publica-erro` · `.custom-css-servicos-agenda-publica-form` · `.custom-css-servicos-agenda-publica-horario` · `.custom-css-servicos-agenda-publica-horarios` · `.custom-css-servicos-agenda-publica-marcado` · `.custom-css-servicos-agenda-publica-marcar` · `.custom-css-servicos-agenda-publica-nao-encontrada` · `.custom-css-servicos-agenda-publica-pagina-propria` · `.custom-css-servicos-agenda-publica-sem-horario` · `.custom-css-servicos-agenda-publica-servicos` · `.custom-css-servicos-agenda-publica-ver`
 
 ### `ServicosAvisos`
 
@@ -1264,7 +1404,11 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `ServicosPublica`
 
-- **Âncoras:** `.custom-css-page-servicos-publica` · `.custom-css-servicos-publica-aprovar` · `.custom-css-servicos-publica-confirmacao` · `.custom-css-servicos-publica-confirmar` · `.custom-css-servicos-publica-copiar-pix` · `.custom-css-servicos-publica-datas` · `.custom-css-servicos-publica-decisao` · `.custom-css-servicos-publica-erro` · `.custom-css-servicos-publica-garantia` · `.custom-css-servicos-publica-nao-encontrada` · `.custom-css-servicos-publica-orcamento` · `.custom-css-servicos-publica-ordem` · `.custom-css-servicos-publica-pagamento` · `.custom-css-servicos-publica-pagar` · `.custom-css-servicos-publica-pix` · `.custom-css-servicos-publica-recusar` · `.custom-css-servicos-publica-sem-aprovacao` · `.custom-css-servicos-publica-situacao` · `.custom-css-servicos-publica-total`
+- **Âncoras:** `.custom-css-page-servicos-publica` · `.custom-css-servicos-publica-aprovar` · `.custom-css-servicos-publica-confirmacao` · `.custom-css-servicos-publica-confirmar` · `.custom-css-servicos-publica-copiar-pix` · `.custom-css-servicos-publica-datas` · `.custom-css-servicos-publica-decisao` · `.custom-css-servicos-publica-erro` · `.custom-css-servicos-publica-garantia` · `.custom-css-servicos-publica-nao-encontrada` · `.custom-css-servicos-publica-orcamento` · `.custom-css-servicos-publica-ordem` · `.custom-css-servicos-publica-pagamento` · `.custom-css-servicos-publica-pagar` · `.custom-css-servicos-publica-pagina-propria` · `.custom-css-servicos-publica-pix` · `.custom-css-servicos-publica-recusar` · `.custom-css-servicos-publica-sem-aprovacao` · `.custom-css-servicos-publica-situacao` · `.custom-css-servicos-publica-total`
+
+### `SessoesDoProjeto`
+
+- **Âncoras:** `.custom-css-projeto-entrega-ate` · `.custom-css-projeto-sessao` · `.custom-css-projeto-sessao-nova` · `.custom-css-projeto-sessao-situacao` · `.custom-css-projeto-sessoes` · `.custom-css-sessao-aviso` · `.custom-css-sessao-avisos` · `.custom-css-sessao-equipe` · `.custom-css-sessao-membro` · `.custom-css-sessao-membro-novo` · `.custom-css-sessao-salvar-mesmo-assim`
 
 ### `SetoresDoPdvModal`
 
@@ -1272,7 +1416,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `Settings`
 
-- **Âncoras:** `.custom-css-ajuste-da-forma` · `.custom-css-ajuste-da-forma-canais` · `.custom-css-ajuste-da-forma-canal` · `.custom-css-ajustes-das-formas` · `.custom-css-ajustes-das-formas-canais-ajuda` · `.custom-css-armazenamento-ajuda` · `.custom-css-armazenamento-olho` · `.custom-css-avaliacao-ia-alertas` · `.custom-css-avaliacao-ia-etapa` · `.custom-css-avaliacao-ia-etapas` · `.custom-css-avaliacao-ia-faltas` · `.custom-css-avaliacao-ia-opcoes` · `.custom-css-avaliacao-ia-processo` · `.custom-css-avaliacao-ia-processo-do-setor` · `.custom-css-avaliacao-ia-processos` · `.custom-css-avaliacao-ia-rodada` · `.custom-css-avaliacao-ia-rodadas` · `.custom-css-avaliacao-ia-webhook` · `.custom-css-aviso-do-pedido-cancelado-ajuda` · `.custom-css-colors-link-classes` · `.custom-css-comissao-do-entregador-geral` · `.custom-css-comissao-do-entregador-nova` · `.custom-css-comissao-do-entregador-propria` · `.custom-css-comissao-do-entregador-remover` · `.custom-css-correios-adicionar-servico` · `.custom-css-correios-ativo` · `.custom-css-correios-contrato` · `.custom-css-correios-do-pdv` · `.custom-css-correios-medidas` · `.custom-css-correios-remover-servico` · `.custom-css-correios-resultado` · `.custom-css-correios-salvar` · `.custom-css-correios-servicos` · `.custom-css-correios-testar` · `.custom-css-correios-teste` · `.custom-css-faixas-de-cep` · `.custom-css-faixas-de-cep-acrescentar` · `.custom-css-firebase-guardado` · `.custom-css-google-analytics-ajuda` · `.custom-css-google-analytics-paginas` · `.custom-css-google-analytics-salvar` · `.custom-css-mcp-abre-atividade` · `.custom-css-mcp-abre-guia` · `.custom-css-mcp-ajuda` · `.custom-css-mcp-com-limites` · `.custom-css-mcp-editar-limites` · `.custom-css-mcp-endereco` · `.custom-css-mcp-externo` · `.custom-css-mcp-externo-adicionar` · `.custom-css-mcp-externo-editar` · `.custom-css-mcp-externo-ferramenta` · `.custom-css-mcp-externo-modal` · `.custom-css-mcp-externo-remover` · `.custom-css-mcp-externo-salvar` · `.custom-css-mcp-externo-servidor` · `.custom-css-mcp-externo-testar` · `.custom-css-mcp-gerar` · `.custom-css-mcp-ja-copiei` · `.custom-css-mcp-limites` · `.custom-css-mcp-limites-aprovacao` · `.custom-css-mcp-limites-com-horario` · `.custom-css-mcp-limites-conexoes` · `.custom-css-mcp-limites-dias` · `.custom-css-mcp-limites-fim` · `.custom-css-mcp-limites-inicio` · `.custom-css-mcp-limites-invalidos` · `.custom-css-mcp-limites-modal` · `.custom-css-mcp-limites-setores` · `.custom-css-mcp-limites-teto` · `.custom-css-mcp-nome` · `.custom-css-mcp-oauth-ajuda` · `.custom-css-mcp-plataforma` · `.custom-css-mcp-pode-agir` · `.custom-css-mcp-revogar` · `.custom-css-mcp-salvar-limites` · `.custom-css-mcp-token` · `.custom-css-mcp-token-limites` · `.custom-css-mcp-token-novo` · `.custom-css-mcp-tokens` · `.custom-css-mcp-trecho` · `.custom-css-mcp-trecho-claude-code` · `.custom-css-mcp-trecho-json` · `.custom-css-mcp-trecho-token` · `.custom-css-mcp-usuario` · `.custom-css-mcp-vazio` · `.custom-css-opcao-despedida-obrigatoria` · `.custom-css-opcao-ia-confirma-pedido` · `.custom-css-opcao-ia-link-de-pagamento` · `.custom-css-opcao-ia-vende-no-pdv` · `.custom-css-opcao-indisponivel-sem-estoque` · `.custom-css-opcao-moeda` · `.custom-css-opcoes-comissao-do-entregador` · `.custom-css-opcoes-comissao-do-garcom` · `.custom-css-opcoes-taxa-de-servico` · `.custom-css-painel-segmento` · `.custom-css-pixel-meta-ajuda` · `.custom-css-pixel-meta-paginas` · `.custom-css-rodape-do-link-na-bio` · `.custom-css-section-header` · `.custom-css-section-header-icone` · `.custom-css-section-header-titulo` · `.custom-css-setting-menu-type` · `.custom-css-settings-aba` · `.custom-css-settings-aba-ativa` · `.custom-css-settings-aba-painel` · `.custom-css-settings-abas` · `.custom-css-settings-abas-topo` · `.custom-css-settings-acoes-do-ticket` · `.custom-css-settings-busca` · `.custom-css-settings-busca-destaque` · `.custom-css-settings-busca-nenhum` · `.custom-css-settings-busca-resultado` · `.custom-css-settings-busca-resultados` · `.custom-css-settings-certificado-efi` · `.custom-css-settings-crm-contagem-unidades` · `.custom-css-settings-crm-versao` · `.custom-css-settings-expediente-dos-usuarios` · `.custom-css-settings-expediente-gravar` · `.custom-css-settings-expediente-padrao-ativo` · `.custom-css-settings-expediente-padrao-semana` · `.custom-css-settings-expediente-status-automatico` · `.custom-css-settings-indice-da-aba` · `.custom-css-settings-indice-item` · `.custom-css-settings-login-automatico` · `.custom-css-settings-login-automatico-copiar-chave` · `.custom-css-settings-login-automatico-link-fixo` · `.custom-css-settings-login-automatico-trocar-chave` · `.custom-css-settings-login-automatico-uso-unico` · `.custom-css-settings-meus-numeros` · `.custom-css-settings-plataforma-grupo` · `.custom-css-settings-precos-api-oficial` · `.custom-css-settings-reenvio-do-encerramento` · `.custom-css-settings-secao` · `.custom-css-settings-secao-antiga` · `.custom-css-settings-subtitulo` · `.custom-css-settings-transcricao-do-atendente` · `.custom-css-settings-versetor-grupos` · `.custom-css-settings-webhook-do-mcp` · `.custom-css-token-da-empresa` · `.custom-css-webhook-do-email`
+- **Âncoras:** `.custom-css-ajuste-da-forma` · `.custom-css-ajuste-da-forma-canais` · `.custom-css-ajuste-da-forma-canal` · `.custom-css-ajustes-das-formas` · `.custom-css-ajustes-das-formas-canais-ajuda` · `.custom-css-armazenamento-ajuda` · `.custom-css-armazenamento-olho` · `.custom-css-avaliacao-ia-alertas` · `.custom-css-avaliacao-ia-etapa` · `.custom-css-avaliacao-ia-etapas` · `.custom-css-avaliacao-ia-faltas` · `.custom-css-avaliacao-ia-opcoes` · `.custom-css-avaliacao-ia-processo` · `.custom-css-avaliacao-ia-processo-do-setor` · `.custom-css-avaliacao-ia-processos` · `.custom-css-avaliacao-ia-rodada` · `.custom-css-avaliacao-ia-rodadas` · `.custom-css-avaliacao-ia-webhook` · `.custom-css-aviso-do-pedido-cancelado-ajuda` · `.custom-css-colors-link-classes` · `.custom-css-comissao-do-entregador-geral` · `.custom-css-comissao-do-entregador-nova` · `.custom-css-comissao-do-entregador-propria` · `.custom-css-comissao-do-entregador-remover` · `.custom-css-correios-adicionar-servico` · `.custom-css-correios-ativo` · `.custom-css-correios-contrato` · `.custom-css-correios-do-pdv` · `.custom-css-correios-medidas` · `.custom-css-correios-remover-servico` · `.custom-css-correios-resultado` · `.custom-css-correios-salvar` · `.custom-css-correios-servicos` · `.custom-css-correios-testar` · `.custom-css-correios-teste` · `.custom-css-faixas-de-cep` · `.custom-css-faixas-de-cep-acrescentar` · `.custom-css-firebase-guardado` · `.custom-css-google-analytics-ajuda` · `.custom-css-google-analytics-paginas` · `.custom-css-google-analytics-salvar` · `.custom-css-google-plataforma` · `.custom-css-google-plataforma-campo` · `.custom-css-google-plataforma-situacao` · `.custom-css-google-plataforma-url` · `.custom-css-mapa-do-pdv-pagina-propria` · `.custom-css-mcp-abre-atividade` · `.custom-css-mcp-abre-guia` · `.custom-css-mcp-ajuda` · `.custom-css-mcp-com-limites` · `.custom-css-mcp-editar-limites` · `.custom-css-mcp-endereco` · `.custom-css-mcp-externo` · `.custom-css-mcp-externo-adicionar` · `.custom-css-mcp-externo-editar` · `.custom-css-mcp-externo-ferramenta` · `.custom-css-mcp-externo-modal` · `.custom-css-mcp-externo-remover` · `.custom-css-mcp-externo-salvar` · `.custom-css-mcp-externo-servidor` · `.custom-css-mcp-externo-testar` · `.custom-css-mcp-gerar` · `.custom-css-mcp-ja-copiei` · `.custom-css-mcp-limites` · `.custom-css-mcp-limites-aprovacao` · `.custom-css-mcp-limites-com-horario` · `.custom-css-mcp-limites-conexoes` · `.custom-css-mcp-limites-dias` · `.custom-css-mcp-limites-fim` · `.custom-css-mcp-limites-inicio` · `.custom-css-mcp-limites-invalidos` · `.custom-css-mcp-limites-modal` · `.custom-css-mcp-limites-setores` · `.custom-css-mcp-limites-teto` · `.custom-css-mcp-nome` · `.custom-css-mcp-oauth-ajuda` · `.custom-css-mcp-plataforma` · `.custom-css-mcp-pode-agir` · `.custom-css-mcp-revogar` · `.custom-css-mcp-salvar-limites` · `.custom-css-mcp-token` · `.custom-css-mcp-token-limites` · `.custom-css-mcp-token-novo` · `.custom-css-mcp-tokens` · `.custom-css-mcp-trecho` · `.custom-css-mcp-trecho-claude-code` · `.custom-css-mcp-trecho-json` · `.custom-css-mcp-trecho-token` · `.custom-css-mcp-usuario` · `.custom-css-mcp-vazio` · `.custom-css-opcao-conexoes-do-encaminhamento` · `.custom-css-opcao-despedida-obrigatoria` · `.custom-css-opcao-ia-confirma-pedido` · `.custom-css-opcao-ia-link-de-pagamento` · `.custom-css-opcao-ia-vende-no-pdv` · `.custom-css-opcao-indisponivel-sem-estoque` · `.custom-css-opcao-moeda` · `.custom-css-opcoes-comissao-do-entregador` · `.custom-css-opcoes-comissao-do-garcom` · `.custom-css-opcoes-taxa-de-servico` · `.custom-css-painel-segmento` · `.custom-css-pixel-meta-ajuda` · `.custom-css-pixel-meta-paginas` · `.custom-css-rastreio-front-proprio` · `.custom-css-rodape-do-link-na-bio` · `.custom-css-section-header` · `.custom-css-section-header-icone` · `.custom-css-section-header-titulo` · `.custom-css-setting-menu-type` · `.custom-css-settings-aba` · `.custom-css-settings-aba-ativa` · `.custom-css-settings-aba-painel` · `.custom-css-settings-abas` · `.custom-css-settings-abas-topo` · `.custom-css-settings-acoes-do-ticket` · `.custom-css-settings-busca` · `.custom-css-settings-busca-destaque` · `.custom-css-settings-busca-nenhum` · `.custom-css-settings-busca-resultado` · `.custom-css-settings-busca-resultados` · `.custom-css-settings-certificado-efi` · `.custom-css-settings-crm-contagem-unidades` · `.custom-css-settings-crm-versao` · `.custom-css-settings-expediente-dos-usuarios` · `.custom-css-settings-expediente-gravar` · `.custom-css-settings-expediente-padrao-ativo` · `.custom-css-settings-expediente-padrao-semana` · `.custom-css-settings-expediente-status-automatico` · `.custom-css-settings-indice-da-aba` · `.custom-css-settings-indice-item` · `.custom-css-settings-login-automatico` · `.custom-css-settings-login-automatico-copiar-chave` · `.custom-css-settings-login-automatico-link-fixo` · `.custom-css-settings-login-automatico-trocar-chave` · `.custom-css-settings-login-automatico-uso-unico` · `.custom-css-settings-meus-numeros` · `.custom-css-settings-notificacao-externa` · `.custom-css-settings-notificacao-resumo` · `.custom-css-settings-plataforma-grupo` · `.custom-css-settings-precos-api-oficial` · `.custom-css-settings-reenvio-do-encerramento` · `.custom-css-settings-sala-propria-do-convidado` · `.custom-css-settings-sala-propria-endereco` · `.custom-css-settings-sala-propria-modelo` · `.custom-css-settings-sala-propria-salvar` · `.custom-css-settings-secao` · `.custom-css-settings-secao-antiga` · `.custom-css-settings-subtitulo` · `.custom-css-settings-transcricao-do-atendente` · `.custom-css-settings-versetor-grupos` · `.custom-css-settings-webhook-da-live` · `.custom-css-settings-webhook-do-mcp` · `.custom-css-token-da-empresa` · `.custom-css-webhook-do-email`
 
 ### `SettingsCustom`
 
@@ -1324,11 +1468,11 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `TagModal`
 
-- **Âncoras:** `.custom-css-tag-pixel` · `.custom-css-tag-pixel-ajuda` · `.custom-css-tag-pixel-aviso` · `.custom-css-tag-pixel-evento` · `.custom-css-tag-pixel-formato` · `.custom-css-tag-venda` · `.custom-css-tag-venda-conta-como-venda` · `.custom-css-tag-venda-obrigatorio` · `.custom-css-tag-venda-pedir-valor`
+- **Âncoras:** `.custom-css-tag-pixel` · `.custom-css-tag-pixel-ajuda` · `.custom-css-tag-pixel-aviso` · `.custom-css-tag-pixel-evento` · `.custom-css-tag-pixel-formato` · `.custom-css-tag-remarketing-template` · `.custom-css-tag-remarketing-tipo` · `.custom-css-tag-venda` · `.custom-css-tag-venda-conta-como-venda` · `.custom-css-tag-venda-obrigatorio` · `.custom-css-tag-venda-pedir-valor`
 
 ### `Tags`
 
-- **Âncoras:** `.custom-css-btn-open-form` · `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-tag-card`
+- **Âncoras:** `.custom-css-btn-open-form` · `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-tag-card` · `.custom-css-tag-card-etiquetas` · `.custom-css-tag-card-icone` · `.custom-css-tag-card-id` · `.custom-css-tag-card-nome` · `.custom-css-tag-card-numeros`
 
 ### `TagsContainer`
 
@@ -1368,7 +1512,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `ThirdPart`
 
-- **Âncoras:** `.custom-css-ai-provider` · `.custom-css-ai-provider-modelo` · `.custom-css-empty-state` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-google-calendar-config` · `.custom-css-integracoes-chave-openai` · `.custom-css-integracoes-chave-subsidiada`
+- **Âncoras:** `.custom-css-ai-provider` · `.custom-css-ai-provider-modelo` · `.custom-css-empty-state` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-google-calendar-config` · `.custom-css-google-calendar-credencial` · `.custom-css-integracoes-chave-openai` · `.custom-css-integracoes-chave-subsidiada`
 
 ### `Ticket`
 
@@ -1424,7 +1568,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `TicketsKanban`
 
-- **Âncoras:** `.custom-css-button` · `.custom-css-page-header` · `.custom-css-quadro-acoes` · `.custom-css-quadro-barra` · `.custom-css-quadro-btn-config` · `.custom-css-quadro-btn-disparo` · `.custom-css-quadro-btn-encerrar-toggle` · `.custom-css-quadro-btn-novo-ticket` · `.custom-css-quadro-btn-ordem` · `.custom-css-quadro-btn-pausa` · `.custom-css-quadro-btn-regras` · `.custom-css-quadro-btn-sem-resposta` · `.custom-css-quadro-btn-so-os-meus` · `.custom-css-quadro-busca` · `.custom-css-quadro-busca-limpar` · `.custom-css-quadro-canal` · `.custom-css-quadro-card` · `.custom-css-quadro-card-aguardando-aceitar` · `.custom-css-quadro-card-avatar` · `.custom-css-quadro-card-cabecalho` · `.custom-css-quadro-card-nome` · `.custom-css-quadro-card-pilulas` · `.custom-css-quadro-card-previa` · `.custom-css-quadro-card-regra` · `.custom-css-quadro-coluna` · `.custom-css-quadro-coluna-atendente` · `.custom-css-quadro-coluna-avatar` · `.custom-css-quadro-coluna-cabecalho` · `.custom-css-quadro-coluna-contagem` · `.custom-css-quadro-coluna-cor` · `.custom-css-quadro-coluna-corpo` · `.custom-css-quadro-coluna-regra` · `.custom-css-quadro-coluna-titulo` · `.custom-css-quadro-coluna-vazia` · `.custom-css-quadro-conexao` · `.custom-css-quadro-de-tickets` · `.custom-css-quadro-encerrar` · `.custom-css-quadro-fila` · `.custom-css-quadro-filtro-conexao` · `.custom-css-quadro-filtro-fila` · `.custom-css-quadro-filtro-grupo` · `.custom-css-quadro-filtro-operador` · `.custom-css-quadro-filtros` · `.custom-css-quadro-fixar` · `.custom-css-quadro-grupo` · `.custom-css-quadro-indicador` · `.custom-css-quadro-indicadores` · `.custom-css-quadro-nao-lidas` · `.custom-css-quadro-operador` · `.custom-css-quadro-pausado` · `.custom-css-quadro-pisca` · `.custom-css-quadro-seletor` · `.custom-css-quadro-tempo` · `.custom-css-quadro-vazio` · `.custom-css-quadro-vazio-texto`
+- **Âncoras:** `.custom-css-button` · `.custom-css-page-header` · `.custom-css-quadro-acoes` · `.custom-css-quadro-barra` · `.custom-css-quadro-btn-config` · `.custom-css-quadro-btn-disparo` · `.custom-css-quadro-btn-encerrar-toggle` · `.custom-css-quadro-btn-novo-ticket` · `.custom-css-quadro-btn-ordem` · `.custom-css-quadro-btn-pausa` · `.custom-css-quadro-btn-regras` · `.custom-css-quadro-btn-sem-resposta` · `.custom-css-quadro-btn-so-os-meus` · `.custom-css-quadro-busca` · `.custom-css-quadro-busca-limpar` · `.custom-css-quadro-canal` · `.custom-css-quadro-card` · `.custom-css-quadro-card-aguardando-aceitar` · `.custom-css-quadro-card-avatar` · `.custom-css-quadro-card-cabecalho` · `.custom-css-quadro-card-nome` · `.custom-css-quadro-card-pilulas` · `.custom-css-quadro-card-previa` · `.custom-css-quadro-card-regra` · `.custom-css-quadro-coluna` · `.custom-css-quadro-coluna-atendente` · `.custom-css-quadro-coluna-avatar` · `.custom-css-quadro-coluna-cabecalho` · `.custom-css-quadro-coluna-contagem` · `.custom-css-quadro-coluna-cor` · `.custom-css-quadro-coluna-corpo` · `.custom-css-quadro-coluna-regra` · `.custom-css-quadro-coluna-titulo` · `.custom-css-quadro-coluna-vazia` · `.custom-css-quadro-colunas` · `.custom-css-quadro-conexao` · `.custom-css-quadro-de-tickets` · `.custom-css-quadro-encerrar` · `.custom-css-quadro-fila` · `.custom-css-quadro-filtro-conexao` · `.custom-css-quadro-filtro-fila` · `.custom-css-quadro-filtro-grupo` · `.custom-css-quadro-filtro-operador` · `.custom-css-quadro-filtro-painel` · `.custom-css-quadro-filtros` · `.custom-css-quadro-fixar` · `.custom-css-quadro-grupo` · `.custom-css-quadro-indicador` · `.custom-css-quadro-indicadores` · `.custom-css-quadro-nao-lidas` · `.custom-css-quadro-operador` · `.custom-css-quadro-pausado` · `.custom-css-quadro-pisca` · `.custom-css-quadro-seletor` · `.custom-css-quadro-tags-item` · `.custom-css-quadro-tags-vazio` · `.custom-css-quadro-tempo` · `.custom-css-quadro-vazio` · `.custom-css-quadro-vazio-texto` · `.custom-css-quadro-visoes`
 
 ### `TicketsList`
 
@@ -1448,7 +1592,11 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `ToDoList`
 
-- **Âncoras:** `.custom-css-comentario-em-destaque` · `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-lixeira-abrir` · `.custom-css-stat-card` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor` · `.custom-css-tarefa-comentario-anexos` · `.custom-css-tarefa-comentario-arquivos` · `.custom-css-tarefa-comentario-editor` · `.custom-css-tarefa-comentarios-faixa` · `.custom-css-tarefa-copiar-link` · `.custom-css-tarefa-mais-responsaveis` · `.custom-css-tarefas-avisos-abrir` · `.custom-css-tarefas-filtro-sem-responsavel` · `.custom-css-task-card` · `.custom-css-task-descricao` · `.custom-css-task-descricao-rotulo` · `.custom-css-task-descricao-texto` · `.custom-css-task-prioridade` · `.custom-css-task-selecionar` · `.custom-css-todolist-filtros` · `.custom-css-view-toggle`
+- **Âncoras:** `.custom-css-comentario-em-destaque` · `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-lixeira-abrir` · `.custom-css-stat-card` · `.custom-css-stat-card-icone` · `.custom-css-stat-card-rotulo` · `.custom-css-stat-card-valor` · `.custom-css-tarefa-comentario-anexos` · `.custom-css-tarefa-comentario-arquivos` · `.custom-css-tarefa-comentario-editor` · `.custom-css-tarefa-comentarios-faixa` · `.custom-css-tarefa-copiar-link` · `.custom-css-tarefa-mais-responsaveis` · `.custom-css-tarefas-avisos-abrir` · `.custom-css-tarefas-filtro-sem-responsavel` · `.custom-css-task-card` · `.custom-css-task-descricao` · `.custom-css-task-descricao-rotulo` · `.custom-css-task-descricao-texto` · `.custom-css-task-info` · `.custom-css-task-prioridade` · `.custom-css-task-selecionar` · `.custom-css-task-status` · `.custom-css-task-tipo-icone` · `.custom-css-task-titulo` · `.custom-css-task-topo` · `.custom-css-todolist-filtros` · `.custom-css-view-toggle`
+
+### `TransferTicketModalCustom`
+
+- **Âncoras:** `.custom-css-transfer-ticket-sem-setor`
 
 ### `translate`
 
@@ -1460,7 +1608,7 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `UserModal`
 
-- **Âncoras:** `.custom-css-user-aviso-da-avaliacao-ia` · `.custom-css-user-busca-da-resposta-rapida` · `.custom-css-user-limite-de-atendimentos` · `.custom-css-user-pagina-inicial` · `.custom-css-user-preferencias-do-operador` · `.custom-css-usuario-acesso-projetos` · `.custom-css-usuario-pode-iniciar-atendimentos` · `.custom-css-usuario-quadros-ajuda-gestao` · `.custom-css-usuario-ver-ranking`
+- **Âncoras:** `.custom-css-user-aviso-da-avaliacao-ia` · `.custom-css-user-busca-da-resposta-rapida` · `.custom-css-user-limite-de-atendimentos` · `.custom-css-user-pagina-inicial` · `.custom-css-user-preferencias-do-operador` · `.custom-css-usuario-acesso-projetos` · `.custom-css-usuario-freelancer` · `.custom-css-usuario-pode-espiar` · `.custom-css-usuario-pode-iniciar-atendimentos` · `.custom-css-usuario-quadros-ajuda-gestao` · `.custom-css-usuario-ver-ranking`
 
 ### `Users`
 
@@ -1484,15 +1632,19 @@ Formato: um título `###` por **Área** (375 itens), com os campos Âncoras abai
 
 ### `WABATemplates`
 
-- **Âncoras:** `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-section-header` · `.custom-css-section-header-subtitulo` · `.custom-css-section-header-titulo` · `.custom-css-template-groups-modal` · `.custom-css-waba-template-acoes` · `.custom-css-waba-template-autoria` · `.custom-css-waba-template-botao-nativo` · `.custom-css-waba-template-card` · `.custom-css-waba-template-categoria` · `.custom-css-waba-template-detalhes` · `.custom-css-waba-template-erro-botao` · `.custom-css-waba-template-form` · `.custom-css-waba-template-form-cabecalho` · `.custom-css-waba-template-form-corpo` · `.custom-css-waba-template-form-etapa` · `.custom-css-waba-template-form-etapas` · `.custom-css-waba-template-form-previa` · `.custom-css-waba-template-form-rodape` · `.custom-css-waba-template-form-secao` · `.custom-css-waba-template-form-secao-titulo` · `.custom-css-waba-template-icone` · `.custom-css-waba-template-mensagem` · `.custom-css-waba-template-nome` · `.custom-css-waba-template-previa-botao-nativo` · `.custom-css-waba-template-previa-exemplo` · `.custom-css-waba-template-so-cabecalho-texto` · `.custom-css-waba-template-status`
+- **Âncoras:** `.custom-css-dialog-header-icone` · `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-section-header` · `.custom-css-section-header-subtitulo` · `.custom-css-section-header-titulo` · `.custom-css-template-groups-modal` · `.custom-css-waba-template-acoes` · `.custom-css-waba-template-autoria` · `.custom-css-waba-template-botao-nativo` · `.custom-css-waba-template-caracteres` · `.custom-css-waba-template-card` · `.custom-css-waba-template-categoria` · `.custom-css-waba-template-codigo` · `.custom-css-waba-template-conexao` · `.custom-css-waba-template-detalhes` · `.custom-css-waba-template-dica` · `.custom-css-waba-template-erro-botao` · `.custom-css-waba-template-ficha` · `.custom-css-waba-template-form` · `.custom-css-waba-template-form-botao` · `.custom-css-waba-template-form-cabecalho` · `.custom-css-waba-template-form-coluna` · `.custom-css-waba-template-form-conteudo` · `.custom-css-waba-template-form-corpo` · `.custom-css-waba-template-form-dica` · `.custom-css-waba-template-form-etapa` · `.custom-css-waba-template-form-etapas` · `.custom-css-waba-template-form-navegacao` · `.custom-css-waba-template-form-previa` · `.custom-css-waba-template-form-revisao` · `.custom-css-waba-template-form-rodape` · `.custom-css-waba-template-form-secao` · `.custom-css-waba-template-form-secao-titulo` · `.custom-css-waba-template-form-tipos` · `.custom-css-waba-template-form-whatsapp` · `.custom-css-waba-template-form-whatsapp-balao` · `.custom-css-waba-template-form-whatsapp-botao` · `.custom-css-waba-template-icone` · `.custom-css-waba-template-mensagem` · `.custom-css-waba-template-nome` · `.custom-css-waba-template-previa-botao-nativo` · `.custom-css-waba-template-previa-exemplo` · `.custom-css-waba-template-rotulo` · `.custom-css-waba-template-so-cabecalho-texto` · `.custom-css-waba-template-status` · `.custom-css-waba-template-topo` · `.custom-css-waba-template-valor` · `.custom-css-waba-template-variaveis` · `.custom-css-waba-template-whatsapp` · `.custom-css-waba-template-whatsapp-balao` · `.custom-css-waba-template-whatsapp-botao` · `.custom-css-waba-templates-filtros` · `.custom-css-waba-templates-lista`
 
 ### `WebChatModal`
 
-- **Âncoras:** `.custom-css-webchat-redirecionamento`
+- **Âncoras:** `.custom-css-webchat-campo-extra` · `.custom-css-webchat-campos-extras` · `.custom-css-webchat-redirecionamento`
 
 ### `Webhook`
 
 - **Âncoras:** `.custom-css-btn-open-form` · `.custom-css-empty-state` · `.custom-css-empty-state-icone` · `.custom-css-empty-state-texto` · `.custom-css-empty-state-titulo` · `.custom-css-view-toggle` · `.custom-css-webhooks-visualizacao`
+
+### `WebhookConfig`
+
+- **Âncoras:** `.custom-css-webhook-ultima-requisicao`
 
 ### `WebhookDoFunil`
 

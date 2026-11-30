@@ -107,28 +107,38 @@ The screencast shows the setup (connection, queue, keyword "pricelist" and flow)
 
 🔘 Marque o **check** e clique em **Salvar**.
 
-### `instagram_business_content_publish 🚫`
+### `instagram_business_content_publish`
 
-☑️ Permite a plataforma publicar conteúdo (posts e reels) na conta.
+☑️ Permite a plataforma publicar conteúdo (posts, story, carrossel e reels) na conta.
 
 🔘 Preencha a **descrição** de uso dessa permissão. Sugestão:
 
 ```
-We use instagram_business_content_publish to publish content (feed posts and reels) to the connected Instagram professional account directly from our platform, enabling businesses to manage their content alongside their conversations.
+Our platform is a customer-service and social-media workspace for businesses. We use instagram_business_content_publish so a business can publish content to its own connected Instagram professional account without leaving the platform, from the "Posts Instagram" screen ("Platform posts" section):
+- The user chooses the Instagram account and the type (Post, Carousel, Reels or Story), uploads the image or video and writes the caption. Optionally, the user describes the post in one line and the platform suggests a caption with AI; the user can edit it before publishing.
+- The user chooses "Publish now", "Schedule" (date and time) or "Save draft". The platform publishes through the Instagram API with Instagram Login only when the user clicks "Publish", or at the time the user scheduled. It never creates or publishes content on its own.
+- Each publication shows its status ("Publishing", then "Published") and a link to open it on Instagram.
+
+The screencast shows the admin publishing a Post (image + caption) and a Story from the platform, and both appearing on the business's Instagram profile, shown side by side on a phone.
 ```
 
 🔘 **Faça o upload** do vídeo com a plataforma criando um post/reel.
 
 🔘 Marque o **check** e clique em **Salvar**.
 
-### `instagram_business_manage_insights 🚫`
+### `instagram_business_manage_insights`
 
 ☑️ Permite a plataforma acessar métricas e estatísticas da conta (alcance, impressões, engajamento).
 
 🔘 Preencha a **descrição** de uso dessa permissão. Sugestão:
 
 ```
-We use instagram_business_manage_insights to retrieve metrics and analytics for the connected Instagram professional account (such as reach, impressions and engagement) and display them as reports in our platform, helping businesses understand their performance.
+Our platform is a customer-service and social-media workspace for businesses. We use instagram_business_manage_insights to show a business the insights of its own connected Instagram professional account, inside the platform, in the "Insights" tab of the "Posts Instagram" screen:
+- Account insights for the chosen period (last 7, 30 or 90 days, or a custom range): reach, views, accounts engaged, interactions, profile visits, link taps, and followers gained and lost, each compared with the previous period, plus reach per day and the current number of followers.
+- Insights for each post published in the period: reach, views, interactions, likes, comments, shares, saves and engagement. Clicking a post opens all of its insights.
+The business chooses which roles of its team can see the insights (admins always can).
+
+The screencast shows the admin opening the Insights tab, the account insights, a change of period, the post list and the insights of one post, next to the same post on the business's Instagram profile.
 ```
 
 🔘 **Faça o upload** do vídeo com a plataforma exibindo métricas/relatórios da conta do instagram.

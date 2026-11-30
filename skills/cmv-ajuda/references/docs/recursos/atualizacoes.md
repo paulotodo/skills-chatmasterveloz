@@ -6,5 +6,5 @@
 
 ---
 
-- [**Novembro 2026** 25 artigos](../recursos/atualizacoes-2026-11.md)
-- [**Outubro 2026** 14 artigos](../recursos/atualizacoes-2026-10.md)
+- [**Atualizações 11/2026** 30 artigos](../recursos/atualizacoes-2026-11.md)
+- [**Atualizações 10/2026** 14 artigos](../recursos/atualizacoes-2026-10.md)

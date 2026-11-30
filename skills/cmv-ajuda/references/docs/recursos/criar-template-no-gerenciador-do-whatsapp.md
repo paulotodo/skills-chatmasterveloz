@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/criar-template-no-gerenciador-do-whatsapp
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Criar Template no Gerenciador do WhatsApp
+- **Menu:** Conexões › WhatsApp Oficial › Criar Template no Gerenciador do WhatsApp
 
 ---
 
@@ -22,7 +22,7 @@ Ideal para:
 >
 > ➡️ Em **Modelos de mensagens**, clique em **Gerenciar modelos** e em **Criar modelo**.
 >
-> ➡️ Escolha a categoria e o tipo, escreva o template e envie para análise.
+> ➡️ Escolha a categoria e o tipo, troque o idioma para **Portuguese (BR)**, escreva o template e clique em **Enviar para análise**.
 >
 > ➡️ Aprovado, acesse o menu **Conexões**, abra a **Gestão de Templates** da conexão oficial e clique em **SINCRONIZAR**.
 
@@ -44,25 +44,31 @@ Abaixo dos tipos, **Ir para a biblioteca de modelos** leva aos modelos já aprov
 
 ## Passo 2: Editar modelo
 
-O segundo passo pede o texto do template:
+O topo mostra o nome e o idioma do template, com a categoria e o tipo escolhidos. A **Prévia do modelo**, ao lado, acompanha o que você escreve.
 
-🔘 **Nome:** só letras minúsculas, números e sublinhado.
+🔘 **Dê um nome ao seu modelo:** só letras minúsculas, números e sublinhado, como `pedido_confirmado`.
 
-🔘 **Idioma:** um ou mais. A Meta não traduz: cada idioma é escrito à parte.
+🔘 **Selecione o idioma:** vem marcado **English**. Para o cliente que fala português, escolha **Portuguese (BR)**: a lista mostra os nomes dos idiomas em inglês. A Meta não traduz, e cada idioma é um template à parte.
 
-🔘 **Cabeçalho:** opcional, um texto de até 60 caracteres ou uma mídia (imagem, vídeo, documento ou localização).
+🔘 **Tipo de variável:** vem em **Número**, com as variáveis numeradas `{{1}}`, `{{2}}`.
 
-🔘 **Corpo:** obrigatório, até 1.024 caracteres, com as variáveis `{{1}}`, `{{2}}` onde o texto muda a cada envio.
+🔘 **Amostra de mídia:** opcional. Com uma mídia, o cabeçalho passa a ser a imagem, o vídeo ou o documento.
 
-🔘 **Amostras:** um exemplo para cada variável e para cada mídia, que é o que a Meta lê na análise. Use valores inventados, nunca o dado de um cliente.
+🔘 **Cabeçalho:** opcional, até 60 caracteres.
 
-🔘 **Rodapé:** opcional, só texto, até 60 caracteres.
+🔘 **Corpo:** obrigatório, até 1.024 caracteres. Ele já vem com "Hello" escrito: apague e escreva o seu texto. A barra embaixo tem emoji, negrito, itálico, tachado, monospace e **Adicionar variável**. Ao digitar `{{`, a tela cria sozinha a próxima variável numerada.
 
-🔘 **Botões:** resposta rápida, link ou telefone, com até 25 caracteres no texto de cada um, e o botão de copiar código.
+🔘 **Amostras de variáveis:** cada variável ganha um campo de exemplo. A tela avisa que as amostras são usadas só na análise, não são enviadas aos clientes, e não devem trazer informação de cliente.
+
+🔘 **Rodapé:** opcional, até 60 caracteres.
+
+🔘 **Botões:** opcional, até 10; com mais de 3, eles aparecem em lista para o cliente. **Adicionar botão** oferece **Personalizado** (resposta rápida), **Acessar o site**, **Ligar no WhatsApp**, **Ligar**, **Concluir flow** e **Compartilhar informações de contato**. O texto do botão já vem preenchido em inglês, como "Quick Reply": troque pelo seu. O contador do campo vai até 40 caracteres.
+
+🔘 **Período de validade da mensagem:** aparece em Utilidade. Se a mensagem não for entregue dentro do prazo, ela não é cobrada e o cliente não a vê. Sem prazo personalizado, a tela informa que vale o padrão de 10 minutos.
 
 ## Passo 3: Enviar para análise
 
-A Meta analisa o template em até 24 horas. A situação aparece na lista de **Gerenciar modelos**: **Em análise** enquanto a Meta avalia, e **Ativo** quando aprova.
+Na Meta não há tela de revisão: o botão **Enviar para análise**, no fim do passo 2, já envia o template. Ele só libera com o nome preenchido e as amostras das variáveis. A tela confirma "Seu modelo de mensagem foi enviado para análise." e volta para a lista de **Gerenciar modelos**, onde o template aparece como **Em análise**. A Meta analisa em até 24 horas e, aprovando, o template passa a **Ativo — Qualidade pendente**, até a Meta medir como os clientes reagem a ele.
 
 Aprovado, abra a plataforma: acesse o menu **Conexões**, clique em **Gestão de Templates** no card da conexão oficial e em **SINCRONIZAR**. O template passa a aparecer na lista, com **BM** em **Criado por**.
 
@@ -83,5 +89,9 @@ Aprovado, abra a plataforma: acesse o menu **Conexões**, clique em **Gestão de
 > #### Erros Comuns
 >
 > **Usar dado real de cliente nas amostras:** a Meta lê as amostras e elas não podem trazer informação de cliente. **Solução:** invente valores que mostrem o formato, como um nome comum e um número de pedido qualquer.
+>
+> **Deixar o idioma em English:** o template nasce em inglês e não serve para o cliente que fala português. **Solução:** em **Selecione o idioma**, escolha **Portuguese (BR)** antes de enviar.
+>
+> **Digitar o número dentro das chaves:** ao digitar `{{`, a tela já cria a variável numerada, e o número digitado sobra no texto, como `{{1}}1`. **Solução:** digite só `{{` ou use **Adicionar variável**, e confira a prévia.
 >
 > **Esperar o template na plataforma sem sincronizar:** o template criado na Meta não chega sozinho à lista. **Solução:** clique em **SINCRONIZAR** na **Gestão de Templates**.

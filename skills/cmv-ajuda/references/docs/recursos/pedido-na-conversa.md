@@ -122,7 +122,7 @@ O cliente só quer saber quanto custa ou se tem? Ao lado do botão **Pedido**, n
 
 🔘 **Procurar produto pelo nome ou SKU:** a busca acha pelo nome e pelo SKU, com letra maiúscula ou minúscula. Antes da busca, a janela orienta: *"Digite o nome ou o SKU para ver o preço e o estoque, sem montar pedido."* Sem resultado, avisa *"Nenhum produto encontrado."*
 
-🔘 **Enviar com a foto do produto:** a caixa logo abaixo da busca. Marcada, o **Enviar na conversa** de um produto com foto envia a foto, com o nome e o preço na legenda, e o botão passa a dizer *"Enviar na conversa, com a foto"*. No produto sem foto, vai só o texto. A escolha fica guardada no navegador para a próxima consulta.
+🔘 **Enviar com a foto do produto:** a caixa logo abaixo da busca. Marcada, o **Enviar na conversa** de um produto com foto envia a foto, com o nome e o preço na legenda, e o botão passa a dizer *"Enviar na conversa, com a foto"*. No produto sem foto, vai só o texto: com a caixa marcada, a linha dele avisa, logo abaixo do nome, *"Sem foto: vai só o valor."* A escolha fica guardada no navegador para a próxima consulta.
 
 🔘 **Produto**, **Preço** e **Estoque:** cada linha traz o produto, com o SKU e a categoria embaixo do nome, o preço e o estoque. O produto com variações ganha uma linha por variação, como *"Cheese (Simples)"* e *"Cheese (Duplo)"*, cada uma com o preço e o estoque dela.
 
@@ -131,6 +131,8 @@ O cliente só quer saber quanto custa ou se tem? Ao lado do botão **Pedido**, n
 🔘 **Enviar na conversa:** o botão de cada linha, antes do **Copiar nome e preço**. Envia ao cliente, na conversa, o nome e o preço do produto, como *"Caneca — R$ 35,90"*, e avisa *"Enviado na conversa."* Na linha de uma variação, ela vai entre parênteses, como *"Cheese (Simples) — R$ 30,00"*.
 
 🔘 **Copiar nome e preço:** copia o nome e o preço do produto, como *"Caneca — R$ 35,90"*, e avisa *"Copiado. Cole na conversa."* O **Copiar nome e preço** não envia nada ao cliente e não muda a caixa de mensagem.
+
+Com o atendimento encerrado, o ícone **Consultar preço e estoque** continua no topo da conversa, e a janela **Preço e estoque** avisa *"Atendimento encerrado: dá para consultar, mas não enviar."* A busca mostra o preço e o estoque, e o **Enviar na conversa** de cada linha e a caixa **Enviar com a foto do produto** ficam desativados.
 
 > **[DUVIDAS]**
 >
@@ -155,5 +157,7 @@ O cliente só quer saber quanto custa ou se tem? Ao lado do botão **Pedido**, n
 > **Como guardo o endereço do cliente para o próximo pedido na conversa?** Deixe marcado **Salvar este endereço no cadastro do cliente** ao digitar um endereço novo, ou cadastre pelo botão **Endereços do cliente**, na entrega do pedido. Nos próximos pedidos, ele aparece na lista **Endereço salvo do cliente**.
 >
 > **O Consultar preço e estoque envia alguma coisa ao cliente?** Só quando você clica em **Enviar na conversa**, na linha do produto: o cliente recebe o nome e o preço, como *"Caneca — R$ 35,90"*, ou, com **Enviar com a foto do produto** marcada, a foto do produto com esse texto na legenda. Buscar e **Copiar nome e preço** não enviam nada.
+>
+> **Dá para consultar preço e estoque com o atendimento encerrado?** Dá. O **Consultar preço e estoque** abre também no atendimento encerrado, com o aviso *"Atendimento encerrado: dá para consultar, mas não enviar."*: o preço e o estoque aparecem, e o **Enviar na conversa** fica desativado.
 >
 > **Repeti um pedido antigo e faltou um item.** O item foi tirado do cadastro de produtos. A janela avisa *"Ficaram de fora, porque saíram do cadastro"*, com o nome dos itens.

@@ -22,6 +22,8 @@ O aviso é enviado toda vez que a Conexão:
 
 ◽ tem a **resposta do cliente a um atendimento encerrado** com o retorno ao mesmo atendente ligado: o atendimento volta para o atendente, vai para o Setor de transbordo ou, passado o prazo, segue o caminho normal.
 
+◽ tem o **prazo do retorno ao mesmo atendente** terminado sem o cliente responder.
+
 ◽ tem uma **tag** alterada no atendimento, pela tela, por um fluxo ou pela sua integração.
 
 ◽ tem uma **mensagem interna** ou uma linha do **Registro do atendimento** gravada.
@@ -44,7 +46,7 @@ Esse endereço precisa aceitar **POST** com corpo em JSON.
 
 ## O campo que separa um aviso do outro
 
-Tudo chega no mesmo endereço, e é o **`acao`** que diz o que aconteceu:                                                              
+Tudo chega no mesmo endereço, e é o **`acao`** que diz o que aconteceu:                                                                  
 
 | `acao` | O que aconteceu |
 |---|---|
@@ -61,6 +63,7 @@ Tudo chega no mesmo endereço, e é o **`acao`** que diz o que aconteceu:
 | `comunicacao_interna` | uma mensagem interna ou uma linha do Registro do atendimento foi gravada |
 | `avaliacao-resposta` | o cliente respondeu ao fluxo da nota da avaliação — um aviso por resposta guardada |
 | `retorno-ao-atendente` · `retorno-transbordo` · `retorno-expirado` | o cliente respondeu a um atendimento encerrado com o retorno ao mesmo atendente ligado: o atendimento voltou para o atendente; o atendente estava offline e o atendimento foi para o Setor de transbordo ou ficou no Setor; ou a resposta veio depois do prazo |
+| `retorno-prazo-esgotado` | o prazo do retorno ao mesmo atendente terminou sem o cliente responder — o atendimento continua encerrado |
 
 ⚠️ **Nos avisos de tag a chave se chama `action`.** Alguns trazem `acao` e `action` juntos, com o mesmo valor; outros só `action`. Quem verifica apenas `acao` deixa de reconhecer parte deles.
 
@@ -71,6 +74,8 @@ Tudo chega no mesmo endereço, e é o **`acao`** que diz o que aconteceu:
 ◽ No `avaliacao-resposta`, a avaliação vem em `avaliacao`: `id`, `nota`, `opcao` e `respostas`, a lista com a `pergunta`, a `variavel`, a `resposta` e a hora (`em`) de cada resposta. Esse aviso não traz `ticketData`.
 
 ◽ Nos avisos de retorno, o que aconteceu vem em `retorno`: `destino` (`atendente`, `transbordo`, `setor` ou `fluxo`), `motivo`, `minutosDepois` (quantos minutos depois do encerramento o cliente respondeu), `minutosDoRetorno` (o prazo), `regra` (`setor` quando o retorno vem da opção **Retornar ao mesmo atendente** do Setor, `encerramento` quando foi pedido no encerramento pela API), `atendente`, `setor` (o Setor de origem) e `transbordo`. Esses avisos não trazem `ticketData`, e o `retorno-expirado` é enviado quando o cliente responde depois do prazo.
+
+◽ O `retorno-prazo-esgotado` é enviado quando o prazo de **Minutos para o retorno** termina sem o cliente responder, em até um minuto depois do fim do prazo, com o atendimento ainda encerrado. Nele, o `retorno.destino` vem vazio (`null`), o `retorno.motivo` é `prazo-esgotado`, o `retorno.minutosDepois` repete o prazo e o `retorno.encerradoEm` traz a hora do encerramento. Se o cliente responder depois, chega também o `retorno-expirado`.
 
 ## Os campos que identificam cada aviso
 
@@ -267,7 +272,7 @@ Toda troca de Setor ou de atendente chega ao **Webhook da Conexão** como `actio
 >
 > **A mensagem interna chega ao Webhook da Conexão?** Chega, como o aviso `comunicacao_interna`: a mensagem interna vem com `tipo` `nota`, e a linha do Registro do atendimento, com `tipo` `registro`, as duas com o texto em `comunicacaoInterna.texto`.
 >
-> **Como sei pelo Webhook da Conexão que o atendimento encerrado voltou para o mesmo atendente?** Pelo aviso `retorno-ao-atendente`: `retorno.atendente` traz o atendente, e `retorno.minutosDepois`, quantos minutos depois do encerramento o cliente respondeu. Com o atendente offline, chega o `retorno-transbordo`; com a resposta depois do prazo, o `retorno-expirado`.
+> **Como sei pelo Webhook da Conexão que o atendimento encerrado voltou para o mesmo atendente?** Pelo aviso `retorno-ao-atendente`: `retorno.atendente` traz o atendente, e `retorno.minutosDepois`, quantos minutos depois do encerramento o cliente respondeu. Com o atendente offline, chega o `retorno-transbordo`; com a resposta depois do prazo, o `retorno-expirado`. Quando o prazo termina sem resposta do cliente, chega o `retorno-prazo-esgotado`.
 >
 > **Como sei quanto durou uma videochamada pelo Webhook da Conexão?** Pelo aviso `chamada-encerrada`: `chamada.duracaoSegundos` traz a duração da chamada, e a lista `participantes` traz quando cada pessoa entrou e saiu.
 >

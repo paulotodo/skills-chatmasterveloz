@@ -1,8 +1,8 @@
-# Outubro 2026
+# Atualizações 10/2026
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-10
 - **Categoria:** Recursos
-- **Menu:** Atualizações › Outubro 2026
+- **Menu:** Atualizações › Atualizações 10/2026
 
 ---
 

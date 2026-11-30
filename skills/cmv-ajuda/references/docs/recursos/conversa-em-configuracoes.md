@@ -6,7 +6,7 @@
 
 ---
 
-🧩 A seção **Conversa**, na aba **Atendimento**, ajusta como as conversas se comportam na tela de atendimento: como as ações do topo do ticket aparecem, quando a mensagem é marcada como lida, quantas mensagens aparecem ao abrir uma conversa, o filtro **Mostrar Todos**, o bloqueio de áudio dos contatos e o texto usado para recuperar uma mensagem perdida.
+🧩 A seção **Conversa**, na aba **Atendimento**, ajusta como as conversas se comportam na tela de atendimento: se os áudios da equipe ganham transcrição, como as ações do topo do ticket aparecem, quando a mensagem é marcada como lida, quantas mensagens aparecem ao abrir uma conversa, o filtro **Mostrar Todos**, o bloqueio de áudio dos contatos e o texto usado para recuperar uma mensagem perdida.
 
 A seção **Conversa** se chamava **Configurações de Sistema** e reunia outras opções, que hoje ficam em outras seções do mesmo menu.
 
@@ -21,6 +21,8 @@ A seção **Conversa** se chamava **Configurações de Sistema** e reunia outras
 > ➡️ Cada opção grava sozinha, com o aviso *"Operação atualizada com sucesso."*
 
 ## Os campos, na ordem da tela
+
+🔘 **Transcrever os áudios enviados pela equipe:** **Habilitado** ou **Desabilitado**. Nas palavras da tela: *"Os áudios que o atendente manda (pelo painel ou pelo celular da conexão) ganham a transcrição logo abaixo, do lado dele, como já acontece com os áudios do cliente. Usa a IA da empresa. Áudios de robôs, fluxos, campanhas e da API ficam de fora."* Com a opção ligada, a transcrição chega em poucos segundos, num balão **Transcrição do áudio** logo abaixo do áudio. A transcrição fica só no painel, para a equipe ler: o cliente não a recebe.
 
 🔘 **Ações do topo do ticket:** como as ações do topo da conversa aparecem — **Resolver**, **Transferir Ticket**, **Devolver ao Setor** e as demais. Nas palavras da tela, *"Vale em Chats e no pop-up do Quadro de atendimentos, no computador e no celular."* A escolha vale para toda a equipe. São duas opções:
 

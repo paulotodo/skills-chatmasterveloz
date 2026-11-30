@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id kZUfA119QhPVl_1RmlYYSM7B0latVijI0sizeNQRVhjLxKYrR, tipo v]  
+
 🧩 As **Opções do PDV** decidem como o PDV se comporta na sua empresa: se vende sem estoque, por onde o cliente paga a distância, o desconto ou a taxa de cada forma de pagamento, até quanto de desconto o atendente pode dar, o que o cliente recebe a cada etapa do pedido, quanto custa a entrega em cada bairro, faixa de CEP ou pelos Correios, como o painel da cozinha marca os pedidos atrasados, o nome de cada etapa do painel, como o pedido é impresso na impressora térmica e, nas mesas do salão, a taxa de serviço e a comissão do garçom.
 
 As **Opções do PDV** ficam juntas no menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**, menos o **Webhook do PDV**, que fica na aba **Integrações e segurança**. Só o administrador abre esse menu e as muda.
@@ -17,10 +19,6 @@ As **Opções do PDV** ficam juntas no menu **Configurações  ›  Opções  �
 > ➡️ Acesse o menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**. A fileira de subtítulos no topo da aba leva direto a cada parte.
 >
 > ➡️ Ajuste cada opção e clique no **Salvar** dela. Os avisos são salvos juntos, em **Salvar avisos**.
-
-## Vídeo Tutorial
-
-[Vídeo Voomly — id kZUfA119QhPVl_1RmlYYSM7B0latVijI0sizeNQRVhjLxKYrR, tipo v]  
 
 ## As opções
 

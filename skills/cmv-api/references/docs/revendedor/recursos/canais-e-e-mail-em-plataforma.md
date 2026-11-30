@@ -6,7 +6,7 @@
 
 ---
 
-🧩 O grupo **Canais e e-mail** guarda as chaves e versões dos canais que a plataforma conecta — o aplicativo da Meta, para a **API Oficial**, o **Instagram** e o **Facebook**, e a versão do WhatsApp não oficial — e o serviço que envia os e-mails da plataforma. Tudo aqui vale para todas as empresas da instância.
+🧩 O grupo **Canais e e-mail** guarda as chaves e versões dos canais que a plataforma conecta — o aplicativo da Meta, para a **API Oficial**, o **Instagram** e o **Facebook**, e a versão do WhatsApp não oficial — o serviço que envia os e-mails da plataforma e a liberação da agenda do Google para as empresas. Tudo aqui vale para todas as empresas da instância.
 
 > **[RESUMO]**
 >
@@ -18,7 +18,7 @@
 
 ## ⚡ WABA
 
-A seção **WABA** guarda as chaves do seu aplicativo na Meta — as que permitem instalar números de **API Oficial** e contas de **Instagram e Facebook** pela plataforma, em nome da sua empresa.
+A seção **WABA** guarda as chaves do seu aplicativo na Meta — as que permitem instalar números de **API Oficial** e contas de **Instagram e Facebook** pela plataforma, em nome da sua empresa. No fim da seção ficam o prazo que cada envio pela **API Oficial** espera a Meta responder e os **Preços da API Oficial**.
 
 ➡️ Crie e aprove o aplicativo na Meta.
 
@@ -36,7 +36,25 @@ A seção **WABA** guarda as chaves do seu aplicativo na Meta — as que permite
 
 🔘 **Habilitar COEX para novas conexões?:** com **Sim**, as conexões oficiais criadas a partir de então podem ser instaladas em modo de coexistência — o número continua funcionando no aplicativo do WhatsApp Business ao mesmo tempo.
 
+🔘 **Prazo de resposta da Meta (segundos):** quanto tempo cada envio pela **API Oficial** espera a Meta responder antes do aviso de que ela não respondeu a tempo. Vai de 5 a 120 segundos e vale para todas as empresas.
+
 ⚠️ Estas chaves valem para todas as empresas: cada número oficial instalado pela plataforma entra na sua conta de provedor na Meta. Trocar o **SECRET** ou o **APP ID** com números já instalados exige reinstalar.
+
+### Preços da API Oficial
+
+Os **Preços da API Oficial**, no fim da seção **WABA**, são os valores que a plataforma usa para calcular o custo estimado no **Dashboard** de todas as empresas. Nas palavras da tela, *"Em branco, o custo não aparece (só as contagens)."*
+
+Os quatro preços são em reais (**R$**), no formato *0,0000*. As mensagens grátis são um número inteiro.
+
+🔘 **Por mensagem de conversa:** o preço de cada mensagem enviada pela **API Oficial** fora de template.
+
+🔘 **Por template de utilidade:** o preço de cada template da categoria utilidade enviado.
+
+🔘 **Por template de marketing:** o preço de cada template de marketing enviado. Nas palavras da tela, vale também para *"os de categoria desconhecida"*.
+
+🔘 **Por template de autenticação:** o preço de cada template de autenticação enviado.
+
+🔘 **Mensagens grátis por ciclo:** quantas mensagens de conversa não têm custo. Nas palavras da tela, *"Mensagens de conversa sem custo em cada ciclo de cada conexão (o dia de corte do limite de envio)."*
 
 ## ⚡ VERSÃO BAILEYS - FORÇADO
 
@@ -86,6 +104,26 @@ Por onde o usuário recebe o código (e-mail, WhatsApp ou os dois) se escolhe no
 
 ⚠️ Dois envios do **Dashboard** de cada empresa também usam o e-mail desta seção: o **Resumo automático**, que a empresa programa para receber os números do atendimento, e o **Aviso dos alertas**, que avisa quando um alerta do painel abre. Sem a seção preenchida, nenhum dos dois é enviado por e-mail — os outros canais, como o WhatsApp, seguem —, e a janela do resumo mostra o motivo: *o e-mail da plataforma não está configurado (Configurações da Plataforma)*.
 
+## ⚡ Google Calendar (todas as empresas)
+
+A seção **Google Calendar (todas as empresas)** libera a agenda do Google para todas as empresas de uma vez. Com ela preenchida, a empresa não cria nada no Google: só escolhe de quem é a agenda e conecta. Nas palavras da tela: *"Valem para todas as empresas: elas não veem nem preenchem estes campos, só conectam a agenda. A empresa que já tinha os seus continua com eles."*
+
+➡️ No **Google Cloud Console**, ative a **Google Calendar API** e crie um **OAuth 2.0 Client ID** do tipo **Aplicativo da Web**.
+
+➡️ Cadastre nele, como URL de redirecionamento autorizada, o endereço que a seção mostra.
+
+➡️ Cole o **Client ID** e o **Client Secret** nos campos da seção.
+
+🔘 **Client ID:** o ID do cliente OAuth criado no Google Cloud Console, no formato `000000000000-xxxxxxxx.apps.googleusercontent.com`.
+
+🔘 **Client Secret:** a chave secreta do mesmo cliente OAuth. O campo esconde o valor.
+
+🔘 **URL de redirecionamento:** a seção mostra o endereço logo abaixo de *"Cadastre esta URL de redirecionamento autorizada no Google Cloud Console, exatamente assim:"*. Ele termina em `/google/calendar/callback`; copie da tela, sem mudar nada.
+
+🔘 **Situação:** a última linha da seção. Com um dos campos vazio, *"Desligado: preencha os dois campos para as empresas conectarem a agenda do Google."*; com os dois, *"Ligado: as empresas já podem conectar a agenda do Google."*
+
+⚠️ Enquanto a seção **Google Calendar (todas as empresas)** está desligada, a empresa que não tem credencial própria lê, nas **Integrações** e no recurso das **Reservas**, que a agenda do Google ainda não foi liberada e que deve falar com o suporte.
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
@@ -93,6 +131,8 @@ Por onde o usuário recebe o código (e-mail, WhatsApp ou os dois) se escolhe no
 > **Preenchi a seção WABA e o botão de adicionar WhatsApp Oficial não aparece nas conexões.** As chaves sozinhas não bastam. A empresa precisa ter **WABA WL** no plano, no menu **Configurações  ›  Planos**, e as conexões podem precisar de reinício.
 >
 > **Habilito COEX ou não?** Com coexistência, o cliente mantém o número no aplicativo do celular. Sem ela, o número passa a existir só na plataforma. É uma decisão comercial sua, e vale para as conexões novas a partir da mudança.
+>
+> **Os Preços da API Oficial valem para uma empresa só?** Não. Os **Preços da API Oficial** da seção **WABA** são usados no custo estimado do **Dashboard** de todas as empresas da instância. Em branco, o Dashboard das empresas mostra só as contagens, sem o custo.
 >
 > **Preciso preencher a Versão Forçada da Baileys para conectar um número?** Não. Somente em casos de emergência.
 >
@@ -105,3 +145,7 @@ Por onde o usuário recebe o código (e-mail, WhatsApp ou os dois) se escolhe no
 > **Posso usar outro provedor de e-mail?** A plataforma envia pela API da Resend. Não há campo para servidor SMTP genérico nesta tela.
 >
 > **Como sei se o e-mail enviado pela SMTP API (RESEND) foi entregue?** Acompanhe pelo menu **Logs** dentro do painel do Resend. Ele mostra se a mensagem foi entregue ou rejeitada.
+>
+> **As empresas veem que a agenda do Google ainda não foi liberada. O que falta?** Preencher o **Client ID** e o **Client Secret** na seção **Google Calendar (todas as empresas)**. Com os dois, a seção diz *"Ligado: as empresas já podem conectar a agenda do Google."*
+>
+> **Uma empresa que já usava o Client ID e o Client Secret dela perde a agenda do Google?** Não. Nas palavras da seção **Google Calendar (todas as empresas)**, *"A empresa que já tinha os seus continua com eles."*

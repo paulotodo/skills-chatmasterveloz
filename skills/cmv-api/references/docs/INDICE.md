@@ -1,7 +1,7 @@
-# Artigos incluídos nesta skill (446)
+# Artigos incluídos nesta skill (469)
 
-- [Endpoints da API (309)](INDICE-api-endpoints.md)
-- [Índice — APIs (357 artigos)](INDICE-api.md)
+- [Endpoints da API (320)](INDICE-api-endpoints.md)
+- [Índice — APIs (371 artigos)](INDICE-api.md)
 - [API Adicionar Tags ao Ticket](api/api-adicionar-tags-ao-ticket.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-adicionar-tags-ao-ticket>
 - [Agendamentos](api/api-agendamentos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-agendamentos>
 - [API Anexar Arquivo na Tarefa](api/api-anexar-arquivo-na-tarefa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-anexar-arquivo-na-tarefa>
@@ -25,6 +25,7 @@
 - [API Atualizar Pedido](api/api-atualizar-pedido.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-pedido>
 - [API Atualizar Produto](api/api-atualizar-produto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-produto>
 - [API Atualizar Projeto](api/api-atualizar-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-projeto>
+- [API Atualizar Publicação do Instagram](api/api-atualizar-publicacao-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-publicacao-do-instagram>
 - [API Atualizar Quadro](api/api-atualizar-quadro.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-quadro>
 - [API Atualizar Regra do Quadro](api/api-atualizar-regra-do-quadro.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-regra-do-quadro>
 - [API Atualizar Reserva de Mesa](api/api-atualizar-reserva-de-mesa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-reserva-de-mesa>
@@ -58,6 +59,7 @@
 - [Chat Interno](api/api-chat-interno.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-chat-interno>
 - [Conexões](api/api-conexoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-conexoes>
 - [API Conferir as Datas de uma Série de Reservas](api/api-conferir-as-datas-de-uma-serie-de-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-conferir-as-datas-de-uma-serie-de-reservas>
+- [API Conferir Quem Recebe a Mensagem a Todos os Atendimentos de um Atendente](api/api-conferir-quem-recebe-a-mensagem-a-todos-os-atendimentos-de-um-atendente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-conferir-quem-recebe-a-mensagem-a-todos-os-atendimentos-de-um-atendente>
 - [API Confirmar Pedido](api/api-confirmar-pedido.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-confirmar-pedido>
 - [API Consultar o Status dos Usuários](api/api-consultar-o-status-dos-usuarios.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-consultar-o-status-dos-usuarios>
 - [Consultório](api/api-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-consultorio>
@@ -80,6 +82,7 @@
 - [API Criar Pedido](api/api-criar-pedido.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-pedido>
 - [API Criar Produto](api/api-criar-produto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-produto>
 - [API Criar Projeto](api/api-criar-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-projeto>
+- [API Criar Publicação no Instagram](api/api-criar-publicacao-no-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-publicacao-no-instagram>
 - [API Criar Quadro](api/api-criar-quadro.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-quadro>
 - [API Criar Regra da Equipe do Quadro](api/api-criar-regra-da-equipe-do-quadro.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-regra-da-equipe-do-quadro>
 - [API Criar Regra Pessoal do Quadro](api/api-criar-regra-pessoal-do-quadro.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-regra-pessoal-do-quadro>
@@ -103,6 +106,7 @@
 - [API Deletar Oportunidade](api/api-deletar-oportunidade.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-oportunidade>
 - [API Deletar Produto](api/api-deletar-produto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-produto>
 - [API Deletar Projeto](api/api-deletar-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-projeto>
+- [API Deletar Publicação do Instagram](api/api-deletar-publicacao-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-publicacao-do-instagram>
 - [API Deletar Quadro](api/api-deletar-quadro.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-quadro>
 - [API Deletar Regra do Quadro](api/api-deletar-regra-do-quadro.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-regra-do-quadro>
 - [API Deletar Tag](api/api-deletar-tag.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-tag>
@@ -135,7 +139,9 @@
 - [API Enviar Imagem por URL para Grupos](api/api-enviar-imagem-por-url-para-grupos-pro.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-imagem-por-url-para-grupos-pro>
 - [API Enviar Imagem por URL](api/api-enviar-imagem-por-url-pro.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-imagem-por-url-pro>
 - [API Enviar Imagem por URL](api/api-enviar-imagem-por-url.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-imagem-por-url>
+- [API Enviar Mensagem a Todos os Atendimentos de um Atendente](api/api-enviar-mensagem-a-todos-os-atendimentos-de-um-atendente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-mensagem-a-todos-os-atendimentos-de-um-atendente>
 - [API Enviar Mensagem no Chat Interno](api/api-enviar-mensagem-no-chat-interno.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-mensagem-no-chat-interno>
+- [API Enviar Mídia para Publicação do Instagram](api/api-enviar-midia-para-publicacao-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-midia-para-publicacao-do-instagram>
 - [API Enviar Status de Imagem](api/api-enviar-status-de-imagem.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-status-de-imagem>
 - [API Enviar Status de Texto](api/api-enviar-status-de-texto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-status-de-texto>
 - [API Enviar Status de Vídeo](api/api-enviar-status-de-video.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-status-de-video>
@@ -155,6 +161,7 @@
 - [API Finalizar Tarefa](api/api-finalizar-tarefa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-finalizar-tarefa>
 - [API Fixar Atendimento no Topo da Coluna](api/api-fixar-atendimento-no-topo-da-coluna.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-fixar-atendimento-no-topo-da-coluna>
 - [Fluxos](api/api-fluxos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-fluxos>
+- [API Gerar Legenda do Instagram com IA](api/api-gerar-legenda-do-instagram-com-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-gerar-legenda-do-instagram-com-ia>
 - [API Gerar Link de Login Automático](api/api-gerar-link-de-login-automatico.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-gerar-link-de-login-automatico>
 - [Gravações](api/api-gravacoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-gravacoes>
 - [API Gravando….](api/api-gravando-pro.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-gravando-pro>
@@ -185,6 +192,7 @@
 - [API Listar Configurações da Empresa](api/api-listar-configuracoes-da-empresa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-configuracoes-da-empresa>
 - [API Listar Configurações de Campanha](api/api-listar-configuracoes-de-campanha.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-configuracoes-de-campanha>
 - [API Listar Contas de E-mail](api/api-listar-contas-de-e-mail.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-contas-de-e-mail>
+- [API Listar Contas do Instagram](api/api-listar-contas-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-contas-do-instagram>
 - [API Listar Contatos de uma Tag](api/api-listar-contatos-de-uma-tag.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-contatos-de-uma-tag>
 - [API Listar Tickets por Tag](api/api-listar-contatos-por-tag.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-contatos-por-tag>
 - [API Listar Contatos](api/api-listar-contatos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-contatos>
@@ -221,6 +229,7 @@
 - [API Listar Profissionais do Consultório](api/api-listar-profissionais-do-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-profissionais-do-consultorio>
 - [API Listar Projetos](api/api-listar-projetos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-projetos>
 - [API Listar Protocolos de um Ticket](api/api-listar-protocolos-de-um-ticket.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-protocolos-de-um-ticket>
+- [API Listar Publicações do Instagram](api/api-listar-publicacoes-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-publicacoes-do-instagram>
 - [API Listar Quadros](api/api-listar-quadros.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-quadros>
 - [API Listar Recursos das Reservas](api/api-listar-recursos-das-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-recursos-das-reservas>
 - [API Listar Regras da Equipe do Quadro](api/api-listar-regras-da-equipe-do-quadro.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-regras-da-equipe-do-quadro>
@@ -288,6 +297,7 @@
 - [API Obter uma Gravação](api/api-obter-uma-gravacao.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-uma-gravacao>
 - [API Obter uma Mensagem Template Meta](api/api-obter-uma-mensagem-template-meta.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-uma-mensagem-template-meta>
 - [API Obter uma Oportunidade](api/api-obter-uma-oportunidade.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-uma-oportunidade>
+- [API Obter uma Publicação do Instagram](api/api-obter-uma-publicacao-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-uma-publicacao-do-instagram>
 - [API Obter uma Reserva de Mesa](api/api-obter-uma-reserva-de-mesa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-uma-reserva-de-mesa>
 - [API Obter uma Reserva](api/api-obter-uma-reserva.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-uma-reserva>
 - [API Obter uma Série de Reservas](api/api-obter-uma-serie-de-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-uma-serie-de-reservas>
@@ -309,6 +319,8 @@
 - [Produtos](api/api-produtos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-produtos>
 - [Projetos](api/api-projetos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-projetos>
 - [API Próximo Operador do Rodízio do Setor](api/api-proximo-operador-do-rodizio-do-setor.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-proximo-operador-do-rodizio-do-setor>
+- [Publicações](api/api-publicacoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-publicacoes>
+- [API Publicar Agora no Instagram](api/api-publicar-agora-no-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-publicar-agora-no-instagram>
 - [Quadro de atendimentos](api/api-quadro-de-atendimentos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-quadro-de-atendimentos>
 - [API RCS Mensagem Template](api/api-rcs-mensagem-template.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-rcs-mensagem-template>
 - [API Registrar Pagamento do Pedido](api/api-registrar-pagamento-do-pedido.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-registrar-pagamento-do-pedido>
@@ -354,34 +366,45 @@
 - [Webhook do Chat Interno](api/webhook-do-chat-interno.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-do-chat-interno>
 - [Webhook do Consultório](api/webhook-do-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-do-consultorio>
 - [Webhook do Mail Marketing](api/webhook-do-mail-marketing.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-do-mail-marketing>
+- [Webhook do MCP](api/webhook-do-mcp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-do-mcp>
 - [Webhook do PDV](api/webhook-do-pdv.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-do-pdv>
+- [Webhook dos Serviços](api/webhook-dos-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-dos-servicos>
 - [Webhook Eventos](api/webhook-eventos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-eventos>
 - [Webhook Triggers](api/webhook-triggers.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-triggers>
 - [Webhook da Conexão](api/webhooks-da-conexao.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhooks-da-conexao>
 - [Webhooks](api/webhooks.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhooks>
 - [Access Token Mercado Pago](recursos/access-token-mercado-pago.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/access-token-mercado-pago>
 - [Access Token Meta](recursos/access-token-meta.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/access-token-meta>
+- [- Atividade do MCP e Aprovações](recursos/atividade-do-mcp-e-aprovacoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atividade-do-mcp-e-aprovacoes>
 - [Atualizações 21/11/2026](recursos/atualizacoes-2026-11-21.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-21>
-- [Atualizações 22/11/2026](recursos/atualizacoes-2026-11-22.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-22>
-- [Atualizações 23/11/2026](recursos/atualizacoes-2026-11-23.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-23>
 - [Atualizações 25/11/2026](recursos/atualizacoes-2026-11-25.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-25>
+- [Atualizações 26/11/2026](recursos/atualizacoes-2026-11-26.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-26>
+- [Atualizações 29/11/2026](recursos/atualizacoes-2026-11-29.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-29>
 - [Chave Google Maps](recursos/chave-google-maps.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/chave-google-maps>
+- [- Conectar um Assistente ao MCP](recursos/conectar-um-assistente-ao-mcp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/conectar-um-assistente-ao-mcp>
 - [Credenciais PaggPix](recursos/credenciais-paggpix.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/credenciais-paggpix>
 - [Gatilho via API](recursos/gatilho-via-api.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/gatilho-via-api>
 - [Gatilho via Webhooks Trigger](recursos/gatilho-via-webhooks-trigger.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/gatilho-via-webhooks-trigger>
 - [- Incorporar Atendimento em Outro Sistema](recursos/incorporar-atendimento-em-outro-sistema.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/incorporar-atendimento-em-outro-sistema>
 - [Integrações](recursos/integracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/integracoes>
+- [- Limites do Token do MCP](recursos/limites-do-token-do-mcp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/limites-do-token-do-mcp>
 - [Link na Bio](recursos/link-na-bio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/link-na-bio>
 - [Links de agendamento](recursos/links-de-agendamento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/links-de-agendamento>
+- [MCP (assistentes de IA)](recursos/mcp-assistentes-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/mcp-assistentes-de-ia>
 - [n8n via FlowBuilder Nativo](recursos/n8n-via-flowbuilder.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/n8n-via-flowbuilder>
 - [n8n via Webhook](recursos/n8n-via-webhook.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/n8n-via-webhook>
+- [- O que o Assistente Faz pelo MCP](recursos/o-que-o-assistente-faz-pelo-mcp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/o-que-o-assistente-faz-pelo-mcp>
+- [- Permissões MCP (assistentes de IA)](recursos/permissoes-mcp-assistentes-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-mcp-assistentes-de-ia>
 - [Provedor de IA](recursos/provedor-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/provedor-de-ia>
+- [- Servidores MCP da Empresa](recursos/servidores-mcp-da-empresa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/servidores-mcp-da-empresa>
 - [Token Asaas](recursos/token-asaas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/token-asaas>
 - [Token da Conexão](recursos/token-da-conexao.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/token-da-conexao>
 - [Token da Empresa em Configurações](recursos/token-da-empresa-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/token-da-empresa-em-configuracoes>
 - [Token OpenAI](recursos/token-openai.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/token-openai>
 - [Token PagSeguro (PagBank)](recursos/token-pagseguro-pagbank.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/token-pagseguro-pagbank>
+- [- Tokens do MCP](recursos/tokens-do-mcp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/tokens-do-mcp>
 - [Vendas em Configurações](recursos/vendas-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/vendas-em-configuracoes>
+- [- Visão Geral MCP (assistentes de IA)](recursos/visao-geral-mcp-assistentes-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-mcp-assistentes-de-ia>
 - [Web Chat](recursos/web-chat.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/web-chat>
 - [Webhook da Avaliação pela IA](recursos/webhook-da-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-da-avaliacao-pela-ia>
 - [Webhook do Funil](recursos/webhook-do-funil.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-do-funil>

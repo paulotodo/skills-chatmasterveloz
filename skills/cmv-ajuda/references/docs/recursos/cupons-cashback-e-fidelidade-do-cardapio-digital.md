@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/cupons-cashback-e-fidelidade-do-cardapio-digital
 - **Categoria:** Recursos
-- **Menu:** PDV › Cupons, Cashback e Fidelidade do Cardápio digital
+- **Menu:** PDV › Cardápio digital › Cupons, Cashback e Fidelidade do Cardápio digital
 
 ---
 

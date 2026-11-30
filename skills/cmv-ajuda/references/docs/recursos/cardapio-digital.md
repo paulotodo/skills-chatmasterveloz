@@ -96,6 +96,12 @@ O bloco **Reserva de mesa** decide se o cliente pode reservar uma mesa pela pág
 
 Depois de mexer no bloco, clique em **Salvar**. As reservas de cada dia, feitas pela equipe ou pelo cliente, ficam na aba **Reservas**, no menu **PDV  ›  Mesas e Comandas**.
 
+## O Cardápio digital no Pixel da Meta e no Google Analytics
+
+O Cardápio digital pode ser medido no Pixel da Meta e no Google Analytics 4. Os dois ficam no menu **Configurações  ›  Opções  ›  Integrações e segurança**, nas seções **Pixel da Meta** e **Google Analytics nas páginas externas**, cada uma com a sua lista de páginas: **Páginas que rastreiam**, no Pixel, e **Páginas que medem**, no Google Analytics. Com o **Cardápio digital** desmarcado numa lista, o Cardápio digital fica fora daquela medição.
+
+Cada visita à página da loja, também pela mesa, conta no Pixel como *PageView* e no Google Analytics como *page_view*. Na página da loja, conforme o cliente abre um produto, põe na sacola e abre a sacola, o Cardápio digital envia ao Pixel *ViewContent*, *AddToCart* e *InitiateCheckout*, e ao Google Analytics *view_item*, *add_to_cart* e *begin_checkout*.
+
 ## Avisos para o seu sistema
 
 Com o **Webhook do PDV** preenchido no menu **Configurações  ›  Opções  ›  Integrações e segurança**, seção **Webhooks e integrações**, o seu sistema recebe também os avisos do Cardápio digital: `cardapio-alterado`, `cardapio-cliente-entrou`, `cardapio-endereco-salvo` e `cardapio-endereco-removido`, além dos avisos de cupom, de cashback e de reserva de mesa. Eles estão na lista **Eventos enviados**, logo abaixo do campo do **Webhook do PDV**.
@@ -117,5 +123,7 @@ Com o **Webhook do PDV** preenchido no menu **Configurações  ›  Opções  �
 > **Como deixo o cliente reservar mesa pelo Cardápio digital?** No bloco **Reserva de mesa**, ligue até o texto mostrar **O cliente pode reservar pelo cardápio** e clique em **Salvar**. A página da loja ganha o botão **Reservar mesa**, e a reserva do cliente entra na aba **Reservas**, no menu **PDV  ›  Mesas e Comandas**.
 >
 > **O Pagamento online do Cardápio digital ficou indisponível. Por quê?** O pagamento online cobra em reais. Com outra **Moeda** escolhida no menu **Configurações  ›  Opções  ›  Geral**, seção **Empresa e região**, o campo avisa *"O pagamento online cobra em reais e fica indisponível na moeda da empresa."*
+>
+> **Como meço as visitas do Cardápio digital no Pixel da Meta ou no Google Analytics?** No menu **Configurações  ›  Opções  ›  Integrações e segurança**, preencha o **ID do pixel**, na seção **Pixel da Meta**, e clique em **Salvar pixel**, ou o **ID de métricas**, na seção **Google Analytics nas páginas externas**, e clique em **Salvar Google Analytics**, com o **Cardápio digital** marcado na lista de páginas.
 >
 > **Quem monta o Cardápio digital?** O administrador da empresa. Para os outros perfis, a tela avisa *"Só o administrador da empresa edita a loja."*

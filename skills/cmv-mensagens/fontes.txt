@@ -37,12 +37,16 @@ plataforma:recursos/concatenador-de-mensagens.md
 plataforma:recursos/whatsapp-modo-hibrido-oficial-e-qrcode.md
 plataforma:recursos/adicionar-whatsapp-oficial.md
 plataforma:recursos/avaliacoes-em-configuracoes.md
-plataforma:recursos/remarketing-em-tags.md
+plataforma:recursos/remarketing-em-tags.md   # remarketing da tag: fluxo ou, pela nota de 26/11, template aprovado
 plataforma:recursos/editar-mensagem-enviada-ao-cliente.md   # corrigir a mensagem já enviada
 plataforma:recursos/atualizacoes-2026-11-21.md   # Mensagem a todos os atendimentos (só descrita nesta nota e na de 22/11)
 plataforma:recursos/atualizacoes-2026-11-22.md   # Mensagem a todos: chega ao Chat Externo e mostra os filtros do Quadro
-plataforma:recursos/atualizacoes-2026-11-23.md   # Serviços: avisos por etapa (aba Avisos); Quadro: sem resposta não conta o aviso da fila
-plataforma:recursos/atualizacoes-2026-11-25.md   # busca das respostas rápidas no próprio perfil; Enviado automaticamente; Serviços (Gráfica, Prova da arte); Automações e Posts do Instagram
+plataforma:recursos/atualizacoes-2026-11-23.md   # Quadro: sem resposta não conta o aviso da fila
+plataforma:recursos/atualizacoes-2026-11-25.md   # busca das respostas rápidas no próprio perfil; Enviado automaticamente; Posts do Instagram
+plataforma:recursos/atualizacoes-2026-11-26.md   # remarketing da tag com template; Mensagem de Encaminhamento por conexão; Instagram: resposta pela IA no comentário
+plataforma:recursos/atualizacoes-2026-11-27.md   # resposta rápida com fluxo sem campo Mensagem; Logs de Remarketing com o motivo; Notificação Externa com variáveis e resumo da IA
+plataforma:recursos/atualizacoes-2026-11-29.md   # Custo Meta no atendimento; aviso do Setor em todos os canais; resposta rápida com fluxo salva sem mensagem; Instagram: botões do Direct; Projetos: avisos das sessões e das parcelas
+plataforma:recursos/atualizacoes-2026-11-30.md   # Reservas: aviso Pedido de cancelamento recusado; Instagram: botão de link só https; Projetos: variáveis das perguntas; Serviços: petshop e balanças
 plataforma:recursos/atualizacoes-2026-11-20.md   # bloco API Oficial: envios e custo, no Dashboard (Custo estimado)
 # Mail Marketing: campanhas de e-mail (modelo, variáveis, listas, descadastro, teste); o webhook fica com a cmv-api
 subarvore:Mail Marketing
@@ -50,13 +54,20 @@ subarvore:Mail Marketing
 plataforma:recursos/links-de-agendamento.md
 plataforma:recursos/avisos-ao-cliente-em-tarefas.md   # descreve as variáveis da reunião, que o artigo dos Links só lista
 plataforma:recursos/atualizacoes-2026-11-17.md   # Links: modelo aprovado na conexão oficial (só nesta nota)
-plataforma:recursos/atualizacoes-2026-11-24.md   # Links: variável do local nos Avisos ao cliente (o artigo ainda não lista)
 plataforma:recursos/aba-confirmacao-em-cadastros-do-consultorio.md
 plataforma:recursos/permissoes-consultorio.md
 plataforma:recursos/aba-avisos-em-reservas.md
 plataforma:recursos/agenda-de-reservas.md   # motivo do cancelamento, reserva sem telefone, bloco Mensagens ao cliente
 plataforma:recursos/lista-de-espera-das-reservas.md
 plataforma:recursos/permissoes-reservas.md
+# Avisos dos Serviços (ficha 12): etapas da ordem ou do pedido, prova da arte e agenda
+plataforma:recursos/aba-avisos-em-servicos.md
+plataforma:recursos/prova-da-arte-nos-servicos.md
+plataforma:recursos/agenda-dos-servicos.md
+# Avisos ao cliente dos Projetos (ficha 12); o das Tarefas já está acima
+plataforma:recursos/avisos-ao-cliente-em-projetos.md
+# Respostas automáticas das Automações do Instagram (ficha 8): os campos de texto do passo Faça
+plataforma:recursos/automacoes-do-instagram.md
 # Documentação do revendedor (Super Admin): limite e qualidade do número vistos pelo parceiro, bloqueio,
 # verificação da empresa e o que libera campanhas, agendamentos e Mail Marketing. Vai para references/docs/revendedor/.
 revendedor:trilhas/qualidade-e-limite-de-envio-do-numero.md

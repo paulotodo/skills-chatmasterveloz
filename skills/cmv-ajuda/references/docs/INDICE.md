@@ -1,14 +1,15 @@
-# Artigos incluídos nesta skill (622)
+# Artigos incluídos nesta skill (663)
 
 - [Chat Master Veloz — documentação da plataforma (Central de Ajuda)](00-LEIA-PRIMEIRO.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs>
-- [Índice — artigos fora do menu (3)](INDICE-outros.md)
-- [Índice — Recursos (508 artigos)](INDICE-recursos.md)
+- [Índice — artigos fora do menu (2)](INDICE-outros.md)
+- [Índice — Recursos (546 artigos)](INDICE-recursos.md)
 - [Índice — Trilhas (14 artigos)](INDICE-trilhas.md)
 - [Adicionar Tag](outros/adicionar-tag.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/adicionar-tag>
-- [Telegram](outros/telegram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/telegram>
 - [Tipos de Tags](outros/tipos-de-tags.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/tipos-de-tags>
 - [Aba Avisos em Reservas](recursos/aba-avisos-em-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-reservas>
+- [Aba Avisos em Serviços](recursos/aba-avisos-em-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-servicos>
 - [Aba Bloqueios em Reservas](recursos/aba-bloqueios-em-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-bloqueios-em-reservas>
+- [Aba Configuração em Serviços](recursos/aba-configuracao-em-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-configuracao-em-servicos>
 - [Aba Confirmação em Cadastros do Consultório](recursos/aba-confirmacao-em-cadastros-do-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-confirmacao-em-cadastros-do-consultorio>
 - [Aba Convênios em Cadastros do Consultório](recursos/aba-convenios-em-cadastros-do-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-convenios-em-cadastros-do-consultorio>
 - [Aba Documentos em Cadastros do Consultório](recursos/aba-documentos-em-cadastros-do-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-documentos-em-cadastros-do-consultorio>
@@ -26,6 +27,7 @@
 - [Aba Pacotes em Reservas](recursos/aba-pacotes-em-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-pacotes-em-reservas>
 - [Aba Página em Reservas](recursos/aba-pagina-em-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-pagina-em-reservas>
 - [Aba Painéis da TV em Cadastros do Consultório](recursos/aba-paineis-da-tv-em-cadastros-do-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-paineis-da-tv-em-cadastros-do-consultorio>
+- [Aba Peças e serviços em Serviços](recursos/aba-pecas-e-servicos-em-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-pecas-e-servicos-em-servicos>
 - [Aba Permissões em Equipe](recursos/aba-permissoes-em-equipe.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-permissoes-em-equipe>
 - [Aba Profissionais em Cadastros do Consultório](recursos/aba-profissionais-em-cadastros-do-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-profissionais-em-cadastros-do-consultorio>
 - [Aba Prontuário em Cadastros do Consultório](recursos/aba-prontuario-em-cadastros-do-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-prontuario-em-cadastros-do-consultorio>
@@ -56,6 +58,7 @@
 - [Agenda de reservas](recursos/agenda-de-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/agenda-de-reservas>
 - [Agenda do Consultório](recursos/agenda-do-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/agenda-do-consultorio>
 - [Agenda do Google nas Reservas](recursos/agenda-do-google-nas-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/agenda-do-google-nas-reservas>
+- [Agenda dos Serviços](recursos/agenda-dos-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/agenda-dos-servicos>
 - [Agendamentos](recursos/agendamentos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/agendamentos>
 - [Aguardando mensagem. Essa ação pode levar alguns instantes.](recursos/aguardando-mensagem-essa-acao-pode-levar-alguns-instantes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aguardando-mensagem-essa-acao-pode-levar-alguns-instantes>
 - [Aguardando x Atendendo](recursos/aguardando-x-atendendo.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aguardando-x-atendendo>
@@ -70,6 +73,7 @@
 - [Atendimento e operador em Configurações](recursos/atendimento-e-operador-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atendimento-e-operador-em-configuracoes>
 - [Atendimento em Configurações](recursos/atendimento-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atendimento-em-configuracoes>
 - [Atendimento Otimizado](recursos/atendimento-otimizado.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atendimento-otimizado>
+- [- Atividade do MCP e Aprovações](recursos/atividade-do-mcp-e-aprovacoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atividade-do-mcp-e-aprovacoes>
 - [Atividades da Oportunidade](recursos/atividades-da-oportunidade.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atividades-da-oportunidade>
 - [15/10/2026](recursos/atualizacoes-2026-10-15.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-10-15>
 - [16/10/2026](recursos/atualizacoes-2026-10-16.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-10-16>
@@ -85,7 +89,7 @@
 - [Atualizações 29/10/2026](recursos/atualizacoes-2026-10-29.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-10-29>
 - [Atualizações 30/10/2026](recursos/atualizacoes-2026-10-30.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-10-30>
 - [Atualizações 31/10/2026](recursos/atualizacoes-2026-10-31.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-10-31>
-- [Outubro 2026](recursos/atualizacoes-2026-10.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-10>
+- [Atualizações 10/2026](recursos/atualizacoes-2026-10.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-10>
 - [Atualizações 01/11/2026](recursos/atualizacoes-2026-11-01.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-01>
 - [Atualizações 02/11/2026](recursos/atualizacoes-2026-11-02.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-02>
 - [Atualizações 03/11/2026](recursos/atualizacoes-2026-11-03.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-03>
@@ -111,13 +115,19 @@
 - [Atualizações 23/11/2026](recursos/atualizacoes-2026-11-23.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-23>
 - [Atualizações 24/11/2026](recursos/atualizacoes-2026-11-24.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-24>
 - [Atualizações 25/11/2026](recursos/atualizacoes-2026-11-25.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-25>
-- [Novembro 2026](recursos/atualizacoes-2026-11.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11>
+- [Atualizações 26/11/2026](recursos/atualizacoes-2026-11-26.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-26>
+- [Atualizações 27/11/2026](recursos/atualizacoes-2026-11-27.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-27>
+- [Atualizações 28/11/2026](recursos/atualizacoes-2026-11-28.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-28>
+- [Atualizações 29/11/2026](recursos/atualizacoes-2026-11-29.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-29>
+- [Atualizações 30/11/2026](recursos/atualizacoes-2026-11-30.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-30>
+- [Atualizações 11/2026](recursos/atualizacoes-2026-11.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11>
 - [Atualizações](recursos/atualizacoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes>
 - [Auditoria de Vendas](recursos/auditoria-de-vendas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/auditoria-de-vendas>
 - [Aulas da Avaliação pela IA](recursos/aulas-da-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aulas-da-avaliacao-pela-ia>
 - [Automação em Configurações](recursos/automacao-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/automacao-em-configuracoes>
 - [Automação "Eu quero"](recursos/automacao-eu-quero.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/automacao-eu-quero>
 - [Automação ou Atendente Humano](recursos/automacao-ou-atendente-humano.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/automacao-ou-atendente-humano>
+- [Automações do Instagram](recursos/automacoes-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/automacoes-do-instagram>
 - [Automações Rápidas](recursos/automacoes-rapidas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/automacoes-rapidas>
 - [Avaliação pela IA](recursos/avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avaliacao-pela-ia>
 - [Avaliações em Configurações](recursos/avaliacoes-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avaliacoes-em-configuracoes>
@@ -127,6 +137,7 @@
 - [Avisos ao Cliente em Projetos](recursos/avisos-ao-cliente-em-projetos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avisos-ao-cliente-em-projetos>
 - [Avisos ao Cliente em Tarefas](recursos/avisos-ao-cliente-em-tarefas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avisos-ao-cliente-em-tarefas>
 - [Avisos da Meta na Conexão](recursos/avisos-da-meta-na-conexao.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avisos-da-meta-na-conexao>
+- [Avisos das Minhas Tarefas no WhatsApp](recursos/avisos-das-minhas-tarefas-no-whatsapp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avisos-das-minhas-tarefas-no-whatsapp>
 - [Base de Conhecimento do GPT Assistant](recursos/base-de-conhecimento-do-gpt-assistant.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/base-de-conhecimento-do-gpt-assistant>
 - [Asaas](recursos/bloco-asaas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-asaas>
 - [Avaliação do Atendimento](recursos/bloco-avaliacao-do-atendimento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-avaliacao-do-atendimento>
@@ -205,8 +216,10 @@
 - [Como o Fluxo Roda](recursos/como-o-fluxo-roda.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/como-o-fluxo-roda>
 - [Como Usar o Editor de Fluxos](recursos/como-usar-o-editor-de-fluxos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/como-usar-o-editor-de-fluxos>
 - [Compartilhar Tarefa](recursos/compartilhar-tarefa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/compartilhar-tarefa>
+- [Comprovantes da Ordem de Serviço](recursos/comprovantes-da-ordem-de-servico.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/comprovantes-da-ordem-de-servico>
 - [Concatenador de Mensagens](recursos/concatenador-de-mensagens.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/concatenador-de-mensagens>
 - [Concluir Tarefa](recursos/concluir-tarefa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/concluir-tarefa>
+- [- Conectar um Assistente ao MCP](recursos/conectar-um-assistente-ao-mcp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/conectar-um-assistente-ao-mcp>
 - [Conexão desconectada](recursos/conexao-desconectada.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/conexao-desconectada>
 - [Conexão não lê o QR CODE](recursos/conexao-nao-le-o-qr-code.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/conexao-nao-le-o-qr-code>
 - [Conexões](recursos/conexoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/conexoes>
@@ -222,6 +235,7 @@
 - [Contatos Internos na Avaliação pela IA](recursos/contatos-internos-na-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/contatos-internos-na-avaliacao-pela-ia>
 - [Contatos](recursos/contatos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/contatos>
 - [Conversa em Configurações](recursos/conversa-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/conversa-em-configuracoes>
+- [Convidados Externos na Tarefa](recursos/convidados-externos-na-tarefa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/convidados-externos-na-tarefa>
 - [Convidar Operadores na Conversa](recursos/convidar-operadores-na-conversa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/convidar-operadores-na-conversa>
 - [Copilot da Raia](recursos/copilot-da-raia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/copilot-da-raia>
 - [Copiloto de mensagens](recursos/copiloto-de-mensagens.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/copiloto-de-mensagens>
@@ -233,6 +247,7 @@
 - [Criar um Projeto](recursos/criar-um-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/criar-um-projeto>
 - [CRM no Assistente de IA](recursos/crm-no-assistente-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/crm-no-assistente-de-ia>
 - [CRM](recursos/crm.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/crm>
+- [Cronômetro das Tarefas](recursos/cronometro-das-tarefas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/cronometro-das-tarefas>
 - [Cupons, Cashback e Fidelidade do Cardápio digital](recursos/cupons-cashback-e-fidelidade-do-cardapio-digital.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/cupons-cashback-e-fidelidade-do-cardapio-digital>
 - [Dados da Proposta](recursos/dados-da-proposta.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/dados-da-proposta>
 - [Dashboard](recursos/dashboard.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/dashboard>
@@ -240,6 +255,7 @@
 - [– Devolver ao Setor](recursos/devolver-ao-setor.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/devolver-ao-setor>
 - [Direct](recursos/direct.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/direct>
 - [Distribuição e rodízio em Configurações](recursos/distribuicao-e-rodizio-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/distribuicao-e-rodizio-em-configuracoes>
+- [Serviços na Gráfica](recursos/doctermoservicos-na-grafica.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/doctermoservicos-na-grafica>
 - [Documentos e Receitas do Consultório](recursos/documentos-e-receitas-do-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/documentos-e-receitas-do-consultorio>
 - [E-mails](recursos/e-mails.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/e-mails>
 - [Editar Agendamento](recursos/editar-agendamento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/editar-agendamento>
@@ -303,6 +319,7 @@
 - [- Hetzner Object Storage em Armazenamento Remoto](recursos/hetzner-object-storage-em-armazenamento-remoto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/hetzner-object-storage-em-armazenamento-remoto>
 - [Histórico da Oportunidade](recursos/historico-da-oportunidade.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/historico-da-oportunidade>
 - [Horários de pico no Dashboard](recursos/horarios-de-pico-no-dashboard.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/horarios-de-pico-no-dashboard>
+- [IA que vende pelo PDV em Configurações](recursos/ia-que-vende-pelo-pdv-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/ia-que-vende-pelo-pdv-em-configuracoes>
 - [Ideias de Respostas Rápidas](recursos/ideias-de-respostas-rapidas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/ideias-de-respostas-rapidas>
 - [Importar Contatos (planilha)](recursos/importar-contatos-planilha.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/importar-contatos-planilha>
 - [Importar Contatos (telefone)](recursos/importar-contatos-telefone.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/importar-contatos-telefone>
@@ -322,6 +339,7 @@
 - [Ligações](recursos/ligacoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/ligacoes>
 - [Limitador de Mensagens](recursos/limitador-de-mensagens.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/limitador-de-mensagens>
 - [Limite de Atendimentos Simultâneos](recursos/limite-de-atendimentos-simultaneos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/limite-de-atendimentos-simultaneos>
+- [- Limites do Token do MCP](recursos/limites-do-token-do-mcp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/limites-do-token-do-mcp>
 - [Linha do Tempo do Dashboard](recursos/linha-do-tempo-do-dashboard.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/linha-do-tempo-do-dashboard>
 - [Link na Bio](recursos/link-na-bio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/link-na-bio>
 - [Links de agendamento](recursos/links-de-agendamento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/links-de-agendamento>
@@ -332,6 +350,7 @@
 - [Logs e Monitoramento em Configurações](recursos/logs-e-monitoramento-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/logs-e-monitoramento-em-configuracoes>
 - [Loja digital](recursos/loja-digital.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/loja-digital>
 - [Mail Marketing](recursos/mail-marketing.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/mail-marketing>
+- [MCP (assistentes de IA)](recursos/mcp-assistentes-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/mcp-assistentes-de-ia>
 - [Mensagem de Aniversário](recursos/mensagem-de-aniversario.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/mensagem-de-aniversario>
 - [Mensagem de Ausência](recursos/mensagem-de-ausencia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/mensagem-de-ausencia>
 - [Mensagem de Encerramento](recursos/mensagem-de-encerramento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/mensagem-de-encerramento>
@@ -358,8 +377,11 @@
 - [– Nova Oportunidade](recursos/nova-oportunidade.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/nova-oportunidade>
 - [Novo Chat](recursos/novo-chat.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/novo-chat>
 - [Número bloqueado no WhatsApp](recursos/numero-bloqueado-no-whatsapp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/numero-bloqueado-no-whatsapp>
+- [- O que o Assistente Faz pelo MCP](recursos/o-que-o-assistente-faz-pelo-mcp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/o-que-o-assistente-faz-pelo-mcp>
 - [Opções do PDV](recursos/opcoes-do-pdv.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/opcoes-do-pdv>
 - [Oportunidade no CRM](recursos/oportunidade-no-crm.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/oportunidade-no-crm>
+- [Orçamento da Ordem de Serviço](recursos/orcamento-da-ordem-de-servico.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/orcamento-da-ordem-de-servico>
+- [Ordem de Serviço](recursos/ordem-de-servico.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/ordem-de-servico>
 - [PABX -> Ligação VoIP](recursos/pabx-ligacao-voip.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pabx-ligacao-voip>
 - [PABX -> WhatsApp (QR Code)](recursos/pabx-ligacao-whatsapp-qr-code.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pabx-ligacao-whatsapp-qr-code>
 - [PABX -> Ramais](recursos/pabx-ramais.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pabx-ramais>
@@ -367,7 +389,10 @@
 - [Pacientes do Consultório](recursos/pacientes-do-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pacientes-do-consultorio>
 - [Pacotes dos Clientes nas Reservas](recursos/pacotes-dos-clientes-nas-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pacotes-dos-clientes-nas-reservas>
 - [Pagamento da Reserva](recursos/pagamento-da-reserva.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pagamento-da-reserva>
+- [Pagamentos da Ordem de Serviço](recursos/pagamentos-da-ordem-de-servico.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pagamentos-da-ordem-de-servico>
 - [Pagamentos do Pedido](recursos/pagamentos-do-pedido.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pagamentos-do-pedido>
+- [Página da Ordem de Serviço para o Cliente](recursos/pagina-da-ordem-de-servico-para-o-cliente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pagina-da-ordem-de-servico-para-o-cliente>
+- [Página de Agendamento do Cliente nos Serviços](recursos/pagina-de-agendamento-do-cliente-nos-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pagina-de-agendamento-do-cliente-nos-servicos>
 - [Página de Reservas do Cliente](recursos/pagina-de-reservas-do-cliente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pagina-de-reservas-do-cliente>
 - [Painel de pedidos](recursos/painel-de-pedidos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/painel-de-pedidos>
 - [PDV (pedido no fluxo)](recursos/pdv-pedido-no-fluxo.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pdv-pedido-no-fluxo>
@@ -384,10 +409,13 @@
 - [Permissões Dashboard](recursos/permissoes-dashboard.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-dashboard>
 - [Permissões E-mails](recursos/permissoes-e-mails.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-e-mails>
 - [Permissões Mail Marketing](recursos/permissoes-mail-marketing.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-mail-marketing>
+- [- Permissões MCP (assistentes de IA)](recursos/permissoes-mcp-assistentes-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-mcp-assistentes-de-ia>
 - [Permissões PDV](recursos/permissoes-pdv.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-pdv>
 - [Permissões Projetos](recursos/permissoes-projetos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-projetos>
 - [Permissões Quadro de atendimentos](recursos/permissoes-quadro-de-atendimentos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-quadro-de-atendimentos>
 - [Permissões Reservas](recursos/permissoes-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-reservas>
+- [Permissões Respostas Rápidas](recursos/permissoes-respostas-rapidas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-respostas-rapidas>
+- [Permissões Serviços](recursos/permissoes-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-servicos>
 - [Pesquisar Atendimentos](recursos/pesquisar-atendimentos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pesquisar-atendimentos>
 - [Pesquisar Contato](recursos/pesquisar-contato.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pesquisar-contato>
 - [Pesquisar opção em Configurações](recursos/pesquisar-opcao-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pesquisar-opcao-em-configuracoes>
@@ -406,8 +434,10 @@
 - [Projetos](recursos/projetos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/projetos>
 - [Prontuário do Paciente](recursos/prontuario-do-paciente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/prontuario-do-paciente>
 - [Propostas do CRM](recursos/propostas-do-crm.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/propostas-do-crm>
+- [Prova da Arte nos Serviços](recursos/prova-da-arte-nos-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/prova-da-arte-nos-servicos>
 - [Provedor de IA](recursos/provedor-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/provedor-de-ia>
 - [Provedores de Envio de E-mail por API](recursos/provedores-de-envio-de-e-mail-por-api.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/provedores-de-envio-de-e-mail-por-api>
+- [Quadro de atendimentos por Atendente](recursos/quadro-de-atendimentos-por-atendente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/quadro-de-atendimentos-por-atendente>
 - [Quadro de atendimentos por Tags](recursos/quadro-de-atendimentos-por-tags.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/quadro-de-atendimentos-por-tags>
 - [Quadro de atendimentos](recursos/quadro-de-atendimentos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/quadro-de-atendimentos>
 - [Quadro do Projeto](recursos/quadro-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/quadro-do-projeto>
@@ -445,6 +475,8 @@
 - [Rodízio de Atendimento](recursos/rodizio-de-atendimento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/rodizio-de-atendimento>
 - [Rodízios](recursos/rodizios.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/rodizios>
 - [Segurança em Configurações](recursos/seguranca-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/seguranca-em-configuracoes>
+- [Serviços](recursos/servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/servicos>
+- [- Servidores MCP da Empresa](recursos/servidores-mcp-da-empresa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/servidores-mcp-da-empresa>
 - [Setor Único com Fluxo Automático](recursos/setor-unico-com-fluxo-automatico.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/setor-unico-com-fluxo-automatico>
 - [Setores de Produção do PDV](recursos/setores-de-producao-do-pdv.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/setores-de-producao-do-pdv>
 - [Setores & Chatbot](recursos/setores-e-chatbot.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/setores-e-chatbot>
@@ -458,6 +490,7 @@
 - [Tags](recursos/tags.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/tags>
 - [Tarefas](recursos/tarefas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/tarefas>
 - [Teleconsulta](recursos/teleconsulta.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/teleconsulta>
+- [Telegram](recursos/telegram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/telegram>
 - [Template Recusado, Pausado ou Desabilitado](recursos/template-recusado-pausado-ou-desabilitado.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/template-recusado-pausado-ou-desabilitado>
 - [Ticket em Atendimento voltando para o Aguardando](recursos/ticket-em-atendimento-voltando-para-o-aguardando.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/ticket-em-atendimento-voltando-para-o-aguardando>
 - [Ticket x Protocolo](recursos/ticket-x-protocolo.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/ticket-x-protocolo>
@@ -468,10 +501,12 @@
 - [Token da Empresa em Configurações](recursos/token-da-empresa-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/token-da-empresa-em-configuracoes>
 - [Token OpenAI](recursos/token-openai.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/token-openai>
 - [Token PagSeguro (PagBank)](recursos/token-pagseguro-pagbank.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/token-pagseguro-pagbank>
+- [- Tokens do MCP](recursos/tokens-do-mcp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/tokens-do-mcp>
 - [Transcrever Áudios](recursos/transcrever-audios.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/transcrever-audios>
 - [Transferências em Configurações](recursos/transferencias-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/transferencias-em-configuracoes>
 - [– Transferir Ticket](recursos/transferir-ticket.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/transferir-ticket>
 - [Trazer um Número da API Oficial de Outra Plataforma](recursos/trazer-um-numero-da-api-oficial-de-outra-plataforma.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/trazer-um-numero-da-api-oficial-de-outra-plataforma>
+- [Uma Página por Profissional nas Reservas](recursos/uma-pagina-por-profissional-nas-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/uma-pagina-por-profissional-nas-reservas>
 - [Unidades, Equipes e Metas](recursos/unidades-equipes-e-metas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/unidades-equipes-e-metas>
 - [Usuário Não Consegue Entrar na Plataforma](recursos/usuario-nao-consegue-entrar-na-plataforma.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/usuario-nao-consegue-entrar-na-plataforma>
 - [Venda no Balcão](recursos/venda-no-balcao.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/venda-no-balcao>
@@ -494,12 +529,14 @@
 - [Visão Geral FlowBuilder Nativo](recursos/visao-geral-flowbuilder.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-flowbuilder>
 - [Visão Geral Gestão de Links](recursos/visao-geral-gestao-de-links.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-gestao-de-links>
 - [Visão Geral Mail Marketing](recursos/visao-geral-mail-marketing.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-mail-marketing>
+- [- Visão Geral MCP (assistentes de IA)](recursos/visao-geral-mcp-assistentes-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-mcp-assistentes-de-ia>
 - [Visão Geral PDV](recursos/visao-geral-pdv.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-pdv>
 - [Visão Geral Projetos](recursos/visao-geral-projetos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-projetos>
 - [Visão Geral Quadro de atendimentos](recursos/visao-geral-quadro-de-atendimentos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-quadro-de-atendimentos>
 - [Visão Geral Reservas](recursos/visao-geral-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-reservas>
 - [Visão Geral Respostas Rápidas](recursos/visao-geral-respostas-rapidas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-respostas-rapidas>
 - [Visão Geral Rodízios](recursos/visao-geral-rodizios.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-rodizios>
+- [Visão Geral Serviços](recursos/visao-geral-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-servicos>
 - [Visão Geral Setores & Chatbot](recursos/visao-geral-setores-e-chatbot.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-setores-e-chatbot>
 - [Visão Geral Tags](recursos/visao-geral-tags.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-tags>
 - [Visão Geral Tarefas](recursos/visao-geral-tarefas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-tarefas>
@@ -511,10 +548,10 @@
 - [Webhooks e integrações em Configurações](recursos/webhooks-e-integracoes-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhooks-e-integracoes-em-configuracoes>
 - [Modo Híbrido (Coex + QR CODE)](recursos/whatsapp-modo-hibrido-oficial-e-qrcode.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/whatsapp-modo-hibrido-oficial-e-qrcode>
 - [Gestão de Templates](recursos/whatsapp-oficial-gestao-de-templates.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/whatsapp-oficial-gestao-de-templates>
-- [Oficial x Não Oficial](recursos/whatsapp-oficial-x-nao-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/whatsapp-oficial-x-nao-oficial>
+- [WhatsApp Oficial x Não Oficial](recursos/whatsapp-oficial-x-nao-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/whatsapp-oficial-x-nao-oficial>
+- [WhatsApp Oficial](recursos/whatsapp-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/whatsapp-oficial>
 - [WhatsApp QR Code](recursos/whatsapp-qr-code.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/whatsapp-qr-code>
-- [WhatsApp](recursos/whatsapp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/whatsapp>
-- [Índice — Recursos (80 artigos)](revendedor/INDICE-recursos.md)
+- [Índice — Recursos (84 artigos)](revendedor/INDICE-recursos.md)
 - [Índice — Trilhas (10 artigos)](revendedor/INDICE-trilhas.md)
 - [Pré-Requisitos das APIs](revendedor/api/pre-requisitos-apis.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/pre-requisitos-apis>
 - [Âncoras CSS](revendedor/recursos/ancoras-css.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/ancoras-css>
@@ -536,6 +573,7 @@
 - [Coexistência](revendedor/recursos/como-habilitar-coexistencia.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-coexistencia>
 - [Concatenador de Mensagens](revendedor/recursos/como-habilitar-concatenador-de-mensagens.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-concatenador-de-mensagens>
 - [Consultório](revendedor/recursos/como-habilitar-consultorio.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-consultorio>
+- [Convidados Externos](revendedor/recursos/como-habilitar-convidados-externos.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-convidados-externos>
 - [Copiloto do CRM](revendedor/recursos/como-habilitar-copiloto-do-crm.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-copiloto-do-crm>
 - [CRM com Múltiplos Funis](revendedor/recursos/como-habilitar-crm-com-multiplos-funis.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-crm-com-multiplos-funis>
 - [CRM](revendedor/recursos/como-habilitar-crm.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-crm>
@@ -559,6 +597,7 @@
 - [Ligações WhatsApp QR Code](revendedor/recursos/como-habilitar-ligacoes-whatsapp-qr-code.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-ligacoes-whatsapp-qr-code>
 - [Loja digital](revendedor/recursos/como-habilitar-loja-digital.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-loja-digital>
 - [Mail Marketing](revendedor/recursos/como-habilitar-mail-marketing.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-mail-marketing>
+- [MCP (assistentes de IA)](revendedor/recursos/como-habilitar-mcp-assistentes-de-ia.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-mcp-assistentes-de-ia>
 - [Modo Híbrido (Coex + QR CODE)](revendedor/recursos/como-habilitar-modo-hibrido.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-modo-hibrido>
 - [PDV](revendedor/recursos/como-habilitar-pdv.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-pdv>
 - [Pixel Meta](revendedor/recursos/como-habilitar-pixel-meta.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-pixel-meta>
@@ -567,6 +606,7 @@
 - [Quadro de atendimentos](revendedor/recursos/como-habilitar-quadro-de-atendimentos.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-quadro-de-atendimentos>
 - [Recuperação de Senha](revendedor/recursos/como-habilitar-recuperacao-de-senha.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-recuperacao-de-senha>
 - [Reservas](revendedor/recursos/como-habilitar-reservas.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-reservas>
+- [Serviços](revendedor/recursos/como-habilitar-servicos.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-servicos>
 - [Sugestão de resposta IA](revendedor/recursos/como-habilitar-sugestao-de-resposta-ia.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-sugestao-de-resposta-ia>
 - [Transcrição de Áudio Automática](revendedor/recursos/como-habilitar-transcricao-de-audio-automatica.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-transcricao-de-audio-automatica>
 - [Transcrição de Áudio](revendedor/recursos/como-habilitar-transcricao-de-audio.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-transcricao-de-audio>
@@ -592,6 +632,7 @@
 - [Downloads](revendedor/recursos/downloads.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/downloads>
 - [Marca e acesso em Plataforma](revendedor/recursos/marca-e-acesso-em-plataforma.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/marca-e-acesso-em-plataforma>
 - [Monitoramento em Plataforma](revendedor/recursos/monitoramento-em-plataforma.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/monitoramento-em-plataforma>
+- [Monte seu plano em Configurações](revendedor/recursos/monte-seu-plano-em-configuracoes.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/monte-seu-plano-em-configuracoes>
 - [Planilha Importar Contatos para Campanhas](revendedor/recursos/planilha-importar-contatos-para-campanhas.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/planilha-importar-contatos-para-campanhas>
 - [Planilha Importar Contatos](revendedor/recursos/planilha-importar-contatos.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/planilha-importar-contatos>
 - [Plataforma em Configurações](revendedor/recursos/plataforma-em-configuracoes.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/plataforma-em-configuracoes>

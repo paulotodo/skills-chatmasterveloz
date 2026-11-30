@@ -16,7 +16,7 @@ A **Plataforma** fica no menu **Configurações  ›  Plataforma**, no card logo
 
 ⚡ **Cobrança da plataforma** — os meios de cobrança das faturas das empresas e as mensagens sobre elas.
 
-⚡ **Canais e e-mail** — as chaves e versões dos canais e o envio de e-mail da plataforma.
+⚡ **Canais e e-mail** — as chaves e versões dos canais, o envio de e-mail da plataforma e a liberação da agenda do Google.
 
 ⚡ **Monitoramento** — a medição da página de cadastro e o acompanhamento do servidor.
 

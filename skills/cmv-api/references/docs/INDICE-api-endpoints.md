@@ -1,4 +1,4 @@
-# Endpoints da API (309)
+# Endpoints da API (320)
 
 Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos da categoria APIs que não estão aqui são conceituais (webhooks, autenticação, exemplos).
 
@@ -72,6 +72,15 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 | POST | `https://api2.chatmasterveloz.com/api/gravacoes/{gravacaoId}/transcrever` | [API Pedir a Transcrição de uma Gravação](api/api-pedir-a-transcricao-de-uma-gravacao.md) |
 | GET | `https://api2.chatmasterveloz.com/api/gravacoes/{gravacaoId}/transcricao?formato={formatoDaTranscricao}` | [API Obter a Transcrição de uma Gravação](api/api-obter-a-transcricao-de-uma-gravacao.md) |
 | GET | `https://api2.chatmasterveloz.com/api/gravacoes?pageNumber={pageNumber}&de={dataInicio}&ate={dataFim}&origem={origemDaGravacao}&ticketId={ticketId}&chatId={chatId}&estado={estadoDaGravacao}&busca={busca}` | [API Listar Gravações](api/api-listar-gravacoes.md) |
+| GET | `https://api2.chatmasterveloz.com/api/instagram/contas` | [API Listar Contas do Instagram](api/api-listar-contas-do-instagram.md) |
+| POST | `https://api2.chatmasterveloz.com/api/instagram/legenda` | [API Gerar Legenda do Instagram com IA](api/api-gerar-legenda-do-instagram-com-ia.md) |
+| POST | `https://api2.chatmasterveloz.com/api/instagram/midia` | [API Enviar Mídia para Publicação do Instagram](api/api-enviar-midia-para-publicacao-do-instagram.md) |
+| GET | `https://api2.chatmasterveloz.com/api/instagram/publicacoes` | [API Listar Publicações do Instagram](api/api-listar-publicacoes-do-instagram.md) |
+| POST | `https://api2.chatmasterveloz.com/api/instagram/publicacoes` | [API Criar Publicação no Instagram](api/api-criar-publicacao-no-instagram.md) |
+| DELETE | `https://api2.chatmasterveloz.com/api/instagram/publicacoes/{publicacaoId}` | [API Deletar Publicação do Instagram](api/api-deletar-publicacao-do-instagram.md) |
+| GET | `https://api2.chatmasterveloz.com/api/instagram/publicacoes/{publicacaoId}` | [API Obter uma Publicação do Instagram](api/api-obter-uma-publicacao-do-instagram.md) |
+| PUT | `https://api2.chatmasterveloz.com/api/instagram/publicacoes/{publicacaoId}` | [API Atualizar Publicação do Instagram](api/api-atualizar-publicacao-do-instagram.md) |
+| POST | `https://api2.chatmasterveloz.com/api/instagram/publicacoes/{publicacaoId}/publicar` | [API Publicar Agora no Instagram](api/api-publicar-agora-no-instagram.md) |
 | POST | `https://api2.chatmasterveloz.com/api/isValid` | [API Validar Contato](api/api-validar-contato.md) |
 | GET | `https://api2.chatmasterveloz.com/api/janela?number=5511955892164` | [API Janela de Atendimento pelo Número](api/api-janela-de-atendimento-pelo-numero.md) |
 | POST | `https://api2.chatmasterveloz.com/api/login-automatico` | [API Gerar Link de Login Automático](api/api-gerar-link-de-login-automatico.md) |
@@ -269,6 +278,8 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 | DELETE | `https://api2.chatmasterveloz.com/api/ticket-quadros/{quadroId}` | [API Deletar Quadro](api/api-deletar-quadro.md) |
 | GET | `https://api2.chatmasterveloz.com/api/ticket-quadros/{quadroId}` | [API Obter um Quadro](api/api-obter-um-quadro.md) |
 | PUT | `https://api2.chatmasterveloz.com/api/ticket-quadros/{quadroId}` | [API Atualizar Quadro](api/api-atualizar-quadro.md) |
+| POST | `https://api2.chatmasterveloz.com/api/ticket-quadros/{quadroId}/atendentes/{atendenteId}/disparo` | [API Enviar Mensagem a Todos os Atendimentos de um Atendente](api/api-enviar-mensagem-a-todos-os-atendimentos-de-um-atendente.md) |
+| GET | `https://api2.chatmasterveloz.com/api/ticket-quadros/{quadroId}/atendentes/{atendenteId}/disparo/previa` | [API Conferir Quem Recebe a Mensagem a Todos os Atendimentos de um Atendente](api/api-conferir-quem-recebe-a-mensagem-a-todos-os-atendimentos-de-um-atendente.md) |
 | POST | `https://api2.chatmasterveloz.com/api/ticket-quadros/{quadroId}/colunas` | [API Criar Coluna do Quadro](api/api-criar-coluna-do-quadro.md) |
 | PUT | `https://api2.chatmasterveloz.com/api/ticket-quadros/{quadroId}/colunas/ordem` | [API Reordenar Colunas do Quadro](api/api-reordenar-colunas-do-quadro.md) |
 | GET | `https://api2.chatmasterveloz.com/api/ticket-quadros/{quadroId}/regras` | [API Listar Regras da Equipe do Quadro](api/api-listar-regras-da-equipe-do-quadro.md) |

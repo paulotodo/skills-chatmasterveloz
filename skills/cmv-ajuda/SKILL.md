@@ -5,7 +5,7 @@ description: "Use para dúvidas de uso do painel do Chat Master Veloz (chatmaste
 
 # Ajuda do Chat Master Veloz
 
-Esta skill responde dúvidas de uso do Chat Master Veloz (CMV) com base na cópia da Central de Ajuda que está em `references/docs/`: 525 artigos (508 de recursos, 14 de trilhas, 3 fora do menu) e a lista de vídeos, copiados em 25/11/2026. Quem pergunta costuma ser administrador, supervisor ou atendente sem formação técnica. Em `references/docs/revendedor/` fica a documentação do revendedor (o Super Admin, dono da instância), usada como diz a seção "Cliente ou revendedor".
+Esta skill responde dúvidas de uso do Chat Master Veloz (CMV) com base na cópia da Central de Ajuda que está em `references/docs/`: 562 artigos (546 de recursos, 14 de trilhas, 2 fora do menu) e a lista de vídeos, copiados em 30/11/2026. Quem pergunta costuma ser administrador, supervisor ou atendente sem formação técnica. Em `references/docs/revendedor/` fica a documentação do revendedor (o Super Admin, dono da instância), usada como diz a seção "Cliente ou revendedor".
 
 A documentação é grande. Ler tudo gasta contexto e não melhora a resposta: o trabalho é achar o artigo certo, ler o trecho que responde e passar isso adiante em linguagem simples, dizendo de onde veio.
 
@@ -59,7 +59,7 @@ Para "como faço", o `[RESUMO]` mais a seção do passo costumam bastar. Para "p
 
 ### 4. Confira atualizações e divergências
 
-Os artigos `recursos/atualizacoes-AAAA-MM-DD.md` registram o que mudou a cada dia, e nem toda mudança foi levada ao artigo do recurso. Quando o assunto for IA, PDV, CRM, FlowBuilder, conexões, Dashboard, Consultório ou algo que a pessoa chama de "novo", busque também nas atualizações. Busque pelo nome do recurso ou do botão ("Clonar conexão", "Limitador de Mensagens"), não por um termo genérico: "QR Code", por exemplo, aparece nas atualizações quase só em assuntos do PDV e traz ruído. Se a atualização e o artigo divergirem, vale a atualização: diga isso e cite a data. Cada nota diz a partir de qual versão vale ("WS-…"), e a versão instalada aparece no fim do menu do ícone do perfil, no topo da tela, na linha **Versão:**: se a pessoa não acha uma novidade, peça a versão antes de procurar permissão ou plano. Visto em 25/11/2026: um painel na WS-30.141.0, a versão da nota de 20/11/2026, tinha o **Setor padrão para grupos** e a visão **Atendentes** do Quadro, e não tinha o campo **Busca das respostas rápidas** nem a opção **Operador vê os grupos do setor atribuídos a outros?**, que são da nota de 24/11/2026 (WS-30.194.0). Atualizado no mesmo dia para a WS-30.215.0, o mesmo painel passou a mostrar os dois. O módulo **Serviços** e o **ESPIAR** do Dashboard são da nota de 23/11/2026 (WS-30.189.0); a Gráfica, as **Automações do Instagram** e o **Enviado automaticamente**, da nota de 25/11/2026 (WS-30.214.0).
+Os artigos `recursos/atualizacoes-AAAA-MM-DD.md` registram o que mudou a cada dia, e nem toda mudança foi levada ao artigo do recurso. Quando o assunto for IA, PDV, CRM, FlowBuilder, conexões, Dashboard, Consultório, Reservas, Projetos, Serviços ou algo que a pessoa chama de "novo", busque também nas atualizações. Busque pelo nome do recurso ou do botão ("Clonar conexão", "Limitador de Mensagens"), não por um termo genérico: "QR Code", por exemplo, aparece nas atualizações quase só em assuntos do PDV e traz ruído. Se a atualização e o artigo divergirem, vale a atualização: diga isso e cite a data. Cada nota diz a partir de qual versão vale ("WS-…"), e a versão instalada aparece no fim do menu do ícone do perfil, no topo da tela, na linha **Versão:**: se a pessoa não acha uma novidade, peça a versão antes de procurar permissão ou plano. Visto em 25/11/2026: um painel na WS-30.141.0, a versão da nota de 20/11/2026, tinha o **Setor padrão para grupos** e a visão **Atendentes** do Quadro, e não tinha o campo **Busca das respostas rápidas** nem a opção **Operador vê os grupos do setor atribuídos a outros?**, que são da nota de 24/11/2026 (WS-30.194.0). Atualizado no mesmo dia para a WS-30.215.0, o mesmo painel passou a mostrar os dois. O módulo **Serviços** e o **ESPIAR** do Dashboard são da nota de 23/11/2026 (WS-30.189.0); a Gráfica, as **Automações do Instagram** e o **Enviado automaticamente**, da nota de 25/11/2026 (WS-30.214.0). As notas de 26 a 30/11/2026 valem, nessa ordem, a partir da WS-30.225.0, WS-30.236.0, WS-30.242.0, WS-30.289.0 e WS-30.305.0: o **Custo Meta** e a visão **Gestor** da Agenda de reservas são da nota de 29/11/2026; o **Meu dia** e a busca com **Ctrl+K**, da de 30/11/2026. O que ainda só está nas notas fica na tabela do fim de `references/mapa-por-objetivo.md`.
 
 Dois artigos do mesmo assunto também podem dar passos diferentes (o caso conhecido é reconectar o WhatsApp por QR Code: veja "Armadilhas"). A documentação não diz qual dos dois vale, então não funda os dois num procedimento único como se ele estivesse documentado. Apresente os dois caminhos, cada um com a sua fonte, comece pelo menos destrutivo (o que não apaga sessão, conexão nem dados) e diga que a documentação diverge.
 
@@ -88,12 +88,12 @@ As duas documentações divergem em alguns pontos, listados no fim de `reference
 | `references/mapa-por-objetivo.md` | "Quero fazer isto" → artigos, para os pedidos mais comuns |
 | `references/glossario.md` | O que significa cada termo do produto, com o artigo de origem |
 | `references/liberar-recursos.md` | Recurso → opção do plano que o libera, o que mais o Super Admin liga, o que fica com a empresa e os artigos; no fim, os pontos em que as duas documentações divergem |
-| `references/docs/revendedor/INDICE-recursos.md` | Documentação do revendedor, 80 artigos: Como Habilitar (um artigo por recurso), as telas de Configurações do Super Admin (Plataforma, Empresas, Planos, Tokens de IA, Cores, Logotipos) e Downloads |
+| `references/docs/revendedor/INDICE-recursos.md` | Documentação do revendedor, 84 artigos: Como Habilitar (um artigo por recurso), as telas de Configurações do Super Admin (Plataforma, Empresas, Planos, Monte seu plano, Tokens de IA, Cores, Logotipos) e Downloads |
 | `references/docs/revendedor/INDICE-trilhas.md` | A trilha Meta do revendedor, 10 artigos: API Oficial Nativa, Portfólio Empresarial, Tech Provider, análise do app, qualidade e limite de envio, bloqueio |
 | `references/docs/00-LEIA-PRIMEIRO.md` | Convenções dos artigos (ver aviso abaixo) |
-| `references/docs/INDICE-recursos.md` | Os 508 artigos de recursos, na hierarquia do menu do site |
+| `references/docs/INDICE-recursos.md` | Os 546 artigos de recursos, na hierarquia do menu do site |
 | `references/docs/INDICE-trilhas.md` | As 3 trilhas (14 artigos), em ordem de leitura |
-| `references/docs/INDICE-outros.md` | 3 artigos que não estão em nenhum menu |
+| `references/docs/INDICE-outros.md` | 2 artigos que não estão em nenhum menu |
 | `references/docs/INDICE.md` | Lista corrida de tudo, título e caminho |
 | `references/docs/videos.md` | 17 vídeos tutoriais no YouTube |
 
@@ -110,7 +110,7 @@ Os arquivos de entrada ficam em `references/docs/recursos/`. A coluna "Artigos" 
 | Meu Perfil | `meu-perfil.md` | 6 | status, senha, recuperar senha, favoritos, busca no menu |
 | Chats / Tickets | `chats-tickets.md` | 20 | ticket × protocolo, Aguardando × Atendendo, transferir, devolver, encerrar, editar mensagem enviada, videochamada, alertas vermelhos, Pesquisar, Gestão de atendimentos |
 | Atendimento Otimizado | `atendimento-otimizado.md` | 13 | mensagens de ausência, encerramento e aniversário, Mustaches, Mover após, inatividade, Avise-me, Siga-me, Avaliações, carteira, rodízio por Setores |
-| Quadro de atendimentos | `quadro-de-atendimentos.md` | 6 | colunas, visão por tags, regras, permissões |
+| Quadro de atendimentos | `quadro-de-atendimentos.md` | 7 | colunas, visão por tags, visão por atendente, regras, permissões |
 | Dashboard | `dashboard.md` | 18 | números de agora e do período, filtros, metas e limites, relatórios, alertas, resumo automático, Meus números do atendente |
 | E-mails | `e-mails.md` | 7 | contas, escrever e responder, caixa compartilhada, permissões |
 | Mail Marketing | `mail-marketing.md` | 9 | e-mail em massa: listas, modelos, campanhas de e-mail, relatório, descadastros |
@@ -118,23 +118,24 @@ Os arquivos de entrada ficam em `references/docs/recursos/`. A coluna "Artigos" 
 | Rodízios | `rodizios.md` | 3 | cadastro de rodízios, relatório |
 | Contatos | `contatos.md` | 11 | adicionar, editar, bloquear, importar, exportar |
 | Tags | `tags.md` | 10 | tipos de tag, Kanban de Tags, Pixel Meta, remarketing |
-| Respostas Rápidas | `respostas-rapidas.md` | 10 | visão geral da tela, texto, mídia, contato, localização, fluxo |
+| Respostas Rápidas | `respostas-rapidas.md` | 11 | visão geral da tela, permissões, texto, mídia, contato, localização, fluxo |
 | Links de agendamento | `links-de-agendamento.md` | 1 | página em que o cliente marca reunião; a reunião entra nas Tarefas |
 | Agendamentos | `agendamentos.md` | 5 | mensagens programadas |
 | Campanhas | `campanhas.md` | 5 | configurar, listas, nova campanha (um artigo por canal) |
-| Conexões | `conexoes.md` | 39 | WhatsApp oficial (templates, forma de pagamento, nome de exibição, qualidade e limite, erros de entrega) e por QR Code, Instagram, Messenger, Web Chat, Chat Externo, migrar, Concatenador |
+| Conexões | `conexoes.md` | 41 | WhatsApp oficial (templates, forma de pagamento, nome de exibição, qualidade e limite, erros de entrega) e por QR Code, Instagram (com as Automações do Instagram), Messenger, Web Chat, Chat Externo, Telegram, migrar, Concatenador |
 | Setores & Chatbot | `setores-e-chatbot.md` | 9 | abas do Setor, categorias, menu do chatbot na conexão |
 | FlowBuilder Nativo | `flowbuilder.md` | 61 | editor, 9 pontos de entrada (`gatilho-via-*.md`), blocos (`bloco-*.md` e `reservas-agendar-no-fluxo.md`) |
 | Equipe | `equipe.md` | 11 | tipos de perfil, abas do cadastro, permissões, ações sobre o usuário, Registro de Atividades |
 | Chat Interno | `chat-interno.md` | 2 | conversas e chamadas entre a equipe |
 | Gravações das Chamadas | `gravacoes-das-chamadas.md` | 1 | página Gravações |
-| Configurações | `configuracoes.md` | 31 | busca de opção, uma entrada por aba de Configurações › Opções (Geral, Atendimento, Contatos, Automação, Chamadas, Vendas, Integrações e segurança) e suas seções, armazenamento remoto, webhooks, 2FA, Token da Empresa |
-| Tarefas | `tarefas.md` | 10 | criar, editar, comentar, compartilhar, concluir, avisos ao cliente |
+| Configurações | `configuracoes.md` | 41 | busca de opção, uma entrada por aba de Configurações › Opções (Geral, Atendimento, Contatos, Automação, Chamadas, Vendas, Integrações e segurança) e suas seções, IA que vende pelo PDV, MCP (assistentes de IA, 9 artigos a partir de `mcp-assistentes-de-ia.md`), armazenamento remoto, webhooks, 2FA, Token da Empresa |
+| Tarefas | `tarefas.md` | 13 | criar, editar, comentar, compartilhar, concluir, cronômetro, convidados externos, avisos ao cliente, avisos das minhas tarefas no WhatsApp |
 | Projetos | `projetos.md` | 8 | modelos, criar projeto, quadro do projeto, avisos ao cliente |
 | CRM | `crm.md` | 32 | funis, oportunidades, Board, propostas, relatórios, ranking, Minha evolução |
 | PDV | `pdv.md` | 25 | produtos, caixa, balcão, pedido na conversa, pagamentos, entregas, setores de produção, clientes, cardápio, mesas e conta da mesa, reservas de mesa, garçom, loja |
 | Consultório | `consultorio.md` | 23 | clínica: cadastros, agenda, recepção, pacientes, prontuário, documentos e receitas, cobrança, teleconsulta, repasse |
-| Reservas | `reservas.md` | 20 | profissional, mesa, sala ou quarto com hora marcada ou diária: agenda, página do cliente, lista de espera, pagamento, pacotes |
+| Reservas | `reservas.md` | 21 | profissional, mesa, sala ou quarto com hora marcada ou diária: agenda, página do cliente, uma página por profissional, lista de espera, pagamento, pacotes |
+| Serviços | `servicos.md` | 15 | ordem de serviço de assistência técnica e oficina, ou pedido de gráfica: configuração, catálogo, orçamento, página do cliente, prova da arte, pagamentos, comprovantes, agenda, avisos |
 | Gerenciador de Arquivos | `gerenciador-de-arquivos.md` | 1 | biblioteca de arquivos da empresa |
 | Inteligência Artificial | `inteligencia-artificial.md` | 11 | pré-requisitos, transcrição, análise, GPT Assistant e Base de Conhecimento, Sugestão de resposta, Copiloto |
 | Assistente de IA | `assistente-de-ia.md` | 4 | perguntas sobre os dados da plataforma (atendimentos, CRM, reservas, vendas perdidas) |
@@ -147,7 +148,7 @@ Os arquivos de entrada ficam em `references/docs/recursos/`. A coluna "Artigos" 
 | Aplicativo | `aplicativo.md` | 3 | PWA, notificações push |
 | Vídeos | `../videos.md` | 1 | lista de vídeos |
 | Contato para Suporte | `contato-para-suporte.md` | 1 | canal do suporte |
-| Atualizações | `atualizacoes.md` | 42 | 2 índices de mês e 39 dias |
+| Atualizações | `atualizacoes.md` | 47 | 2 índices de mês e 44 dias |
 
 ### Para quem está começando
 
@@ -155,15 +156,15 @@ Os arquivos de entrada ficam em `references/docs/recursos/`. A coluna "Artigos" 
 
 ### Dúvidas e problemas
 
-- **Problema / Solução** tem só 7 artigos e **Perguntas Frequentes**, só 1. A maior parte das respostas a "por que não funciona" está nos blocos `[DUVIDAS]` (405 artigos) e `[ERROS]` (125 artigos) do artigo de cada recurso.
+- **Problema / Solução** tem só 7 artigos e **Perguntas Frequentes**, só 1. A maior parte das respostas a "por que não funciona" está nos blocos `[DUVIDAS]` (438 artigos) e `[ERROS]` (136 artigos) do artigo de cada recurso.
 - "Vermelho" são dois sintomas diferentes; pergunte qual, se não estiver claro. **Recado vermelho dentro da conversa** é erro de envio: `recursos/alertas-vermelhos-no-chat.md` lista os textos, a maioria em inglês. **Conversas com fundo vermelho na lista** é conexão desconectada, segundo `recursos/conexao-desconectada.md`: vá para a linha "Conexão caiu" da tabela em "Armadilhas".
 - Pessoa que não consegue entrar: `recursos/usuario-nao-consegue-entrar-na-plataforma.md`.
 - Mensagem ou template do WhatsApp Oficial que não chega ao cliente: `recursos/erros-de-entrega-do-whatsapp-oficial.md` (códigos de erro da Meta) e `recursos/template-recusado-pausado-ou-desabilitado.md`.
-- "A tela está vazia" ou "o item não aparece": quase sempre é permissão. Veja `recursos/tipos-de-perfil.md` e o artigo de permissões do módulo (em `recursos/`: `permissoes-configuracoes.md`, `permissoes-dashboard.md`, `permissoes-e-mails.md`, `permissoes-mail-marketing.md`, `permissoes-pdv.md`, `permissoes-consultorio.md`, `permissoes-reservas.md`, `permissoes-projetos.md`, `permissoes-avaliacao-pela-ia.md`, `permissoes-quadro-de-atendimentos.md`, `quem-visualiza-o-que-no-crm.md`). Se o item não existe nem para o administrador, a causa costuma ser o plano ou uma trava do cadastro da empresa: `references/liberar-recursos.md` diz, recurso por recurso, qual opção libera e o que mais precisa estar ligado. Antes disso, o campo **Buscar no menu…**, no topo do menu lateral, mostra se o item existe no menu da pessoa (`recursos/busca-no-menu.md`).
+- "A tela está vazia" ou "o item não aparece": quase sempre é permissão. Veja `recursos/tipos-de-perfil.md` e o artigo de permissões do módulo (em `recursos/`: `permissoes-configuracoes.md`, `permissoes-dashboard.md`, `permissoes-e-mails.md`, `permissoes-mail-marketing.md`, `permissoes-pdv.md`, `permissoes-consultorio.md`, `permissoes-reservas.md`, `permissoes-projetos.md`, `permissoes-avaliacao-pela-ia.md`, `permissoes-quadro-de-atendimentos.md`, `permissoes-respostas-rapidas.md`, `permissoes-servicos.md`, `permissoes-mcp-assistentes-de-ia.md`, `quem-visualiza-o-que-no-crm.md`). Se o item não existe nem para o administrador, a causa costuma ser o plano ou uma trava do cadastro da empresa: `references/liberar-recursos.md` diz, recurso por recurso, qual opção libera e o que mais precisa estar ligado. Antes disso, o campo **Buscar no menu…**, no topo do menu lateral, mostra se o item existe no menu da pessoa (`recursos/busca-no-menu.md`; a nota de 30/11/2026 passou a chamá-lo de **Buscar no menu e no sistema…**, e ele mostra primeiro os itens do menu).
 
 ### O que mudou
 
-`recursos/atualizacoes.md` → índice do mês (`atualizacoes-2026-11.md`, `atualizacoes-2026-10.md`) → um arquivo por dia, de 15/10/2026 a 25/11/2026. Para "o que mudou esta semana", liste os arquivos dos dias e leia o topo de cada um (Novidades, Melhorias, Correções). A seção "O que você precisa fazer", no fim, diz se a mudança exige ação. Não há registro anterior a 15/10/2026 nem posterior à data da cópia: diga isso se perguntarem.
+`recursos/atualizacoes.md` → índice do mês (`atualizacoes-2026-11.md`, `atualizacoes-2026-10.md`) → um arquivo por dia, de 15/10/2026 a 30/11/2026. Para "o que mudou esta semana", liste os arquivos dos dias e leia o topo de cada um (Novidades, Melhorias, Correções). A seção "O que você precisa fazer", no fim, diz se a mudança exige ação. Não há registro anterior a 15/10/2026 nem posterior à data da cópia: diga isso se perguntarem.
 
 ### Vídeos
 
@@ -175,9 +176,9 @@ Nesta seção, arquivo citado sem pasta está em `references/docs/recursos/`.
 
 **A linha "Menu" do cabeçalho é o caminho na Central de Ajuda, não no painel.** "Atendimento Otimizado", por exemplo, não é um menu do painel. O caminho que a pessoa vai clicar está no corpo do artigo, escrito de dois jeitos conforme o artigo: "Acesse o menu **Conexões  ›  editar a Conexão**…" ou "menu → Conexões > Editar > Mensagens". Passe adiante o do corpo.
 
-**O nome da área na ajuda nem sempre é o nome do menu no painel.** Confirmados nos artigos: GPT Assistant → menu **Prompts OPEN.AI**; pesquisar atendimentos → menu **Pesquisar**; Gravações das Chamadas → menu **Gravações**. As gravações das ligações do PABX são outro recurso e vão para o menu **Chamadas**, não para o **Gravações** (`revendedor/recursos/como-habilitar-gravacoes-no-pabx.md`); a Central só traz **Chamadas** como item do menu do administrador e do supervisor, em `tipos-de-perfil.md`, sem artigo de uso. Há dois itens **Categorias** no painel: um para Setores (`categorias-de-setores.md`), outro para fluxos (`categorias-de-fluxos.md`).
+**O nome da área na ajuda nem sempre é o nome do menu no painel.** Confirmados nos artigos: GPT Assistant → menu **Prompts OPEN.AI**; pesquisar atendimentos → menu **Pesquisar**; Gravações das Chamadas → menu **Gravações**; Posts do Instagram → menu **Posts Instagram**. As gravações das ligações do PABX são outro recurso e vão para o menu **Chamadas**, não para o **Gravações** (`revendedor/recursos/como-habilitar-gravacoes-no-pabx.md`); a Central só traz **Chamadas** como item do menu do administrador e do supervisor, em `tipos-de-perfil.md`, sem artigo de uso. Há dois itens **Categorias** no painel: um para Setores (`categorias-de-setores.md`), outro para fluxos (`categorias-de-fluxos.md`).
 
-**Algumas telas não estão no menu lateral.** Gestão de Templates, Limitador de Mensagens, Concatenador, Modo Híbrido e Perfil do número abrem por botões no card da conexão. O Relatório do Rodízio abre pelo botão **Ver relatório** na tela Rodízios, que só aparece com a opção **Exibir o Relatório do Rodízio (botão Ver relatório, na tela Rodízios)?** em **Sim** em Configurações › Opções › Atendimento, seção Distribuição e rodízio (`relatorio-do-rodizio.md`).
+**Algumas telas não estão no menu lateral.** Gestão de Templates, Limitador de Mensagens, Concatenador, Modo Híbrido e Perfil do número abrem por botões no card da conexão. O **Guia do MCP** e a **Atividade do MCP** abrem pelos botões **Abrir o guia do MCP** e **Ver a atividade e as aprovações**, na seção **MCP (assistentes de IA)** de Configurações › Opções › Integrações e segurança; quem não tem a seção abre pelos endereços `/guia-do-mcp` e `/atividade-do-mcp` do painel (`visao-geral-mcp-assistentes-de-ia.md`, `permissoes-mcp-assistentes-de-ia.md`). O Relatório do Rodízio abre pelo botão **Ver relatório** na tela Rodízios, que só aparece com a opção **Exibir o Relatório do Rodízio (botão Ver relatório, na tela Rodízios)?** em **Sim** em Configurações › Opções › Atendimento, seção Distribuição e rodízio (`relatorio-do-rodizio.md`).
 
 **Um mesmo assunto, um artigo por canal.** Misturar os dois dá instrução errada:
 
@@ -200,18 +201,18 @@ Janela de atendimento, templates e Limitador só existem na conexão oficial. Em
 - Web Chat (código colado no site) × Chat Externo (página aberta por link) × Modo Alternativo (continua numa página a conversa que começou no WhatsApp Oficial).
 - Avaliações (o cliente dá a nota) × Avaliação pela IA (a IA dá a nota) × Análise de Atendimento.
 - Rodízios (menu, usado pelo bloco Rodízio do fluxo) × Rodízio de Atendimento (montado com dois Setores).
-- Agendamentos (mensagem programada) × Links de agendamento (o cliente marca uma reunião) × Reservas (módulo de hora marcada ou diária) × Reservas de mesa (PDV) × Agenda do Consultório × aba **Agenda** dos Serviços (módulo de ordens de serviço, só nas notas de 23 e 25/11/2026).
-- Campanhas × Mail Marketing (e-mail em massa); GPT Assistant (responde clientes) × Assistente de IA (responde perguntas da equipe sobre os dados) × Conexão com assistentes de IA (o assistente que a empresa já usa, ligado à plataforma por MCP; sem artigo, está nas notas e no **Guia do MCP** do painel: linha do MCP em `references/mapa-por-objetivo.md`); Dashboard × Dashboard (legado), que conta diferente.
-- Token da Conexão × Token da Empresa; Produtos do CRM × Produtos do PDV; Tarefas × tarefas de um Projeto × Atividades da Oportunidade.
+- Agendamentos (mensagem programada) × Links de agendamento (o cliente marca uma reunião) × Reservas (módulo de hora marcada ou diária) × Reservas de mesa (PDV) × Agenda do Consultório × aba **Agenda** dos Serviços (módulo de ordens de serviço: `agenda-dos-servicos.md`).
+- Campanhas × Mail Marketing (e-mail em massa); GPT Assistant (responde clientes) × Assistente de IA (responde perguntas da equipe sobre os dados) × MCP (assistentes de IA), que as notas chamam de Conexão com assistentes de IA (o assistente que a empresa já usa, ligado à plataforma por MCP: `mcp-assistentes-de-ia.md` e a linha do MCP em `references/mapa-por-objetivo.md`); Dashboard × Dashboard (legado), que conta diferente.
+- Token da Conexão × Token da Empresa × token do MCP (o acesso de um assistente de IA, gerado para um usuário: `tokens-do-mcp.md`); Produtos do CRM × Produtos do PDV; Tarefas × tarefas de um Projeto × Atividades da Oportunidade.
 - `X.md` × `X-em-configuracoes.md`: o primeiro explica o recurso, o segundo descreve a aba ou a seção em Configurações › Opções. Ex.: `avaliacoes.md` × `avaliacoes-em-configuracoes.md`; `carteira-de-clientes.md` × `contatos-em-configuracoes.md` (seção Carteiras de Clientes); `mensagem-de-aniversario.md` × `mensagens-automaticas-em-configuracoes.md`.
 
-**Três artigos ficam em `outros/` e não aparecem em `INDICE-recursos.md`:** Adicionar Tag, Tipos de Tags e Telegram. Por isso as buscas incluem `outros`.
+**Dois artigos ficam em `outros/` e não aparecem em `INDICE-recursos.md`:** Adicionar Tag e Tipos de Tags. Por isso as buscas incluem `outros`. O do Telegram, que ficava ali, agora é `telegram.md`, em `recursos/`.
 
-**Busca com e sem acento.** O texto dos artigos tem acento; os nomes de arquivo, não. `grep -i 'rodizio'` acha 7 artigos, `grep -i 'rodízio'` acha 35. Busque com acento ou com `rod[ií]zio`. Termos curtos casam dentro de outras palavras: use `grep -w`.
+**Busca com e sem acento.** O texto dos artigos tem acento; os nomes de arquivo, não. `grep -i 'rodizio'` acha 7 artigos, `grep -i 'rodízio'` acha 37. Busque com acento ou com `rod[ií]zio`. Termos curtos casam dentro de outras palavras: use `grep -w`.
 
 **Mensagens de erro vêm em inglês.** Busque o texto exato com `grep -F`, sem traduzir.
 
-**Os artigos usam palavras diferentes para a mesma coisa.** Parte deles diz "Fila" ou "Departamento", parte diz "Setor". A aba da conexão aparece como "Setores & Tempos" em 15 artigos e como "Filas & Tempos" em 1. `setores-e-chatbot.md` diz que hoje a plataforma chama de **Setor** em todo lugar (a palavra "fila" fica para o sentido de espera); "Filas & Tempos" é o nome antigo, que sobrou em `encerrar-por-inatividade.md`. Ao responder, use **Setor** e **Setores & Tempos**, e avise do nome antigo quando o artigo lido ainda o usar. Os títulos em `videos.md` também usam nomes diferentes dos artigos ("Filas & Chatbot"). A tela também escreve diferente dos artigos no nome do FlowBuilder (visto na tela em 25/11/2026, WS-30.215.0): os artigos dizem seção **Bot e FlowBuilder Nativo**, opção **Concatenação no FlowBuilder Nativo?** e selo **FlowBuilder Nativo** no card do Setor; a tela mostra **Bot e FlowBuilder**, **Concatenação no Flowbuilder?** e o selo **FlowBuilder**. O item de menu é **FlowBuilder Nativo**. Nesses três, diga os dois nomes.
+**Os artigos usam palavras diferentes para a mesma coisa.** Parte deles diz "Fila" ou "Departamento", parte diz "Setor". A aba da conexão aparece como "Setores & Tempos" em 16 artigos e como "Filas & Tempos" em 1. `setores-e-chatbot.md` diz que hoje a plataforma chama de **Setor** em todo lugar (a palavra "fila" fica para o sentido de espera); "Filas & Tempos" é o nome antigo, que sobrou em `encerrar-por-inatividade.md`. Ao responder, use **Setor** e **Setores & Tempos**, e avise do nome antigo quando o artigo lido ainda o usar. Os títulos em `videos.md` também usam nomes diferentes dos artigos ("Filas & Chatbot"). A tela também escreve diferente dos artigos no nome do FlowBuilder (visto na tela em 25/11/2026, WS-30.215.0): os artigos dizem seção **Bot e FlowBuilder Nativo**, opção **Concatenação no FlowBuilder Nativo?** e selo **FlowBuilder Nativo** no card do Setor; a tela mostra **Bot e FlowBuilder**, **Concatenação no Flowbuilder?** e o selo **FlowBuilder**. O item de menu é **FlowBuilder Nativo**. Nesses três, diga os dois nomes.
 
 **Os artigos quase não têm links entre si.** Quando um artigo manda ver outro pelo nome ("saiba como em Pré-Requisitos de IA"), ache-o pelo título no índice.
 
@@ -242,8 +243,9 @@ Janela de atendimento, templates e Limitador só existem na conexão oficial. Em
 | distribuição automática | Rodízio | `rodizios.md` |
 | indicadores, métricas do atendimento, painel de números | Dashboard; para o atendente, Meus números | `dashboard.md`, `meus-numeros-do-atendente.md` |
 | e-mail marketing, newsletter, e-mail em massa | Mail Marketing | `mail-marketing.md` |
-| marcar horário, agenda online | depende do que se marca: reunião (Links de agendamento), consulta (Consultório), mesa, sala, quarto ou serviço (Reservas), horário na assistência técnica ou oficina (Serviços, só na nota de 23/11/2026). Pergunte | `links-de-agendamento.md`, `consultorio.md`, `reservas.md`, `atualizacoes-2026-11-23.md` |
-| ordem de serviço, OS, assistência técnica, oficina, gráfica, prova da arte | Serviços, módulo novo que só está nas notas: veja a tabela de novidades no fim de `references/mapa-por-objetivo.md` | `atualizacoes-2026-11-23.md`, `atualizacoes-2026-11-25.md` |
+| marcar horário, agenda online | depende do que se marca: reunião (Links de agendamento), consulta (Consultório), mesa, sala, quarto ou serviço (Reservas), horário na assistência técnica, oficina ou gráfica (aba Agenda dos Serviços). Pergunte | `links-de-agendamento.md`, `consultorio.md`, `reservas.md`, `agenda-dos-servicos.md` |
+| ordem de serviço, OS, assistência técnica, oficina, gráfica, pedido da gráfica, prova da arte | Serviços. Petshop, banho e tosa e balanças são tipos de negócio dos Serviços que só estão na nota de 30/11/2026 | `servicos.md`, `ordem-de-servico.md`, `doctermoservicos-na-grafica.md`, `atualizacoes-2026-11-30.md` |
+| ligar o Claude ou o ChatGPT na empresa, conector, MCP, token do assistente | MCP (assistentes de IA); nas notas, Conexão com assistentes de IA | `mcp-assistentes-de-ia.md`, `conectar-um-assistente-ao-mcp.md` |
 | boas-vindas | Mensagem de saudação | `chatbot-e-menu-de-setores-na-conexao.md`, `aba-mensagens-em-setores-e-chatbot.md` |
 | aplicativo, app | PWA | `aplicativo.md` |
 | chat do site, widget | Web Chat ou Chat Externo | `web-chat.md`, `chat-externo.md` |

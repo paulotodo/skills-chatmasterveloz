@@ -76,6 +76,16 @@ Ao restaurar, a plataforma pede confirmação: *O fluxo atual será substituído
 
 Use **Versões** para voltar a um ponto anterior depois de salvar. Antes de salvar, quem desfaz é o **Desfazer (Ctrl+Z)**.
 
+## Rascunho deixado pelo assistente de IA
+
+Quando a sua empresa usa um assistente de IA conectado pelo MCP, ele cria e ajusta fluxos só como rascunho, e o editor avisa no topo:
+
+🔘 **Fluxo criado pelo assistente:** *"Este fluxo foi criado pelo assistente em [data e hora] e está inativo. Revise e salve; para valer, ligue-o a um setor."*
+
+🔘 **Fluxo em uso ajustado pelo assistente:** *"O assistente deixou um rascunho deste fluxo em [data e hora] ([quem]). O fluxo em uso não mudou: abra o rascunho para revisar e salve para publicar."*, com os botões **ABRIR O RASCUNHO** e **DESCARTAR**.
+
+Enquanto ninguém salva, o fluxo que atende os clientes continua o mesmo.
+
 ## Se você sair sem salvar
 
 Sair do editor sem clicar em **SALVAR FLUXO** não grava nada: o fluxo que atende os clientes continua sendo o último salvo. Se você tentar fechar a aba ou sair da página com mudanças não salvas, o navegador pergunta se quer mesmo sair.

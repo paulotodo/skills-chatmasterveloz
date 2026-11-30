@@ -20,6 +20,8 @@ O aviso é enviado toda vez que um atendimento daquele Setor:
 
 ◽ ganha uma **mensagem interna** ou uma linha no **Registro do atendimento**.
 
+◽ recebe a **resposta do cliente depois do encerramento**, com o retorno ao mesmo atendente ligado, ou tem o **prazo desse retorno** terminado sem o cliente responder.
+
 ⚠️ **Com o webhook da Conexão ligado ao mesmo tempo, a mensagem é avisada duas vezes.** Enquanto o atendimento está no Setor escolhido, os dois disparam; fora dele, só o da Conexão. Os dois avisos da mesma mensagem chegam com o mesmo `eventoId`, e é por ele que o seu sistema descarta o repetido.
 
 ## Onde ligar
@@ -32,7 +34,7 @@ Esse endereço precisa aceitar **POST** com corpo em JSON.
 
 ## O campo que separa um aviso do outro
 
-Tudo chega no mesmo endereço, e é o **`acao`** que diz o que aconteceu:                              
+Tudo chega no mesmo endereço, e é o **`acao`** que diz o que aconteceu:                                      
 
 | `acao` | O que aconteceu |
 |---|---|
@@ -41,10 +43,16 @@ Tudo chega no mesmo endereço, e é o **`acao`** que diz o que aconteceu:
 | `queue_webhook_update` | o atendimento chegou ao Setor: entrou nele pela Conexão ou foi transferido para ele |
 | `tag-sync` | as tags do atendimento mudaram |
 | `comunicacao_interna` | uma mensagem interna ou uma linha do Registro do atendimento foi gravada |
+| `retorno-ao-atendente` · `retorno-transbordo` · `retorno-expirado` | o cliente respondeu a um atendimento encerrado com o retorno ao mesmo atendente ligado: o atendimento voltou para o atendente; o atendente estava offline e o atendimento foi para o Setor de transbordo ou ficou no Setor; ou a resposta veio depois do prazo |
+| `retorno-prazo-esgotado` | o prazo do retorno ao mesmo atendente terminou sem o cliente responder — o atendimento continua encerrado |
 
 ⚠️ **No aviso de tag a chave se chama `action`**, e não `acao`. Quem verifica apenas `acao` deixa de reconhecê-lo.
 
 ◽ No `comunicacao_interna`, a linha gravada vem em `comunicacaoInterna`: `id`, `wid`, `texto`, `tipo` (`nota` para a mensagem interna, `registro` para a linha do Registro do atendimento), `autor` (quem escreveu, ou `null`) e `criadaEm`.
+
+◽ Os avisos de retorno chegam ao Setor em que o atendimento fica. O `retorno-ao-atendente`, o `retorno-expirado` e o `retorno-prazo-esgotado` chegam ao Setor em que o atendimento foi encerrado. O `retorno-transbordo` chega ao **Setor de transbordo**, quando o atendimento vai para ele, ou ao próprio Setor, quando o **Setor de transbordo** está em **Nenhum**.
+
+◽ Nos avisos de retorno, o que aconteceu vem em `retorno`: `destino`, `motivo`, `minutosDepois` (quantos minutos depois do encerramento o cliente respondeu), `minutosDoRetorno` (o prazo), `regra`, `atendente`, `setor` (o Setor em que o atendimento foi encerrado) e `transbordo`. No `retorno-prazo-esgotado`, enviado em até um minuto depois do fim do prazo, o `destino` vem vazio (`null`), o `motivo` é `prazo-esgotado`, o `minutosDepois` repete o prazo e o `encerradoEm` traz a hora do encerramento.
 
 ## Os campos que identificam cada aviso
 
@@ -140,5 +148,7 @@ O Setor **novo** recebe um `queue_webhook_update` toda vez que um atendimento en
 > **Com o webhook da Conexão e o do Setor ligados, como descarto o aviso repetido?** Pelo `eventoId`: a mesma mensagem chega com o mesmo código nos dois endereços. Guarde os códigos já tratados e ignore o que voltar.
 >
 > **Como sei pelo Webhook do Setor que um atendimento foi transferido para ele?** Pelo aviso `queue_webhook_update`, que chega ao Setor novo a cada entrada, com o caminho da troca em `origemDoEvento`.
+>
+> **O Webhook do Setor avisa quando o atendimento encerrado volta para o mesmo atendente?** Avisa, com o `retorno-ao-atendente`, no Setor em que o atendimento foi encerrado. Com o atendente offline, o `retorno-transbordo` chega ao Setor de transbordo; e, quando o prazo termina sem resposta do cliente, o `retorno-prazo-esgotado` chega ao Setor do encerramento.
 >
 > **Como sei se a mensagem foi enviada ou recebida?** Pelo campo `fromMe`: `false` é do cliente para você, `true` é de você para o cliente. Não use o campo `name` para isso — ele muda de conteúdo conforme a direção.

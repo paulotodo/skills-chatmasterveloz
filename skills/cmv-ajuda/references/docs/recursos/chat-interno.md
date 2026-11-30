@@ -36,6 +36,16 @@ Acesse o menu **Chat Interno** e clique em **Nova Conversa**. A janela pergunta 
 
 🔘 **Somente avisos:** aparece ao criar ou editar um grupo, para administradores e supervisores. Ligada, só você (dono) e os administradores publicam; os demais participantes leem e podem reagir.
 
+## Grupos dos Setores
+
+Um Setor pode ter um grupo próprio no **Chat Interno**, com o mesmo nome do Setor e com quem tem acesso a ele. A opção fica no cadastro do Setor, no menu **Setores & Chatbot  ›  editar o Setor  ›  aba Geral**: **Criar grupo no chat interno com o mesmo nome**. Nas palavras da tela: *"O Setor ganha um grupo no chat interno com o mesmo nome. Quem tem acesso ao Setor entra no grupo sozinho, e quem perde o acesso sai. Desligar não apaga o grupo."*
+
+O grupo do Setor nasce quando o Setor é salvo com a opção ligada. É um grupo comum, em que todos os participantes publicam.
+
+Os participantes acompanham o Setor: quem ganha o Setor no próprio cadastro, no menu **Equipe  ›  editar o usuário**, entra no grupo sozinho, e quem perde o Setor sai. Renomear o Setor renomeia o grupo.
+
+Com a opção desligada, o grupo do Setor continua no **Chat Interno**, com quem já estava, mas deixa de acompanhar quem entra e sai do Setor. Religada, a opção volta a usar o mesmo grupo e acerta os participantes pelo acesso ao Setor.
+
 ## O que dá para fazer com uma mensagem
 
 Passe o mouse sobre a mensagem e abra **Ações da mensagem**:
@@ -86,9 +96,21 @@ Clicar no tique abre **Entrega e leitura**, pessoa por pessoa: *"Ainda não cheg
 
 Na lista, cada conversa tem **Favoritar conversa**, **Marcar como não lida**, editar e excluir. Excluir pede confirmação e não pode ser revertido.
 
+🔘 **Tornar privada:** o cadeado da conversa, na lista, deixa a conversa só para quem participa dela — numa conversa direta ou num grupo. A dica do cadeado diz *"Tornar privada: só quem participa vê esta conversa (outros administradores, não)"*, e, ao clicar, a tela confirma *"Conversa privada: só quem participa vê."* Só quem participa da conversa pode torná-la privada.
+
+Sem o cadeado, os administradores da empresa veem as conversas do **Chat Interno** mesmo sem participar delas. O supervisor só abre e escreve nas conversas de que participa: as outras não aparecem na lista dele e não abrem nem pelo endereço da conversa. Com a conversa privada, quem não participa — administrador ou supervisor — não a vê na lista, não consegue abri-la e não consegue escrever nela. Na lista de quem participa, o cadeado fica à mostra, com a dica *"Conversa privada — clique para deixar a gestão ver de novo"*; o clique desfaz, e a tela confirma *"A conversa voltou a ser visível para os administradores."*
+
 🔘 **Avisar só quando me mencionarem:** o botão de cada conversa da lista faz aquela conversa deixar de avisar a cada mensagem e avisar só quando mencionarem o seu nome. Enquanto vale, o botão diz *"Avisando só quando te mencionam — clique para avisar de todas as mensagens"*, e a conversa continua contando as mensagens não lidas. A escolha vale conversa por conversa.
 
 Um grupo de avisos aparece na lista com um ícone próprio. Para quem não pode publicar, a caixa de mensagem não aparece e a conversa mostra *"Grupo de avisos: só o dono e os administradores publicam aqui."*
+
+## Limpar as conversas sem mensagens
+
+O ícone **Limpar conversas sem mensagens**, no topo da tela do **Chat Interno**, ao lado de **Webhook do chat interno**, aparece só para o administrador. Ele abre a janela **Limpar conversas sem mensagens**, com a lista das conversas que não têm nenhuma mensagem, como *"10 conversas sem nenhuma mensagem serão apagadas:"*. Nas palavras da tela: *"Ficam de fora as criadas nas últimas 24 horas e os grupos automáticos dos setores. Não dá para desfazer."*
+
+🔘 **Apagar:** o botão traz quantas conversas serão apagadas, como **APAGAR 10**. Ao terminar, a tela avisa *"10 conversa(s) apagada(s)."* Sem nenhuma conversa para limpar, a janela diz *"Nenhuma conversa sem mensagens para limpar."*
+
+Não confunda com o **Limpar** dos avisos de mensagens novas, no topo da plataforma, que só marca as mensagens como lidas.
 
 ## Avisos de mensagens novas
 
@@ -125,6 +147,16 @@ Cada aviso chega ao endereço cadastrado por **POST**, em JSON, com o campo `aca
 > **Como paro de ser avisado de cada mensagem de um grupo do Chat Interno?** Na lista de conversas, use **Avisar só quando me mencionarem** naquela conversa: ela passa a avisar só quando mencionarem o seu nome. O mesmo botão volta a avisar de todas as mensagens.
 >
 > **Como marco de uma vez todas as mensagens do Chat Interno como lidas?** No ícone do **Chat Interno**, no topo da plataforma, clique em **Limpar**: a lista se esvazia e o contador zera.
+>
+> **Como apago de uma vez as conversas sem mensagens do Chat Interno?** O administrador clica no ícone **Limpar conversas sem mensagens**, no topo da tela do **Chat Interno**, confere a lista e clica em **APAGAR**. As conversas criadas nas últimas 24 horas e os grupos automáticos dos setores ficam de fora, e não dá para desfazer.
+>
+> **Tornei uma conversa do Chat Interno privada. Quem ainda vê?** Só quem participa dela. Quem não participa, administrador ou supervisor, não vê a conversa na lista, não consegue abri-la e não consegue escrever nela. Para os administradores verem de novo, clique outra vez no cadeado da conversa.
+>
+> **O supervisor consegue abrir uma conversa do Chat Interno de que não participa?** Não, mesmo quando a conversa não é privada: ela não aparece na lista dele, não abre pelo endereço da conversa e ele não consegue escrever nela. Sem o cadeado, os administradores da empresa veem as conversas de que não participam.
+>
+> **Tirei uma pessoa do Setor. Ela sai do grupo do Setor no Chat Interno?** Sai, enquanto a opção **Criar grupo no chat interno com o mesmo nome** estiver ligada no Setor. Com a opção desligada, o grupo deixa de acompanhar o Setor, e a pessoa continua nele.
+>
+> **Desliguei Criar grupo no chat interno com o mesmo nome. O grupo do Setor foi apagado?** Não. O grupo continua no **Chat Interno**, com quem já estava. Religando a opção, o Setor volta a usar o mesmo grupo.
 >
 > **Um operador não consegue iniciar conversa no Chat Interno.** Confira com o administrador a opção **Operador Inicia Chat Interno?**, no menu **Configurações  ›  Opções  ›  Atendimento**, seção **Atendimento e operador**.
 >

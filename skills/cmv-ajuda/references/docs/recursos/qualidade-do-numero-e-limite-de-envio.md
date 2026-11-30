@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/qualidade-do-numero-e-limite-de-envio
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Qualidade do Número e Limite de Envio
+- **Menu:** Conexões › WhatsApp Oficial › Qualidade do Número e Limite de Envio
 
 ---
 

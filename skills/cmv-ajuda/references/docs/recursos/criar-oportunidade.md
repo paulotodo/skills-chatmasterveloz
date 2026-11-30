@@ -12,7 +12,7 @@
 >
 > #### Resumo Prático
 >
-> ➡️ Acesse o menu **CRM  ›  Board** e escolha o funil.
+> ➡️ Acesse o menu **CRM  ›  Board** e escolha o funil, ou o menu **CRM  ›  Oportunidades**.
 >
 > ➡️ Clique em **Nova oportunidade**.
 >
@@ -21,6 +21,8 @@
 > ➡️ Clique em **Salvar**.
 
 ## Os campos da oportunidade
+
+O botão **Nova oportunidade** abre a janela **Adicionar Oportunidade**, no Board e também no alto da lista do menu **CRM  ›  Oportunidades**. Os campos são os mesmos nos dois lugares.
 
 🔘 **Nome da oportunidade (opcional):** o primeiro campo. Nas palavras da tela: *"Ajuda a diferenciar várias oportunidades do mesmo contato. Sem nome, aparece o nome do contato."* O nome aparece no card do Board, na busca do Board, no Relatório de vendas e no PDF da proposta, na linha **Oportunidade:**.
 
@@ -46,7 +48,7 @@
 
 🔘 **Valor da Oportunidade:** quanto a negociação vale.
 
-🔘 **Informações adicionais sobre esta oportunidade:** obrigatório. Sem ele, a oportunidade não é salva.
+🔘 **Informações adicionais sobre esta oportunidade:** obrigatório. Sem ele, a oportunidade não é salva. Para escrever um texto longo, o botão **Tela cheia**, logo acima do campo, abre o mesmo campo numa janela maior, e **Concluir** devolve o texto à oportunidade. É texto simples, sem negrito nem listas, e o texto longo é gravado inteiro, com os parágrafos. Digitar **@** no campo abre a lista das pessoas da empresa para mencionar um colega: ao salvar a oportunidade, a pessoa mencionada recebe no sino o aviso *📣 Você foi mencionado em uma oportunidade*, com quem mencionou e o nome da oportunidade.
 
 🔘 **Campo Livre 1 a 4:** quatro campos de texto para o que a sua operação precisar registrar.
 
@@ -97,5 +99,9 @@ Na troca de funil, a oportunidade mantém o nome, o valor, o contato, o respons�
 > **O mesmo cliente tem duas negociações. Como diferencio no Board?** Dê um nome a cada oportunidade, no campo **Nome da oportunidade (opcional)**: o card mostra o nome, com o contato embaixo.
 >
 > **A oportunidade não salva.** Confira o campo **Informações adicionais sobre esta oportunidade**: ele é obrigatório e fica marcado como *Campo obrigatório* quando está vazio.
+>
+> **Tenho um texto longo para Informações adicionais sobre esta oportunidade. Dá para escrever numa tela maior?** Dá. Clique em **Tela cheia**, logo acima do campo: a janela abre maior, com o mesmo campo, e **Concluir** devolve o texto à oportunidade. Depois, clique em **Salvar**.
+>
+> **Como chamo um colega para uma oportunidade?** Mencione o colega com **@** no campo **Informações adicionais sobre esta oportunidade**: digite **@** e um pedaço do nome, clique no nome na lista e salve a oportunidade. Ele recebe no sino o aviso *📣 Você foi mencionado em uma oportunidade*.
 >
 > **Cliquei no X da oportunidade sem salvar. Perdi o que mudei?** Só se confirmar: com mudança ainda não salva, o **X** e o **Esc** perguntam *"Descartar as alterações?"*. **Cancelar** volta para a oportunidade com o que você digitou; **OK** fecha e descarta a mudança.

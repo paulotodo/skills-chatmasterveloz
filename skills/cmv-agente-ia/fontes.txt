@@ -35,8 +35,8 @@ plataforma:recursos/atualizacoes-2026-11-14.md
 plataforma:recursos/atualizacoes-2026-11-17.md
 plataforma:recursos/atualizacoes-2026-11-18.md
 plataforma:recursos/atualizacoes-2026-11-19.md
-# 20/11 a 22/11: Setor padrão para grupos (20/11) e as duas novidades de IA de 22/11 que ainda não têm artigo
-# (Conexão com assistentes de IA; IA do atendimento consulta o sistema da empresa), além de ajustes do Assistente de IA.
+# 20/11 a 22/11: Setor padrão para grupos (20/11) e as duas novidades de IA de 22/11, que ganharam artigo depois
+# (MCP (assistentes de IA); IA do atendimento consulta o sistema da empresa), além de ajustes do Assistente de IA.
 plataforma:recursos/atualizacoes-2026-11-20.md
 plataforma:recursos/atualizacoes-2026-11-21.md
 plataforma:recursos/atualizacoes-2026-11-22.md
@@ -44,6 +44,23 @@ plataforma:recursos/atualizacoes-2026-11-22.md
 # 25/11 traz também a transcrição dos áudios da equipe e a legenda com IA dos Posts Instagram. A de 24/11 não tem nada de IA.
 plataforma:recursos/atualizacoes-2026-11-23.md
 plataforma:recursos/atualizacoes-2026-11-25.md
+# 26/11 a 30/11: IA que vende pelo PDV (as cinco notas), resposta pela IA no comentário do Instagram e transcrição
+# dentro do áudio (26/11), resumo do atendimento feito pela IA no aviso do Setor (27/11 e 29/11),
+# legenda da IA sem asteriscos (28/11) e a opção Pode usar sugestão de IA (30/11).
+plataforma:recursos/atualizacoes-2026-11-26.md
+plataforma:recursos/atualizacoes-2026-11-27.md
+plataforma:recursos/atualizacoes-2026-11-28.md
+plataforma:recursos/atualizacoes-2026-11-29.md
+plataforma:recursos/atualizacoes-2026-11-30.md
+# IA que vende pelo PDV: a opção que faz a IA do Setor (os prompts) responder preço e estoque e montar o pedido.
+plataforma:recursos/ia-que-vende-pelo-pdv-em-configuracoes.md
+# A IA do atendimento consulta os sistemas da empresa por um servidor MCP (citado no Tipo Prompt). O artigo
+# MCP (assistentes de IA) entra só para separar as duas direções; o resto do MCP é da cmv-ajuda e da cmv-api.
+plataforma:recursos/servidores-mcp-da-empresa.md
+plataforma:recursos/mcp-assistentes-de-ia.md
+# A opção Transcrever os áudios enviados pela equipe (usa a IA da empresa) e a legenda com IA da Nova publicação.
+plataforma:recursos/conversa-em-configuracoes.md
+plataforma:recursos/posts-do-instagram.md
 # Concatenador de Mensagens: onde liga o modo Com IA (Central) e o que o revendedor liga na empresa.
 plataforma:recursos/concatenador-de-mensagens.md
 plataforma:recursos/copilot-da-raia.md   # artigo de uso do Copilot da raia (CRM)

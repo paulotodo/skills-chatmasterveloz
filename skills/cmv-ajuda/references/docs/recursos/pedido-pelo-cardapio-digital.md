@@ -26,13 +26,15 @@ O pedido pela sacola vale quando o interruptor do menu **PDV  ›  Cardápio dig
 
 ➡️ Na sacola, cada item mostra a observação e os botões **Editar**, que reabre o produto com **Salvar alterações**, e **Duplicar**, que repete o item.
 
-➡️ O cliente escolhe **Entrega**, com o endereço e o bairro (e o **CEP**, quando o PDV tem faixas de CEP), ou **Retirada**, que mostra *"Retire em:"* e o endereço do restaurante. Depois escolhe como paga na entrega ou na retirada — **Dinheiro**, com **Troco para**, **Cartão** ou **Pix** —, informa **Seu nome** e, se quiser, uma **Observação**. No pedido de retirada, a forma escolhida entra como *"Pagamento na retirada"*. No **Troco para**, o valor é digitado a partir dos centavos: 1, 2, 5 e 0 viram *"R$ 12,50"*. Quando o troco fica menor que o total, a sacola avisa *"O valor do troco é menor que o total do pedido. Confira o valor em dinheiro."*
+➡️ O cliente escolhe **Entrega**, com o endereço, o bairro, a **Cidade** e o **Estado** (e o **CEP**, quando o PDV tem faixas de CEP), ou **Retirada**, que mostra *"Retire em:"* e o endereço do restaurante. Depois escolhe como paga na entrega ou na retirada — **Dinheiro**, com **Troco para**, **Cartão** ou **Pix** —, informa **Seu nome** e, se quiser, uma **Observação**. No pedido de retirada, a forma escolhida entra como *"Pagamento na retirada"*. No **Troco para**, o valor é digitado a partir dos centavos: 1, 2, 5 e 0 viram *"R$ 12,50"*. Quando o troco fica menor que o total, a sacola avisa *"O valor do troco é menor que o total do pedido. Confira o valor em dinheiro."*
 
 ➡️ Quando a loja dá desconto ou cobra taxa por forma de pagamento, a escolha do pagamento mostra o ajuste ao lado de cada forma, como *Pix 5% de desconto* ou *Cartão taxa de R$ 2,00*. O total da sacola muda com a forma escolhida, numa linha própria, como *Desconto (Pix) - R$ 1,77*, e o pedido entra no PDV com o total já ajustado.
 
 ➡️ Em **Fazer pedido**, a página pede o celular: *"Vamos mandar um código pelo WhatsApp para confirmar o seu número."* O código chega pela Conexão escolhida, numa mensagem que começa com *"Seu código para entrar na loja"* e avisa *"Vale por 10 minutos. Não passe este código para ninguém."* O cliente que já é contato da empresa é reconhecido pelo número, com ou sem o nono dígito, e o pedido fica no contato que já existe.
 
 ➡️ Com o código, o cliente clica em **Entrar** e o pedido entra **confirmado** no PDV. O celular fica conectado à loja por 30 dias, sem pedir o código de novo.
+
+No pedido com entrega, a cidade e o estado vão junto com o endereço: o **Ver pedido** do **Painel de pedidos** mostra a linha *"Cidade: Curitiba - PR"*, e a impressão do pedido traz a cidade e o estado no fim da linha *"Entregar em:"*, depois do endereço e do bairro.
 
 Depois do pedido, a página mostra o acompanhamento, com as etapas **Recebido**, **Em preparo**, **Pronto** e **Entregue**, e os botões **Pedir de novo** e **Cancelar pedido**. Em **Meus pedidos** o cliente revê os pedidos que fez, e **Sair** desconecta o celular da loja.
 
@@ -65,6 +67,8 @@ Na **Retirada**, a sacola não pede CEP, endereço nem bairro. Em **Informaçõe
 > **O Cardápio digital pede o CEP na sacola. De onde vem o frete?** Das faixas de **Frete por faixa de CEP**, no menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**. O CEP que cai numa faixa usa o frete e o prazo dela; fora das faixas, vale a taxa do bairro.
 >
 > **O total do pedido no Cardápio digital mudou quando o cliente trocou a forma de pagamento. Por quê?** A loja tem desconto ou taxa para aquela forma, configurado no menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**, em **Desconto e taxa por forma de pagamento**. A sacola mostra o ajuste numa linha própria, e o pedido entra no PDV com o mesmo total.
+>
+> **A cidade e o estado da entrega aparecem no pedido do Cardápio digital?** Sim. Na **Entrega**, a sacola pede a **Cidade** e o **Estado**, e os dois aparecem no **Ver pedido** do **Painel de pedidos**, como *"Cidade: Curitiba - PR"*, e na impressão do pedido, junto do endereço de entrega.
 >
 > **Como o cliente digita o troco no Cardápio digital?** A partir dos centavos: 1, 2, 5 e 0 viram *"R$ 12,50"*. Quando o troco fica menor que o total, a sacola avisa *"O valor do troco é menor que o total do pedido. Confira o valor em dinheiro."*
 >

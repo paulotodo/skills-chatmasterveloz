@@ -68,7 +68,7 @@ O **quadro por situação** mostra uma coluna para cada situação dos projetos,
 
 🔘 Na primeira vez, a página de projetos abre em lista. Depois, volta na última visão escolhida, lista ou quadro.
 
-O quadro por situação organiza os projetos entre si. Dentro de cada projeto, o **Quadro** mostra as etapas e as tarefas daquele projeto.
+O quadro por situação organiza os projetos entre si. Dentro de cada projeto, o **Quadro** mostra as etapas e as tarefas daquele projeto, o painel **Sobre o projeto** reúne a descrição, os anexos, os comentários e o **Histórico** do que mudou no projeto, e a engrenagem **Ações do projeto** tem os **Convidados externos**, o link para alguém de fora da empresa acompanhar o projeto sem login.
 
 ## As situações dos projetos
 
@@ -92,6 +92,10 @@ Clique em **Salvar**. A tela confirma *"Situações salvas."*, e a situação no
 
 🔘 **Tarefas**: cada tarefa de um projeto aparece também no menu **Tarefas** e, no atendimento, no bloco **Tarefas** do painel do contato, com o prazo, o responsável e a situação.
 
+🔘 **Aviso ao responsável**, no sino de notificações: quando alguém cria um projeto ou troca o **Responsável**, a pessoa escolhida recebe o aviso *📁 Novo projeto para você*, com quem a definiu e o nome do projeto. O clique no aviso abre o projeto.
+
+🔘 **Aviso de menção**, no sino de notificações: quem é mencionado com **@** num comentário ou na descrição de um projeto recebe o aviso *📣 Você foi mencionado em um projeto*, com quem mencionou e o nome do projeto.
+
 🔘 **Webhook de Projetos**, no menu **Configurações  ›  Opções  ›  Integrações e segurança**, seção **Webhooks e integrações**: avisa o seu sistema a cada mudança nos projetos.
 
 > **[DUVIDAS]**
@@ -109,6 +113,8 @@ Clique em **Salvar**. A tela confirma *"Situações salvas."*, e a situação no
 > **Tirei uma situação que tinha projetos. O que aconteceu com eles?** Foram para a primeira situação da lista, e a tela avisou quantos, como *"Situações salvas. 1 projeto(s) foram para a primeira situação."*
 >
 > **Como mudo a ordem das colunas do quadro por situação?** No botão **Situações**, use as setas de subir e descer de cada situação e clique em **Salvar**.
+>
+> **O filtro Situação dentro do projeto é o mesmo da lista de projetos?** Não. Na lista do menu **Projetos**, o filtro **Situação** separa os projetos pelas situações da empresa. Dentro de um projeto, o filtro **Situação** separa as tarefas daquele projeto: **Todas**, **Em aberto** ou **Concluídas**.
 >
 > **Como vejo os projetos que estão sem responsável?** No filtro **Responsável**, escolha **Sem responsável**. O filtro vale na lista e no quadro por situação.
 >

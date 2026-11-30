@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/limitador-de-mensagens
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Limitador de Mensagens
+- **Menu:** Conexões › WhatsApp Oficial › Limitador de Mensagens
 
 ---
 

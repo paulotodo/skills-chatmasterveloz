@@ -24,7 +24,7 @@
 
 ## A aba Campanhas
 
-A aba **Campanhas** lista os envios do **Mail Marketing** com o **Nome da campanha**, a **Situação**, o **Quando** (a data e a hora do envio), o **Progresso** (como *"4 de 4"*) e a porcentagem de **Abertos** e de **Clicaram**. O menu ⋮ de cada linha reúne as ações da campanha.
+A aba **Campanhas** lista os envios do **Mail Marketing** com o **Nome da campanha**, a **Situação**, o **Quando** (a data e a hora do envio, como *"01/03/27 10:00"*), o **Progresso** (como *"4 de 4"*) e a porcentagem de **Abertos** e de **Clicaram**. O menu ⋮ de cada linha reúne as ações da campanha.
 
 ➡️ **Rascunho:** a campanha está salva, sem envio programado.
 
@@ -50,7 +50,7 @@ Acesse o menu **Mail Marketing  ›  Campanhas  ›  Nova campanha**
 
 🔘 **Modelo:** o e-mail que vai ser enviado, escolhido entre os modelos da aba **Modelos**.
 
-🔘 **Listas:** uma ou mais listas, cada uma com o número de contatos. Nas palavras da tela, *"Escolha uma ou mais listas. Quem está em mais de uma recebe uma vez só."* Com as listas escolhidas, a ajuda passa a mostrar até quantas pessoas a campanha alcança.
+🔘 **Listas:** uma ou mais listas, cada uma com o número de contatos. Nas palavras da tela, *"Escolha uma ou mais listas. Quem está em mais de uma recebe uma vez só."* Com as listas escolhidas, a ajuda mostra *"Calculando o alcance…"* e, em seguida, até quantas pessoas a campanha alcança, como *"Até 3 pessoas (sem repetidos e sem descadastrados)."*
 
 🔘 **Assunto:** o assunto do e-mail. Nas palavras da tela, *"Em branco, vale o assunto do modelo."*, e o campo mostra o assunto do modelo como exemplo.
 
@@ -76,11 +76,13 @@ Embaixo ficam os botões **Fechar**, **Salvar** e **Enviar agora**, que vira **A
 
 ➡️ **Salvar:** guarda a campanha como **Rascunho**, sem programar o envio. Um rascunho pode ser salvo só com o nome e completado depois em **Editar campanha**.
 
-Na hora do envio, a campanha do **Mail Marketing** junta as listas, conta cada endereço uma vez só, deixa de fora quem está nos **Descadastros** e envia um e-mail para cada pessoa, com as variáveis trocadas pelos dados dela.
+Na hora do envio, a campanha do **Mail Marketing** junta as listas, conta cada endereço uma vez só, deixa de fora quem está nos **Descadastros** e envia um e-mail para cada pessoa, com as variáveis trocadas pelos dados dela, juntando as informações de todas as listas da campanha em que ela está.
 
 ## O teste da campanha
 
 Digite um endereço em **Enviar o teste para** e clique em **Enviar teste**: a campanha é salva e o teste é enviado para esse endereço, com o **Nome do remetente** e o **Responder para** da campanha. O **Enviar teste** fica desativado sem um endereço e precisa do nome da campanha, do modelo e da conta de e-mail.
+
+A cada teste, a tela confirma com *"Teste enviado para"* e o endereço. Depois do primeiro teste, a janela passa a se chamar **Editar campanha**: os testes seguintes e o **Salvar** atualizam a mesma campanha, sem criar outra.
 
 O e-mail de teste chega com **[Teste]** na frente do assunto e com um exemplo no lugar das variáveis, como **Maria** no `{{primeiro_nome}}`.
 
@@ -114,7 +116,9 @@ O menu ⋮ de cada campanha muda com a situação:
 >
 > #### Dúvidas Comuns
 >
-> **Quantas pessoas recebem a campanha do Mail Marketing?** O número exato aparece na confirmação do envio, como *"Campanha programada para 4 pessoas."* A campanha junta as listas escolhidas, conta cada endereço uma vez só e deixa de fora quem está nos **Descadastros**.
+> **Quantas pessoas recebem a campanha do Mail Marketing?** Antes do envio, a ajuda das **Listas** mostra o alcance, como *"Até 3 pessoas (sem repetidos e sem descadastrados)."*, e a confirmação do envio traz o número, como *"Campanha programada para 3 pessoas."* A campanha junta as listas escolhidas, conta cada endereço uma vez só e deixa de fora quem está nos **Descadastros**.
+>
+> **Enviei o teste da campanha do Mail Marketing várias vezes. Criei várias campanhas?** Não. O primeiro **Enviar teste** salva a campanha, e a janela passa a **Editar campanha**: os testes seguintes e o **Salvar** atualizam a mesma campanha.
 >
 > **Qual ritmo usar na campanha do Mail Marketing?** O campo **E-mails por minuto** vai de 1 a 600. Nas configurações do **Mail Marketing**, a orientação é começar devagar com uma conta de e-mail nova e aumentar aos poucos.
 >

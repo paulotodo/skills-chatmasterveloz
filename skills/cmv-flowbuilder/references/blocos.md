@@ -100,13 +100,14 @@ Lidas em Como o Fluxo Roda (`references/docs/recursos/como-o-fluxo-roda.md`) e B
 
 **Responder Comentário** · `references/docs/recursos/bloco-responder-comentario.md` · JSON: não
 - Use para: responder em público o comentário do Instagram; a mensagem no Direct é o bloco seguinte.
-- Cuidado: escreva várias frases, separadas por vírgula e **sem vírgula dentro da frase**. Depende da opção **Automação Instagram** do plano. A tela **Automações do Instagram** (nota de 25/11/2026) é outra coisa: armadilha 17 do `SKILL.md`.
+- Cuidado: escreva várias frases, separadas por vírgula e **sem vírgula dentro da frase**. Depende da opção **Automação Instagram** do plano. A tela **Automações do Instagram** é outra coisa, e também pode iniciar um fluxo: armadilha 17 do `SKILL.md`.
 
 ## Guardar e marcar
 
 **Variável** · `references/docs/recursos/bloco-variavel.md` · JSON: `variable`
 - Use para: guardar a resposta de uma Pergunta, a opção de um Menu, a nota de uma Avaliação, o `return` de um código ou a última mensagem antes do Início.
 - Cuidado: a Variável vem **logo depois** da fonte do dado; a única peça que pode ficar no meio é um Intervalo. Depois do HTTP Request ela não é necessária (e guardaria outra coisa). Usar a variável antes de guardá-la mostra `%nome%` escrito para o cliente.
+- Variáveis que as notas de atualização dizem chegar ao fluxo sem Pergunta: as da automação do Instagram que iniciou o fluxo, como `%instagram_texto%` (armadilha 17 do `SKILL.md`), e, no **WebChat**, os campos extras do formulário inicial (até 8, criados em **ADICIONAR CAMPO**, na aba **Geral** da conexão, em **Campos do formulário inicial**). Cada linha mostra a variável, como *No fluxo: %cnpj%*: o nome do campo sem acento, em minúsculas e com `_` no lugar do espaço (*ID do cliente* vira `%id_do_cliente%`). Campo opcional em branco: a mensagem leva a variável escrita, sem o valor (nota de 28/11/2026, WS-30.242.0: `references/docs/recursos/atualizacoes-2026-11-28.md`).
 
 **Tag** e **Remover Tag** · Tag (`references/docs/recursos/bloco-tags.md`), Remover Tag (`references/docs/recursos/bloco-remover-tag.md`) · JSON: `tag`; Remover Tag não
 - Use para: marcar interesse ou etapa, e limpar a marca anterior. É a tag que dispara o remarketing.
@@ -114,6 +115,7 @@ Lidas em Como o Fluxo Roda (`references/docs/recursos/como-o-fluxo-roda.md`) e B
 
 **Msg Interna** · `references/docs/recursos/bloco-msg-interna.md` · JSON: `internal`
 - Use para: nota que só a equipe vê, com o resumo antes da passagem para uma pessoa. Aceita `%variavel%`.
+- A partir da WS-30.242.0, abaixo do **Comentário Interno** ficam os botões **{nome}**, **{celular}**, **{email}** e **{extra1}** a **{extra4}** (estes, para os Campos Adicionais do Webhook | Trigger), que inserem a variável onde está o cursor. Valem também os campos do cadastro do contato, entre chaves e com o nome igual ao do cadastro, como **{CNPJ}** ou **{ID do cliente}**. A nota escreve com uma chave só; se `{{firstName}}` também vale na Msg Interna, não documentado (nota de 28/11/2026: `references/docs/recursos/atualizacoes-2026-11-28.md`; o artigo do bloco ainda cita só as variáveis entre `%`).
 
 **Intervalo** · `references/docs/recursos/bloco-intervalo.md` · JSON: `interval`
 - Use para: pausa entre dois blocos, folga depois de uma consulta externa ou retorno programado. De 1 segundo a 24 horas, em **Segundos**, **Minutos** ou **Horas**; no arquivo, só até 120 segundos.
@@ -122,6 +124,7 @@ Lidas em Como o Fluxo Roda (`references/docs/recursos/como-o-fluxo-roda.md`) e B
 **Oportunidade** · `references/docs/recursos/bloco-oportunidade.md` · JSON: não
 - Use para: criar o negócio no CRM para o contato da conversa.
 - Cuidado: **cada passagem cria uma oportunidade nova**; ponha num trecho que o cliente atravessa uma vez, como depois de uma escolha do Menu. O bloco não entrega a conversa ao operador escolhido. Só aparece com a opção **CRM** no plano.
+- Responsável por rodízio: a partir da WS-30.225.0, o campo **Responsável** tem **Operador fixo** ou **Rodízio**. Com **Rodízio**, escolhe-se o **Rodízio cadastrado**: o atendimento vai para o próximo da vez, e a oportunidade fica com quem recebeu; sem ninguém disponível, ela nasce sem responsável (nota de 26/11/2026: `references/docs/recursos/atualizacoes-2026-11-26.md`). O artigo do bloco ainda traz só o campo **Operador**, obrigatório, e diz que a conversa não vai para ele: isso vale para o operador fixo. Não documentado: o que acontece com os blocos seguintes depois que o rodízio entrega o atendimento; mande testar antes de pôr Setor ou Rodízio depois da Oportunidade.
 
 **Pixel META** · `references/docs/recursos/bloco-pixel-meta.md` · JSON: não
 - Use para: avisar a Meta de um evento (lead, compra).
@@ -184,7 +187,7 @@ O artigo n8n via FlowBuilder Nativo (`references/docs/recursos/n8n-via-flowbuild
 
 **Rodízio** · `references/docs/recursos/bloco-rodizio.md` · JSON: não
 - Use para: distribuir entre atendentes, por percentual ou por rodada sorteada.
-- Cuidado: no modo equilibrado, as porcentagens somam exatamente 100. Escolha sempre o Setor de **Se não encontrar operador disponível**. Num rodízio cadastrado no menu **Rodízios**, esse campo também oferece **Aguardar na mesma fila e redistribuir assim que um desocupa**: o atendimento espera a vez em **Aguardando**, no mesmo Setor (nota de atualização de 21/11/2026; visto na tela em 25/11/2026, WS-30.215.0, em **Rodízios** › **NOVO RODÍZIO**, como primeira opção do campo, antes dos Setores; o artigo do bloco ainda não traz). Depois de escolhido o Setor de transbordo, **Dividir o transbordo entre mais filas** reparte o transbordo entre vários Setores, cada um com o seu percentual.
+- Cuidado: no modo equilibrado, as porcentagens somam exatamente 100. Preencha sempre **Se não encontrar operador disponível**, com um Setor ou com a primeira opção da lista, **Aguardar na mesma fila e redistribuir assim que um desocupa**: o atendimento espera a vez em **Aguardando**, no Setor em que está, e o rodízio entrega na ordem de chegada assim que alguém fica disponível; a espera aparece nos **Logs (24h)** do menu **Rodízios**, com o tipo **Espera**. Com um Setor de transbordo escolhido, **Dividir o transbordo entre mais filas** reparte o transbordo entre vários Setores, cada um com o seu percentual; com a espera na mesma fila, essa opção não aparece.
 - Rodízio desativado: quem estava esperando fica na fila e volta a ser distribuído quando o rodízio é reativado (nota de 23/11/2026, WS-30.189.0: `references/docs/recursos/atualizacoes-2026-11-23.md`), e o registro do rodízio mostra todos os atendimentos que esperavam quando ele foi desativado (nota de 25/11/2026, WS-30.214.0: `references/docs/recursos/atualizacoes-2026-11-25.md`). A nota de 23/11 diz "nos Setores" e não nomeia a tela: se vale para o rodízio do menu **Rodízios**, para o configurado no bloco ou para o **Rodízio de Atendentes** do Setor, não documentado.
 
 **Retornar último atendimento** · `references/docs/recursos/bloco-retornar-ultimo-atendimento.md` · JSON: não

@@ -64,6 +64,12 @@ A página de reservas e a **Minha reserva** trocam de idioma pelo fim do link: a
 
 ➡️ *"Nenhum horário livre neste dia. Tente outro dia."* — o dia está todo ocupado. Com o aviso **Vaga na lista de espera** ligado, a página oferece a lista de espera daquele dia.
 
+## A página de reservas no Pixel da Meta e no Google Analytics
+
+A página de reservas pode ser medida no Pixel da Meta e no Google Analytics 4. Os dois ficam no menu **Configurações  ›  Opções  ›  Integrações e segurança**, nas seções **Pixel da Meta** e **Google Analytics nas páginas externas**, cada uma com a sua lista de páginas: **Páginas que rastreiam**, no Pixel, e **Páginas que medem**, no Google Analytics. Com **Reservas** desmarcada numa lista, a página de reservas fica fora daquela medição.
+
+Cada visita à página de reservas conta no Pixel como *PageView* e no Google Analytics como *page_view*.
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
@@ -75,3 +81,5 @@ A página de reservas e a **Minha reserva** trocam de idioma pelo fim do link: a
 > **O cliente não fala português. Como mando a página de reservas em outro idioma?** Acrescente o idioma ao fim do link antes de mandar: `?lang=en` para inglês ou `?lang=es` para espanhol. Vale também para o link da **Minha reserva**.
 >
 > **O cliente pode remarcar pela Minha reserva?** Não. A **Minha reserva** mostra os dados e cancela dentro do prazo. Para trocar o horário, a equipe abre a reserva na **Agenda de reservas** e clica em **Editar**.
+>
+> **Como meço as visitas da página de reservas no Pixel da Meta ou no Google Analytics?** No menu **Configurações  ›  Opções  ›  Integrações e segurança**, preencha o **ID do pixel**, na seção **Pixel da Meta**, e clique em **Salvar pixel**, ou o **ID de métricas**, na seção **Google Analytics nas páginas externas**, e clique em **Salvar Google Analytics**, com **Reservas** marcada na lista de páginas.

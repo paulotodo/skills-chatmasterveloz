@@ -28,11 +28,15 @@ Acesse o menu **Tarefas** e clique no ícone **Editar** do card da tarefa. O for
 
 Na tarefa que pertence a um projeto, a janela mostra também o campo **Projeto**, com o nome dele, logo abaixo das abas.
 
+No alto da janela, o ícone **Copiar link da tarefa** copia o endereço da tarefa para mandar a um colega. O link só abre para quem tem acesso à tarefa.
+
+Abaixo da descrição, o **Tempo dedicado** mostra quanto tempo a equipe trabalhou na tarefa pelo cronômetro, somado e por pessoa.
+
 ![Formulário exemplo como Editar Tarefa](https://clihelper.chatmasterveloz.com/docs-imagem/26096-tarefas-editar.jpg)
 
 🔘 **Título da Tarefa:** o nome da tarefa. É o único campo obrigatório.
 
-🔘 **Descrição:** opcional, útil para detalhar instruções. Só quem criou a tarefa muda a descrição: para as outras pessoas, o campo aparece travado, com o aviso *"Só quem criou a tarefa edita a descrição."*
+🔘 **Descrição:** opcional, útil para detalhar instruções, com a barra de formatação: negrito, itálico, sublinhado, tachado, listas, link, citação e bloco de código. **Tela cheia**, ao lado do rótulo, abre a janela **Descrição**, maior e com a mesma barra; **Concluir** volta à tarefa com o texto, e **Atualizar** grava. Só quem criou a tarefa muda a descrição: para as outras pessoas, a descrição aparece formatada e sem a barra, com o aviso *"Só quem criou a tarefa edita a descrição."* Na **Descrição**, digitar **@** abre a lista das pessoas da empresa para mencionar, como nos comentários.
 
 🔘 **Checklist:** os itens a cumprir dentro da tarefa. A tarefa mostra quantos itens já foram feitos, por exemplo *0/2*, e cada item mostra o seu **responsável**, ou **Ninguém**.
 
@@ -44,7 +48,7 @@ Na tarefa que pertence a um projeto, a janela mostra também o campo **Projeto**
 
 🔘 **Data de Vencimento:** o dia limite para a conclusão.
 
-🔘 **Atribuir para:** a pessoa responsável, ou **Ninguém**. É o responsável principal da tarefa.
+🔘 **Atribuir para:** a pessoa responsável, ou **Ninguém**. É o responsável principal da tarefa. Sem ninguém escolhido, a tarefa fica **sem responsável** e aparece na opção **Sem responsável** do filtro **Responsável** da lista.
 
 🔘 **Outros responsáveis:** as outras pessoas da tarefa. Nas palavras da tela: *"Todos recebem o aviso e veem a tarefa. A agenda vai para o responsável principal."*
 
@@ -64,6 +68,12 @@ Na tarefa que pertence a um projeto, a janela mostra também o campo **Projeto**
 
 Mudou alguma coisa e clicou em **Cancelar** sem salvar? A janela pergunta antes de fechar: *"Descartar as alterações?"* — *"O que você mudou nesta tarefa ainda não foi salvo. Fechar mesmo assim?"* **Cancelar** volta à janela com o que você digitou; **OK** fecha sem salvar. Sem nenhuma mudança, a janela fecha direto, sem perguntar — também pelo **X** e pela tecla **Esc**.
 
+## Mencionar alguém na descrição
+
+Quem criou a tarefa pode mencionar um colega com **@** na **Descrição**. Ao clicar em **Atualizar**, a pessoa mencionada recebe no sino o aviso *📣 Você foi mencionado em uma tarefa*, com quem mencionou e o nome da tarefa.
+
+Mencionar na **Descrição** quem ainda não vê a tarefa **compartilha a tarefa** com a pessoa, como o **Compartilhar**. A tela confirma só que a tarefa foi atualizada, e o **Histórico** registra *"Compartilhou a tarefa com Ana ao mencionar na descrição"*.
+
 ## Os comentários na janela da tarefa
 
 A janela **Editar Tarefa** tem as abas **Tarefa**, **Comentários** e **Compartilhar**. O ícone ao lado do título troca o lugar dos comentários: *"Abrir os comentários na lateral direita"* põe os comentários numa coluna ao lado do formulário, e a aba **Comentários** some da lista; *"Mostrar os comentários em aba"* devolve a aba.
@@ -78,7 +88,7 @@ Com a IA das gravações ligada, a tarefa recebe também dois comentários: **Tr
 
 ## O histórico da tarefa
 
-No fim da janela da tarefa, o **Histórico** mostra o que aconteceu com ela, do mais recente para o mais antigo, com quem fez e quando: *Criou a tarefa*, *Editou* com os campos mudados, *Concluiu a tarefa*, *Reabriu a tarefa*, *Trocou o responsável*, de quem para quem, *Excluiu a tarefa (foi para a lixeira)* e *Restaurou a tarefa da lixeira*. Na tarefa que nasceu de uma repetição, a primeira linha é *Criada pela repetição da tarefa* com o número da tarefa anterior.
+No fim da janela da tarefa, o **Histórico** mostra o que aconteceu com ela, do mais recente para o mais antigo, com quem fez e quando: *Criou a tarefa*, *Editou* com os campos mudados, *Concluiu a tarefa*, *Reabriu a tarefa*, *Trocou o responsável*, de quem para quem, *Excluiu a tarefa (foi para a lixeira)* e *Restaurou a tarefa da lixeira*. O compartilhamento feito por uma menção com **@** aparece como *Compartilhou a tarefa com Ana ao mencionar num comentário* ou *… ao mencionar na descrição*. Na tarefa que nasceu de uma repetição, a primeira linha é *Criada pela repetição da tarefa* com o número da tarefa anterior.
 
 A tarefa criada antes de o **Histórico** existir mostra *"Nenhum registro ainda. As ações desta tarefa aparecem aqui a partir de agora."*
 
@@ -90,11 +100,15 @@ A tarefa criada antes de o **Histórico** existir mostra *"Nenhum registro ainda
 >
 > **Concluí a tarefa por engano. Como reabro?** Peça a um administrador: ele abre a tarefa e clica em **Reabrir**. A tarefa volta a pendente, e o responsável é avisado.
 >
-> **Todos podem editar qualquer tarefa?** Você pode editar tarefas que criou ou tarefas atribuídas a você, também quando está entre os **Outros responsáveis**. A **Descrição** é a exceção: só quem criou a tarefa muda.
+> **Todos podem editar qualquer tarefa?** Não. Abre e altera a tarefa quem a criou, quem é responsável, também entre os **Outros responsáveis**, quem recebeu a tarefa pelo **Compartilhar** ou por uma menção com **@**, e o supervisor e o administrador. Para as outras pessoas, a tarefa não abre, nem pelo link: a tela avisa *"Você não tem acesso a esta tarefa. Peça a quem criou para compartilhá-la com você."* A **Descrição** é a exceção: só quem criou a tarefa muda.
 >
 > **Fechei a janela da tarefa sem salvar. Perdi o que mudei?** A janela avisa antes de fechar: *"Descartar as alterações?"*. Clique em **Cancelar** para voltar ao que você digitou e depois em **Atualizar**.
 >
 > **Criei a tarefa sem tipo. Consigo classificar depois?** Sim: abra **Editar**, escolha o **Tipo** e clique em **Atualizar**. O caminho inverso também vale — **Nenhum** tira o tipo.
+>
+> **Como escrevo a descrição da tarefa em tela cheia?** Clique em **Tela cheia**, ao lado do rótulo **Descrição**: a janela **Descrição** abre com a mesma barra de formatação. **Concluir** volta à tarefa com o texto, e **Atualizar** grava.
+>
+> **Posso mencionar um colega na Descrição da tarefa?** Pode, se foi você quem criou a tarefa, porque só quem criou muda a **Descrição**. Digite **@** e um pedaço do nome, clique no nome na lista e depois em **Atualizar**: a pessoa recebe o aviso no sino e, se ainda não via a tarefa, passa a ver.
 >
 > **Como transformo uma tarefa em reunião?** Abra **Editar**, troque o **Tipo** para **Reunião**, escolha a **Sala da reunião** e clique em **Atualizar**.
 >

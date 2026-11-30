@@ -14,7 +14,7 @@ O fluxo é a sequência desses blocos, ligados por linhas no editor. Adicionar, 
 
 Cada artigo de bloco traz uma ou mais etiquetas, que dizem o tipo de trabalho que ele faz:
 
-⚡ **Mensagem** — envia algo ao cliente: texto, mídia, botões, um menu ou um template.
+⚡ **Mensagem** — envia algo ao cliente: texto, mídia, botões, um menu, um template ou um e-mail.
 
 ⚡ **Dados** — trabalha nos bastidores: guarda respostas em variáveis, coloca ou tira tags, registra notas que só a equipe vê.
 

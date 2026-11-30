@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/nome-de-exibicao-do-whatsapp-oficial
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Nome de Exibição do WhatsApp Oficial
+- **Menu:** Conexões › WhatsApp Oficial › Nome de Exibição do WhatsApp Oficial
 
 ---
 

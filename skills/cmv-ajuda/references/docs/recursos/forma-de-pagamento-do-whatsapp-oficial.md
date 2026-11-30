@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/forma-de-pagamento-do-whatsapp-oficial
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Forma de Pagamento do WhatsApp Oficial
+- **Menu:** Conexões › WhatsApp Oficial › Forma de Pagamento do WhatsApp Oficial
 
 ---
 

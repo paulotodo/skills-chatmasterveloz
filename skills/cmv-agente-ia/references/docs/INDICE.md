@@ -1,4 +1,4 @@
-# Artigos incluídos nesta skill (79)
+# Artigos incluídos nesta skill (89)
 
 - [API Listar Setores da Empresa](api/api-listar-setores-da-empresa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-setores-da-empresa>
 - [Aba Evolução da Avaliação pela IA](recursos/aba-evolucao-da-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-evolucao-da-avaliacao-pela-ia>
@@ -27,6 +27,11 @@
 - [Atualizações 22/11/2026](recursos/atualizacoes-2026-11-22.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-22>
 - [Atualizações 23/11/2026](recursos/atualizacoes-2026-11-23.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-23>
 - [Atualizações 25/11/2026](recursos/atualizacoes-2026-11-25.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-25>
+- [Atualizações 26/11/2026](recursos/atualizacoes-2026-11-26.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-26>
+- [Atualizações 27/11/2026](recursos/atualizacoes-2026-11-27.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-27>
+- [Atualizações 28/11/2026](recursos/atualizacoes-2026-11-28.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-28>
+- [Atualizações 29/11/2026](recursos/atualizacoes-2026-11-29.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-29>
+- [Atualizações 30/11/2026](recursos/atualizacoes-2026-11-30.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-30>
 - [Aulas da Avaliação pela IA](recursos/aulas-da-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aulas-da-avaliacao-pela-ia>
 - [Avaliação pela IA](recursos/avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avaliacao-pela-ia>
 - [Base de Conhecimento do GPT Assistant](recursos/base-de-conhecimento-do-gpt-assistant.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/base-de-conhecimento-do-gpt-assistant>
@@ -36,6 +41,7 @@
 - [Como Ligar a Avaliação pela IA](recursos/como-ligar-a-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/como-ligar-a-avaliacao-pela-ia>
 - [Concatenador de Mensagens](recursos/concatenador-de-mensagens.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/concatenador-de-mensagens>
 - [Contatos Internos na Avaliação pela IA](recursos/contatos-internos-na-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/contatos-internos-na-avaliacao-pela-ia>
+- [Conversa em Configurações](recursos/conversa-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/conversa-em-configuracoes>
 - [Copilot da Raia](recursos/copilot-da-raia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/copilot-da-raia>
 - [Copiloto de mensagens](recursos/copiloto-de-mensagens.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/copiloto-de-mensagens>
 - [CRM no Assistente de IA](recursos/crm-no-assistente-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/crm-no-assistente-de-ia>
@@ -44,13 +50,17 @@
 - [GPT Assistant em Grupos](recursos/gpt-assistant-em-grupos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/gpt-assistant-em-grupos>
 - [GPT Assistant](recursos/gpt-assistant.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/gpt-assistant>
 - [Gravações das Chamadas](recursos/gravacoes-das-chamadas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/gravacoes-das-chamadas>
+- [IA que vende pelo PDV em Configurações](recursos/ia-que-vende-pelo-pdv-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/ia-que-vende-pelo-pdv-em-configuracoes>
 - [Inteligência Artificial](recursos/inteligencia-artificial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/inteligencia-artificial>
+- [MCP (assistentes de IA)](recursos/mcp-assistentes-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/mcp-assistentes-de-ia>
 - [Permissões Avaliação pela IA](recursos/permissoes-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-avaliacao-pela-ia>
+- [Posts do Instagram](recursos/posts-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/posts-do-instagram>
 - [* Pré-Requisitos IA](recursos/pre-requisitos-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pre-requisitos-ia>
 - [Processos de Atendimento da Avaliação pela IA](recursos/processos-de-atendimento-da-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/processos-de-atendimento-da-avaliacao-pela-ia>
 - [Provedor de IA](recursos/provedor-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/provedor-de-ia>
 - [Relatório da Avaliação pela IA](recursos/relatorio-da-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/relatorio-da-avaliacao-pela-ia>
 - [Reservas no Assistente de IA](recursos/reservas-no-assistente-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/reservas-no-assistente-de-ia>
+- [- Servidores MCP da Empresa](recursos/servidores-mcp-da-empresa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/servidores-mcp-da-empresa>
 - [Setor Único com Fluxo Automático](recursos/setor-unico-com-fluxo-automatico.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/setor-unico-com-fluxo-automatico>
 - [Sugestão de resposta IA](recursos/sugestao-de-resposta-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/sugestao-de-resposta-ia>
 - [Tipo Prompt](recursos/tipo-prompt.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/tipo-prompt>

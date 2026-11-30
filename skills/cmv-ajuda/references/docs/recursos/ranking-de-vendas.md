@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id QdAeL6sDT5PVlbQSbmgBVoEaXyXjMFE-t3Jx9UspaBMSSgSpU, tipo v]  
+
 🧩 O **Ranking de Vendas** coloca a equipe lado a lado: quanto cada um vendeu, quem está no pódio e quem já bateu — ou corre o risco de não bater — a meta do mês. Pode olhar a empresa toda ou um funil de cada vez, e classificar por vendedor, equipe, unidade ou funil.
 
 > **[RESUMO]**
@@ -21,10 +23,8 @@
 > ➡️ Em **Ranking por**, escolha **Vendedor**, **Equipe**, **Unidade** ou **Funil**.
 >
 > ➡️ Para definir as metas, clique em **Configurar metas**.
-
-## Vídeo Tutorial
-
-[Vídeo Voomly — id QdAeL6sDT5PVlbQSbmgBVoEaXyXjMFE-t3Jx9UspaBMSSgSpU, tipo v]  
+>
+> ➡️ Para deixar o ranking numa TV da equipe, clique em **Modo TV**.
 
 ## O que a tela mostra
 
@@ -32,9 +32,9 @@
 
 🔘 Uma linha com o total de cada funil e o de **Encerramento de atendimentos** — as vendas registradas no encerramento dos atendimentos.
 
-🔘 **Pódium dos Campeões:** os três primeiros do período.
+🔘 **Pódium dos Campeões:** os três primeiros do período. Na visão **Vendedor**, cada um aparece com a foto do perfil, como o **Melhor vendedor** no card do topo; quem não tem foto aparece com a primeira letra do nome.
 
-🔘 **Classificação:** na visão **Vendedor**, cada vendedor com a quantidade de vendas, a meta e o total, ordenados pelo valor vendido. A aba **Todos**, a que abre, mostra a equipe inteira; **Meta 100%** e **Em risco** separam quem já bateu a meta de quem ainda não chegou lá. Quem não tem meta aparece só em **Todos**.
+🔘 **Classificação:** na visão **Vendedor**, cada vendedor com a foto, o perfil ao lado do nome (**Administrador**, **Supervisor** ou **Usuário**), a quantidade de vendas, a meta e o total, ordenados pelo valor vendido. A aba **Todos**, a que abre, mostra a equipe inteira; **Meta 100%** e **Em risco** separam quem já bateu a meta de quem ainda não chegou lá. Quem não tem meta aparece só em **Todos**.
 
 🔘 **Atualizar**, no alto da tela: busca o ranking de novo.
 
@@ -43,6 +43,14 @@ Sem funil escolhido, a tela mostra o selo **Consolidado — todos os funis**.
 Em **Período**, o grupo **Campanhas** lista as campanhas cadastradas no menu **CRM  ›  Minha evolução**, cada uma com o nome e as datas de início e fim. Com uma campanha escolhida, o Ranking mostra as vendas do período dela, e os campos **Mês** e **Ano** saem da tela.
 
 No período **Personalizado** ou numa campanha, o card **Meta atingida** mostra *"A meta é do mês"*, a classificação fica só com a aba **Todos** e o botão **Configurar metas** não aparece: as metas valem para o mês.
+
+## Modo TV
+
+O botão **Modo TV** deixa o **Ranking de Vendas** pronto para ficar numa TV da sala da equipe: a tela inteira vira o ranking, sem o menu, sem a barra do topo e sem os filtros. Ficam o título *Ranking de Vendas*, os quatro cards do topo, a linha dos funis, o **Pódium dos Campeões** e a classificação.
+
+No Modo TV, o Ranking de Vendas se atualiza sozinho, sem ninguém clicar em **Atualizar**. Nas palavras da tela: *"Atualiza a cada venda e a cada 60 s · Esc para sair"*.
+
+Para voltar à tela normal, com o menu e os filtros, clique em **Sair do modo TV** ou aperte a tecla **Esc**.
 
 ## Quem vê o Ranking
 
@@ -86,7 +94,7 @@ O filtro **Funil** tem também a opção **Encerramento de atendimentos**: as ve
 
 ## As metas
 
-O botão **Configurar metas** abre um campo de meta, em reais, para cada pessoa. Ele aparece para administrador e supervisor, com o período em **Mês**.
+O botão **Configurar metas** abre um campo de meta, em reais, para cada pessoa, com a foto do perfil, ou as iniciais quando a pessoa não tem foto, e o perfil dela ao lado do nome. Ele aparece para administrador e supervisor, com o período em **Mês**.
 
 ➡️ **Sem funil escolhido:** a janela **Metas gerais do mês** — as metas somando todos os funis. O ranking consolidado compara com elas.
 
@@ -118,6 +126,8 @@ O botão **Configurar metas** abre um campo de meta, em reais, para cada pessoa.
 >
 > **Dá para ver o Ranking de uma campanha?** Sim. Em **Período**, escolha a campanha no grupo **Campanhas**: o Ranking mostra as vendas do período dela. As metas das campanhas não entram no Ranking, e o card **Meta atingida** mostra *"A meta é do mês"*.
 >
+> **Como deixo o Ranking de Vendas numa TV da equipe?** Clique em **Modo TV**: a tela fica só com o ranking, sem o menu e sem os filtros, e se atualiza sozinha. Para sair, clique em **Sair do modo TV** ou aperte **Esc**.
+>
 > **Uma pessoa está em duas equipes. A venda dela conta duas vezes no Ranking?** Conta nas duas equipes e entra uma vez só na unidade.
 >
 > **Uma venda tem duas unidades responsáveis. Ela aparece nas duas no Ranking por Unidade?** Depende de **Venda em várias unidades conta**, no menu **Configurações  ›  Opções  ›  Vendas**, seção **CRM**: o valor inteiro em cada unidade, o valor dividido igualmente entre elas ou só na primeira unidade escolhida.
@@ -125,5 +135,7 @@ O botão **Configurar metas** abre um campo de meta, em reais, para cada pessoa.
 > **O atendente não encontra o menu Ranking.** O atendente só vê o Ranking com **Pode ver o Ranking (CRM)** em **SIM**, na aba **Permissões** do cadastro dele, no menu **Equipe**.
 >
 > **Liberei o Ranking para um atendente. Ele consegue mudar as metas?** Não. Com **Pode ver o Ranking (CRM)**, o atendente vê o Ranking sem o botão **Configurar metas**; as metas continuam com administrador e supervisor.
+>
+> **De onde vem a foto do vendedor no Ranking?** É a foto do perfil da pessoa na plataforma. Quem não tem foto aparece com as iniciais do nome, ou só com a primeira letra no pódio. A mesma foto aparece na janela das metas, em **Configurar metas**.
 >
 > **De onde vem a imagem da equipe no Ranking?** Do ícone **Unidades e equipes**, no menu **CRM  ›  Minha evolução**, onde o administrador escolhe a imagem de cada unidade e de cada equipe. Sem imagem, o Ranking mostra as iniciais do nome.

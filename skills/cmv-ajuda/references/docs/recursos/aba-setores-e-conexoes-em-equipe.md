@@ -30,7 +30,7 @@
 
 🔘 **Setor Individual Exclusivo da Carteira:** o Setor reservado aos clientes da carteira desta pessoa. Quando um cliente da carteira escreve, a conversa não passa pelo **Aguardando**: nasce direto no **Atendendo** dela, nesse Setor. O mesmo Setor tem que estar marcado também em **Setores**, e não pode pertencer a outra pessoa nem estar ligado a nenhuma conexão. O campo aparece quando a opção **Carteira de Clientes** está em **Sim** no menu **Configurações  ›  Opções  ›  Contatos**, seção **Carteiras de Clientes**.
 
-🔘 **Conexões que pode atender:** por quais Conexões a pessoa abre conversa. Com alguma marcada, o botão **Novo** dos Chats só oferece as Conexões marcadas. As conversas que chegam pelos Setores dela continuam aparecendo, venham da Conexão que for. Nas palavras da tela: *nenhuma marcada: o usuário vê todas as conexões da empresa*.
+🔘 **Conexões que pode atender:** por quais Conexões a pessoa abre conversa. Com alguma marcada, o botão **Novo** dos Chats só oferece as Conexões marcadas. As conversas que chegam pelos Setores dela continuam aparecendo, venham da Conexão que for. Os **grupos** de WhatsApp são a exceção: com alguma Conexão marcada, a pessoa só vê os grupos das Conexões marcadas, e os grupos das outras não aparecem na lista dela nem abrem pelo endereço. Nas palavras da tela: *nenhuma marcada: o usuário vê todas as conexões da empresa*.
 
 🔘 **Conexão Padrão:** a Conexão que já vem escolhida quando a pessoa abre conversa pelo botão **Novo** dos Chats. Sem ela, a janela pede *Selecione uma conexão*.
 
@@ -58,7 +58,9 @@ A janela mostra, Setor por Setor, quantos atendimentos da pessoa estão ali. Só
 >
 > **Preciso marcar Conexão para a pessoa atender?** Não. Em branco, ela abre conversa por todas. Marque só para limitar.
 >
-> **Marquei só uma Conexão em Conexões que pode atender e a pessoa continua vendo conversas das outras.** É o esperado: o campo limita por onde ela abre conversa nova, no botão **Novo**. O que chega pelos Setores dela continua aparecendo.
+> **Marquei só uma Conexão em Conexões que pode atender e a pessoa continua vendo conversas das outras.** É o esperado: o campo limita por onde ela abre conversa nova, no botão **Novo**. O que chega pelos Setores dela continua aparecendo. Só os grupos de WhatsApp seguem a restrição: ela vê apenas os grupos das Conexões marcadas.
+>
+> **A pessoa deixou de ver os grupos de WhatsApp de uma Conexão.** Confira **Conexões que pode atender**: com alguma Conexão marcada, ela só vê os grupos das Conexões marcadas, e os das outras não abrem nem pelo endereço. Marque também a Conexão dos grupos, ou deixe o campo em branco.
 >
 > **Onde escolho quem recebe as conversas de um cliente da carteira?** No cadastro do **contato**, campo **Proprietário do Lead (Carteira)**. Aqui você só reserva o Setor que vai receber essas conversas, e antes é preciso ligar a carteira no menu **Configurações  ›  Opções  ›  Contatos**, seção **Carteiras de Clientes**.
 >
@@ -74,7 +76,7 @@ A janela mostra, Setor por Setor, quantos atendimentos da pessoa estão ali. Só
 >
 > **Cadastrar a pessoa e esquecer os Setores:** ela entra, o menu aparece, e nenhuma conversa chega. **Solução:** volte nesta aba e marque pelo menos um Setor.
 >
-> **Restringir as Conexões e mover a pessoa de função:** ela continua abrindo conversa só pelas Conexões antigas. **Solução:** limpe **Conexões que pode atender**, ou marque as novas.
+> **Restringir as Conexões e mover a pessoa de função:** ela continua abrindo conversa só pelas Conexões antigas e só vê os grupos delas. **Solução:** limpe **Conexões que pode atender**, ou marque as novas.
 >
 > **Ligar o Setor da carteira a uma conexão:** as conversas comuns dessa conexão passam a cair no Setor exclusivo. **Solução:** o Setor da carteira fica fora de todas as conexões.
 >

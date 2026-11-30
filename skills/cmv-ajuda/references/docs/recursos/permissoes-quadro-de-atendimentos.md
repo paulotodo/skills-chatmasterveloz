@@ -8,7 +8,7 @@
 
 🧩 O menu do **Quadro de atendimentos** aparece para administrador, supervisor e atendente, mas o que cada um encontra ao entrar é diferente. É a causa mais comum de um atendente dizer que a tela está vazia.
 
-## O que cada perfil faz no quadro                                                            
+## O que cada perfil faz no quadro                                                                        
 
 |  | Administrador | Supervisor | Atendente |
 |---|---|---|---|
@@ -20,6 +20,8 @@
 | Regras próprias | ✔️ | ✔️ | ✔️ |
 | Regras da equipe | cria | cria | vê, não altera |
 | **Escolher tags** na visão por Tags | ✔️ | ✔️ | ✔️ |
+| Colunas na visão por **Atendentes** | todas | todas, ou as dos Setores dele | **Pendentes** e a própria |
+| Botão de **mensagem a todos os atendimentos** de um atendente | ✔️ | ✔️ | ❌ |
 
 ## Administrador e supervisor
 
@@ -27,11 +29,15 @@ Enxergam **todos os quadros da empresa**, sem precisar de atribuição, e são o
 
 Administrador e supervisor leem a última mensagem e abrem a conversa de qualquer card, com dois cliques — o pendente inclusive, numa janela com o botão **Aceitar**.
 
+Na visão por **Atendentes**, administrador e supervisor veem a coluna de cada pessoa da equipe e, no cabeçalho de cada coluna com atendimento, o botão de **mensagem a todos os atendimentos** daquela pessoa. O supervisor com **Restringir acesso apenas aos setores específicos** vê menos colunas: só as das pessoas dos Setores dele.
+
 ## Atendente
 
 Enxerga **apenas os quadros atribuídos a ele**. Sem atribuição, a tela abre com o recado *"Você ainda não tem nenhum quadro. Peça ao administrador para atribuir um"*.
 
-A barra dele é menor: tem a busca por nome ou número, **Novo atendimento**, **Atualizar**, **Regras do quadro**, o filtro de sem resposta e os filtros de Conexões, Setores e Grupos — e não tem Configurar quadros, nem o interruptor do FINALIZAR, nem o filtro de Usuários, nem o botão de mostrar só os seus.
+A barra dele é menor: tem **Colunas**, **Tags** e **Atendentes**, a busca por nome ou número, **Novo atendimento**, **Atualizar**, **Regras do quadro**, o filtro de sem resposta e os filtros de Conexões, Setores e Grupos — e não tem Configurar quadros, nem o interruptor do FINALIZAR, nem o filtro de Usuários, nem o botão de mostrar só os seus.
+
+Na visão por **Atendentes**, o atendente vê **Pendentes** e só a própria coluna, com os atendimentos dele e os que foram transferidos para ele e aguardam ele aceitar, com o selo **Aguardando aceitar**. A coluna dele não tem o botão de mensagem a todos os atendimentos.
 
 Na **coluna automática**, cada pessoa vê só os pendentes dos Setores dela. A mesma coluna pode mostrar números diferentes para o gestor e para o atendente.
 
@@ -82,5 +88,9 @@ Acesse o menu **Equipe  ›  editar o usuário  ›  aba Setores e Conexões** e
 > **O atendente pode mudar uma regra da equipe?** Não. Ele vê as regras da equipe do quadro que usa, mas só administrador e supervisor criam e alteram.
 >
 > **O atendente pode transferir um atendimento de Setor arrastando?** Pode, se o quadro dele tiver uma coluna automática de um Setor só. A confirmação aparece para ele igual aparece para o gestor.
+>
+> **O atendente vê as colunas dos colegas na visão por Atendentes do Quadro de atendimentos?** Não. Ele vê **Pendentes** e a própria coluna.
+>
+> **O atendente pode mandar uma mensagem a todos os atendimentos dele pelo Quadro de atendimentos?** Não. O botão de mensagem a todos os atendimentos, no cabeçalho da coluna de cada pessoa na visão por Atendentes, aparece só para administrador e supervisor.
 >
 > **Os quadros de uma empresa aparecem em outra?** Não. Cada empresa monta os seus, e um quadro nunca atravessa para a outra.

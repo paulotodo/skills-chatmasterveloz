@@ -6,7 +6,7 @@
 
 ---
 
-🧩 O **Quadro de atendimentos** mostra em colunas os atendimentos que já existem. É a mesma conversa e o mesmo histórico da lista — o que muda é enxergar o andamento de tudo de uma vez. E, de dentro do quadro, dá para aceitar, devolver à fila, transferir de Setor e encerrar, sempre com uma pergunta antes.
+🧩 O **Quadro de atendimentos** mostra em colunas os atendimentos que já existem. É a mesma conversa e o mesmo histórico da lista — o que muda é enxergar o andamento de tudo de uma vez. E, de dentro do quadro, dá para aceitar, devolver à fila, transferir — de Setor ou para outra pessoa — e encerrar, sempre com uma pergunta antes.
 
 Acesse o menu **Quadro de atendimentos**, no grupo Chats.
 
@@ -16,7 +16,7 @@ Na primeira vez a tela aparece vazia, com o convite para criar o primeiro quadro
 
 🔘 **Quadro:** o seletor no começo da barra troca o quadro exibido, quando há mais de um.
 
-🔘 **Colunas | Tags:** escolhe como o quadro aparece — pelas colunas que você montou ou pelas tags dos atendimentos, com uma coluna por tag. O quadro lembra a escolha neste navegador.
+🔘 **Colunas | Tags | Atendentes:** em *Ver o quadro por*, escolhe como o quadro aparece — pelas colunas que você montou, pelas tags dos atendimentos, com uma coluna por tag, ou pelas pessoas da equipe, com uma coluna por atendente. O quadro lembra a escolha neste navegador.
 
 🔘 **Escolher tags:** aparece na visão por Tags e define quais tags viram colunas. A escolha é de cada pessoa.
 
@@ -30,11 +30,11 @@ Na primeira vez a tela aparece vazia, com o convite para criar o primeiro quadro
 
 🔘 **Regras do quadro:** abre as regras que movem os cards para uma coluna sozinhas, quando o atendimento combina com as condições delas.
 
-🔘 **Mostrar só os que estão sem resposta:** deixa à vista apenas os atendimentos que esperam resposta da equipe, em todas as colunas. Uma **reação** da equipe a uma mensagem do cliente conta como resposta. Um clique liga, outro desliga, e a escolha fica guardada. Ligado, o texto de ajuda do botão passa a ser *Mostrar todos os atendimentos*.
+🔘 **Mostrar só os que estão sem resposta:** deixa à vista apenas os atendimentos que esperam resposta da equipe, em todas as colunas. Uma **reação** da equipe a uma mensagem do cliente conta como resposta; o aviso automático da posição na fila, não — o atendimento continua à vista até alguém da equipe responder. Um clique liga, outro desliga, e a escolha fica guardada. Ligado, o texto de ajuda do botão passa a ser *Mostrar todos os atendimentos*.
 
 🔘 **Mostrar só os meus atendimentos:** esconde o que é dos colegas. Clicando de novo volta a mostrar os atendimentos de toda a equipe.
 
-🔘 **Mostrar o botão de encerrar nos cards:** faz aparecer um **FINALIZAR** em cada card. Desligado de saída, para ninguém encerrar sem querer ao arrastar.
+🔘 **Mostrar o botão de encerrar nos cards:** faz aparecer um **FINALIZAR** em cada card. Desligado de saída, para ninguém encerrar sem querer ao arrastar. A escolha fica guardada neste navegador; ligado, o texto de ajuda do botão passa a ser *Ocultar o botão de encerrar nos cards*.
 
 🔘 **Conexões**, 🔘 **Setores**, 🔘 **Grupos** e 🔘 **Usuários:** filtram o que o quadro exibe. O de Grupos abre mostrando **Todos os atendimentos**.
 
@@ -60,9 +60,13 @@ Cada card traz o contato, a última mensagem, o Setor, a conexão e a data — e
 
 🔘 **Dois cliques** no card abrem a conversa numa janela por cima do quadro. Num card pendente, a janela traz o botão **Aceitar**. O topo da janela tem as mesmas ações do topo da conversa em **Chats**, do jeito escolhido no campo **Ações do topo do ticket**, no menu **Configurações  ›  Opções  ›  Atendimento**: com **Agrupadas**, **Resolver**, **Transferir Ticket** e **Mais** aparecem com o nome, e a lista do **Mais** abre por cima da janela.
 
-🔘 **FINALIZAR**, quando ligado na barra, encerra o atendimento direto do card — também o que ainda está pendente.
+🔘 **FINALIZAR**, quando ligado na barra, encerra o atendimento a partir do card. Ele aparece em todos os cards, também nos de **Pendentes**, e abre a conversa numa janela por cima do quadro, já com a mesma janela de encerramento do **Resolver** da conversa. Quando a empresa usa a avaliação de atendimento, ela pergunta *"Deseja deixar uma avaliação de atendimento para o cliente?"* e traz o campo *"Escolha um menu de avaliação"*.
 
-⚠️ **O FINALIZAR do card encerra sem a mensagem de despedida.** A tela pergunta *Encerrar o atendimento?* e avisa que o atendimento será encerrado sem enviar a mensagem de despedida ao cliente — a opção de enviar a mensagem de encerramento só aparece quando você encerra pela conversa. Se a sua operação depende dessa despedida, encerre pela conversa.
+➡️ **Encerrar com despedida:** encerra e envia ao cliente a mensagem de despedida.
+
+➡️ **Encerrar sem despedida:** encerra sem enviar nada ao cliente.
+
+➡️ **Encerrar com avaliação:** quando a empresa usa a avaliação de atendimento, encerra e envia ao cliente a despedida e a pergunta do menu de avaliação escolhido.
 
 ## Como mover um card — e o que cada movimento faz
 
@@ -80,7 +84,7 @@ Arraste e solte na coluna desejada. **O que acontece depois depende do tipo da c
 
 🔘 **Para uma coluna automática de mais de um Setor:** o arrasto não transfere. A tela avisa *Esta coluna reúne mais de uma fila. Transfira o atendimento pelo próprio atendimento, escolhendo a fila.*
 
-Na visão por **Tags**, as colunas são as tags: arrastar o card põe ou troca a tag do atendimento.
+Na visão por **Tags**, as colunas são as tags: arrastar o card põe ou troca a tag do atendimento. Na visão por **Atendentes**, as colunas são as pessoas da equipe: arrastar o card até a coluna de alguém transfere o atendimento para essa pessoa.
 
 ⚠️ **O cliente não é avisado de nada disso.** Ele não enxerga o quadro, e mudar um card de coluna não dispara mensagem para ele.
 
@@ -96,9 +100,11 @@ Se o atendimento aparece numa coluna automática, é **por causa do Setor dele**
 >
 > **Arrastei um card e o cliente foi avisado?** Não. O cliente não enxerga o quadro e não recebe nada quando um card muda de coluna.
 >
-> **Arrastar pode mudar o atendimento de verdade?** Pode, e nesses casos a tela pergunta antes: aceitar, devolver para a fila e transferir de Setor são decisões reais. Arrastar entre as colunas de atendimento que você criou só classifica; na visão por Tags, o arrasto troca a tag.
+> **Arrastar pode mudar o atendimento de verdade?** Pode, e nesses casos a tela pergunta antes: aceitar, devolver para a fila, transferir de Setor e transferir para outra pessoa são decisões reais. Arrastar entre as colunas de atendimento que você criou só classifica; na visão por Tags, o arrasto troca a tag.
 >
 > **Reagi a uma mensagem do cliente. O atendimento conta como respondido?** Conta. A reação da equipe zera o contador de não lidas e tira o atendimento do filtro **sem resposta**, como uma resposta escrita.
+>
+> **O cliente recebeu o aviso automático da posição na fila. O atendimento sai do filtro sem resposta?** Não. O aviso automático da posição na fila não conta como resposta: o atendimento continua no filtro **sem resposta** até alguém da equipe responder.
 >
 > **Sumiram cards da tela.** Confira os filtros da barra, principalmente o de **sem resposta**: ele fica ligado entre visitas e a tela lembra da escolha. Ligado, o texto de ajuda do botão é *Mostrar todos os atendimentos*.
 >
@@ -106,4 +112,4 @@ Se o atendimento aparece numa coluna automática, é **por causa do Setor dele**
 >
 > **O que significa a cor da hora no card do Quadro de atendimentos?** Mostra há quanto tempo o atendimento está parado: em dia, atenção ou atrasado. Os atrasados ficam numa cor que se destaca, também no tema escuro.
 >
-> **Encerrei pelo card e o cliente não recebeu a mensagem de despedida.** É assim mesmo: o FINALIZAR do card encerra sem a despedida, e a própria pergunta avisa. A mensagem de encerramento é oferecida quando você encerra pela conversa.
+> **Encerrei pelo FINALIZAR do card no Quadro de atendimentos. O cliente recebe a mensagem de despedida?** Depende da opção escolhida na janela de encerramento: **Encerrar com despedida** e **Encerrar com avaliação** enviam a despedida; **Encerrar sem despedida** não envia nada.

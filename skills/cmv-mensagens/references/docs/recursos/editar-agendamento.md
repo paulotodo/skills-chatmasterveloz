@@ -18,7 +18,7 @@
 >
 > #### Resumo Prático
 >
-> ➡️ Acesse o menu **Agendamentos**. Clique no nome ou ícone **lápis** (✏️) para Editar.
+> ➡️ Acesse o menu **Agendamentos** e clique em **Editar** no card do agendamento, ou no nome dele.
 >
 > ➡️ Ou, dentro da conversa do cliente, clique em **Agendamento** nas ações do topo do ticket e depois no nome para Editar. Quando ele não está à mostra, fica no botão **⋯** do topo, junto com as outras ações.
 >
@@ -27,7 +27,7 @@
 ## Como editar um Agendamento
 
 Você pode editar um agendamento, que ainda não foi enviado, de duas formas:  
-1. Acesse o menu **Agendamentos** e clique no nome do agendamento ou no ícone **lápis** (✏️).
+1. Acesse o menu **Agendamentos** e clique no nome do agendamento ou no botão **Editar**, no card dele.
 2. Ou diretamente em um Chat, na área de Ações do Ticket no canto superior, enquanto atende um cliente.
 
 No Chat, o **Agendamento** fica nas ações do topo do ticket: à mostra ou, quando não cabe, no botão **⋯**. Com a opção **Ações do topo do ticket** em *Agrupadas*, no menu **Configurações  ›  Opções**, aba **Atendimento**, só **Resolver** e **Transferir** ficam à mostra: o **Agendamento** fica no botão **Mais**, no grupo **ATENDIMENTO**, e o campo **Buscar ação** do **Mais** acha a ação pelo nome.
@@ -102,4 +102,4 @@ Você pode também optar por enviar a cada **Ano** a partir da data selecionada 
 >
 > **Esquecer de conferir o horário ao editar:** Ao mudar a data de um agendamento de segunda para terça, certifique-se de conferir se o horário (ex: 10h00) ainda faz sentido para o cliente. O sistema mantém o horário anterior a menos que você o altere manualmente.
 >
-> **Excluir o agendamento em vez de apenas editar o texto:** Muitas vezes o usuário apaga o agendamento inteiro só para mudar uma palavra na mensagem. Use o botão de **Lápis (**✏️**)**; é muito mais rápido e mantém a organização do seu histórico de agendamentos pendentes.
+> **Excluir o agendamento em vez de apenas editar o texto:** Muitas vezes o usuário apaga o agendamento inteiro só para mudar uma palavra na mensagem. Use o botão **Editar**, no card do agendamento; é muito mais rápido e mantém a organização do seu histórico de agendamentos pendentes.

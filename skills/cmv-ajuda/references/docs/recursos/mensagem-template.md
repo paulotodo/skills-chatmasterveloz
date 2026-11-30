@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/mensagem-template
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Mensagem Template
+- **Menu:** Conexões › WhatsApp Oficial › Mensagem Template
 
 ---
 

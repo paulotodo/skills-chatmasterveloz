@@ -6,7 +6,7 @@
 
 ---
 
-Para **editar** um contato, acesse o menu → Contatos > Ícone Lápis
+Para **editar** um contato, acesse o menu **Contatos** e clique no ícone de lápis do contato.
 
 ![imagem](https://clihelper.chatmasterveloz.com/docs-imagem/20234-contatos-editar-1024x182.jpg)
 
@@ -15,6 +15,8 @@ Para **editar** um contato, acesse o menu → Contatos > Ícone Lápis
 > #### Atenção
 >
 > Não é permitido alterar o número de telefone do contato.
+>
+> Quando o seu usuário está com a opção **Ocultar números (mostrar só os 4 últimos)** ligada, a janela **Editar contato** mostra o **Número** mascarado, só com os quatro últimos dígitos — por exemplo, `********1234`.
 >
 > Outro local que é possível alterar um contato é diretamente no chat.
 >

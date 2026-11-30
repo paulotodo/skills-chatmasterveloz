@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/administradores-da-conta-na-meta
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Administradores da Conta na Meta
+- **Menu:** Conexões › WhatsApp Oficial › Administradores da Conta na Meta
 
 ---
 

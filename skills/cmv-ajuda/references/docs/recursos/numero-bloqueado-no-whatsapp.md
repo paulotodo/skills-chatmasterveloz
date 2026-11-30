@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/numero-bloqueado-no-whatsapp
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Número bloqueado no WhatsApp
+- **Menu:** Conexões › Número bloqueado no WhatsApp
 
 ---
 
@@ -40,7 +40,7 @@ Na **conexão oficial**, o card da plataforma mostra uma faixa com o que a Meta 
 
 Na **conexão por QR Code** não há faixa: o sinal é a própria sessão caindo, ou o aviso que aparece no aplicativo do celular.
 
-### 1 Canal Oficial - causas de bloqueios
+### Canal Oficial - causas de bloqueios
 
 No canal oficial o bloqueio é raro e mais gradual. As causas mais comuns:
 
@@ -72,7 +72,7 @@ No canal oficial o bloqueio é raro e mais gradual. As causas mais comuns:
 
 *Se a qualidade estiver baixa (amarelo ou vermelho):*  
 1. Abra o **Gerenciador do WhatsApp** e vá em **Ferramentas da conta → Números de telefone**. A qualidade de cada número aparece ali, e a aba **Insights** mostra a nota dos últimos 30 dias.
-2. Em **Ferramentas da conta → Modelos de mensagens**, veja quais templates foram pausados ou reprovados e pause imediatamente os que geraram mais denúncias.
+2. Em **Modelos de mensagens**, abra **Gerenciar modelos**, veja quais templates foram pausados ou rejeitados e pare de enviar os que geraram mais denúncias.
 3. Reduza a frequência — não mais de um template de marketing por dia para o mesmo contato.
 4. Verifique o opt-in dos destinatários.
 5. Monitore diariamente — o sistema avalia os últimos 7 dias, o histórico melhora conforme os dias passam.
@@ -98,7 +98,7 @@ Resolvido o problema do lado da Meta, a conexão oficial não volta sozinha na h
 
 ◽ Faixa de aviso no card da conexão, com o que a Meta informou.
 
-### 1 Canal não oficial - causas de bloqueios
+### Canal não oficial - causas de bloqueios
 
 O próprio uso de plataformas de modo não oficial já viola os termos do WhatsApp. O bloqueio ocorre quando é identificado um ou mais desses comportamentos:
 

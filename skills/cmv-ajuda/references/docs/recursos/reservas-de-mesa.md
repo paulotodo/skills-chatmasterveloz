@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/reservas-de-mesa
 - **Categoria:** Recursos
-- **Menu:** PDV › Reservas de Mesa
+- **Menu:** PDV › Mesas e Comandas › Reservas de Mesa
 
 ---
 

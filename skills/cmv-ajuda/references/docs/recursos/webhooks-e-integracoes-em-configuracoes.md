@@ -28,12 +28,14 @@
 
 🔘 **Webhook de e-mail (recebe o e-mail que chega e o que sai pelas contas da empresa):** se disponível no seu plano, o endereço que recebe os eventos dos e-mails das contas da empresa. Nas palavras da tela: *"Deixe em branco para não enviar. Só avisa o e-mail recebido com até 48 horas (a caixa antiga não dispara a automação). O aviso vai assinado com o token da empresa (cabeçalho X-Assinatura-Email)."* Grave o endereço no botão **SALVAR**, logo abaixo. Embaixo do botão, a tela lista: *"Eventos enviados: email-recebido, email-enviado, email-excluido, email-arquivado, email-lido, email-nao-lido."*
 
+🔘 **Webhook do MCP (recebe o que os assistentes de IA fazem pela empresa):** se disponível no seu plano, o endereço que recebe os avisos do que os assistentes de IA fazem pela empresa. Nas palavras da tela: *"Deixe em branco para não enviar. Avisa o token gerado ou revogado, o assistente conectado ou desconectado e cada ação do agente (a ferramenta, o alvo e quem autorizou). O aviso vai assinado com o token da empresa (cabeçalho X-Assinatura-Mcp) e nunca leva o token."* Grave o endereço no botão **SALVAR**, logo abaixo. Embaixo do botão, a tela lista: *"Eventos enviados: token-criado, token-revogado, conexao-autorizada, conexao-revogada, acao-executada, plataforma-alterada, token-limites-alterados, aprovacao-pedida, aprovacao-decidida, ferramenta-externa-chamada."*
+
 🔘 **Webhook da avaliação:** se disponível no seu plano, o endereço que recebe os avisos da avaliação dos atendimentos pela IA. Nas palavras da tela: *"Recebe: atendimento-avaliado, avaliacao-falhou, aula-gerada, alerta-da-avaliacao"*. Grave o endereço no botão **SALVAR**, logo abaixo.
 
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
 >
-> **Os avisos do Webhook do PDV, do Webhook de Projetos e do Webhook de e-mail chegam assinados?** Sim. Pela própria tela, eles vão assinados com o token da empresa, cada um no seu cabeçalho: `X-Assinatura-Pdv`, `X-Assinatura-Projetos` e `X-Assinatura-Email`.
+> **Os avisos do Webhook do PDV, do Webhook de Projetos, do Webhook de e-mail e do Webhook do MCP chegam assinados?** Sim. Pela própria tela, eles vão assinados com o token da empresa, cada um no seu cabeçalho: `X-Assinatura-Pdv`, `X-Assinatura-Projetos`, `X-Assinatura-Email` e `X-Assinatura-Mcp`.
 >
 > **Onde fica o Token de Validação, que incorpora a tela de um atendimento em outro sistema?** Na mesma aba, seção **Segurança**: menu **Configurações  ›  Opções  ›  Integrações e segurança**.

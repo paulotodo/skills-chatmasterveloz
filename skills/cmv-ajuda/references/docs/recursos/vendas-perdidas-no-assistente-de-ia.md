@@ -30,9 +30,11 @@ Ideal para:
 
 ## Perguntas sobre os produtos em falta no Assistente de IA
 
-A explicação da tela do **Assistente de IA** cita *os produtos em falta (vendas perdidas)* entre os assuntos que dá para perguntar.
+Para o administrador e o supervisor, a explicação da tela do **Assistente de IA** cita *os produtos em falta (vendas perdidas)* entre os assuntos que dá para perguntar. A explicação do atendente não cita.
 
 ➡️ *"Quais produtos estão perdendo venda?"* traz os produtos em falta numa tabela, pronta para exportar.
+
+A resposta diz quantas vezes faltou cada produto, como *"3 vezes"*, e a tabela traz as colunas **Produto** e **Vezes**. Acima da tabela, a contagem diz quantos produtos e quantos registros entraram na conta, como *"4 linhas · 7 registros contados"*. O mesmo produto escrito no singular ou no plural fica numa linha só.
 
 Sem nenhum produto registrado, a resposta é *"Nada foi registrado sobre produtos perdendo venda. O registro depende da opção "Registrar os produtos em falta" da Avaliação pela IA."*
 

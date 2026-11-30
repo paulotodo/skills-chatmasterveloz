@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/perfil-garcom-e-comissao
 - **Categoria:** Recursos
-- **Menu:** PDV › Perfil Garçom e Comissão
+- **Menu:** PDV › Mesas e Comandas › Perfil Garçom e Comissão
 
 ---
 

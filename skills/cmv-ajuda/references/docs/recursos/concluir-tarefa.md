@@ -30,6 +30,8 @@ Acesse o menu **Tarefas** e clique no ícone **Concluir** da tarefa.
 
 🔘 **Check:** clique no check (✅) para marcar uma tarefa como concluída.
 
+🔘 **Finalizar:** com o cronômetro da tarefa rodando, **Finalizar**, ao lado de **Pausar** na linha da tarefa, para a contagem e conclui a tarefa de uma vez.
+
 Imediatamente o título da tarefa aparecerá riscado e o painel será atualizado!
 
 ## Concluir várias tarefas de uma vez

@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id WRCdWyTdxsWTy0APiRAnrsVNyQvwnCCQFwJtViKfTIbteyU1N, tipo v]  
+
 🧩 Quanto cada anúncio de clique para o WhatsApp trouxe de contatos, e quanto disso virou venda? **Leads de anúncio** reúne os contatos que chegaram por anúncio da Meta e o retorno de cada peça.
 
 Só entram aqui os contatos que chegaram por um anúncio de clique para o WhatsApp.
@@ -22,11 +24,7 @@ Só entram aqui os contatos que chegaram por um anúncio de clique para o WhatsA
 >
 > ➡️ Clique no número de **Leads** de um anúncio para ver quem chegou por ele.
 >
-> ➡️ Para levar os dados para uma planilha, use **Baixar CSV**.
-
-## Vídeo Tutorial
-
-[Vídeo Voomly — id WRCdWyTdxsWTy0APiRAnrsVNyQvwnCCQFwJtViKfTIbteyU1N, tipo v]  
+> ➡️ Para levar os dados para uma planilha, use **Baixar CSV**; para levar os contatos, use **Exportar contatos**.
 
 ## O período
 
@@ -72,9 +70,17 @@ O **Baixar CSV** leva os dados do período para uma planilha. Sem lead no perío
 
 A tela é de administrador e supervisor. Para os outros perfis, ela avisa: *"Este relatório é visível apenas para administradores e supervisores."*
 
+## Exportar contatos
+
+Com leads no período, o botão **Exportar contatos** baixa a planilha dos contatos que chegaram pelos anúncios. No topo da tela, ele exporta todos os anúncios do período, ou só o anúncio escolhido em **Anúncio**; na janela **Leads deste anúncio**, os contatos daquele anúncio.
+
+O arquivo, `leads-do-anuncio.xlsx`, é uma planilha do Excel com a aba **Leads** e uma linha por contato, nas colunas **Nome**, **Numero**, **Email**, **Anuncio (id)**, **Anuncio**, **Origem**, **Conexao**, **Entrada**, **Tags CRM**, **Status**, **Vendas**, **Receita** e **Atendimento**.
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
+>
+> **Qual a diferença entre Baixar CSV e Exportar contatos nos Leads de anúncio?** O **Baixar CSV** leva os números do relatório para uma planilha. O **Exportar contatos** leva, numa planilha do Excel, a lista dos contatos que chegaram pelos anúncios, um por linha, com o anúncio, a conexão, as tags, a conversão, as vendas e a receita de cada um.
 >
 > **A tela está vazia, mas a empresa anuncia.** Só entram contatos que chegaram por anúncio de clique para o WhatsApp.
 >

@@ -6,7 +6,7 @@
 
 ---
 
-🧩 Seu cliente manda áudio e nem sempre dá para ouvir na hora? A plataforma transforma o áudio em texto de dois jeitos: sozinha, nos áudios que chegam a um Setor com a transcrição ligada, e quando você pede, num áudio da conversa.
+🧩 Seu cliente manda áudio e nem sempre dá para ouvir na hora? A plataforma transforma o áudio do cliente em texto de dois jeitos: sozinha, nos áudios que chegam a um Setor com a transcrição ligada, e quando você pede, num áudio da conversa.
 
 A transcrição de áudio usa a IA configurada pela empresa no card **OPEN.AI**, no menu **Integrações**.
 
@@ -38,6 +38,10 @@ Clique em **Transcrever Áudio**: a janela **Áudio Transcrito** mostra o texto 
 
 ![Menu da mensagem de áudio aberto, com as opções Encaminhar, Responder e Transcrever Áudio](https://clihelper.chatmasterveloz.com/docs-imagem/16807-transcrever-audio-acao-300x161.jpg)
 
+## Os áudios enviados pela equipe
+
+Os áudios que a equipe envia ao cliente também ganham transcrição quando a empresa liga **Transcrever os áudios enviados pela equipe**, no menu **Configurações  ›  Opções  ›  Atendimento**, seção **Conversa**. A transcrição chega num balão **Transcrição do áudio**, logo abaixo do áudio, e fica só no painel, para a equipe ler: o cliente não a recebe.
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
@@ -45,3 +49,5 @@ Clique em **Transcrever Áudio**: a janela **Áudio Transcrito** mostra o texto 
 > **Onde ligo a transcrição automática de áudio?** No menu **Setores & Chatbot**, editando o Setor: ligue **Ativar Transcrição de Áudio** e salve. Vale para os áudios que o cliente envia a esse Setor.
 >
 > **Com a Ativar Transcrição de Áudio ligada, a IA do Setor entende o áudio do cliente?** Entende, no WhatsApp, no WebChat e no Chat Externo: a IA lê o texto da transcrição e responde ao que o cliente falou.
+>
+> **O cliente recebe a transcrição do áudio que o atendente enviou?** Não. Com **Transcrever os áudios enviados pela equipe** ligada, a transcrição fica só no painel, para a equipe ler.

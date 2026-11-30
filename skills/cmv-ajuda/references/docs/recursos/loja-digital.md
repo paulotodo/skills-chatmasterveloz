@@ -58,7 +58,7 @@ Trocar o **Endereço da loja** tira o link antigo do ar: quem abre o endereço a
 
 🔘 **Loja fora do ar** × **Loja no ar:** o texto do interruptor diz como a loja **está**. Fora do ar, quem abre o link vê *"Esta loja não está no ar"*.
 
-🔘 **Pedidos pela loja:** com **Os pedidos seguem pelo WhatsApp**, a sacola pede a entrega ou a retirada, o **Endereço**, o **Bairro**, **Seu nome** e uma **Observação do pedido**, e o botão **Enviar pedido pelo WhatsApp** abre o **WhatsApp da loja** com o pedido numa mensagem, que começa com `*Pedido pela loja*` e o nome da loja. Sem o endereço da entrega, a sacola avisa *"Informe o endereço da entrega."*; depois do envio, *"Pedido enviado para o WhatsApp da loja. É só enviar a mensagem por lá."* Na outra posição, o pedido é feito pela própria sacola da loja.
+🔘 **Pedidos pela loja:** com **Os pedidos seguem pelo WhatsApp**, a sacola pede a entrega ou a retirada, o **Endereço**, o **Bairro**, **Seu nome** e uma **Observação do pedido**, e o botão **Enviar pedido pelo WhatsApp** abre o **WhatsApp da loja** com o pedido numa mensagem, que começa com `*Pedido pela loja*` e o nome da loja. Sem o endereço da entrega, a sacola avisa *"Informe o endereço da entrega."*; depois do envio, *"Pedido enviado para o WhatsApp da loja. É só enviar a mensagem por lá."* Na outra posição, o pedido é feito pela própria sacola da loja: o cliente escolhe a entrega ou a retirada e a forma de pagamento, toca em **Fazer pedido** e, na primeira vez, entra com o celular pelo código do WhatsApp.
 
 Quando a empresa dá desconto ou cobra taxa por forma de pagamento, a sacola mostra o ajuste ao lado de cada forma de pagar na entrega, como *Pix 5% de desconto*, e o total muda com a forma escolhida.
 
@@ -82,7 +82,7 @@ No topo, a capa com o nome da loja, a escolha de tema (**Tema do sistema**, **Te
 
 ➡️ A ordem dos produtos: **Mais relevantes**, **Menor preço**, **Maior preço** ou **Nome (A a Z)**, e o filtro **Só disponíveis**.
 
-➡️ Os **Departamentos**, que são as categorias do PDV, numa coluna à esquerda no computador, e a seção **Mais vendidos**. A categoria com imagem, escolhida no **Editar categoria** do menu **PDV  ›  Produtos  ›  Categorias**, mostra a foto ao lado do nome.
+➡️ Os **Departamentos**, que são as categorias do PDV, numa coluna à esquerda no computador, e a seção **Mais vendidos**. A categoria com imagem, escolhida no **Editar categoria** do menu **PDV  ›  Produtos  ›  Mais ações  ›  Categorias**, mostra a foto ao lado do nome.
 
 ➡️ Uma barra no rodapé, com **Início** e **Carrinho**.
 
@@ -101,6 +101,24 @@ Na Loja digital, o produto sob encomenda ganha o selo **Sob encomenda** no card,
 O produto em **Não**, com o estoque zerado, aparece como **Indisponível** no card, com *"Indisponível no momento"* na janela, e o botão para pôr na sacola fica desativado.
 
 ⚠️ **Quando acabar o estoque** só faz efeito no produto que controla estoque. No produto sem controle de estoque, o cadastro avisa: *"Este produto não controla estoque: ele nunca zera, então o aviso não vai aparecer. Ligue o controle de estoque ou escolha "Sempre"."*
+
+## Produto vendido por metro quadrado
+
+O produto vendido pela medida, como banner, lona e adesivo, se marca no cadastro do produto, no menu **PDV  ›  Produtos**, no bloco **Gráfica e personalizados**: com **Vendido por m²** ligado, o **Preço** do produto é o do metro quadrado, e a **Área mínima por peça (m²)** define o mínimo que cada peça paga.
+
+Na Loja digital, a janela do produto por m² pede a **Medida da peça**, *"em centímetros"*, com a **Largura (cm)** e a **Altura (cm)**, e as peças no − e no +. O preço aparece na hora, com a área de cada peça e o preço do metro quadrado: 100 × 200 cm em 2 peças mostra *"2 m² por peça · R$ 40,00 o m²"* e o botão **Adicionar à sacola · R$ 160,00**. Sem as duas medidas, a janela avisa *"Informe a largura e a altura para ver o preço."*, e o produto não vai para a sacola.
+
+A peça menor que a área mínima paga a área mínima, e a janela avisa o mínimo junto da medida, como *"mínimo de 0,5 m² por peça"*. Com 0,5 m² e o metro quadrado a R$ 40,00, a peça de 50 × 50 cm mostra *"0,5 m² por peça (área mínima)"* e custa R$ 20,00.
+
+Na sacola, o item mostra a medida e a área, como *"120 × 80 cm · 0,96 m² por peça"*, e a quantidade é o número de peças. No pedido, a observação traz a conta da área, como *"2 × 80 × 50 cm (0,5 m² cada, área mínima) = 1 m²"*, e o nome da arte, quando o cliente anexa uma.
+
+### A arte do cliente
+
+Com **Pede a arte do cliente** ligado no cadastro do produto, a janela do produto ganha o campo **Arte**: *"PDF, imagem, AI, CDR… até 50 MB"*. O arquivo se anexa depois que o cliente entra na loja com o código do WhatsApp; antes disso, a janela avisa *"Entre na loja para anexar a arte aqui — ou envie depois pelo WhatsApp."*
+
+Depois de entrar, o cliente abre o item pelo **Editar**, na sacola, e o campo vira *"Envie o arquivo da arte (opcional)"*. Valem PDF, JPG, PNG, TIFF, SVG, AI, EPS, CDR, PSD e ZIP; outro tipo é recusado com *"Esse tipo de arquivo não é aceito. Envie PDF, imagem (JPG, PNG, TIFF), AI, EPS, CDR, PSD, SVG ou ZIP."* Com o arquivo escolhido e **Salvar alterações**, a sacola mostra o nome dele, como *"Arte: banner.pdf"*.
+
+Com os **Serviços** no seu plano, o pedido do produto que pede a arte também abre lá, com a medida, as peças e a arte anexada.
 
 ## O link de cada produto
 
@@ -141,6 +159,12 @@ O bloco **Tenho interesse** aparece depois que a Loja digital é salva uma vez, 
 ### A oportunidade do Tenho interesse
 
 Cada interesse vira uma oportunidade com o título *"Interesse:"* e o nome do produto, o link do produto na mensagem, a pergunta do cliente quando ele escreve uma, e o preço do produto como valor. A oportunidade nasce com a fonte **Loja digital**, no funil, na etapa e com o responsável escolhidos no bloco **Tenho interesse**, e fica ligada ao atendimento que o contato já tem aberto.
+
+## A Loja digital no Pixel da Meta e no Google Analytics
+
+A Loja digital pode ser medida no Pixel da Meta e no Google Analytics 4. Os dois ficam no menu **Configurações  ›  Opções  ›  Integrações e segurança**, nas seções **Pixel da Meta** e **Google Analytics nas páginas externas**, cada uma com a sua lista de páginas: **Páginas que rastreiam**, no Pixel, e **Páginas que medem**, no Google Analytics. Com a **Loja digital** desmarcada numa lista, a Loja digital fica fora daquela medição.
+
+Cada visita à Loja digital conta no Pixel como *PageView* e no Google Analytics como *page_view*. Conforme o cliente abre um produto, põe na sacola e abre a sacola, a Loja digital envia ao Pixel *ViewContent*, *AddToCart* e *InitiateCheckout*, e ao Google Analytics *view_item*, *add_to_cart* e *begin_checkout*.
 
 ## Quem monta a Loja digital
 
@@ -202,13 +226,17 @@ Ligar ou desligar a Loja digital não tem aviso próprio: chega o `loja-alterada
 >
 > **O cliente deixou o Tenho interesse duas vezes no mesmo produto. Nascem duas oportunidades?** Não. O segundo interesse no mesmo produto fica na oportunidade que já existe, e o cliente vê **Interesse enviado**.
 >
-> **O cliente precisa entrar para ver a Loja digital?** Não. Para ver os produtos, não. Para deixar o **Tenho interesse**, ele confirma o celular com o código que chega no WhatsApp, e o celular fica conectado à loja por 30 dias.
+> **O cliente precisa entrar para ver a Loja digital?** Não. Para ver os produtos, não. Para fazer o pedido pela própria sacola da loja, anexar a arte de um produto e deixar o **Tenho interesse**, ele confirma o celular com o código que chega no WhatsApp, e o celular fica conectado à loja por 30 dias.
 >
 > **Atualizei a prévia do front da Loja digital e a loja publicada não mudou. Por quê?** **Atualizar a prévia** mostra a mudança só na prévia. Para publicar, clique em **Salvar**.
 >
 > **Como continuo vendendo na Loja digital um produto que acabou?** No cadastro do produto, em **Sob encomenda / pré-venda**, escolha **Quando acabar o estoque** e escreva o **Aviso do prazo**. Com o estoque zerado, o produto segue à venda com o selo **Sob encomenda** e o prazo.
 >
 > **Como faço uma pré-venda na Loja digital?** No cadastro do produto, em **Sob encomenda / pré-venda**, escolha **Sempre (pré-venda ou feito sob encomenda)** e escreva o **Aviso do prazo**. O produto fica à venda mesmo sem estoque, com o selo **Sob encomenda** e o prazo no produto e na sacola.
+>
+> **Como o cliente informa a medida do banner na Loja digital?** No produto com **Vendido por m²** ligado, a janela do produto pede a **Largura (cm)** e a **Altura (cm)** da peça e quantas peças, e mostra o preço na hora, pela área.
+>
+> **Onde o cliente anexa a arte do produto na Loja digital?** No campo **Arte** da janela do produto, que aparece quando o produto tem **Pede a arte do cliente** ligado. O campo libera depois que o cliente entra na loja com o código do WhatsApp; antes disso, a janela sugere enviar a arte depois pelo WhatsApp.
 >
 > **Onde cadastro as fotos e a ficha técnica que aparecem na Loja digital?** No cadastro de cada produto, no menu **PDV  ›  Produtos**, em **Galeria de fotos** e **Ficha técnica**.
 >
@@ -221,5 +249,7 @@ Ligar ou desligar a Loja digital não tem aviso próprio: chega o `loja-alterada
 > **Meu sistema sabe que o pedido veio da Loja digital?** Sim. Os avisos de pedido do **Webhook do PDV** trazem `pedido.loja`, com o `tipo` `loja` e o `slug` da loja.
 >
 > **O Pagamento online da Loja digital ficou indisponível. Por quê?** O pagamento online cobra em reais. Com outra **Moeda** escolhida no menu **Configurações  ›  Opções  ›  Geral**, seção **Empresa e região**, o campo avisa *"O pagamento online cobra em reais e fica indisponível na moeda da empresa."*
+>
+> **Como meço as visitas da Loja digital no Pixel da Meta ou no Google Analytics?** No menu **Configurações  ›  Opções  ›  Integrações e segurança**, preencha o **ID do pixel**, na seção **Pixel da Meta**, e clique em **Salvar pixel**, ou o **ID de métricas**, na seção **Google Analytics nas páginas externas**, e clique em **Salvar Google Analytics**, com a **Loja digital** marcada na lista de páginas.
 >
 > **Quem pode editar a Loja digital?** Só o administrador da empresa. Para os outros perfis, a tela avisa *"Só o administrador da empresa edita a loja."*

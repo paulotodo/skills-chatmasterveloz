@@ -70,7 +70,7 @@ O arrasto respeita as permissões de tag do cadastro de cada pessoa: quem não p
 
 ## O quadro lembra a visão
 
-O quadro lembra, neste navegador, se você o deixou em **Colunas** ou em **Tags** — cada quadro do seu jeito. A busca por nome ou número e os filtros da barra valem nas duas visões.
+O quadro lembra, neste navegador, se você o deixou em **Colunas**, em **Tags** ou em **Atendentes** — cada quadro do seu jeito. A busca por nome ou número e os filtros da barra valem nas três visões.
 
 > **[DUVIDAS]**
 >

@@ -8,7 +8,7 @@
 
 🧩 Quantas mensagens a sua equipe troca com o cliente só para achar um horário de reunião? "Pode às 10h?", "Às 10h não, só depois do almoço", e a reunião que levaria um minuto para marcar vira um dia de conversa.
 
-Os **Links de agendamento** criam uma página em que o cliente marca a reunião sozinho, nos horários livres de quem atende. Cada link é um tipo de reunião, como a apresentação de 30 minutos ou a consultoria de 1 hora, e a reunião marcada entra nas **Tarefas** de quem atende, com o link da videochamada.
+Os **Links de agendamento** criam uma página em que o cliente marca a reunião sozinho, nos horários livres de quem atende. Cada link é um tipo de reunião, como a apresentação de 30 minutos ou a consultoria de 1 hora, e a reunião marcada entra nas **Tarefas** de quem atende, com o link da videochamada ou o local de atendimento.
 
 Nas palavras da tela: *"A página mostra só o que está livre, nunca o que ocupa a agenda."*
 
@@ -19,6 +19,8 @@ Ideal para:
 ☑️ **Agenda no site:** a página de agendamento aparece dentro do site da empresa, pelo código para o site.
 
 ☑️ **Equipe que divide a agenda:** com mais de uma pessoa em **Quem atende**, a reunião fica com a primeira livre naquele horário.
+
+☑️ **Mais de uma unidade:** com os **Locais de atendimento**, o cliente escolhe na página a unidade ou o atendimento online e vê só os horários daquele local.
 
 ☑️ **Lembrete da reunião:** o cliente recebe pelo WhatsApp a confirmação ao marcar, o lembrete antes da reunião e a mensagem de depois, sem ninguém digitar.
 
@@ -56,9 +58,11 @@ Acesse o menu **Links de agendamento**, clique em **Novo link** e preencha:
 
 🔘 **O que ocupa o horário:** os tipos de tarefa que tiram o horário da página — **Reunião**, **Ligação**, **Visita**, **Tarefa**, **Lembrete** e **E-mail**. Nas palavras da tela, *"As tarefas destes tipos, com hora marcada, tiram o horário da página."*
 
-🔘 **Dias e horários de atendimento:** de segunda a domingo, a **Hora Inicial** e a **Hora Final** de cada dia. Nas palavras da tela, *"Dia em branco: não oferece horário. A página divide cada faixa pela duração."* Com reuniões de 30 minutos e a segunda das 09:00 às 18:00, a página oferece 09:00, 09:30, 10:00 e assim por diante, até 17:30.
+🔘 **Locais de atendimento:** opcional. Nas palavras da tela, *"Cadastre as unidades e o atendimento online; em cada faixa de horário, escolha o local. O cliente filtra a agenda pelo local."* **Adicionar local** cria um local, com o **Nome do local**, até 80 caracteres, o **Tipo**, **Presencial** ou **Online (videochamada)**, e, no presencial, o **Endereço**, até 300 caracteres. No online, o **Endereço** some e a tela avisa *"A reunião ganha o link da videochamada."*
 
-O **Salvar** só libera com o **Nome**, ao menos uma pessoa em **Quem atende** e a **Duração** de 5 minutos ou mais. Ao salvar, a tela avisa *"Link salvo."*
+🔘 **Dias e horários de atendimento:** de segunda a domingo, a **Hora Inicial** e a **Hora Final** de cada dia. Nas palavras da tela, *"Dia em branco: não oferece horário. A página divide cada faixa pela duração."* Com reuniões de 30 minutos e a segunda das 09:00 às 18:00, a página oferece 09:00, 09:30, 10:00 e assim por diante, até 17:30. Com algum local cadastrado em **Locais de atendimento**, cada faixa ganha o campo **Local**, com **Sem local** e os locais do link.
+
+O **Salvar** só libera com o **Nome**, ao menos uma pessoa em **Quem atende**, a **Duração** de 5 minutos ou mais e o **Nome do local** de cada local cadastrado. Ao salvar, a tela avisa *"Link salvo."*
 
 ## Avisos e automações do link de agendamento
 
@@ -80,9 +84,11 @@ Cada aviso ao cliente tem três partes:
 
 ➡️ **Quanto antes** ou **Quanto depois do fim:** o tempo, em minutos, horas ou dias, de 5 minutos a 30 dias. No aviso **No dia, a uma hora**, o lugar do tempo é a **Hora** do aviso.
 
-➡️ **Texto:** a mensagem, até 2.000 caracteres, com as variáveis da reunião — `{{cliente}}`, `{{tarefa}}`, `{{data}}`, `{{hora}}`, `{{quando}}`, `{{responsavel}}` e `{{link}}`, o link da videochamada — e as da conversa, `{{ms}}` e `{{firstName}}`. Por exemplo, *"{{ms}}, {{cliente}}! Lembrete: {{tarefa}} começa {{quando}}."*
+➡️ **Texto:** a mensagem, até 2.000 caracteres, com as variáveis da reunião — `{{cliente}}`, `{{tarefa}}`, `{{data}}`, `{{hora}}`, `{{quando}}`, `{{responsavel}}`, `{{link}}`, o link da videochamada, e `{{local}}`, o local da reunião — e as da conversa, `{{ms}}` e `{{firstName}}`. Por exemplo, *"{{ms}}, {{cliente}}! Lembrete: {{tarefa}} começa {{quando}}."*
 
-Quando o **Texto** do aviso não tem `{{link}}`, o link da videochamada entra sozinho, numa linha nova no fim da mensagem.
+Quando o **Texto** do aviso não tem `{{link}}`, o link da videochamada entra sozinho, numa linha nova no fim da mensagem. Na reunião num local presencial, que não tem videochamada, nada entra no fim.
+
+No local presencial, `{{local}}` traz o nome e o endereço do local, como *Unidade Centro — Rua das Flores, 100*.
 
 Quando a reunião é remarcada na tarefa, os avisos **Antes da reunião**, **No dia, a uma hora** e **Depois da reunião** acompanham o horário novo.
 
@@ -104,6 +110,8 @@ Para parar de receber marcações sem perder o link, desligue **Ativo (a página
 
 A página do link de agendamento abre sem login, com o nome da empresa, o nome do link, a duração, como *30 minutos · videochamada*, e a **Descrição**.
 
+Com **Locais de atendimento** cadastrados, a duração aparece só com os minutos, e a página pergunta **Onde você prefere?**, com **Todos os locais**, já marcado, e cada local; o online leva *(online)* no nome. Em **Todos os locais**, cada horário traz o local, como *09:00 · Unidade Centro*. Escolhido um local, a página mostra só os dias e horários dele e, no presencial, o endereço.
+
 ➡️ **Escolha o dia:** os dias com horário, com os botões **Mais dias** e **Dias anteriores**.
 
 ➡️ **Escolha o horário:** só os horários livres de quem atende, já com a **Antecedência mínima** contada.
@@ -112,17 +120,17 @@ A página do link de agendamento abre sem login, com o nome da empresa, o nome d
 
 ➡️ **Marcar:** o botão traz o dia e a hora, como *Marcar 16/11/2026 às 10:00*, e só libera com o nome e o WhatsApp com DDD.
 
-Depois de marcar, a página mostra *"Reunião marcada!"*, o dia e a hora e o **Link da videochamada**, com o recado *"Guarde este link: é por ele que você entra na reunião, no dia e na hora marcados."* O horário marcado some da página para os próximos clientes. Se outra pessoa pega o horário antes, a página avisa *"Este horário acabou de ser ocupado. Escolha outro."*
+Depois de marcar, a página mostra *"Reunião marcada!"*, o dia e a hora e o **Link da videochamada**, com o recado *"Guarde este link: é por ele que você entra na reunião, no dia e na hora marcados."* Na reunião num local presencial, a confirmação traz *Local:*, com o nome e o endereço, no lugar do link da videochamada. O horário marcado some da página para os próximos clientes. Se outra pessoa pega o horário antes, a página avisa *"Este horário acabou de ser ocupado. Escolha outro."*
 
 Antes da hora, o link da videochamada abre uma página que diz quando a reunião começa e quantos minutos antes o link abre.
 
 ## Onde a reunião marcada aparece
 
-A reunião marcada pelo link de agendamento vira uma tarefa do tipo **Reunião** de quem atende, no menu **Tarefas**. O título junta o nome do link e o nome do cliente, como *Reunião de apresentação · Maria*. A tarefa traz o dia e a hora da reunião, o link da videochamada e, na descrição, o nome e o telefone do cliente e o que ele escreveu em **Quer adiantar algo?**.
+A reunião marcada pelo link de agendamento vira uma tarefa do tipo **Reunião** de quem atende, no menu **Tarefas**. O título junta o nome do link e o nome do cliente, como *Reunião de apresentação · Maria*. A tarefa traz o dia e a hora da reunião, o link da videochamada e, na descrição, o nome e o telefone do cliente e o que ele escreveu em **Quer adiantar algo?**. Na reunião num local presencial, a tarefa vem sem o link da videochamada, e a descrição traz também *Local:*, com o nome e o endereço.
 
 Quando o WhatsApp informado na página já é de um contato, a tarefa da reunião fica ligada a esse contato. Se esse contato tinha só o número como nome, ele passa a ter o nome digitado em **Seu nome**, e os avisos chamam o cliente por esse nome.
 
-Com a seção **Avisos e automações** preenchida, a marcação também faz o que o link pede: a conversa do cliente ganha o Setor e as tags escolhidos, sem tirar a conversa de quem já a atende, e os avisos são enviados nos momentos escolhidos. Sem nenhum aviso, nenhuma mensagem é enviada ao cliente: o link da videochamada é o que ele vê na tela de confirmação.
+Com a seção **Avisos e automações** preenchida, a marcação também faz o que o link pede: a conversa do cliente ganha o Setor e as tags escolhidos, sem tirar a conversa de quem já a atende, e os avisos são enviados nos momentos escolhidos. Sem nenhum aviso, nenhuma mensagem é enviada ao cliente: o link da videochamada, ou o local na reunião presencial, é o que ele vê na tela de confirmação.
 
 ## Webhook do agendamento
 
@@ -156,9 +164,9 @@ O endereço precisa ser um endereço `http://` ou `https://` válido. Fora disso
 >
 > **Links de agendamento é a mesma coisa que Agendamentos?** Não. Os **Links de agendamento** deixam o cliente marcar uma reunião com a equipe, pela página do link. O **Agendamentos** programa mensagens para o cliente.
 >
-> **O cliente marcou uma reunião pelo link de agendamento. Onde ela aparece?** No menu **Tarefas**, como uma tarefa do tipo **Reunião** de quem atende, com o nome do link e o do cliente no título e o link da videochamada.
+> **O cliente marcou uma reunião pelo link de agendamento. Onde ela aparece?** No menu **Tarefas**, como uma tarefa do tipo **Reunião** de quem atende, com o nome do link e o do cliente no título e o link da videochamada ou, na reunião presencial, o local.
 >
-> **O cliente recebe uma mensagem de confirmação da reunião marcada pelo link de agendamento?** Recebe, quando o link tem um aviso **Ao marcar** em **Avisos e automações**: a mensagem é enviada pelo WhatsApp logo depois da marcação. Sem nenhum aviso, o cliente vê só a confirmação na página, *"Reunião marcada!"*, com o **Link da videochamada**.
+> **O cliente recebe uma mensagem de confirmação da reunião marcada pelo link de agendamento?** Recebe, quando o link tem um aviso **Ao marcar** em **Avisos e automações**: a mensagem é enviada pelo WhatsApp logo depois da marcação. Sem nenhum aviso, o cliente vê só a confirmação na página, *"Reunião marcada!"*, com o **Link da videochamada** ou, na reunião presencial, o local.
 >
 > **O cliente também conversa com a empresa por outro canal. Por onde vão os avisos do link de agendamento?** Pelo WhatsApp. A **Conexão dos avisos** só oferece conexões de WhatsApp e, vazia, os avisos vão pela conversa de WhatsApp do cliente, mesmo que ele tenha um atendimento mais novo em outro canal.
 >
@@ -171,6 +179,10 @@ O endereço precisa ser um endereço `http://` ou `https://` válido. Fora disso
 > **Uma tarefa que já está na agenda tira o horário da página do link de agendamento?** Tira, quando o tipo dela está marcado em **O que ocupa o horário** e ela tem hora marcada.
 >
 > **Dá para pôr a página do link de agendamento no site da empresa?** Dá. Na lista, clique em **Copiar o código para o site** e cole o código na página do site onde a agenda deve aparecer.
+>
+> **Atendo em mais de uma unidade. O cliente escolhe o local da reunião pelo link de agendamento?** Escolhe. Em **Editar link**, cadastre as unidades em **Locais de atendimento** e escolha o **Local** de cada faixa em **Dias e horários de atendimento**. A página pergunta **Onde você prefere?** e mostra só os horários do local escolhido.
+>
+> **Como mando o endereço da unidade no aviso da reunião marcada pelo link de agendamento?** Escreva `{{local}}` no **Texto** do aviso: no local presencial, ele traz o nome e o endereço do local.
 
 > **[ERROS]**
 >
@@ -178,6 +190,6 @@ O endereço precisa ser um endereço `http://` ou `https://` válido. Fora disso
 >
 > **"Este link de agendamento não existe ou está pausado":** o cliente abriu um link pausado ou com o endereço errado. **Solução:** no menu **Links de agendamento**, confira se o link está **Ativo** e mande de novo o endereço pelo **Copiar o link**.
 >
-> **O Salvar do Novo link não libera:** falta o **Nome**, uma pessoa em **Quem atende** ou a **Duração** está abaixo de 5 minutos. **Solução:** preencha os três e clique em **Salvar**.
+> **O Salvar do Novo link não libera:** falta o **Nome**, uma pessoa em **Quem atende** ou o **Nome do local** de algum local, ou a **Duração** está abaixo de 5 minutos. **Solução:** preencha o que falta e clique em **Salvar**.
 >
 > **A página mostra "Nenhum horário livre nestes dias.":** os dias na tela não têm horário livre. **Solução:** em **Editar link**, confira os **Dias e horários de atendimento** e o **Até quantos dias à frente**, e veja se as tarefas de quem atende ocupam esses horários.

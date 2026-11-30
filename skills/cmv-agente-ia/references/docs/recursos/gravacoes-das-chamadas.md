@@ -16,7 +16,7 @@ A gravação também fica na conversa de onde a chamada veio, e a da reunião de
 >
 > ➡️ Acesse o menu **Gravações**.
 >
-> ➡️ Use a busca e os filtros **Origem**, **De** e **Até** para achar a chamada.
+> ➡️ Use a busca e os filtros **Origem**, **Pessoa da equipe**, **De** e **Até** para achar a chamada.
 >
 > ➡️ Na linha da gravação, clique em **Assistir**, **Baixar** ou **Abrir conversa** — na reunião de uma tarefa, **Abrir tarefa**.
 >
@@ -47,6 +47,8 @@ Cada linha da página **Gravações** é uma chamada gravada:
 🔘 **Buscar por contato, conversa, participante ou fala:** procura pelo nome do contato, da conversa, de quem participou ou pelo que foi falado na chamada.
 
 🔘 **Origem:** **Todas**, **Atendimento**, **Chat Interno** ou **Tarefa**.
+
+🔘 **Pessoa da equipe:** **Toda a equipe** ou uma pessoa da empresa, inclusive as inativas. Mostra as chamadas de que a pessoa participou, e não só as que ela gravou.
 
 🔘 **De** e **Até:** o período das chamadas.
 
@@ -92,6 +94,22 @@ A IA das gravações usa a chave de IA da conta: o **Token OpenAI** do card **OP
 
 ⚠️ A página **Gravações** não tem botão para pedir a transcrição de novo. Uma gravação que ficou em *IA: não conseguiu transcrever* continua assim mesmo depois que a chave é cadastrada; as gravações seguintes já são transcritas.
 
+## ATA da reunião
+
+No **Assistir** de uma gravação, a seção **ATA da reunião** fica acima da **Análise da IA** e da **Transcrição**. Nas palavras da tela: *"A IA redige a ATA a partir da transcrição: participantes, pauta, decisões, ações (quem faz o quê e até quando) e pendências."*
+
+🔘 **GERAR ATA:** a IA escreve a ATA a partir da transcrição da gravação. Sem transcrição, o botão fica desativado, e a tela avisa *"A ATA sai da transcrição — ela aparece aqui depois que a gravação for transcrita."*
+
+🔘 **A ATA:** um texto que começa com os dados da reunião — o assunto, a data, a duração e os participantes — e segue com **Participantes**, **Pauta**, **Discussão**, **Decisões**, **Ações** e **Pendências**. Em **Ações**, cada item diz quem faz o quê.
+
+🔘 **REFAZER ATA:** depois que a ATA existe, o botão **GERAR ATA** passa a se chamar **REFAZER ATA**.
+
+🔘 **COPIAR:** copia a ATA, e a tela confirma *"ATA copiada."*
+
+🔘 **BAIXAR:** baixa a ATA num arquivo de texto com o número da gravação no nome, como `ata-gravacao-20.txt`.
+
+⚠️ A ATA depende da transcrição. A gravação sem transcrição — com a IA das gravações em **Desligada**, ou em *IA: não conseguiu transcrever* — não tem ATA.
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
@@ -111,3 +129,7 @@ A IA das gravações usa a chave de IA da conta: o **Token OpenAI** do card **OP
 > **Busquei uma frase dita na chamada e a gravação não apareceu na página Gravações.** A busca pela fala procura na transcrição. Confira se a gravação está em *IA: pronta*: sem transcrição, a busca não tem onde procurar. Busque também por uma palavra só, porque a transcrição divide a fala em trechos.
 >
 > **Onde fica a gravação da reunião de uma tarefa?** Na página **Gravações**, com a **Origem** **Tarefa** e o título da tarefa, e nos **Anexos** da própria tarefa. Na linha dela, **Abrir tarefa** leva à tarefa. Com a IA das gravações ligada, a transcrição e a análise entram como comentários da tarefa.
+>
+> **Como acho as gravações de uma pessoa da equipe?** Use o filtro **Pessoa da equipe**, na página **Gravações**: ele mostra as chamadas de que a pessoa participou, mesmo as que outra pessoa gravou.
+>
+> **O botão GERAR ATA está desativado no Assistir da gravação.** A ATA é escrita a partir da transcrição, e aquela gravação ainda não tem uma. Confira a **Situação** na página **Gravações**: com *IA: pronta*, o botão fica disponível.

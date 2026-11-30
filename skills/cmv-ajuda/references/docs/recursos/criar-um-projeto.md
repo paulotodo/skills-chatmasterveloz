@@ -38,7 +38,7 @@ Acesse o menu **Projetos  ›  Novo projeto**
 
 🔘 **Cor:** a cor que identifica o projeto, numa faixa à esquerda dele na lista e ao lado do nome, no quadro.
 
-🔘 **Descrição:** o que vai ser entregue, em texto livre.
+🔘 **Descrição:** o que vai ser entregue, em texto livre. Digitar **@** na descrição abre a lista para mencionar um colega.
 
 🔘 **Anexos:** **Anexar arquivos** escolhe os arquivos do projeto. A janela lista os arquivos escolhidos e avisa: *Os arquivos são enviados ao salvar o projeto.*
 
@@ -56,9 +56,17 @@ No atendimento, o painel do contato tem a seção **Projetos**, com o botão **N
 
 ➡️ O projeto entra na lista do menu **Projetos** e, quando tem cliente, aparece no painel daquele contato.
 
+➡️ Quando o **Responsável** é outra pessoa, ela recebe no sino de notificações o aviso *📁 Novo projeto para você*, com o texto *"(nome) definiu você como responsável pelo projeto "(nome do projeto)""*. O clique no aviso abre o projeto. O aviso fica no sino: nada é enviado pelo WhatsApp.
+
+➡️ Quem foi mencionado com **@** na **Descrição** recebe no sino o aviso *📣 Você foi mencionado em um projeto*, que diz que a menção foi na descrição do projeto.
+
 ➡️ Os arquivos de **Anexos** são enviados e aparecem no projeto, no painel **Sobre o projeto**, na aba **Descrição e anexos**.
 
 ➡️ Depois, **Editar**, na engrenagem **Ações do projeto**, no topo do quadro do projeto, abre a mesma janela para mudar qualquer campo.
+
+➡️ Trocar o **Responsável** em **Editar** e salvar manda o mesmo aviso à pessoa nova. Quem era o responsável continua na **Equipe** do projeto.
+
+➡️ O **Histórico** do projeto, no painel **Sobre o projeto**, começa com *Criou o projeto*. Cada mudança feita depois em **Editar** — a situação, o responsável, o prazo, o nome, a equipe, a cor, a descrição — fica registrada ali, com quem fez e quando.
 
 > **[DUVIDAS]**
 >
@@ -73,5 +81,9 @@ No atendimento, o painel do contato tem a seção **Projetos**, com o botão **N
 > **Quando os anexos do projeto são enviados?** Ao clicar em **Salvar**. Até lá, a janela do projeto só lista os arquivos escolhidos em **Anexos**.
 >
 > **Criei o projeto e não me coloquei na Equipe. Vou conseguir ver o projeto?** Sim. Quem cria o projeto e o **Responsável** entram na **Equipe** sozinhos.
+>
+> **O Responsável do projeto fica sabendo que o projeto é dele?** Fica. Ao salvar o projeto, e também ao trocar o **Responsável** em **Editar**, a pessoa escolhida recebe no sino de notificações o aviso *📁 Novo projeto para você*, e o clique abre o projeto. O aviso não é enviado pelo WhatsApp.
+>
+> **Dá para chamar um colega na descrição do projeto?** Dá. Na **Descrição**, digite **@** e um pedaço do nome, clique no nome na lista e salve o projeto: a pessoa recebe no sino o aviso de que foi mencionada na descrição do projeto.
 >
 > **A situação que eu queria não aparece no campo Situação do projeto.** O campo mostra as situações dos projetos da empresa. A gestão cria uma situação nova no botão **Situações**, no menu **Projetos**, e ela passa a aparecer no campo.

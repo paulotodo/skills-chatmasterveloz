@@ -36,7 +36,7 @@ Bearer {seutokenaqui}
 
 ➡️ Esta chamada não tem payload.
 
-◽ São os mesmos setores do botão **Setores**, em Produtos, na ordem do filtro do **Painel de pedidos**.
+◽ São os mesmos setores da opção **Setores**, no botão **Mais ações** da lista de **Produtos**, na ordem do filtro do **Painel de pedidos**.
 
 ◽ Cada setor traz o `id`, o `nome`, a `cor` (em `#RRGGBB`, ou `null` sem cor), o `ativo`, a `ordem` e, em `categorias`, quantas categorias usam o setor.
 

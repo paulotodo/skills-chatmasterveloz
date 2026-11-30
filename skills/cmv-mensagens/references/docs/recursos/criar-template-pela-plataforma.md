@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/criar-template-pela-plataforma
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Criar Template pela Plataforma
+- **Menu:** Conexões › WhatsApp Oficial › Criar Template pela Plataforma
 
 ---
 
@@ -54,7 +54,7 @@ Acesse o menu **Conexões**, clique em **Gestão de Templates** no card da conex
 
 🔘 **Rodapé:** uma linha discreta no fim da mensagem, com até 60 caracteres.
 
-🔘 **Botões:** cada botão tem um **Tipo** (**Resposta rápida**, **URL** ou **Telefone**) e o **Texto do botão**. O tipo **URL** pede também o endereço. **ADICIONAR BOTÃO** inclui outro.
+🔘 **Botões:** cada botão tem um **Tipo** (**Resposta rápida**, **URL** ou **Telefone**) e o **Texto do botão**. O tipo **URL** pede também o endereço, e o **Texto do botão** aceita até 25 caracteres. **ADICIONAR BOTÃO** inclui outro.
 
 ## Passo 3: Enviar para análise
 

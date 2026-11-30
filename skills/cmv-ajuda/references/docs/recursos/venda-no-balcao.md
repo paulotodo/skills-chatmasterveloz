@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id CdfIQ5iBs8uP3w0d0FVjYQjeEYbh5HeE2Xt1IEMxTO62Fjl8c, tipo v]  
+
 🧩 O cliente está na loja? A venda é feita no **Balcão**, direto no caixa: montada, recebida na hora e entregue ao cliente ou enviada para o painel de pedidos, sem abrir atendimento.
 
 > **[RESUMO]**
@@ -19,10 +21,6 @@
 > ➡️ Clique em **Entregar agora** ou em **Enviar para o painel de pedidos**.
 >
 > ➡️ Com um meio de pagamento online conectado, dá para fechar sem lançar pagamento, em **Fechar com link de pagamento**: o cliente paga pelo link.
-
-## Vídeo Tutorial
-
-[Vídeo Voomly — id CdfIQ5iBs8uP3w0d0FVjYQjeEYbh5HeE2Xt1IEMxTO62Fjl8c, tipo v]  
 
 ## Como montar a venda
 
@@ -92,7 +90,7 @@ Depois de fechar, **Imprimir comprovante** imprime a venda com as formas de paga
 >
 > **Um sabor ou um adicional sumiu da janela de opções do Balcão. O que aconteceu?** A opção foi desligada no cadastro do produto. No menu **PDV  ›  Produtos**, ligue **Ativa** na opção para ela voltar ao Balcão, com o mesmo preço.
 >
-> **Uma categoria sumiu dos botões do Balcão. O que aconteceu?** A categoria foi desativada. No menu **PDV  ›  Produtos  ›  Categorias**, ligue **Ativa** para ela voltar ao Balcão.
+> **Uma categoria sumiu dos botões do Balcão. O que aconteceu?** A categoria foi desativada. No menu **PDV  ›  Produtos  ›  Mais ações  ›  Categorias**, ligue **Ativa** para ela voltar ao Balcão.
 >
 > **O produto com ficha de insumos mostra estoque no Balcão, mas o cadastro dele não controla estoque. Está certo?** Sim. No produto com **ficha de insumos**, o estoque do Balcão é a conta do que dá para fazer com os insumos, e a venda baixa os insumos. Quem tem estoque próprio é cada insumo, cadastrado no menu **PDV  ›  Produtos**.
 >

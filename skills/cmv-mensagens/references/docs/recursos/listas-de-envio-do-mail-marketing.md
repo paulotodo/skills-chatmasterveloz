@@ -48,6 +48,8 @@ A planilha tem um cabeçalho com **email**, **nome** e as outras colunas que a e
 
 No modelo do e-mail, essas colunas entram como variáveis, com o nome da coluna entre chaves duplas: `{{cidade}}` vira a cidade de cada pessoa no e-mail enviado. Quem não tem a informação na lista recebe o e-mail com o espaço em branco.
 
+Quando a mesma pessoa está em mais de uma lista da campanha, as informações das listas se juntam no e-mail dela. Se uma lista traz a cidade e a outra traz o plano, o e-mail chega com a cidade e com o plano.
+
 ## A aba Contatos da lista
 
 🔘 A aba **Contatos** mostra o total entre parênteses e, para cada pessoa, o **E-mail**, o **Nome** e as **Outras informações**.
@@ -72,7 +74,7 @@ No modelo do e-mail, essas colunas entram como variáveis, com o nome da coluna 
 >
 > **Coloquei um e-mail inválido na lista do Mail Marketing e não apareceu erro.** O endereço que não parece válido não entra na lista; ele aparece na conta de *"linhas sem e-mail válido"* do aviso que a tela mostra depois de cada inclusão.
 >
-> **A mesma pessoa pode estar em duas listas do Mail Marketing?** Pode. Numa campanha com as duas listas, ela recebe o e-mail uma vez só.
+> **A mesma pessoa pode estar em duas listas do Mail Marketing?** Pode. Numa campanha com as duas listas, ela recebe o e-mail uma vez só, com as informações das duas: a cidade que está numa lista e o plano que está na outra entram no mesmo e-mail.
 >
 > **O que acontece com o contato descadastrado que está numa lista do Mail Marketing?** Ele continua na lista, com o selo **descadastrado**, e fica fora de todas as campanhas da empresa. Para ele voltar a receber, o endereço precisa deixar a aba **Descadastros**.
 >

@@ -48,7 +48,9 @@ Acesse o menu **Chats** e abra a conversa com o cliente.
 
 Com a equipe já na videochamada, o cliente que abre o link do cliente não entra direto: ele pede para entrar, e quem está na chamada libera. Quem recebeu um convite de **Alguém de fora**, com o link só dele, entra direto, sem pedir. Quem abre o **Link aberto** também pede para entrar.
 
-🔘 **O pedido:** a janela da chamada mostra o aviso *"[nome do cliente] quer entrar"*, com os botões **Aceitar** e **Recusar**. Enquanto isso, a página do cliente mostra *"Aguardando [nome de quem atende] liberar a sua entrada… Você entra sozinho assim que for liberado."*
+🔘 **O pedido:** a tela mostra o aviso *"[nome do cliente] pediu para entrar na chamada"*, e a janela da chamada, o painel *"[nome do cliente] quer entrar"*, com os botões **Aceitar** e **Recusar**. Enquanto isso, a página do cliente mostra *"Aguardando [nome de quem atende] liberar a sua entrada… Você entra sozinho assim que for liberado."*
+
+🔘 **O aviso sonoro:** enquanto o pedido espera, a plataforma toca um som de dois tons, que se repete a cada 10 segundos até alguém clicar em **Aceitar** ou **Recusar**.
 
 🔘 **Aceitar:** o cliente entra na chamada sozinho, sem precisar clicar de novo.
 
@@ -74,7 +76,9 @@ Com a equipe já na videochamada, o cliente que abre o link do cliente não entr
 
 🔘 **Câmera, microfone e alto-falante:** troca o aparelho da chamada sem sair dela — a câmera, o microfone e o alto-falante, cada um numa lista com os aparelhos do computador. Nas palavras da tela: *"A escolha vale agora e fica guardada neste navegador para as próximas chamadas."* Ou seja, a próxima chamada aberta no mesmo navegador já começa com os aparelhos escolhidos.
 
-🔘 **Mover, ampliar e minimizar:** arraste a janela pelo topo para qualquer canto da tela. **Ampliar** e **Reduzir** mudam o tamanho. **Minimizar** deixa só uma barrinha, com o microfone e o botão de sair, para você continuar escrevendo ao cliente; **Restaurar** traz a janela de volta.
+🔘 **Mover, ampliar e minimizar:** arraste a janela pelo topo para qualquer canto da tela. **Ampliar** e **Reduzir** mudam o tamanho. **Maximizar** faz a janela ocupar a tela toda, e **Restaurar o tamanho** a devolve ao tamanho e ao lugar de antes; o duplo clique na barra do topo da janela maximiza e restaura do mesmo jeito. A janela maximizada também se arrasta direto: sai do maximizado na hora e segue o mouse, no tamanho ampliado. **Minimizar** deixa só uma barrinha, com o microfone e o botão de sair, para você continuar escrevendo ao cliente; **Restaurar** traz a janela de volta.
+
+🔘 **Encaixar na metade da tela:** solte a janela na borda esquerda ou direita da tela, e ela ocupa aquela metade; solta no alto da tela, ela maximiza. Durante o arrasto, uma prévia transparente mostra o espaço que a janela vai ocupar. Na tela do atendimento, encaixe à **esquerda** para seguir escrevendo ao cliente: a conversa e a caixa de mensagem ficam livres do lado direito. O duplo clique na barra ou **Restaurar o tamanho** tiram a janela do encaixe. A barra do topo lembra os gestos, com o mouse parado sobre ela: *"Arraste para mover. Solte na borda da tela para encaixar; duplo clique maximiza."*
 
 🔘 **Tamanho livre:** a janela também muda de tamanho arrastando a alça indicada por *Arraste para mudar o tamanho*.
 
@@ -172,11 +176,15 @@ Se a videochamada é gravada, quem decide é a empresa, na opção **Gravação 
 >
 > **O cliente abriu o link da videochamada e ficou esperando. O que eu faço?** Com você já na chamada, o cliente pede para entrar, e a janela da chamada mostra o aviso *"[nome do cliente] quer entrar"*. Clique em **Aceitar**: ele entra sozinho, sem precisar clicar de novo.
 >
+> **Como sei que alguém pediu para entrar na videochamada?** A tela mostra o aviso *"[nome] pediu para entrar na chamada"* e toca um som de dois tons, que se repete a cada 10 segundos até você clicar em **Aceitar** ou **Recusar** no painel *"[nome] quer entrar"*, na janela da chamada.
+>
 > **Recusei a entrada do cliente na videochamada sem querer. Ele ainda consegue entrar?** Consegue. A página dele mostra o botão **Pedir de novo**; quando ele clica, o aviso volta para a janela da chamada, e basta clicar em **Aceitar**.
 >
 > **Dá para aproximar a tela compartilhada na videochamada?** Dá. Sobre a imagem compartilhada, use **Aproximar**, a roda do mouse ou dois cliques, e arraste para mover; **Tamanho real (como na tela de quem compartilha)** mostra a tela no tamanho de quem compartilha, e **Ajustar à janela** volta ao tamanho da janela. Vale na janela da equipe e na página de quem entrou pelo link.
 >
 > **Dá para esconder as câmeras e ver só a tela compartilhada na videochamada?** Dá. Clique em **Mostrar só a tela**, sobre a imagem compartilhada; **Mostrar as câmeras** traz as câmeras de volta.
+>
+> **Dá para deixar a videochamada numa metade da tela e a conversa com o cliente na outra?** Dá. Arraste a janela da chamada pelo topo e solte na borda esquerda da tela: ela ocupa a metade esquerda, e a conversa e a caixa de mensagem ficam livres do lado direito. O duplo clique na barra ou **Restaurar o tamanho** devolvem o tamanho de antes.
 >
 > **Dá para trocar o microfone ou a câmera no meio da videochamada?** Dá. Na janela da chamada, o botão **Câmera, microfone e alto-falante** abre as três listas de aparelhos; a troca vale na hora, sem sair da chamada, e fica guardada no navegador para as próximas.
 >

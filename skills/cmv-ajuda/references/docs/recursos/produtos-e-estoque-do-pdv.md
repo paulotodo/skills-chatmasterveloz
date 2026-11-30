@@ -35,6 +35,8 @@ Os campos de estoque ficam no próprio cadastro do produto, junto do nome, do pr
 > ➡️ Para dar entrada, saída ou acertar a contagem depois, use o botão **Movimentar estoque** na lista.
 >
 > ➡️ Para o produto seguir à venda na Loja digital quando acaba, ou ficar em pré-venda, use **Sob encomenda / pré-venda**, no mesmo cadastro.
+>
+> ➡️ Para vender por metro quadrado, como banner, lona e adesivo, ligue **Vendido por m²**, no mesmo cadastro.
 
 ## Vídeo Tutorial
 
@@ -162,6 +164,18 @@ O bloco **Sob encomenda / pré-venda** decide se o produto continua à venda na 
 
 ⚠️ **Quando acabar o estoque** só faz efeito no produto que controla estoque. Sem o controle, o cadastro avisa: *"Este produto não controla estoque: ele nunca zera, então o aviso não vai aparecer. Ligue o controle de estoque ou escolha "Sempre"."*
 
+## Venda por metro quadrado e a arte do cliente
+
+O bloco **Gráfica e personalizados**, logo depois do **Sob encomenda / pré-venda**, prepara o produto vendido pela medida, como banner, lona e adesivo, e o produto que pede ao cliente o arquivo da arte na Loja digital:
+
+🔘 **Vendido por m²:** a tela explica *"Para banner, lona, adesivo: o cliente informa a medida na loja e paga pela área."* Ligado, o **Preço** do produto passa a ser o do metro quadrado, e a tela avisa: *"O preço deste produto é o do metro quadrado. Na loja, o cliente informa largura × altura e quantas peças."*
+
+🔘 **Área mínima por peça (m²):** aparece com o **Vendido por m²** ligado, com o exemplo *Ex.: 0,5*. A tela explica: *"Opcional. A peça menor que isso paga a área mínima."* Com 0,5 e o metro quadrado a R$ 40,00, a peça de 50 × 50 cm custa R$ 20,00, o preço de meio metro quadrado.
+
+🔘 **Pede a arte do cliente:** a tela explica *"Na loja, o cliente anexa o arquivo da arte (PDF, imagem, AI, CDR…)."* Com os **Serviços** no seu plano, o pedido também abre lá, com a arte anexada.
+
+⚠️ A **Área mínima por peça (m²)** aceita um número de 0 a 1000. Fora disso, o campo fica vermelho com *"Informe um número de 0 a 1000."*, e o produto não salva: a tela avisa *"A área mínima precisa ser um número de 0 a 1000 m²."*
+
 ## Galeria de fotos e ficha técnica
 
 🔘 **Galeria de fotos:** a tela explica *"Até 12 fotos a mais, além da principal. A primeira daqui aparece logo depois dela na loja."* As fotos novas sobem quando o produto é salvo, e com 12 fotos o botão **Adicionar fotos** fica desativado. Para mudar a ordem, salve o produto, reabra o cadastro e use as setas de cada foto.
@@ -170,11 +184,11 @@ O bloco **Sob encomenda / pré-venda** decide se o produto continua à venda na 
 
 ## A categoria do produto
 
-No cadastro do produto, o campo **Categoria** põe o produto numa das **Categorias do PDV**, que são criadas no botão **Categorias**, no topo da lista de **Produtos**.
+No cadastro do produto, o campo **Categoria** põe o produto numa das **Categorias do PDV**, que são criadas em **Categorias**, no botão **Mais ações** do topo da lista de **Produtos**.
 
 Na lista de **Produtos**, cada produto mostra a categoria na cor dela, com o caminho da subcategoria, como *Bebidas › Cafés*. O filtro **Categoria**, no topo, mostra só os produtos de uma categoria, de uma subcategoria ou os **Sem categoria**.
 
-No botão **Categorias**, em **Editar categoria**, o interruptor **Pedir observação nos produtos** decide se o cliente pode escrever uma observação no Cardápio digital. A tela avisa: *"Desligado, os produtos desta categoria (e das subcategorias) não mostram o campo "Alguma observação?" no Cardápio."* Vale a categoria de cima: com o interruptor desligado nela, a subcategoria também não mostra o campo, mesmo com o dela ligado.
+Em **Categorias**, no botão **Mais ações**, o **Editar categoria** tem o interruptor **Pedir observação nos produtos**, que decide se o cliente pode escrever uma observação no Cardápio digital. A tela avisa: *"Desligado, os produtos desta categoria (e das subcategorias) não mostram o campo "Alguma observação?" no Cardápio."* Vale a categoria de cima: com o interruptor desligado nela, a subcategoria também não mostra o campo, mesmo com o dela ligado.
 
 ## Duplicar um produto
 
@@ -254,4 +268,8 @@ No Cardápio digital, com **Não**, o produto com estoque zero aparece como *Ind
 >
 > **O Aviso do prazo do Sob encomenda não aparece na Loja digital. O que falta?** Com **Quando acabar o estoque**, o aviso só aparece com o estoque zerado, e o produto precisa controlar estoque. Para mostrar o aviso sempre, como numa pré-venda, escolha **Sempre (pré-venda ou feito sob encomenda)**.
 >
-> **Como tiro o campo Alguma observação dos produtos no Cardápio digital?** Pela categoria: no botão **Categorias**, em **Editar categoria**, desligue **Pedir observação nos produtos**. Os produtos da categoria e das subcategorias deixam de mostrar o campo.
+> **Como vendo banner por metro quadrado na Loja digital?** No cadastro do produto, ligue **Vendido por m²**, no bloco **Gráfica e personalizados**, e coloque em **Preço** o valor do metro quadrado. Na loja, o cliente informa a largura, a altura e quantas peças, e paga pela área.
+>
+> **A peça é menor que a Área mínima por peça (m²). Quanto o cliente paga?** A área mínima. Com 0,5 m² e o metro quadrado a R$ 40,00, a peça de 50 × 50 cm custa R$ 20,00, e a loja mostra *0,5 m² por peça (área mínima)*.
+>
+> **Como tiro o campo Alguma observação dos produtos no Cardápio digital?** Pela categoria: no menu **PDV  ›  Produtos  ›  Mais ações  ›  Categorias**, abra o **Editar categoria** e desligue **Pedir observação nos produtos**. Os produtos da categoria e das subcategorias deixam de mostrar o campo.

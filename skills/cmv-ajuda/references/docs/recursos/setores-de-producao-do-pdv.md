@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/setores-de-producao-do-pdv
 - **Categoria:** Recursos
-- **Menu:** PDV › Setores de Produção do PDV
+- **Menu:** PDV › Produtos e Estoque do PDV › Setores de Produção do PDV
 
 ---
 
@@ -14,17 +14,17 @@ Com os setores criados, cada tela do **Painel de pedidos** pode mostrar só os i
 >
 > #### Resumo Prático
 >
-> ➡️ Acesse o menu **PDV  ›  Produtos** e clique em **Setores**.
+> ➡️ Acesse o menu **PDV  ›  Produtos**, clique em **Mais ações** e escolha **Setores**.
 >
 > ➡️ Em **Novo setor**, digite o nome, escolha a cor e clique em **Criar**.
 >
-> ➡️ Em **Categorias**, abra o **Editar categoria** de cada categoria, escolha o **Setor de produção** e clique em **Salvar**.
+> ➡️ No mesmo botão **Mais ações**, abra **Categorias** e, no **Editar categoria** de cada categoria, escolha o **Setor de produção** e clique em **Salvar**.
 >
 > ➡️ No **Painel de pedidos**, escolha o setor da tela no filtro **Setor**.
 
 ## Como criar os setores de produção
 
-Acesse o menu **PDV  ›  Produtos  ›  Setores**
+Acesse o menu **PDV  ›  Produtos  ›  Mais ações  ›  Setores**
 
 A janela **Setores de produção** explica: *"Quem prepara cada pedido: Cozinha, Bar, Caixa, Copa... Escolha o setor de cada categoria no Editar da categoria, e cada tela do Painel de pedidos mostra só o que é do seu setor."* Antes do primeiro setor, ela mostra *"Nenhum setor ainda. Crie o primeiro: Cozinha, Bar, Copa..."*.
 
@@ -38,9 +38,9 @@ A janela **Setores de produção** explica: *"Quem prepara cada pedido: Cozinha,
 
 ## Como dar um setor a cada categoria
 
-Acesse o menu **PDV  ›  Produtos  ›  Categorias**
+Acesse o menu **PDV  ›  Produtos  ›  Mais ações  ›  Categorias**
 
-No **Editar categoria**, o campo **Setor de produção** lista **Nenhum setor** e os setores criados, com a ajuda *"Crie os setores (Cozinha, Bar...) no botão Setores, em Produtos."* **Salvar** avisa *"Categoria salva"*, e a lista de categorias passa a mostrar o setor ao lado do nome.
+No **Editar categoria**, o campo **Setor de produção** lista **Nenhum setor** e os setores criados, com a ajuda *"Quem prepara os produtos desta categoria. O Painel de pedidos filtra por ele."* **Salvar** avisa *"Categoria salva"*, e a lista de categorias passa a mostrar o setor ao lado do nome.
 
 A subcategoria vai para o setor da categoria de cima: *Cafés*, dentro de *Bebidas*, é preparada pelo setor de *Bebidas*.
 
@@ -66,6 +66,6 @@ Os setores de produção também chegam às integrações: o **Webhook do PDV** 
 >
 > **Apaguei um setor de produção. O que acontece com as categorias?** As categorias daquele setor ficam sem setor, e os produtos continuam no cadastro.
 >
-> **Por que o filtro Setor não aparece no Painel de pedidos?** O filtro **Setor** só aparece quando a empresa tem pelo menos um setor de produção ativo. Crie o setor no menu **PDV  ›  Produtos  ›  Setores**.
+> **Por que o filtro Setor não aparece no Painel de pedidos?** O filtro **Setor** só aparece quando a empresa tem pelo menos um setor de produção ativo. Crie o setor no menu **PDV  ›  Produtos  ›  Mais ações  ›  Setores**.
 >
 > **Como faço o bar ver só as bebidas?** Crie o setor *Bar*, escolha esse setor no **Editar categoria** das categorias de bebida e, na tela do bar, escolha **Bar** no filtro **Setor** do **Painel de pedidos**.

@@ -30,7 +30,7 @@ Acesse o menu **Tarefas**, clique em **+ Nova Tarefa** e preencha o formulário:
 
 🔘 **Título da Tarefa:** digite o nome da tarefa de forma clara. É o único campo obrigatório.
 
-🔘 **Descrição:** opcional, útil para detalhar instruções.
+🔘 **Descrição:** opcional, útil para detalhar instruções. A barra de formatação do campo tem negrito, itálico, sublinhado, tachado, lista numerada, lista com marcadores, link, citação e bloco de código. **Tela cheia**, ao lado do rótulo, abre a janela **Descrição**, maior e com a mesma barra; **Concluir** volta à tarefa com o texto. Depois de criada a tarefa, só quem a criou edita a descrição: para as outras pessoas, ela aparece formatada e sem a barra, com o aviso *"Só quem criou a tarefa edita a descrição."*
 
 🔘 **Checklist:** os itens a cumprir dentro da tarefa, um por um. Cada item pode ter um **responsável** próprio, ou **Ninguém** — assim fica claro quem cuida de cada etapa.
 
@@ -42,7 +42,7 @@ Acesse o menu **Tarefas**, clique em **+ Nova Tarefa** e preencha o formulário:
 
 🔘 **Data de Vencimento:** selecione o dia limite para a conclusão da atividade.
 
-🔘 **Atribuir para:** a pessoa responsável, ou **Ninguém**. É o responsável principal da tarefa.
+🔘 **Atribuir para:** a pessoa responsável, ou **Ninguém**. É o responsável principal da tarefa. O campo vem vazio: sem ninguém escolhido, a tarefa é criada **sem responsável**, continua na lista de quem a criou e aparece na opção **Sem responsável** do filtro **Responsável** da lista.
 
 🔘 **Outros responsáveis:** mais pessoas na mesma tarefa. Nas palavras da tela: *"Todos recebem o aviso e veem a tarefa. A agenda vai para o responsável principal."* Cada uma recebe o aviso *Nova tarefa para você*, encontra a tarefa na própria lista e acompanha os comentários.
 
@@ -56,7 +56,9 @@ Acesse o menu **Tarefas**, clique em **+ Nova Tarefa** e preencha o formulário:
 
 ⚠️ O aviso ao cliente vai só para um contato de WhatsApp. A busca do cliente lista também os contatos do Messenger e do Instagram, mas, com um deles, a tarefa é criada e o aviso não é enviado: aberta em **Editar**, a tarefa mostra o motivo, como *"Não foi enviado: o cliente é um contato do Messenger e não tem número de WhatsApp — escolha na tarefa um contato de WhatsApp"*. Ao criar, a tela confirma só *"Tarefa criada com sucesso!"*.
 
-🔘 **Anexos:** o botão **Anexar arquivo** só funciona depois que a tarefa é salva. Antes disso, a tela avisa *"Salve o registro para poder anexar arquivos."*
+🔘 **Anexos:** o botão **Anexar arquivo** já aceita arquivos na **Nova Tarefa**, antes de a tarefa ser criada, e a tela avisa *"Os arquivos vão junto quando você criar o registro."* Cada arquivo escolhido aparece com o nome, o tamanho e o botão **Remover**, que o tira da lista antes de criar. Ao clicar em **Criar Tarefa**, a tarefa é criada com os arquivos que ficaram na lista.
+
+⚠️ Fechar a **Nova Tarefa** com um arquivo escolhido faz a tela perguntar *"Descartar as alterações? O que você mudou nesta tarefa ainda não foi salvo. Fechar mesmo assim?"* **Cancelar** volta à janela, com o que já foi preenchido; **OK** fecha a janela sem criar a tarefa, e os arquivos escolhidos não são enviados.
 
 🔲 Para finalizar, clique em **Criar Tarefa**.
 
@@ -76,7 +78,9 @@ Clicar no aviso abre a tarefa na janela **Editar Tarefa**, e a notificação fic
 >
 > **Como marco uma reunião numa tarefa?** Escolha o **Tipo** **Reunião** e, no campo **Sala da reunião**, onde ela acontece — por exemplo o **Google Meet**, ou **Nenhuma (uso o meu link)** para usar um link seu.
 >
-> **Não consigo anexar arquivo na tarefa nova.** O **Anexar arquivo** só funciona depois que a tarefa é salva. Clique em **Criar Tarefa**, abra a tarefa em **Editar** e anexe.
+> **Posso anexar um arquivo já na Nova Tarefa, antes de criar?** Pode. Clique em **Anexar arquivo** e escolha o arquivo: a tela avisa *"Os arquivos vão junto quando você criar o registro."* Para tirar um arquivo antes de criar, clique em **Remover** ao lado dele. Os arquivos que ficarem na lista são enviados quando você clica em **Criar Tarefa**.
+>
+> **Fechei a Nova Tarefa e a tela perguntou "Descartar as alterações?". O que acontece se eu clicar em OK?** A janela fecha sem criar a tarefa, e os arquivos escolhidos em **Anexos** não são enviados. Para continuar preenchendo, clique em **Cancelar**.
 >
 > **Dá para dividir uma tarefa entre duas pessoas?** Sim: escolha uma em **Atribuir para** e as outras em **Outros responsáveis**. Todas recebem o aviso, veem a tarefa na lista e acompanham os comentários; a agenda fica com quem está em **Atribuir para**.
 >
@@ -86,6 +90,10 @@ Clicar no aviso abre a tarefa na janela **Editar Tarefa**, e a notificação fic
 >
 > **Escolhi um contato do Instagram ou do Messenger na tarefa. O cliente recebe o aviso?** Não. O aviso das tarefas vai só para um contato de WhatsApp. A tarefa é criada e, aberta em **Editar**, mostra *Não foi enviado* com o motivo. Troque o cliente por um contato de WhatsApp e clique em **Atualizar** com **Avisar ao salvar (se ainda não avisou)** marcado.
 >
+> **Posso criar uma tarefa sem responsável?** Pode. Deixe **Atribuir para** vazio e clique em **Criar Tarefa**. A tarefa fica na sua lista, e o filtro **Responsável** da lista de **Tarefas** encontra as tarefas assim pela opção **Sem responsável**.
+>
+> **A descrição da tarefa é longa. Dá para escrever numa janela maior?** Dá. Clique em **Tela cheia**, ao lado do rótulo **Descrição**: a janela **Descrição** abre com a mesma barra de formatação, e **Concluir** volta à tarefa com o texto. Para gravar, clique em **Criar Tarefa**.
+>
 > **Posso editar a tarefa depois de criada?** Sim, basta clicar no ícone **Editar** do card na lista de tarefas.
 >
-> **É possível desmarcar uma tarefa como Concluída?** Sim, basta clicar no ícone de check (✅) na lista de tarefas.
+> **É possível desmarcar uma tarefa como Concluída?** Só o administrador reabre uma tarefa concluída, pelo **Reabrir** da janela da tarefa. Para o atendente, o círculo da tarefa concluída fica desativado na lista.

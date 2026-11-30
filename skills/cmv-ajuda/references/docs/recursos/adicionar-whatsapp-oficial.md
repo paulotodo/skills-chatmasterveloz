@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/adicionar-whatsapp-oficial
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Adicionar WhatsApp Oficial
+- **Menu:** Conexões › WhatsApp Oficial › Adicionar WhatsApp Oficial
 
 ---
 
@@ -94,17 +94,19 @@ A conexão é criada e abre o cadastro, dividido em **quatro abas**. Só a prime
 
 🔘 **Bloquear mensagem comum fora da janela de 24h (exige template):** com ele ligado, a plataforma recusa antes de enviar e avisa na conversa, em vez de deixar a Meta recusar depois.
 
-🔘 **Resposta na Volta e o bot:** decide o que acontece quando o contato responde e há uma mensagem guardada esperando. As opções são a resposta sair e o bot não rodar, ou a resposta sair e o bot rodar em seguida.
+🔘 **Resposta na Volta e o bot:** decide o que acontece quando o contato responde e há uma mensagem guardada esperando. As opções são a resposta ser enviada e o bot não rodar, ou a resposta ser enviada e o bot rodar em seguida.
 
 🔘 **Arquivo de Capa:** imagem enviada ao cliente no começo da conversa.
 
 ### ⚡ Mensagens
 
-Os textos automáticos desta conexão, todos opcionais:
+Os textos automáticos desta conexão, todos opcionais, e a regra da despedida:
 
 🔘 **Mensagem de saudação:** quando a conversa começa.
 
-🔘 **Mensagem de conclusão:** quando o atendimento é encerrado com mensagem de encerramento.
+🔘 **Despedida ao encerrar:** a regra da despedida nos atendimentos desta conexão. **Seguir a da empresa** deixa a decisão para a empresa; **Sempre enviar a despedida (obrigatória)** faz o atendente só encerrar com a despedida; **Nunca enviar despedida** encerra sem enviar a despedida ao cliente. A regra do atendente e a do Setor vêm antes: nas palavras da tela, *"Vale a primeira que não segue: a do usuário, a do setor, a da conexão; sem nenhuma, a da empresa (Opções)."*
+
+🔘 **Mensagem de conclusão:** quando o atendimento é encerrado com mensagem de encerramento e nem o atendente nem o Setor têm uma despedida própria.
 
 🔘 **Mensagem de fora de expediente:** quando o cliente escreve fora do horário.
 
@@ -150,7 +152,19 @@ No lugar dos botões de sessão, o card ganha **Gestão de Templates**, **Erros 
 
 O card também informa a **Plataforma** — **Cloud API** ou **Coexistência** — para você conferir, depois de pronto, qual dos dois caminhos aquele número seguiu.
 
-⚠️ Na oficial, a primeira mensagem para um cliente que não escreveu nas últimas vinte e quatro horas só sai por modelo aprovado. Sem modelo, a equipe só consegue responder quem falou primeiro.
+O card da conexão oficial mostra também os dados da conta na Meta:
+
+◽ **Nome verificado:** o nome de exibição do número na Meta.
+
+◽ **BM:** o portfólio empresarial, com o nome e o ID.
+
+◽ **WABA:** a conta do WhatsApp Business, com o nome e o ID.
+
+Ao lado do ID do **BM** e da **WABA**, o ícone **Copiar o ID** copia o ID. Antes da primeira leitura, o card mostra *Os dados da Meta ainda não foram lidos*.
+
+O botão **Atualizar os dados da Meta**, que aparece só para o administrador, lê esses dados de novo na Meta. Se a Meta não responder, o aviso diz o motivo.
+
+⚠️ Na oficial, a primeira mensagem para um cliente que não escreveu nas últimas vinte e quatro horas só é enviada por modelo aprovado. Sem modelo, a equipe só consegue responder quem falou primeiro.
 
 > **[DUVIDAS]**
 >

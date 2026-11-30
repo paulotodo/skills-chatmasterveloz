@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/trazer-um-numero-da-api-oficial-de-outra-plataforma
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Trazer um Número da API Oficial de Outra Plataforma
+- **Menu:** Conexões › WhatsApp Oficial › Trazer um Número da API Oficial de Outra Plataforma
 
 ---
 

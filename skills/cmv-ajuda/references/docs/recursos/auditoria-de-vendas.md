@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id ocJfySWIpEbfyUQYk6DJI8NYAnPAyg4S2kMxQA5y-I0KPyElb, tipo v]  
+
 🧩 Em alguns negócios, venda só vale depois de conferida: contrato assinado, pagamento confirmado, documento enviado. A **Auditoria de Vendas** é a fila onde essas vendas esperam alguém conferir, antes de entrar no relatório, no ranking, nas metas e na pontuação.
 
 > **[RESUMO]**
@@ -19,10 +21,6 @@
 > ➡️ Na aba **Fila**, clique em **Ver venda** para conferir a venda inteira e depois em **Aprovar** ou em **Reprovar**, e confirme.
 >
 > ➡️ Consulte o que já foi conferido na aba **Histórico**.
-
-## Vídeo Tutorial
-
-[Vídeo Voomly — id ocJfySWIpEbfyUQYk6DJI8NYAnPAyg4S2kMxQA5y-I0KPyElb, tipo v]  
 
 ## Quando a auditoria aparece
 

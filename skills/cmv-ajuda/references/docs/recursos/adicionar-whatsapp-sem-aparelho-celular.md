@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/adicionar-whatsapp-sem-aparelho-celular
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Adicionar WhatsApp sem aparelho celular
+- **Menu:** Conexões › WhatsApp QR Code › Adicionar WhatsApp sem aparelho celular
 
 ---
 

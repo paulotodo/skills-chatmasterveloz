@@ -10,6 +10,8 @@
 
 Depois de cadastrada, a conta de e-mail é usada no menu **E-mails** por quem a cadastrou e pelas pessoas escolhidas em **Usuários vinculados**. As contas de e-mail ativas também enviam as campanhas de e-mail em massa.
 
+Na mesma tela ficam os **Provedores de envio por API**, que enviam os e-mails do FlowBuilder Nativo pela chave de API de um serviço de disparo, sem SMTP.
+
 > **[RESUMO]**
 >
 > #### Resumo Prático

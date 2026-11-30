@@ -40,7 +40,7 @@ O modelo **Vitrine** tem capa grande, produtos em grade com foto e categorias na
 
 ## As fotos da categoria e do produto
 
-🔘 **Foto da categoria:** a categoria com imagem mostra a foto ao lado do nome, no botão da categoria no topo da loja e no título da seção dela. A imagem se escolhe no **Editar categoria**, no menu **PDV  ›  Produtos  ›  Categorias**, em JPG, PNG ou WEBP de até 1,5 MB.
+🔘 **Foto da categoria:** a categoria com imagem mostra a foto ao lado do nome, no botão da categoria no topo da loja e no título da seção dela. A imagem se escolhe no **Editar categoria**, no menu **PDV  ›  Produtos  ›  Mais ações  ›  Categorias**, em JPG, PNG ou WEBP de até 1,5 MB.
 
 🔘 **Galeria do produto:** as fotos extras do cadastro do produto aparecem na janela dele, com o aviso de quantas são, como *"11 fotos · arraste para ver"*, e o cliente passa de uma foto para a outra arrastando.
 
@@ -63,6 +63,18 @@ A opção de adicional ou o sabor com **Ativa** desligada no cadastro do produto
 Na Mesa, quando falta estoque para algum item da sacola no **Enviar pedido**, o pedido não é feito e a sacola avisa *"Um dos produtos acabou. Revise a sacola."* A recusa não cria pedido nem abre comanda.
 
 📌 Na página, o produto do tipo serviço não aparece, e o produto sem categoria fica em **Outros**.
+
+## O quadro de vantagens no topo da loja
+
+No topo da vitrine, a página da loja mostra o quadro de vantagens, com um card para cada informação:
+
+🔘 **Cashback:** com o **Cashback** da loja ligado, o primeiro card mostra o percentual e a regra, como *"5% de cashback"* e *"A cada pedido, 5% do valor volta como saldo para a próxima compra (use a partir de R$ 20,00)."*
+
+🔘 **Entrega:** a taxa e o tempo de entrega, como *"Taxa de entrega: R$ 7,50"* e *"Tempo de entrega: 20 a 40 min."*
+
+🔘 **Pedido mínimo:** o valor mínimo do pedido, como *"Pedido mínimo"* e *"R$ 10,00"*.
+
+Na mesa, pelo QR Code do salão, o quadro de vantagens não aparece.
 
 ## Destaques e Os mais pedidos
 
@@ -92,7 +104,9 @@ Em promoção, com o **Preço antes da promoção (riscado)** preenchido, a loja
 >
 > **O produto aparece como Indisponível no Cardápio digital, mas tem estoque. Por quê?** Um grupo de adicionais ou de sabores do produto ficou com menos opções ligadas do que o mínimo pede. No cadastro do produto, no menu **PDV  ›  Produtos**, ligue **Ativa** em mais opções do grupo.
 >
-> **Como ponho a foto de cada categoria no Cardápio digital?** No menu **PDV  ›  Produtos  ›  Categorias**, abra o **Editar categoria**, clique em **Escolher imagem** e em **Salvar**. A foto aparece ao lado do nome da categoria, no topo da loja e no título da seção.
+> **Como ponho a foto de cada categoria no Cardápio digital?** No menu **PDV  ›  Produtos  ›  Mais ações  ›  Categorias**, abra o **Editar categoria**, clique em **Escolher imagem** e em **Salvar**. A foto aparece ao lado do nome da categoria, no topo da loja e no título da seção.
+>
+> **O quadro de cashback, taxa de entrega e pedido mínimo não aparece na mesa do Cardápio digital. Está certo?** Sim. O quadro de vantagens aparece no topo da página da loja; pela mesa, não.
 >
 > **Como escolho os produtos de Os mais pedidos no Cardápio digital?** A seção **Os mais pedidos** é automática. Para escolher o que aparece no topo da loja, marque **Destaque no cardápio** no cadastro do produto.
 >

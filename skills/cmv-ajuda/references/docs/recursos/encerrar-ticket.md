@@ -16,23 +16,35 @@ O que aparece ao encerrar depende do **Setor** do atendimento.
 >
 > ➡️ Na conversa aberta, clique em **Resolver**, no topo.
 >
-> ➡️ Em setor sem motivo obrigatório: escolha **Resolver sem Mensagem de Encerramento** ou **Resolver com Mensagem de Encerramento**.
+> ➡️ Em setor sem motivo obrigatório: escolha **Encerrar com despedida**, **Encerrar sem despedida** ou, quando a empresa usa a avaliação de atendimento, **Encerrar com avaliação**.
 >
 > ➡️ Em setor com **Motivo de Encerramento Obrigatório**: escolha a tag, informe o valor quando for pedido, confira e encerre.
 
 ## Encerrar em setor sem motivo obrigatório
 
-![imagem](https://clihelper.chatmasterveloz.com/docs-imagem/23618-chat-encerrar.jpg)
+![Janela de encerramento do atendimento, com as opções de encerrar](https://clihelper.chatmasterveloz.com/docs-imagem/23618-chat-encerrar.jpg)
 
-🔘 **Resolver sem Mensagem de Encerramento:** encerra sem enviar nada ao cliente.
+🔘 **Encerrar com despedida:** encerra e envia a mensagem de despedida.
 
-🔘 **Resolver com Mensagem de Encerramento:** encerra e envia a mensagem de despedida.
+🔘 **Encerrar sem despedida:** encerra sem enviar nada ao cliente.
 
-⚠️ Quando a despedida é obrigatória para o atendimento, o **Resolver sem Mensagem de Encerramento** não aparece: o atendente só encerra com a mensagem de despedida. Quem decide é o campo **Despedida ao encerrar** do atendente, do Setor ou da Conexão de WhatsApp e, por último, a empresa — a regra completa está na seção **Mensagem de despedida**, abaixo.
+🔘 **Encerrar com avaliação:** aparece quando a empresa usa a avaliação de atendimento. Escolha o menu de avaliação no campo *"Escolha um menu de avaliação"*: o atendimento é encerrado, e o cliente recebe a mensagem de despedida e a pergunta da avaliação.
 
-Quando a empresa usa a avaliação de atendimento, a janela pergunta *"Deseja deixar uma avaliação de atendimento para o cliente?"* e traz também **Resolver e Enviar Avaliação**, com o campo para escolher o menu de avaliação.
+⚠️ Quando a despedida é obrigatória para o atendimento, o **Encerrar sem despedida** não aparece: o atendente só encerra com a mensagem de despedida. Quem decide é o campo **Despedida ao encerrar** do atendente, do Setor ou da Conexão de WhatsApp e, por último, a empresa — a regra completa está na seção **Mensagem de despedida**, abaixo.
+
+Quando a empresa usa a avaliação de atendimento, a janela abre com a pergunta *"Deseja deixar uma avaliação de atendimento para o cliente?"*, o campo do menu de avaliação e as três opções.
 
 Esse encerramento não tem motivo nem valor: não conta como venda no Ranking.
+
+## De onde se chega à janela de encerramento
+
+Em setor sem motivo obrigatório, a janela de encerramento é a mesma em todo lugar de onde se encerra um atendimento, com as mesmas opções:
+
+➡️ **No topo da conversa:** o **Resolver**, com as **Ações do topo do ticket** em **Todas à mostra** ou em **Agrupadas**.
+
+➡️ **No celular:** o **Resolver** da conversa, no topo ou no menu de ações.
+
+➡️ **No Quadro de atendimentos:** se o Quadro de atendimentos faz parte do seu plano, o **Resolver** da conversa aberta com dois cliques no card e o botão **FINALIZAR** do card, quando ligado na barra do quadro: ele abre a conversa por cima do quadro, já com as opções de encerrar à mostra.
 
 ## Encerrar com motivo e valor de venda
 
@@ -84,8 +96,8 @@ Nas palavras da tela: *"Vale a primeira que não segue: a do usuário, a do seto
 >
 > **O encerramento conta como venda?** Só quando a tag escolhida está marcada com **Contar como venda no ranking**. As opções da tag estão no artigo **Tags de Encerramento**.
 >
-> **Por que não aparece a opção de encerrar sem a mensagem de encerramento?** A despedida está obrigatória para esse atendimento: pelo campo **Despedida ao encerrar** do atendente, do Setor ou da Conexão de WhatsApp, ou pela **Despedida obrigatória ao encerrar?** da empresa. Com ela, o atendente só encerra com a mensagem de despedida. Com a regra da empresa, os encerramentos automáticos do sistema seguem como estão.
+> **Por que não aparece a opção Encerrar sem despedida?** A despedida está obrigatória para esse atendimento: pelo campo **Despedida ao encerrar** do atendente, do Setor ou da Conexão de WhatsApp, ou pela **Despedida obrigatória ao encerrar?** da empresa. Com ela, o atendente só encerra com a mensagem de despedida. Com a regra da empresa, os encerramentos automáticos do sistema seguem como estão.
 >
-> **Encerrar sem despedida envia alguma coisa ao cliente?** Não. Para enviar a mensagem de despedida, use **Encerrar com despedida** — ou, na janela simples, **Resolver com Mensagem de Encerramento**.
+> **Encerrar sem despedida envia alguma coisa ao cliente?** Não. Para enviar a mensagem de despedida, use **Encerrar com despedida**.
 >
 > **O atendente está com Nunca enviar despedida. O cliente recebe a despedida ao encerrar?** Não. A regra do atendente vale antes da do Setor e da Conexão: o encerramento não envia a despedida.

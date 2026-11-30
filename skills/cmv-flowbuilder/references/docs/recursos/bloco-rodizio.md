@@ -16,7 +16,7 @@ O rodízio pode ser montado no próprio bloco ou vir de um rodízio cadastrado n
 
 ☑️ **Estratégia:** dá pesos diferentes, como mais leads para o vendedor sênior.
 
-☑️ **Segurança:** se ninguém estiver disponível, leva o cliente para um Setor de espera.
+☑️ **Segurança:** se ninguém estiver disponível, leva o cliente para um Setor de espera, ou o deixa esperando a vez no Setor em que está.
 
 ![FlowBuilder - Bloco Rodízio](https://clihelper.chatmasterveloz.com/docs-imagem/23524-bloco-rodizio-1.jpg)
 
@@ -53,6 +53,8 @@ Configurando no bloco:
 
 🔘 **Se não encontrar operador disponível (offline ou no limite de atendimentos), mover para:** o Setor que recebe o atendimento quando nenhum participante pode receber, no **Aguardando**. Ex.: um Setor *Orçamentos* ou *Espera*, para o cliente não ficar travado no fluxo.
 
+🔘 **Aguardar na mesma fila e redistribuir assim que um desocupa:** a primeira opção da mesma lista, no lugar de um Setor. Nas palavras da tela: *"Sem ninguém disponível, o atendimento fica em Aguardando na fila em que está — sem transbordo — e o rodízio entrega, na ordem de chegada, assim que alguém fica disponível. Quem chega depois espera a vez dos que já estavam na fila."* Com ela, o **Dividir o transbordo entre mais filas** não aparece.
+
 🔘 **Dividir o transbordo entre mais filas:** aparece depois de escolhido o Setor de transbordo e divide o transbordo entre vários Setores, cada um com o seu **Percentual (%)**. Nas palavras da tela: *"Quando ninguém puder receber, o atendimento vai para uma destas filas, dividido pelos percentuais dentro do ciclo do rodízio. Com todos os percentuais em zero, divide igual."* O Setor escolhido acima é a **Fila principal**; os outros entram em **Fila de transbordo**, e **Adicionar fila** inclui mais um.
 
 🔘 **Escolha os participantes:** escolha o atendente na lista **Operador** para incluí-lo. Cada participante tem:
@@ -75,6 +77,12 @@ No modo **Rodada sorteada**, cada atendimento é sorteado entre os disponíveis 
 
 Neste modo não há ordem, nem percentual, nem ciclo.
 
+## Como funciona a espera na mesma fila
+
+Com **Aguardar na mesma fila e redistribuir assim que um desocupa**, o cliente que chega ao bloco **Rodízio** sem ninguém disponível fica em **Aguardando** no Setor em que está, sem ir para outro Setor. Assim que um participante fica **Online**, ou termina um atendimento e abre vaga no limite dele, o rodízio entrega a ele, em poucos segundos, o atendimento que espera há mais tempo.
+
+O atendimento que alguém encerra, assume ou move para outro Setor deixa a espera, e os seguintes andam. A entrada, a posição, a entrega e a saída de cada atendimento ficam nos **Logs (24h)** do menu **Rodízios**, com o tipo **Espera**.
+
 ## Onde o atendimento chega
 
 A opção **Entregar em** de cada participante decide: **Atendendo**, **Aguardando (MEUS)** ou **Padrão da empresa**. O padrão da empresa é a opção **Rodízio do FlowBuilder Nativo deixa no Aguardando (MEUS)?**, nas configurações da empresa.
@@ -87,7 +95,7 @@ A opção **Entregar em** de cada participante decide: **Atendendo**, **Aguardan
 >
 > #### Dúvidas Comuns
 >
-> **O que acontece se o atendente estiver offline no Rodízio?** Com **Status Online**, o rodízio pula esse atendente e entrega ao próximo disponível. Se ninguém estiver disponível, o cliente vai para o Setor de **Se não encontrar operador disponível**.
+> **O que acontece se o atendente estiver offline no Rodízio?** Com **Status Online**, o rodízio pula esse atendente e entrega ao próximo disponível. Se ninguém estiver disponível, o cliente vai para o Setor de **Se não encontrar operador disponível** ou, com **Aguardar na mesma fila e redistribuir assim que um desocupa**, espera a vez no Setor em que está até alguém ficar disponível.
 >
 > **Dá para dividir o transbordo do Rodízio entre vários Setores?** Sim. Depois de escolher o Setor de transbordo, clique em **Dividir o transbordo entre mais filas** e dê um **Percentual (%)** a cada Setor. Com todos os percentuais em zero, a divisão fica igual.
 >
@@ -101,4 +109,4 @@ A opção **Entregar em** de cada participante decide: **Atendendo**, **Aguardan
 >
 > **A conta não fecha:** 12 atendentes com 8% cada somam 96%, e sobram 4% sem destino. **Solução:** ajuste os números para fechar 100% cravado, sem casas decimais, como 9% em alguns.
 >
-> **Sem Setor de transbordo:** a equipe sai para o almoço, todos ficam offline e o cliente trava no bloco. **Solução:** sempre escolha o Setor em **Se não encontrar operador disponível**.
+> **Sem Setor de transbordo:** a equipe sai para o almoço, todos ficam offline e o cliente trava no bloco. **Solução:** sempre escolha, em **Se não encontrar operador disponível**, um Setor ou **Aguardar na mesma fila e redistribuir assim que um desocupa**.

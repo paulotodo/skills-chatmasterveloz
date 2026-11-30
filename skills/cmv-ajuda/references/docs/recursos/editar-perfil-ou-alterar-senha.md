@@ -20,7 +20,7 @@
 
 Acesse o ícone 👤 no canto superior direito, depois clique em **Perfil**.
 
-![imagem](https://clihelper.chatmasterveloz.com/docs-imagem/23405-editar-meu-perfil.jpg)
+![Janela de editar o perfil do usuário](https://clihelper.chatmasterveloz.com/docs-imagem/23405-editar-meu-perfil.jpg)
 
 🔘 **Nome:** seu **nome** (será utilizado também nas assinaturas).
 
@@ -40,6 +40,10 @@ Esse número pode ser utilizado para receber alertas do sistema, como avisos de 
 
 🔘 Ativar ou Desativar o Siga-me.
 
+🔘 **Avisos das minhas tarefas no WhatsApp:** liga, no seu WhatsApp, o lembrete antes de cada tarefa e o resumo do dia, para as tarefas em que você é responsável. No bloco ficam o **WhatsApp que recebe** (vazio, vale o número do cadastro), a **Conexão que envia**, o **Lembrete antes da tarefa**, o **Resumo do dia** e o botão **Enviar teste**. Os avisos são gravados no botão **Salvar avisos**, do próprio bloco.
+
+🔘 **Busca das respostas rápidas:** na aba **Permissões** da janela, escolhe como a barra **/** do campo de mensagem acha as suas respostas rápidas. **No texto todo (atalho, categoria e mensagem)** acha o termo em qualquer lugar da resposta rápida; **Só pelo começo do atalho** mostra só as respostas rápidas cujo atalho começa com o que você digitou depois da **/**. Nas palavras da tela: *"Como o "/" do chat encontra as respostas rápidas: pelo termo em qualquer lugar da resposta, ou só pelos atalhos que começam com o que você digitou."* Para o atendente, é o único campo da aba **Permissões** no próprio perfil.
+
 🔲 Para finalizar, clique em **Salvar**.
 
 > **[DUVIDAS]**
@@ -51,3 +55,5 @@ Esse número pode ser utilizado para receber alertas do sistema, como avisos de 
 > **Posso mudar meu nível de permissão (Admin) pela tela Meu Perfil?** Somente Admins podem alterar nível do Perfil ou mudar seus Setores permitidos.
 >
 > **Por que o Resolver Sem Mensagem de Encerramento não aparece quando encerro um atendimento?** A despedida está obrigatória para aquele atendimento: pela **Despedida ao encerrar** do seu perfil, do Setor ou da Conexão, ou pela regra da empresa. Com a despedida obrigatória, o atendimento só encerra com a mensagem de despedida.
+>
+> **Como faço a barra / achar a resposta rápida por uma palavra da mensagem?** No **Perfil**, na aba **Permissões**, escolha **No texto todo (atalho, categoria e mensagem)** em **Busca das respostas rápidas** e clique em **Salvar**. Com **Só pelo começo do atalho**, a barra **/** acha só pelo começo do atalho.

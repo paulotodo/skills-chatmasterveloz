@@ -20,7 +20,7 @@ São as perguntas da primeira resposta. Adapte as palavras ao ramo da pessoa e c
 2. O que a IA pode responder? Cole aqui o que tiver: serviços, preços que ela pode informar, horário, endereço, formas de pagamento.
 3. O que ela não pode dizer nem prometer? (Se não souber, eu proponho uma lista padrão.)
 4. Quando a conversa deve passar para uma pessoa, e para qual equipe ou Setor?
-5. A pergunta do objetivo: para agendar, que dados a equipe precisa receber e quem confirma o horário; para qualificar, o que define um bom contato; para suporte, quais problemas ela pode orientar.
+5. A pergunta do objetivo: para agendar, que dados a equipe precisa receber e quem confirma o horário; para qualificar, o que define um bom contato; para suporte, quais problemas ela pode orientar; para vender produtos, se eles estão cadastrados no PDV do painel e quem confirma o pedido, a equipe ou a própria IA.
 6. O que já está pronto: você é administrador do painel e vê o menu **Prompts OPEN.AI**? A chave da OpenAI já está no card **OPEN.AI** do menu **Integrações** (ou o card diz que a conta usa a chave da plataforma)? (Não me envie a chave.)
 
 Com as respostas 1 a 5 já sai um prompt completo ou quase. O que faltar vira marcador.
@@ -74,7 +74,7 @@ Perguntas:
 - Prazos, entrega, garantia, troca, cancelamento: quais são as regras?
 - Links que ela pode enviar (site, catálogo, localização).
 
-Por que perguntar: o assistente sabe o que está escrito no campo **Prompt** e o que estiver na **Base de Conhecimento** ligada a ele (itens digitados ou lidos de arquivo .pdf, .docx, .txt, .md ou .csv; site não). Tudo que ele pode afirmar precisa estar num dos dois, com as palavras certas. Se a pessoa tem um material pronto (tabela de preços, perguntas frequentes), ele pode ir para a base.
+Por que perguntar: o assistente sabe o que está escrito no campo **Prompt** e o que estiver na **Base de Conhecimento** ligada a ele (itens digitados ou lidos de arquivo .pdf, .docx, .txt, .md ou .csv; site não). Tudo que ele pode afirmar precisa estar num dos dois, com as palavras certas. Se a pessoa tem um material pronto (tabela de preços, perguntas frequentes), ele pode ir para a base. Duas exceções: com a opção **A IA do atendimento vende pelo catálogo do PDV** ligada, o preço, o estoque e a foto dos produtos vêm do cadastro do PDV; e, com um servidor MCP da empresa cadastrado, a IA consulta o sistema dela (`references/comandos-e-capacidades.md`, seção 10).
 
 Se não souber: o que a pessoa não souber informar agora fica fora da base, e o prompt manda dizer que a equipe confirma e transferir. Para preço, o padrão seguro é não informar e encaminhar. Nunca preencha com valores "de exemplo" na versão final.
 
@@ -139,10 +139,11 @@ Perguntas:
 - Pode encerrar o atendimento sozinha quando o cliente disser que não precisa de mais nada?
 - Para agendamento: a equipe confirma o horário ou a IA marca sozinha na agenda da plataforma? Nesse segundo caso, qual o tipo de compromisso (Reunião, Ligação, Visita, Lembrete ou Tarefa), a duração, e se a IA também desmarca?
 - Para que Setor (ou pessoa) vai cada transferência? Basta o nome: a janela **COMANDOS DA IA** escolhe pelo nome.
+- Para venda de produtos: a empresa usa o PDV do painel, com os produtos, os preços e as fotos cadastrados? Quem confirma o pedido que a IA monta: a equipe ou a própria IA (aí o estoque é baixado)? Se for a IA, ela envia o link de pagamento, e por qual conta?
 
-Por que perguntar: só existem os seis comandos documentados (**Transferir para um setor**, **Transferir para um operador**, **Marcar com uma tag**, **Encerrar o atendimento**, **Registrar oportunidade no CRM** e **Marcar ou desmarcar na agenda**), e cada um pede os seus campos na janela **COMANDOS DA IA**.
+Por que perguntar: só existem os seis comandos documentados (**Transferir para um setor**, **Transferir para um operador**, **Marcar com uma tag**, **Encerrar o atendimento**, **Registrar oportunidade no CRM** e **Marcar ou desmarcar na agenda**), e cada um pede os seus campos na janela **COMANDOS DA IA**. A venda pelo catálogo do PDV não é comando: é uma opção das Configurações, com a escolha de quem confirma o pedido (`references/comandos-e-capacidades.md`, seção 10).
 
-Se não souber: entregue o prompt com os marcadores de comando e a tabela "o que falta preencher e onde achar"; como usar a janela **COMANDOS DA IA** está em `references/comandos-e-capacidades.md`, seção 4, e `references/configuracao-painel.md`, etapa 5. Para agendamento sem definição, use a variante A de `assets/modelo-prompt.md`: a IA coleta e a equipe confirma.
+Se não souber: entregue o prompt com os marcadores de comando e a tabela "o que falta preencher e onde achar"; como usar a janela **COMANDOS DA IA** está em `references/comandos-e-capacidades.md`, seção 4, e `references/configuracao-painel.md`, etapa 5. Para agendamento sem definição, use a variante A de `assets/modelo-prompt.md`: a IA coleta e a equipe confirma. Para venda pelo PDV sem definição, a equipe confirma o pedido (**A IA confirma o pedido sozinha** em **Não**).
 
 ## Grupo 9: operação e custo
 
@@ -177,6 +178,7 @@ Setor de destino: ...
 Tags e momento de aplicar: ...
 Pode encerrar o atendimento sozinha: sim / não
 Agendamento: não se aplica / coleta e transfere / comando de agenda (tipo e duração)
+Venda pelo PDV: não se aplica / a IA monta o pedido e a equipe confirma / a IA confirma (com ou sem link de pagamento)
 Áudio dos clientes: frequente / raro
 Resposta: texto / voz
 

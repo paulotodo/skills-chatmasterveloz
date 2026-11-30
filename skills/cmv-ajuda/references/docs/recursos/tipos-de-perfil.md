@@ -87,11 +87,12 @@ O que o plano da empresa não libera não aparece para ninguém, nem para o admi
 | **Chat Interno** | ✔️ | ✔️ | ✔️ | ❌ |
 | **Central de Ajuda** | ✔️ | ✔️ | ✔️ | ❌ |
 
-**Administração, Automação e Sistema**                                  
+**Administração, Automação e Sistema**                                         
 
 | Itens | Admin | Supervisor | User | Com Acesso Limitado |
 |---|---|---|---|---|
-| **Avaliações**, **Relatório de Avaliações**, **Conexões**, **Posts Instagram**, **Contas de E-mail**, **Visitantes ao Vivo**, **Setores & Chatbot**, **Categorias**, **Equipe**, **Registro de Atividades** e **Consumo de Voz** | ✔️ | ❌ | ❌ | ❌ |
+| **Avaliações**, **Relatório de Avaliações**, **Conexões**, **Contas de E-mail**, **Visitantes ao Vivo**, **Setores & Chatbot**, **Categorias**, **Equipe**, **Registro de Atividades** e **Consumo de Voz** | ✔️ | ❌ | ❌ | ❌ |
+| **Posts Instagram** e **Automações do Instagram** | ✔️ | ✔️ | ❌ | ❌ |
 | **Prompts OPEN.AI**, **GPT Análises**, **Sugestão de resposta IA**, **FlowBuilder Nativo**, **Categorias**, **Webhooks \| Triggers** e **Gerenciador de Arquivos** | ✔️ | ❌ | ❌ | ❌ |
 | **Financeiro**, **Configurações**, **Logs Pixel (META)**, **Gestão de Links** e **Integrações** | ✔️ | ❌ | ❌ | ❌ |
 

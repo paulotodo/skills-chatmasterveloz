@@ -54,6 +54,8 @@ Alguns tipos de canal acrescentam informações próprias ao card e botões que 
 
 🔘 **Pausar conexão:** coloca a conexão em pausa sem desconectá-la. Só o administrador vê o botão.
 
+🔘 **Concatenador:** junta numa mensagem só os textos que o atendente manda em sequência, para o cliente receber uma notificação em vez de várias. A configuração vale só para aquela conexão.
+
 🔘 O lápis **edita** a conexão; a lixeira **exclui**.
 
 ## O que a pausa faz
@@ -88,7 +90,7 @@ Além de um item para cada canal que pode ser adicionado, o menu de ações tem 
 
 ## Encerrar com filtros, passo a passo
 
-O*s filtros se somam, entra o atendimento que atende a todos eles, e o encerramento é silencioso — o cliente não recebe despedida nem avaliação*.
+*Os filtros se somam, entra o atendimento que atende a todos eles, e o encerramento é silencioso — o cliente não recebe despedida nem avaliação*.
 
 🔘 **Situação:** as caixas **Aguardando** e **Atendendo**, que começam marcadas.
 

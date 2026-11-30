@@ -6,16 +6,18 @@
 
 ---
 
-## Tarefas
+🧩 Sua equipe esquece o que foi combinado, perde prazos e não sabe quanto tempo cada demanda tomou? A lista de **Tarefas** organiza as pendências e acompanha o andamento das atividades da equipe sem sair do **Chat Master Veloz**.
 
-Organizando a sua Produtividade
+Ideal para:
 
-🧩 A lista de **Tarefas** é uma ferramenta de gestão integrada que permite organizar suas pendências e acompanhar o progresso das atividades da equipe sem sair do **Chat Master Veloz**.
+☑️ **Organização Pessoal:** Centraliza as tarefas de cada pessoa em um único lugar.
 
-Perfeito para:
+☑️ **Gestão de Prioridades:** Classifica as demandas por urgência (Alta, Média ou Baixa), para o foco ir ao que é mais importante.
 
-☑️ **Organização Pessoal:** centralize suas tarefas em um único lugar.
+☑️ **Tempo dedicado:** Conta quanto tempo cada pessoa trabalhou em cada tarefa.
 
-☑️ **Gestão de Prioridades:** classifique demandas por urgência (Alta, Média ou Baixa) para focar no que é mais importante.
+☑️ **Lembretes da equipe:** Envia a cada pessoa, no WhatsApp dela, o lembrete antes da tarefa e o resumo do dia.
 
-☑️ **Produtividade:** visão geral do progresso e das estatísticas de conclusão.
+☑️ **Aviso ao cliente:** Envia ao cliente, pelo WhatsApp, a confirmação da tarefa marcada e o lembrete antes do horário.
+
+☑️ **Produtividade:** Mostra o progresso da equipe e as estatísticas de conclusão.

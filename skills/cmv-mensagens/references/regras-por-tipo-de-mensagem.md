@@ -32,7 +32,7 @@ Os artigos em `references/docs/revendedor/` são da documentação do revendedor
 | Texto de um template da API Oficial | `{{1}}`, `{{2}}`, `{{3}}`… numeradas em sequência | Quem envia: a campanha (campos extras da lista), o bloco Template, a integração | `references/docs/recursos/mensagem-template.md` |
 | Valor digitado numa variável do bloco Template (FlowBuilder) | `{nome}`, `{email}`, `{extra1}` (campos do webhook) e `%variavel%` (variáveis do fluxo) | O fluxo | `references/docs/recursos/bloco-template.md` |
 | Assunto e textos do modelo do Mail Marketing (e-mail) | `{{nome}}`, `{{primeiro_nome}}`, `{{email}}`, `{{descadastro}}` e `{{coluna}}` (colunas a mais da planilha da lista) | O Mail Marketing, no envio de cada e-mail | `references/docs/recursos/modelos-de-e-mail-blocos-e-html.md` (seção 11) |
-| Texto dos avisos automáticos de agenda: Links de agendamento, Consultório e Reservas | `{{cliente}}`, `{{paciente}}`, `{{data}}`, `{{hora}}`… na mesma grafia dos mustaches, mas com uma lista própria em cada módulo | O módulo, com os dados da reunião, da consulta ou da reserva, no envio | O artigo de cada módulo (seção 12) |
+| Texto dos avisos automáticos dos módulos: Links de agendamento, Consultório, Reservas, Serviços, Tarefas e Projetos | `{{cliente}}`, `{{paciente}}`, `{{data}}`, `{{hora}}`, `{{os}}`… na mesma grafia dos mustaches, mas com uma lista própria em cada módulo | O módulo, com os dados da reunião, da consulta, da reserva, da ordem de serviço ou do projeto, no envio | O artigo de cada módulo (seção 12) |
 
 ### Lista oficial de mustaches (artigo Mustaches)
 
@@ -65,7 +65,7 @@ Regras do artigo Mustaches:
 | URL da Avaliação Externa | Mustaches, com o exemplo `https://avaliachat.com.br/{{ticket_id}}/{{number}}` (`references/docs/recursos/avaliacoes.md`) |
 | Mensagem de Encaminhamento (Configurações) | `{{ms}}` e `{{name}}`, com o exemplo `{{ms}} *{{name}}*, em alguns instantes um atendente irá prosseguir com seu atendimento.` (`references/docs/recursos/mensagens-automaticas-em-configuracoes.md`) |
 | Template | `{{1}}`, `{{2}}`… |
-| **Texto** do aviso dos Links de agendamento | As variáveis da reunião e, "as da conversa", `{{ms}}` e `{{firstName}}` (seção 12). É o único campo de aviso de agenda em que o artigo confirma mustaches. |
+| **Texto** do aviso dos Links de agendamento | As variáveis da reunião e, "as da conversa", `{{ms}}` e `{{firstName}}` (seção 12). Entre os avisos da seção 12, só este e os das Tarefas e dos Projetos têm mustaches confirmados no artigo. |
 | Mensagem simples de campanha, agendamento, mensagem de aniversário, mensagem de fora de expediente, mensagem de ausência, mensagem de conclusão/despedida | **não documentado** no artigo de cada campo |
 
 O artigo Mustaches diz, de forma geral, que o mustache é trocado "em algum local que permite texto". Para os campos da última linha, isso não substitui a confirmação do artigo do campo: se usar, diga que é para testar antes.
@@ -74,9 +74,9 @@ O artigo Mustaches diz, de forma geral, que o mustache é trocado "em algum loca
 
 ## 1. Resposta rápida
 
-**Onde se cadastra:** menu **Respostas Rápidas** › **Adicionar**. A tela começa perguntando o tipo, **Texto** ("Mensagem de texto simples") ou **Arquivo** ("Imagem, vídeo, áudio ou documento"), e segue em **Continuar** (visto na tela em 25/11/2026, WS-30.215.0). Os artigos descrevem cinco tipos (tabela abaixo); a tela só pergunta esses dois. Para alterar, **ícone Lápis**; para apagar, **ícone Lixeira**.
+**Onde se cadastra:** menu **Respostas Rápidas** › **Adicionar**. A tela começa perguntando o tipo, **Texto** ("Mensagem de texto simples") ou **Arquivo** ("Imagem, vídeo, áudio ou documento"), e segue em **Continuar** (visto na tela em 25/11/2026, WS-30.215.0). Os artigos descrevem cinco tipos (tabela abaixo); a tela só pergunta esses dois, e os artigos de contato, localização e fluxo mandam escolher **Texto**: o que muda é o que vai no campo **Mensagem**. Para alterar, **ícone Lápis**; para apagar, **ícone Lixeira**.
 
-**Como o atendente usa:** no chat, digita `/` seguido da primeira letra do **Atalho**; abre uma lista suspensa para escolher. O que a barra `/` acha depende do campo **Busca das respostas rápidas** de cada pessoa. Desde 25/11/2026 (WS-30.214.0), cada pessoa escolhe a própria em **Minha conta › Perfil**, aba **Permissões** (`references/docs/recursos/atualizacoes-2026-11-25.md`); o artigo e a nota de 24/11 trazem o campo no cadastro da pessoa (**Equipe › editar a pessoa › aba Permissões**). O campo está nos dois lugares (as duas opções foram abertas no cadastro da pessoa; no próprio perfil, o campo apareceu com o valor padrão) (visto na tela em 25/11/2026, WS-30.215.0, com usuário administrador; seção 10). Em **No texto todo (atalho, categoria e mensagem)**, o padrão, acha por qualquer pedaço do atalho, por uma palavra da mensagem ou pela categoria; em **Só pelo começo do atalho**, só pelo começo do atalho, e a lista fica vazia sem avisar (`references/docs/recursos/visao-geral-respostas-rapidas.md`); nesse modo, pela nota de 25/11, a lista vem em ordem alfabética e acha também o atalho gravado com "/". Dica dos artigos: começar todo atalho com `/` (por exemplo `/saudação`), porque então `//` lista todos os atalhos cadastrados.
+**Como o atendente usa:** no chat, digita `/` seguido da primeira letra do **Atalho**; abre uma lista suspensa para escolher. O que a barra `/` acha depende do campo **Busca das respostas rápidas** de cada pessoa. O campo fica no cadastro da pessoa (**Equipe › editar a pessoa › aba Permissões**) e, desde 25/11/2026 (WS-30.214.0), a própria pessoa também escolhe a dela no **Perfil** (ícone 👤 do canto superior direito), aba **Permissões** (`references/docs/recursos/visao-geral-respostas-rapidas.md`, `references/docs/recursos/atualizacoes-2026-11-25.md`; os dois lugares foram vistos na tela em 25/11/2026, WS-30.215.0, com usuário administrador). Em **No texto todo (atalho, categoria e mensagem)**, o padrão, acha por qualquer pedaço do atalho, por uma palavra da mensagem ou pela categoria; em **Só pelo começo do atalho**, só pelo começo do atalho, e a lista fica vazia sem avisar; nesse modo, a lista vem em ordem alfabética do atalho e acha também o atalho gravado com "/" (`references/docs/recursos/visao-geral-respostas-rapidas.md`). Dica dos artigos: começar todo atalho com `/` (por exemplo `/saudação`), porque então `//` lista todos os atalhos cadastrados.
 
 **Campos comuns**
 
@@ -88,10 +88,10 @@ Os campos do cadastro de **Texto**, na ordem em que aparecem (visto na tela em 2
 | **Categoria** | Ajuda da tela: "Opcional. Serve para agrupar e achar mais rápido. Sugere o que você já usa." Filtra a lista do menu e aparece entre parênteses na lista da barra `/` (`references/docs/recursos/visao-geral-respostas-rapidas.md`). |
 | **Mensagem** | O texto, ou o código do tipo (tabela abaixo). |
 | **Variáveis disponíveis** | Botões que a tela oferece para o texto (lista em **Variáveis aceitas**, abaixo). |
-| **Tipo de Visibilidade** | Em **CONFIGURAÇÕES AVANÇADAS**. É a visibilidade da resposta. Valor visto: **Individual (apenas você)**; os outros valores não foram vistos. |
-| **Fluxos de Automação** | Em **CONFIGURAÇÕES AVANÇADAS**. O artigo da resposta rápida de fluxo chama o campo de **Fluxo de Automação** (tabela abaixo). |
+| **Tipo de Visibilidade** | Em **CONFIGURAÇÕES AVANÇADAS**. Quem pode usar a resposta: **Individual (apenas você)**, só quem cadastrou; **Por Setor (equipe específica)**, ligada ao Setor escolhido em **Selecione o Setor**; **Global (todos os usuários)**, toda a equipe. **Global** só aparece para o administrador; o supervisor escolhe entre as outras duas; no cadastro do atendente não aparecem o campo nem as **Configurações Avançadas** (`references/docs/recursos/permissoes-respostas-rapidas.md`; o que cada valor quer dizer está em `references/docs/recursos/resposta-rapida-de-fluxo.md`). |
+| **Fluxos de Automação** | Em **CONFIGURAÇÕES AVANÇADAS**. O fluxo que a resposta inicia (tabela abaixo). Aparece no cadastro do administrador e do supervisor; no do atendente, não. |
 
-A tela não tem campo chamado **Global**. Os artigos é que falam numa opção **Global**: só Admin define; ativada, todos os atendentes usam; desativada, só quem cadastrou. Na tela, quem cuida disso é o **Tipo de Visibilidade**. Ao orientar, use o nome da tela, diga que os artigos falam em Global e peça para a pessoa abrir o campo e ler as opções (seção 10).
+A tela não tem uma chave **Global** de ligar e desligar. Os artigos de texto e de mídia ainda falam nela ("somente Admins podem definir"); os de contato, localização e fluxo e o artigo Permissões Respostas Rápidas descrevem o **Tipo de Visibilidade**, com os três valores acima. Ao orientar, use o **Tipo de Visibilidade** (seção 10).
 
 **Tipos e o que vai no campo Mensagem**
 
@@ -101,7 +101,7 @@ A tela não tem campo chamado **Global**. Os artigos é que falam numa opção *
 | Mídia/arquivo | O mesmo nome do atalho entre colchetes. Atalho `/catalogo roupa` → mensagem `[/catalogo roupa]` | Botão **Anexar**; depois aparece o campo **Caption** (legenda, opcional) | `references/docs/recursos/resposta-rapida-envio-de-midia.md` |
 | Contato | `<nome> Nome do Contato </nome> <telefone> 5511999999999 </telefone>` (WhatsApp no formato internacional) | — | `references/docs/recursos/resposta-rapida-envio-de-contato.md` |
 | Localização | `<endereco> Uma mensagem qualquer aqui </endereco> <mapa> degreesLatitude: -22.950762, degreesLongitude: -43.2135083,18z </mapa>` (latitude e longitude tiradas da URL do local no Google Maps, depois do `@`) | — | `references/docs/recursos/resposta-rapida-envio-de-localizacao.md` |
-| Fluxo | O mesmo nome do atalho entre colchetes. Atalho `/fluxo apresentação` → mensagem `[/fluxo apresentação]` | Campo **Fluxo de Automação** | `references/docs/recursos/resposta-rapida-de-fluxo.md`, `references/docs/recursos/gatilho-via-resposta-rapida.md` |
+| Fluxo | Pelo artigo, o mesmo nome do atalho entre colchetes: atalho `/fluxo apresentação` → mensagem `[/fluxo apresentação]`. Pelas notas de 27 e 29/11/2026, com um fluxo escolhido o campo **Mensagem** não aparece e a resposta salva sem mensagem (seção 10) | Campo **Fluxos de Automação** | `references/docs/recursos/resposta-rapida-de-fluxo.md`, `references/docs/recursos/gatilho-via-resposta-rapida.md` |
 
 **Variáveis aceitas:** ver a seção 0. Confirmado no artigo: existem variáveis e o primeiro nome do contato é uma delas; a lista oficial de códigos está no artigo Mustaches. No cadastro, **Variáveis disponíveis** mostra estes botões (visto na tela em 25/11/2026, WS-30.215.0): Primeiro Nome, Nome, Saudação, Protocolo, Último protocolo, Título do anúncio, Texto do anúncio, Link do anúncio, ID do anúncio, Protocolo Aleatório, Data, Hora, Nº do Cliente / Ticket, Setor, Campo extra 1 do atendente, Campo extra 2 do atendente, Campo extra 1 do setor, Campo extra 2 do setor, Conexão, Quebra de Linha. Qual código `{{…}}` cada botão insere não foi visto: não ligue botão a código por conta própria. Oriente a pessoa a clicar no botão; no texto que você entrega, o código continua vindo do artigo Mustaches. O artigo Mustaches não traz código de anúncio nem de último protocolo: para esses, só o botão.
 
@@ -111,7 +111,7 @@ A tela não tem campo chamado **Global**. Os artigos é que falam numa opção *
 - Áudio: só `.mp3`. Áudio não suporta legenda: sem caption aparece como gravado na hora; com caption aparece como encaminhado.
 - Nome do arquivo anexado: sem espaços, sem caracteres especiais e sem nome muito extenso.
 - Cartão de contato: compartilhe apenas contatos que estão na agenda do celular daquele WhatsApp, para evitar risco de bloqueio da conta.
-- Resposta rápida de fluxo: só Administradores cadastram. No fluxo chamado por ela não funcionam os blocos Menu, Pergunta e Http Request, e ele termina com o bloco **Encerrar Fluxo [Resposta Rápida]** (no artigo do gatilho, **Encerrar Mensagem Rápida**) ou com **Trocar Fluxo**. O desenho do fluxo é assunto da skill `cmv-flowbuilder`.
+- Resposta rápida de fluxo: o campo **Fluxos de Automação** só aparece para o administrador e o supervisor. No fluxo chamado por ela não funcionam os blocos Menu, Pergunta e Http Request, e ele termina com o bloco **Encerrar Fluxo [Resposta Rápida]** (no artigo do gatilho, **Encerrar Mensagem Rápida**) ou com **Trocar Fluxo**. O desenho do fluxo é assunto da skill `cmv-flowbuilder`.
 - Na conexão oficial, resposta rápida é mensagem comum: vale a regra da janela de atendimento (seção 9) e cada mensagem enviada entra na contagem de cobrança.
 - Tamanho máximo do texto e do atalho: **não documentado**.
 
@@ -123,7 +123,7 @@ A tela não tem campo chamado **Global**. Os artigos é que falam numa opção *
 
 Só existe na conexão oficial. É o único formato permitido com a janela de atendimento fechada.
 
-**Onde se cadastra:** menu **Conexões** › no card da conexão oficial, **Gestão de Templates** › **NOVO TEMPLATE**. A tela não está no menu lateral. Template criado no Gerenciador do WhatsApp, na Meta (caminho para tipos que a plataforma não oferece, como **Flows**, e para partir da **Biblioteca de modelos**), aparece depois de clicar em **SINCRONIZAR** (coluna **CRIADO POR** mostra **BM**; criado por integração mostra **API**).
+**Onde se cadastra:** menu **Conexões** › no card da conexão oficial, **Gestão de Templates** › **NOVO TEMPLATE**. A tela não está no menu lateral. Template criado no Gerenciador do WhatsApp, na Meta (caminho para tipos que a plataforma não oferece, como **Flows**, e para partir da **Biblioteca de modelos**), aparece depois de clicar em **SINCRONIZAR** (coluna **CRIADO POR** mostra **BM**; criado por integração mostra **API**). Na Meta, o idioma vem marcado em **English**: troque para **Portuguese (BR)** antes de enviar; e, ao digitar `{{`, a tela já cria a variável numerada (o número digitado sobra no texto, como `{{1}}1`).
 
 **O assistente NOVO TEMPLATE, em três passos** (artigo Criar Template pela Plataforma):
 
@@ -140,7 +140,7 @@ Só existe na conexão oficial. É o único formato permitido com a janela de at
 | | **Corpo da mensagem** | Até 1.024 caracteres, com as variáveis `{{1}}`, `{{2}}`. |
 | | **Exemplo para variável** | Um campo por variável; é o exemplo que a Meta lê na aprovação. Valor realista e inventado, nunca o dado de um cliente real. |
 | | **Rodapé** | Até 60 caracteres. |
-| | **Botões** | **Tipo** (**Resposta rápida**, **URL** ou **Telefone**) e **Texto do botão**; **URL** pede o endereço; **ADICIONAR BOTÃO** inclui outro. |
+| | **Botões** | **Tipo** (**Resposta rápida**, **URL** ou **Telefone**) e **Texto do botão**, de até 25 caracteres; **URL** pede o endereço; **ADICIONAR BOTÃO** inclui outro. |
 | 3. Enviar para análise | **ENVIAR PARA APROVAÇÃO** | A tela resume **Nome**, **Categoria** e **Idioma**; **VOLTAR** corrige. |
 
 Nas listas, a categoria aparece como `MARKETING`, `UTILITY` ou `AUTHENTICATION`, com o idioma ao lado (`pt_BR`). Na campanha, o **extra1** é a URL da imagem do cabeçalho e os extras a partir do 7 preenchem botões.
@@ -172,7 +172,7 @@ Nas listas, a categoria aparece como `MARKETING`, `UTILITY` ou `AUTHENTICATION`,
 - Todo template enviado é cobrado pela Meta conforme a categoria (roteiro de custo na seção 9). Não cite valores.
 - Grupos de templates: em **GRUPOS** você agrupa modelos; no cadastro do Setor, o campo **Grupos de templates** define o que a equipe enxerga. Vazio mostra todos. Setor com grupo vazio: a equipe não vê nenhum template na conversa.
 - Envio falhou com template aprovado: botão **Erros de Template** no card da conexão; o artigo Erros de Entrega do WhatsApp Oficial traduz os códigos (variável faltando, idioma, formato do valor).
-- Limite de caracteres dos botões e número máximo de botões: **não documentado**.
+- Botões: no assistente da plataforma, o **Texto do botão** aceita até 25 caracteres, e o número máximo de botões é **não documentado**. No Gerenciador do WhatsApp, o artigo fala em até 10 botões (com mais de 3, aparecem em lista para o cliente) e num contador de 40 caracteres no texto do botão.
 - Como o atendente escolhe e preenche o template dentro da conversa: **não documentado** em detalhe.
 
 ### "Que não seja reprovado": lista única do que os artigos apontam
@@ -196,14 +196,16 @@ Use esta lista quando a pessoa pedir um template "que passe". Diga sempre duas c
 
 **Não documentado nestes artigos** (não afirme regra da Meta de memória; diga que a documentação não traz e que vale o que a tela de criação e a análise da Meta indicarem):
 
-- A proporção exata entre texto e variáveis (o artigo só diz que variáveis "em número demais para o tamanho do texto" levam à recusa) e o número máximo de botões.
+- A proporção exata entre texto e variáveis (o artigo só diz que variáveis "em número demais para o tamanho do texto" levam à recusa) e o número máximo de botões no assistente da plataforma (na Meta, o artigo fala em até 10).
 - Divergência a avisar: os modelos do artigo Mensagem Template terminam em variável (`...link para pagamento: {{2}}`), e o artigo Template Recusado, Pausado ou Desabilitado diz que variável no fim do texto leva à recusa. Escreva uma palavra depois da última variável.
 
 O motivo de uma recusa chega por e-mail a quem administra a conta de mensagens e aparece na **Página Inicial do Suporte para Empresas**, na Meta; **Erros de Template** trata de envios recusados.
 
-**Onde o template é usado:** campanha pela API Oficial (seção 4), agendamento (seção 5), bloco Template do FlowBuilder (skill `cmv-flowbuilder`), envio por API (skill `cmv-api`).
+**Onde o template é usado:** campanha pela API Oficial (seção 4), agendamento (seção 5), remarketing da tag (abaixo), avisos automáticos do Consultório, dos Links de agendamento e dos Projetos (seção 12), bloco Template do FlowBuilder (skill `cmv-flowbuilder`), envio por API (skill `cmv-api`).
 
-**Artigos:** [Mensagem Template](https://clihelper.chatmasterveloz.com/docs/mensagem-template) (`references/docs/recursos/mensagem-template.md`), [Gestão de Templates](https://clihelper.chatmasterveloz.com/docs/whatsapp-oficial-gestao-de-templates) (`references/docs/recursos/whatsapp-oficial-gestao-de-templates.md`), [Template](https://clihelper.chatmasterveloz.com/docs/bloco-template) (`references/docs/recursos/bloco-template.md`), [Número bloqueado no WhatsApp](https://clihelper.chatmasterveloz.com/docs/numero-bloqueado-no-whatsapp) (`references/docs/recursos/numero-bloqueado-no-whatsapp.md`), [Criar Template pela Plataforma](https://clihelper.chatmasterveloz.com/docs/criar-template-pela-plataforma) (`references/docs/recursos/criar-template-pela-plataforma.md`), [Criar Template no Gerenciador do WhatsApp](https://clihelper.chatmasterveloz.com/docs/criar-template-no-gerenciador-do-whatsapp) (`references/docs/recursos/criar-template-no-gerenciador-do-whatsapp.md`), [Template Recusado, Pausado ou Desabilitado](https://clihelper.chatmasterveloz.com/docs/template-recusado-pausado-ou-desabilitado) (`references/docs/recursos/template-recusado-pausado-ou-desabilitado.md`), [Erros de Entrega do WhatsApp Oficial](https://clihelper.chatmasterveloz.com/docs/erros-de-entrega-do-whatsapp-oficial) (`references/docs/recursos/erros-de-entrega-do-whatsapp-oficial.md`).
+**Template no remarketing da tag:** o remarketing envia sozinho, um tempo depois de a tag ser colocada no atendimento (o menor prazo é **A partir de 5 minutos**). Desde 26/11/2026 (WS-30.225.0), na aba **Remarketing** da tag (**Tags › ícone Lápis da tag**), o campo **O que enviar** tem **Um fluxo de automação** ou **Um template aprovado (API Oficial)**; com o template, o botão **Escolher template** abre a escolha. Ele é enviado pela conexão WhatsApp Oficial, também fora da janela de 24 horas. Nas outras conexões não há template: o envio não acontece, e o registro do remarketing diz o motivo. Desde 27/11/2026 (WS-30.236.0), o menu **Logs de Remarketing**, do administrador, mostra em texto claro o motivo de cada envio que não aconteceu, no registro e no filtro **Motivo**; os registros são apagados depois de 48 horas. O campo **O que enviar** e o template só estão na nota de 26/11, e o motivo nos Logs de Remarketing, na de 27/11 (`references/docs/recursos/atualizacoes-2026-11-26.md`, `references/docs/recursos/atualizacoes-2026-11-27.md`); o artigo Remarketing em Tags ainda descreve só o fluxo (`references/docs/recursos/remarketing-em-tags.md`). Como as variáveis `{{1}}`, `{{2}}` do template são preenchidas no remarketing: **não documentado**; recomendação desta skill: template de texto fixo, e um teste com uma tag de prazo curto no próprio número. O template enviado é cobrado conforme a categoria (seção 9). O fluxo do remarketing é assunto da `cmv-flowbuilder`.
+
+**Artigos:** [Mensagem Template](https://clihelper.chatmasterveloz.com/docs/mensagem-template) (`references/docs/recursos/mensagem-template.md`), [Gestão de Templates](https://clihelper.chatmasterveloz.com/docs/whatsapp-oficial-gestao-de-templates) (`references/docs/recursos/whatsapp-oficial-gestao-de-templates.md`), [Template](https://clihelper.chatmasterveloz.com/docs/bloco-template) (`references/docs/recursos/bloco-template.md`), [Número bloqueado no WhatsApp](https://clihelper.chatmasterveloz.com/docs/numero-bloqueado-no-whatsapp) (`references/docs/recursos/numero-bloqueado-no-whatsapp.md`), [Criar Template pela Plataforma](https://clihelper.chatmasterveloz.com/docs/criar-template-pela-plataforma) (`references/docs/recursos/criar-template-pela-plataforma.md`), [Criar Template no Gerenciador do WhatsApp](https://clihelper.chatmasterveloz.com/docs/criar-template-no-gerenciador-do-whatsapp) (`references/docs/recursos/criar-template-no-gerenciador-do-whatsapp.md`), [Template Recusado, Pausado ou Desabilitado](https://clihelper.chatmasterveloz.com/docs/template-recusado-pausado-ou-desabilitado) (`references/docs/recursos/template-recusado-pausado-ou-desabilitado.md`), [Erros de Entrega do WhatsApp Oficial](https://clihelper.chatmasterveloz.com/docs/erros-de-entrega-do-whatsapp-oficial) (`references/docs/recursos/erros-de-entrega-do-whatsapp-oficial.md`), [Remarketing em Tags](https://clihelper.chatmasterveloz.com/docs/remarketing-em-tags) (`references/docs/recursos/remarketing-em-tags.md`), [Atualizações 26/11/2026](https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-26) (`references/docs/recursos/atualizacoes-2026-11-26.md`), [Atualizações 27/11/2026](https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-27) (`references/docs/recursos/atualizacoes-2026-11-27.md`).
 
 ---
 
@@ -373,7 +375,7 @@ Um aviso só para todos os clientes que estão em atendimento aberto com uma pes
 - Na oficial, o template agendado é cobrado conforme a categoria (seção 9); a dúvida comum do artigo Adicionar Agendamento sobre Utilidade com a janela aberta traz a regra anterior (seção 10).
 - Agendamento enviado não pode ser editado; crie outro.
 - Excluir um agendamento recorrente pendente cancela todos os envios futuros do ciclo, sem volta.
-- Cancele com antecedência: na virada do horário o status passa a "Processando" e a lixeira é bloqueada.
+- Cancele com antecedência: pouco antes da hora marcada o status passa de **Pendente** para **Agendada** e a mensagem é enviada em seguida, às vezes antes do minuto marcado. Depois de enviada, excluir o agendamento não tira a mensagem da conversa.
 - Status na lista: **Pendente**, **Agendada**, **Enviada**, **Erro**.
 - Tamanho máximo do texto: **não documentado**.
 
@@ -447,10 +449,27 @@ Campos de mensagem automática que ficam fora do Setor: na Conexão, no cadastro
 | **Mensagem de fora de expediente** da Conexão | **Conexões › editar a Conexão › aba Mensagens** | Só dispara se o expediente estiver configurado. | `references/docs/recursos/adicionar-whatsapp-qrcode.md` |
 | **Mensagem de avaliação** da Conexão | **Conexões › editar a Conexão**, campo **Mensagem de Avaliação** | Os artigos descrevem de dois jeitos: no artigo Avaliações é a mensagem de pós-avaliação, enviada depois que o cliente escolhe a nota, quando a opção dessa nota está em **Nenhum** no campo **Fluxo após esta nota** (nota com fluxo começa o fluxo e não envia a mensagem); no artigo da Conexão é "o convite para o cliente avaliar o atendimento". A pergunta e as opções da pesquisa ficam no menu **Avaliações** (campo **Mensagem de Avaliação** da avaliação, mais **Opções de Avaliação**). Avise da divergência e sugira um teste. | `references/docs/recursos/avaliacoes.md`, `references/docs/recursos/adicionar-whatsapp-qrcode.md` |
 | **Mensagem Saída Forçada** | **Configurações › Opções › Automação**, seção **Mensagens automáticas** | Enviada quando o atendimento é encerrado pelo sistema, não pelo atendente. | `references/docs/recursos/mensagens-automaticas-em-configuracoes.md` |
-| **Mensagem de Encaminhamento** | Mesma seção | Enviada ao cliente quando a conversa é encaminhada a um atendente (por exemplo, pelo rodízio). Vale para toda a empresa. Aceita `{{ms}}` (saudação do horário) e `{{name}}`, com o exemplo `{{ms}} *{{name}}*, em alguns instantes um atendente irá prosseguir com seu atendimento.` | `references/docs/recursos/mensagens-automaticas-em-configuracoes.md` |
+| **Mensagem de Encaminhamento** | Mesma seção | Enviada ao cliente quando a conversa é encaminhada a um atendente (por exemplo, pelo rodízio). Vale para toda a empresa. Aceita `{{ms}}` (saudação do horário) e `{{name}}`, com o exemplo `{{ms}} *{{name}}*, em alguns instantes um atendente irá prosseguir com seu atendimento.` Desde 26/11/2026 (WS-30.225.0), logo abaixo fica o campo **Conexões que enviam a mensagem de encaminhamento**: marcam-se só as conexões em que o cliente deve receber a mensagem quando o atendimento é movido; sem nenhuma marcada, o campo mostra **Todas as conexões** e a mensagem vale para todas (só na nota de 26/11). | `references/docs/recursos/mensagens-automaticas-em-configuracoes.md`, `references/docs/recursos/atualizacoes-2026-11-26.md` |
+| **Mensagem de Notificação Externa** | Mesma seção | Não vai ao cliente: é o aviso que o atendente recebe no WhatsApp quando um atendimento chega ao Setor que tem **Notificar Operador no WhatsApp** ligado; vai para o telefone do usuário, no menu **Equipe**. Exemplo do artigo: *"Existe atendimento aguardando sua atenção na plataforma."* Pelas notas de 27/11 (WS-30.236.0) e 29/11/2026 (WS-30.289.0), que o artigo ainda não traz: o texto aceita "as mesmas variáveis das Respostas Rápidas: nome do cliente, protocolo, Setor, Conexão e outras"; com **Incluir um resumo do atendimento feito pela IA** ligado, o resumo entra no lugar da variável **Resumo do atendimento (IA)** (na nota de 29/11, `{{resumo}}`) ou, sem ela, no fim do aviso, sob *Resumo do atendimento (IA):*, e usa o provedor de IA da empresa; e o aviso vale para todos os canais (os de WhatsApp avisam pela própria conexão; Chat Externo, WebChat, Instagram, Messenger e Telegram, pela conexão dos avisos do perfil, a padrão do usuário ou a padrão da empresa). `{{resumo}}` não está no artigo Mustaches: só está dita para este campo. | `references/docs/recursos/mensagens-automaticas-em-configuracoes.md`, `references/docs/recursos/atualizacoes-2026-11-27.md`, `references/docs/recursos/atualizacoes-2026-11-29.md` |
 | **Mensagem de encerramento após inatividade** | **Conexões › editar a Conexão › aba Mensagens** | Aviso enviado quando a plataforma fecha a conversa por falta de resposta. | `references/docs/recursos/adicionar-whatsapp-qrcode.md` |
 
-Variáveis nesses campos: **não documentado** no artigo de cada campo, salvo a **Mensagem de Encaminhamento** (ver seção 0).
+Variáveis nesses campos: **não documentado** no artigo de cada campo, salvo a **Mensagem de Encaminhamento** (ver seção 0) e, pelas notas, a **Mensagem de Notificação Externa**.
+
+### Respostas automáticas das Automações do Instagram
+
+O que a conta do Instagram responde sozinha a quem comenta um post, manda uma palavra no Direct ou responde a um story. Montar a automação (passos **Quando**, **Faça** e **Ajustes**) é da `cmv-ajuda`; aqui fica o que se escreve no passo **Faça** (menu **Automações do Instagram** › **NOVA AUTOMAÇÃO**; só administrador e supervisor gerenciam).
+
+| Campo | O que o artigo ou a nota diz |
+|---|---|
+| **Responder no comentário (público)** › **Respostas** | Só no modelo **Comentário no post**. "Uma por linha. A cada vez, uma é sorteada, para não repetir o mesmo texto." Entregue várias versões, uma por linha. |
+| **Resposta pela IA**, ao lado de **Respostas escritas** | Nota de 26/11/2026 (WS-30.225.0): em **Como a IA deve responder** vão o tom de voz, o que dizer e o que evitar (é instrução para a IA: skill `cmv-agente-ia`); em **Respostas de reserva (opcional)**, uma por linha: se a IA não responder, vai uma delas, sorteada. |
+| **Enviar um Direct** | **Texto do Direct**, **Texto do botão** (até 20 letras), **Link do botão** e **Imagem (link https, opcional)**. No comentário, "o Direct vai como resposta privada: só texto (o link vai no fim do texto; a imagem não vai)". |
+| **Tipo de botão** do Direct | Nota de 29/11/2026 (WS-30.289.0): **Link (abre um site)**, com até 3 botões, ou **Respostas rápidas**, com até 13; cada resposta rápida pode responder com uma mensagem, iniciar um fluxo, enviar para um Setor e pôr etiquetas. Os dois tipos valem no Direct e na resposta a quem comenta no post. Nota de 30/11/2026 (WS-30.305.0): o botão de link só aceita endereço que começa com `https://`. O artigo ainda descreve um botão só. |
+| **Exigir seguir a conta** › **Pedido para seguir** | O texto que pede para seguir. Quem ainda não segue recebe o pedido com o botão "Já segui", e o Direct (a recompensa) só é enviado depois que o Instagram confirma que a pessoa segue. |
+
+Variáveis nesses textos, o tamanho máximo das respostas e do Direct e o limite de letras de cada resposta rápida do Direct: **não documentado**. Escreva sem variável.
+
+**Artigos:** [Automações do Instagram](https://clihelper.chatmasterveloz.com/docs/automacoes-do-instagram) (`references/docs/recursos/automacoes-do-instagram.md`), [Atualizações 26/11/2026](https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-26) (`references/docs/recursos/atualizacoes-2026-11-26.md`), [Atualizações 29/11/2026](https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-29) (`references/docs/recursos/atualizacoes-2026-11-29.md`), [Atualizações 30/11/2026](https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-30) (`references/docs/recursos/atualizacoes-2026-11-30.md`).
 
 ---
 
@@ -486,7 +505,7 @@ Para responder "isso vai me custar?". Siga a ordem e não cite preço: nenhum va
 | Onde acompanho quanto já enviei? | **Conexões** › card da conexão oficial › **Limitador de Mensagens**: **Mensagens por ciclo** (1.000, se a ideia é acompanhar a franquia), **Dia de corte** e **Mostrar o contador no card**. **Neste ciclo** separa conversa livre, template, celular e híbrida; **Ver meses anteriores** guarda os seis últimos ciclos. O contador soma template junto: para comparar com a franquia, olhe a linha de conversas livres. Ele conta mensagens, não dinheiro, e não bloqueia nenhum envio. | `references/docs/recursos/limitador-de-mensagens.md`, `references/docs/trilhas/medir-quanto-voce-ja-enviou-no-mes.md` |
 | Como gasto menos? | Menos mensagens: uma completa em vez de várias curtas, **Concatenador**, fluxo com menos idas e voltas. Em envio de template em volume, "o número de envios é decisão de custo". | `references/docs/recursos/whatsapp-oficial-x-nao-oficial.md`, `references/docs/recursos/bloco-template.md` |
 
-**Não documentado:** o valor de cada categoria e onde consultá-lo; como é calculado o gasto em dinheiro (o Limitador conta mensagens; a nota de 20/11/2026 só diz que o Dashboard tem, para administrador e supervisor, o bloco **API Oficial: envios e custo**, com **Custo estimado**: `references/docs/recursos/atualizacoes-2026-11-20.md`; e a tela de **Configurações › Opções › Integrações e segurança** tem uma seção **Preços da API Oficial**, vista em 25/11/2026 ainda na WS-30.141.0, cujo conteúdo não foi lido: não diga para que serve); se a plataforma cobra algo além do que a Meta cobra pelas mensagens. Sobre o último ponto, os artigos só afirmam que a cobrança por mensagem é da Meta. Quanto a empresa paga pela plataforma é definido no plano, por quem a fornece (campo **Valor** do plano; `references/docs/revendedor/recursos/configuracoes-planos.md`); nenhum valor está na documentação, e preços não fazem parte desta skill.
+**Não documentado:** o valor de cada categoria e onde consultá-lo; como é calculado o gasto em dinheiro (o Limitador conta mensagens; a nota de 20/11/2026 só diz que o Dashboard tem, para administrador e supervisor, o bloco **API Oficial: envios e custo**, com **Custo estimado**: `references/docs/recursos/atualizacoes-2026-11-20.md`; a de 29/11/2026, da WS-30.289.0, que o **Custo Meta**, o custo estimado das mensagens da API Oficial, aparece no topo do chat de cada atendimento, por categoria, para quem a empresa escolher em **Configurações › Opções › Atendimento**, seção **Permissões**, campo **Quem vê o Custo Meta no atendimento** (**Só administradores**, **Administradores e supervisores** ou **Toda a equipe**): `references/docs/recursos/atualizacoes-2026-11-29.md`; nenhuma das duas diz de onde vêm os valores da estimativa; e a tela de **Configurações › Opções › Integrações e segurança** tem uma seção **Preços da API Oficial**, vista em 25/11/2026 ainda na WS-30.141.0, cujo conteúdo não foi lido: não diga para que serve); se a plataforma cobra algo além do que a Meta cobra pelas mensagens. Sobre o último ponto, os artigos só afirmam que a cobrança por mensagem é da Meta. Quanto a empresa paga pela plataforma é definido no plano, por quem a fornece (campo **Valor** do plano; `references/docs/revendedor/recursos/configuracoes-planos.md`); nenhum valor está na documentação, e preços não fazem parte desta skill.
 
 ---
 
@@ -496,16 +515,16 @@ Quando dois artigos discordam, ou um artigo se contradiz, diga isso ao usuário 
 
 | Assunto | Artigo A | Artigo B | Como tratar |
 |---|---|---|---|
-| Template de Utilidade com a janela aberta é cobrado? | Adicionar Agendamento (Dúvidas Comuns): "a Meta não cobrará por esse disparo de Utilidade". | Template (bloco), Oficial x Não Oficial e a trilha da cobrança: é cobrado, inclusive o de utilidade com a janela aberta, desde 1º de outubro de 2026. | Os artigos da cobrança são os específicos do assunto e trazem a data da mudança. Trate como cobrado e avise que o artigo de Agendamento ainda traz a regra anterior. |
+| Template de Utilidade com a janela aberta é cobrado? | Adicionar Agendamento (Dúvidas Comuns): "a Meta não cobrará por esse disparo de Utilidade". | Template (bloco), WhatsApp Oficial x Não Oficial e a trilha da cobrança: é cobrado, inclusive o de utilidade com a janela aberta, desde 1º de outubro de 2026. | Os artigos da cobrança são os específicos do assunto e trazem a data da mudança. Trate como cobrado e avise que o artigo de Agendamento ainda traz a regra anterior. |
 | Qual categoria de template é a mais barata? | Mensagem Template, seção "As quatro categorias": Utilidade é "a categoria mais barata das que a empresa inicia"; Autenticação é "barata e extremamente restrita". | O mesmo artigo, adiante: "Utilidade é a faixa intermediária" (seção "O que separa uma da outra") e Autenticação é "a mais barata e a mais restrita" (Dúvidas Comuns). | O que é consistente: Marketing é a mais cara e Utilidade custa menos que Marketing. Não afirme qual das duas, Utilidade ou Autenticação, é a mais barata: diga que o artigo se contradiz e que os valores não estão na documentação. |
 | Campos extras 7 a 10 na lista de campanha | Nova Campanha API Oficial: extra7, extra8 e extra9 são o texto do 1º, 2º e 3º botão. | Fontes de Contatos para Campanhas: 7 e 8 são os valores dos botões; 9 e 10 são livres. | Para até dois botões os artigos concordam. Com três botões, avise da divergência e peça um teste com uma lista só com o número do próprio usuário. |
 | Fonte de contatos da campanha | Nova Campanha: escolha entre Lista de Contato, Tags, Grupos ou Aniversário. | Fontes de Contatos: a campanha sempre usa uma Lista de Contatos; para alcançar uma tag, cria-se a lista **Por Tag**. | Oriente pelo caminho da lista (**Campanhas › Criar Listas**), que atende aos dois. |
 | Prazo de aprovação de template | Mensagem Template (Dúvidas Comuns): "em geral algumas horas, mas pode ser dias". | Criar Template pela Plataforma e Template Recusado, Pausado ou Desabilitado: a análise "pode levar até 24 horas". | Diga que costuma levar horas, que os artigos falam em até 24 horas e em dias, e que o prazo é da Meta. |
 | A verificação da empresa leva direto ao limite de 2.000? | Número bloqueado no WhatsApp (Dúvidas Comuns): "Quem está no degrau de 250 também sobe ao concluir a verificação da empresa". Portfólio Empresarial (BM), do revendedor: com verificação, "o limite salta para **2.000**". | Qualidade do Número e Limite de Envio (Central): cumprido um dos três caminhos, a Meta "analisa a qualidade e libera, ou não, o degrau de 2.000". Qualidade do Número e Limite de Envio da Conta (revendedor): a Meta "aprova — ou não". | Não prometa o salto. Diga que a verificação é um dos três caminhos para sair dos 250 e que a liberação depende da análise da Meta. |
 | Número oficial bloqueado: onde pedir a revisão e em quanto tempo | Número bloqueado no WhatsApp (Central), que separa os canais: no oficial, pelo **Business Support Home**, no Meta Business Manager, com "Prazo de resposta: 24 a 48 horas". | Bloqueio WhatsApp (revendedor), que não separa canal oficial de não oficial: pedido "de dentro do próprio aplicativo, no aparelho do número bloqueado", com resposta que "costuma chegar em até 24 horas". | Para a conexão oficial, fique com o que a Central descreve para esse canal e não apresente o caminho do artigo do revendedor como regra do oficial. O prazo e a decisão são da Meta: não prometa nenhum dos dois. |
-| Aviso dos Links de agendamento: `{{local}}` e modelo aprovado | Links de agendamento: a lista de variáveis do **Texto** não traz `{{local}}`, e o artigo não fala de conexão oficial nem de modelo. | Notas de atualização: a de 24/11/2026 traz `{{local}}` nos **Avisos ao cliente**; a de 17/11/2026 diz que, com conexão oficial, "o aviso pode usar um modelo aprovado". | Não é contradição: o artigo está atrás das notas. A tela já lista `{{local}}` e tem a opção **Usar um modelo** no aviso (visto na tela em 25/11/2026, WS-30.215.0). Use `{{local}}` citando a nota e a versão, diga que o que vem depois de marcar **Usar um modelo** não foi visto nem está descrito e peça um teste (seção 12). |
-| Onde fica a **Busca das respostas rápidas** | Visão Geral Respostas Rápidas e nota de 24/11/2026: no cadastro da pessoa, em **Equipe › editar a pessoa › aba Permissões**. | Nota de 25/11/2026: "cada pessoa escolhe, no próprio perfil", em **Minha conta › Perfil**, aba **Permissões**. | Não é contradição: o campo está nos dois lugares (visto na tela em 25/11/2026, WS-30.215.0, com usuário administrador). Indique o perfil da própria pessoa, citando a nota e a versão (WS-30.214.0); quem administra também acha o campo no cadastro dela, em **Equipe**. |
-| Quem pode usar a resposta rápida | Artigos de cada tipo de resposta rápida: opção **Global** ("somente Admins podem definir"). | A tela em 25/11/2026 (WS-30.215.0): não há campo **Global**; em **CONFIGURAÇÕES AVANÇADAS** há o **Tipo de Visibilidade**, visto com o valor **Individual (apenas você)**. | Use o nome da tela e diga que os artigos falam em Global. Os outros valores do campo não foram vistos: não os liste de memória (seção 1). |
+| Aviso dos Links de agendamento: modelo aprovado | Links de agendamento: o artigo não fala de conexão oficial nem de modelo. | Nota de atualização de 17/11/2026: com conexão oficial, "o aviso pode usar um modelo aprovado". | Não é contradição: o artigo está atrás da nota. A tela tem a opção **Usar um modelo** no aviso (visto na tela em 25/11/2026, WS-30.215.0). Diga que o que vem depois de marcar **Usar um modelo** não foi visto nem está descrito e peça um teste (seção 12). |
+| Quem pode usar a resposta rápida | Resposta Rápida Envio de Texto e Envio de Mídia: opção **Global** que se ativa ou desativa ("somente Admins podem definir"). | Os artigos de contato, localização e fluxo e Permissões Respostas Rápidas: campo **Tipo de Visibilidade**, em **Configurações Avançadas**, com **Individual (apenas você)**, **Por Setor (equipe específica)** e **Global (todos os usuários)**. | Os dois primeiros estão atrás: a tela já tinha o **Tipo de Visibilidade** em 25/11/2026 (WS-30.215.0). Oriente pelo **Tipo de Visibilidade** (seção 1). |
+| Resposta rápida de fluxo: o que vai no campo **Mensagem** | Resposta Rápida de Fluxo: o nome do atalho entre colchetes, como `[/fluxo apresentação]`. | Notas de 27/11 (WS-30.236.0) e 29/11/2026 (WS-30.289.0): com um fluxo escolhido em **Fluxos de Automação**, o campo **Mensagem** não aparece (*"…o que o cliente recebe é o que o fluxo envia, e não há texto para escrever aqui."*) e a resposta salva sem mensagem. | Diga os dois. Entregue o atalho e o nome do fluxo; o atalho entre colchetes só serve se a tela mostrar o campo **Mensagem**. Se o campo não aparecer, é o esperado nas versões das notas: não há o que escrever ali. |
 | Quando sai o aviso **Vaga na lista de espera** das Reservas | Aba Avisos em Reservas: "quando um horário abre, por uma reserva cancelada ou remarcada". | Lista de Espera das Reservas: "quando uma reserva daquele dia é cancelada". | Os dois concordam no cancelamento. Sobre a remarcação, diga que só o artigo da aba **Avisos** cita. |
 
 ---
@@ -572,7 +591,7 @@ O modelo novo já abre com blocos de exemplo (**Título**, **Texto**, **Botão**
 
 - **E-mails por minuto:** de 1 a 600. A tela orienta: "Comece devagar com uma conta nova e aumente aos poucos" e "O ritmo protege a reputação da sua conta de e-mail."
 - Para agendar, a campanha precisa de conta de e-mail, modelo, assunto (do modelo ou da campanha) e listas com contatos (linha "Falta para agendar:").
-- Quem está em mais de uma lista recebe uma vez só; quem está nos **Descadastros** fica de fora.
+- Quem está em mais de uma lista recebe uma vez só, com as informações das listas juntas (a cidade de uma e o plano de outra entram no mesmo e-mail); quem está nos **Descadastros** fica de fora.
 - Os links do modelo em HTML "são rastreados"; o relatório mostra aberturas, cliques, **Links mais clicados** e descadastros por campanha.
 - O e-mail da campanha não fica na pasta de enviados da conta; o registro fica no relatório.
 - Remover um modelo não muda campanhas já agendadas, que "guardam a cópia delas". **Duplicar** cria uma cópia do modelo ou da campanha (com "(cópia)" no nome): é o caminho documentado para reaproveitar um e-mail já enviado.
@@ -587,13 +606,13 @@ O modelo novo já abre com blocos de exemplo (**Título**, **Texto**, **Botão**
 
 Mensagens que a plataforma envia sozinha ao cliente por causa de um compromisso marcado: a reunião do link de agendamento, a consulta do Consultório, a reserva das Reservas. O texto é escrito uma vez, num campo do próprio módulo, e cada módulo tem a sua lista de variáveis.
 
-Redigir o texto do aviso é desta skill. Montar o módulo (agenda, horários, profissionais, recursos, página, Setor e conexão do aviso) é da `cmv-ajuda`. No fim da seção estão os avisos por etapa do módulo **Serviços**, que só as notas de atualização descrevem.
+Redigir o texto do aviso é desta skill. Montar o módulo (agenda, horários, profissionais, recursos, página, Setor e conexão do aviso) é da `cmv-ajuda`. No fim da seção estão os avisos do módulo **Serviços** e os avisos ao cliente das **Tarefas** e dos **Projetos**, cada um com a sua lista de variáveis.
 
-**Regra das variáveis, que vale para os três módulos**
+**Regra das variáveis, que vale para todos os módulos desta seção**
 
 - As variáveis desta seção só valem no campo do módulo em que estão listadas. Não vão para resposta rápida, campanha, agendamento, template nem e-mail.
 - As de um módulo não valem no outro, e o nome muda: o cliente é `{{cliente}}` nos Links e nas Reservas e `{{paciente}}` no Consultório; a empresa é `{{empresa}}` nas Reservas e `{{clinica}}` no Consultório; `{{link}}` aparece nos três e `{{local}}` em dois, e o que cada uma vira é o que o artigo daquele módulo diz, quando diz.
-- No sentido contrário, os mustaches da seção 0 (`{{firstName}}`, `{{name}}`, `{{ms}}`…) e a `{{1}}` do template não entram nesses textos. Exceção documentada: o **Texto** do aviso dos Links aceita `{{ms}}` e `{{firstName}}`. No Consultório e nas Reservas, nenhum mustache está documentado.
+- No sentido contrário, os mustaches da seção 0 (`{{firstName}}`, `{{name}}`, `{{ms}}`…) e a `{{1}}` do template não entram nesses textos. Exceção documentada: o **Texto** do aviso dos Links e as mensagens das Tarefas e dos Projetos aceitam `{{ms}}` e `{{firstName}}`. No Consultório, nas Reservas e nos Serviços, nenhum mustache está documentado.
 - Copie o código da lista do módulo, letra por letra: `{{diaDaSemana}}`, `{{dataSaida}}` e `{{horaFim}}` têm maiúscula no meio. Se esses campos diferenciam maiúsculas, ou o que fazem com um código que não reconhecem: **não documentado**.
 
 **Como o aviso aparece na conversa:** desde 25/11/2026 (WS-30.214.0), os avisos que a plataforma manda sozinha aparecem na conversa como **Enviado automaticamente**, com a data e a hora; **Enviado externamente** fica só para o que saiu pelo celular da conexão ou por uma integração. Serve para conferir se um aviso saiu. A nota dá como exemplos o aviso do pedido, a prova da arte, a posição na fila, a despedida, o fluxo e o código da loja; não cita pelo nome os avisos dos Links, do Consultório e das Reservas. As mensagens de antes da mudança continuam como estavam (`references/docs/recursos/atualizacoes-2026-11-25.md`).
@@ -613,7 +632,7 @@ Redigir o texto do aviso é desta skill. Montar o módulo (agenda, horários, pr
 
 **Por onde sai:** só pelo WhatsApp. **Conexão dos avisos** lista só conexões de WhatsApp (ajuda da tela: "Vazia: a conversa do cliente, ou a conexão padrão."); vazia, o aviso vai pela conversa de WhatsApp do cliente (ou pela conexão padrão), mesmo que ele tenha um atendimento mais novo em outro canal. A resposta do cliente cai no **Setor da conversa** escolhido no link.
 
-**Variáveis do campo Texto.** O artigo dos Links lista os códigos e só explica `{{link}}`. O significado dos outros está no artigo Avisos ao Cliente em Tarefas, que descreve os mesmos códigos para os avisos das tarefas (a reunião marcada pelo link é uma tarefa do tipo **Reunião**). No bloco **Avisos ao cliente**, a tela traz a linha `Variáveis: {{cliente}}, {{tarefa}}, {{data}}, {{hora}}, {{quando}}, {{responsavel}}, {{link}}, {{local}} e as da conversa: {{ms}}, {{firstName}}` (visto na tela em 25/11/2026, WS-30.215.0).
+**Variáveis do campo Texto.** O artigo dos Links lista os códigos e só explica `{{link}}` e `{{local}}`. O significado dos outros está no artigo Avisos ao Cliente em Tarefas, que descreve os mesmos códigos para os avisos das tarefas (a reunião marcada pelo link é uma tarefa do tipo **Reunião**). No bloco **Avisos ao cliente**, a tela traz a linha `Variáveis: {{cliente}}, {{tarefa}}, {{data}}, {{hora}}, {{quando}}, {{responsavel}}, {{link}}, {{local}} e as da conversa: {{ms}}, {{firstName}}` (visto na tela em 25/11/2026, WS-30.215.0).
 
 | Variável | O que vira | Onde está dito |
 |---|---|---|
@@ -623,7 +642,7 @@ Redigir o texto do aviso é desta skill. Montar o módulo (agenda, horários, pr
 | `{{quando}}` | O dia e a hora juntos, como *em 20/11/2026 às 14:00* | Tarefas |
 | `{{responsavel}}` | A pessoa responsável pela tarefa | Tarefas |
 | `{{link}}` | O link da videochamada | Links |
-| `{{local}}` | O nome e o endereço do local de atendimento | Nota de atualização de 24/11/2026 (versão WS-30.194.0), que dá o significado. A tela já lista o código (visto na tela em 25/11/2026, WS-30.215.0); o artigo dos Links ainda não |
+| `{{local}}` | O local da reunião; no local presencial, o nome e o endereço do local, como *Unidade Centro — Rua das Flores, 100* | Links |
 | `{{ms}}`, `{{firstName}}` | "As da conversa": a saudação do horário e o primeiro nome do contato | Links (lista os dois); o significado é o do artigo Mustaches (seção 0) |
 
 Exemplo do artigo: `{{ms}}, {{cliente}}! Lembrete: {{tarefa}} começa {{quando}}.` Repare que `{{quando}}` já traz o "em" e o "às": não escreva "começa em {{quando}}".
@@ -631,7 +650,7 @@ Exemplo do artigo: `{{ms}}, {{cliente}}! Lembrete: {{tarefa}} começa {{quando}}
 **O que os artigos avisam**
 
 - **Texto** de até 2.000 caracteres; acima disso o **Salvar** é recusado (*"O texto do aviso passou de 2000 caracteres."*).
-- Quando o texto não tem `{{link}}`, o link da videochamada entra sozinho, numa linha nova no fim da mensagem. Não é preciso escrevê-lo.
+- Quando o texto não tem `{{link}}`, o link da videochamada entra sozinho, numa linha nova no fim da mensagem. Não é preciso escrevê-lo. Na reunião num local presencial, que não tem videochamada, nada entra no fim: para mandar o endereço, use `{{local}}`.
 - Reunião remarcada na tarefa: os avisos **Antes da reunião**, **No dia, a uma hora** e **Depois da reunião** acompanham o horário novo.
 - Sem nenhum aviso cadastrado, nenhuma mensagem é enviada: o cliente só vê a confirmação na página.
 - Conexão oficial: a nota de atualização de 17/11/2026 diz que "com uma conexão oficial, o aviso pode usar um modelo aprovado, para chegar fora da janela de 24 horas". O artigo dos Links não descreve esse campo. Na tela, o aviso tem a opção **Usar um modelo**, junto de **Quando** e **Texto** (visto na tela em 25/11/2026, WS-30.215.0); o que ela pede depois de marcada não foi visto.
@@ -646,7 +665,7 @@ Exemplo do artigo: `{{ms}}, {{cliente}}! Lembrete: {{tarefa}} começa {{quando}}
 - Onde conferir se o aviso de um link foi enviado: o artigo dos Links não diz. O das Tarefas mostra, na tarefa aberta em **Editar**, a situação de cada aviso (*Enviado em* ou *Não foi enviado*, com o motivo), sem confirmar que isso vale para os avisos do link (`references/docs/recursos/avisos-ao-cliente-em-tarefas.md`).
 - O formato de `{{data}}` e `{{hora}}`.
 
-Os avisos das **Tarefas** e dos **Projetos** têm tela e textos próprios e não fazem parte desta ficha.
+Os avisos das **Tarefas** e dos **Projetos** têm tela e textos próprios: estão no fim desta seção.
 
 ### Consultório
 
@@ -703,6 +722,7 @@ Os nomes dos oito campos acima, até **Resposta quando a consulta já não pode 
 | **Confirmada pela equipe** | Quando a equipe confirma um pedido pendente |
 | **Reserva remarcada** | Quando o horário ou o recurso da reserva muda |
 | **Reserva cancelada** | Quando a reserva é cancelada, pela equipe ou pelo cliente |
+| **Pedido de cancelamento recusado** | Quando a equipe usa o **MANTER A RESERVA** num pedido de cancelamento. Com **Cancelamento pelo cliente** em **O cliente só pede o cancelamento** (aba **Página**), a reserva continua valendo, a equipe recebe o aviso e decide. Só nas notas de 29/11 (WS-30.289.0) e 30/11/2026 (WS-30.305.0); o artigo da aba ainda não lista o aviso |
 | **Lembretes antes do horário** | Até cinco por reserva confirmada. **Adicionar lembrete** cria um, com **Ligado** e **Quanto tempo antes**: 30 min, 1 h, 2 h, 3 h, 6 h, 12 h, 1 dia, 2 dias, 3 dias ou 7 dias |
 | **Vaga na lista de espera** | Quando um horário abre, por uma reserva cancelada ou remarcada, para quem está na lista de espera daquele dia; ou na hora, pelo botão **Avisar** da **Lista de espera**, com até cinco dos horários livres do dia |
 
@@ -744,30 +764,82 @@ O aviso **Vaga na lista de espera** tem lista própria: `{{cliente}}`, `{{servic
 - Se os avisos saem por conexão que não é de WhatsApp. Só o da lista de espera tem o canal dito: a página promete avisar "pelo WhatsApp" (`references/docs/recursos/lista-de-espera-das-reservas.md`).
 - Se cada lembrete tem texto próprio: o artigo só cita **Ligado** e **Quanto tempo antes**.
 - O texto que já vem pronto em cada aviso e o tamanho máximo.
+- As variáveis do aviso **Pedido de cancelamento recusado**: as notas não dizem. Peça a lista que a tela mostrar.
 - O que `{{motivo}}` mostra num cancelamento sem motivo, e se ela funciona fora do aviso **Reserva cancelada**.
 - Se as variáveis fora da lista da lista de espera (`{{hora}}`, `{{codigo}}`, `{{recurso}}`…) funcionam naquele aviso.
 - O que `{{dataSaida}}` e `{{noites}}` mostram numa reserva que não é diária, e o formato de data e hora.
 - Mustaches (`{{firstName}}`, `{{ms}}`) nesses textos.
 
-### Serviços (ordem de serviço, pedido da gráfica, prova da arte)
+### Serviços (ordem de serviço, pedido da gráfica, prova da arte, agenda)
 
-Avisos por etapa de uma ordem de serviço ou de um pedido, que o módulo **Serviços** manda sozinho ao cliente. Não há artigo do módulo: só as notas de 23/11/2026 (WS-30.189.0) e de 25/11/2026 (WS-30.214.0) (`references/docs/recursos/atualizacoes-2026-11-23.md`, `references/docs/recursos/atualizacoes-2026-11-25.md`). O módulo precisa estar liberado para a empresa: se o menu não aparecer, é com o suporte.
+Avisos que o módulo **Serviços** manda sozinho ao cliente, pelo WhatsApp. O módulo depende da opção **Serviços (assistência técnica)** do plano, ligada por quem fornece a plataforma, e as abas **Configuração**, **Avisos** e **Webhook** são do administrador da empresa (`references/docs/revendedor/recursos/configuracoes-planos.md`).
 
-**O que as notas dizem**
+**Avisos por etapa.** Menu **Serviços** › aba **Avisos** › **Conexão que envia** › ligue o aviso, ajuste o texto › **Salvar** (*"Avisos salvos."*). Os avisos começam desligados. Ao ligar, aparece o texto padrão, que pode ser trocado; **Voltar ao texto padrão** devolve o original. Cada aviso ligado é enviado quando a ordem de serviço chega à etapa dele.
 
-- Menu **Serviços**: quem administra tem as abas **Configuração**, **Avisos** e **Webhook**. O módulo traz "avisos pelo WhatsApp a cada etapa, com o texto da sua assistência"; eles começam desligados, e liga-se os que se quer mandar.
-- Etapas da ordem de serviço: **Recebido**, **Em análise**, **Aguardando aprovação**, **Aprovado** ou **Orçamento recusado**, **Aguardando peça**, **Em execução**, **Pronto para retirada** e **Entregue**.
-- Com o **Tipo de negócio** em **Gráfica, comunicação visual e personalizados** (aba **Configuração**), "os avisos de cada etapa já vêm com os textos da gráfica, todos desligados". Etapas citadas: **Pedido recebido**, **Criação da arte**, **Aguardando material** e **Em produção**.
-- **Orçamento enviado** é o único aviso citado pelo nome: com ele ligado, o cliente recebe o novo total quando o orçamento é revisado.
-- **Prova da arte:** o botão **Enviar prova da arte** abre uma janela que já vem com a caixa **Avisar o cliente pelo WhatsApp com o link** marcada, e "a mensagem pode ser personalizada".
-- Os avisos só oferecem conexões de WhatsApp, e o aviso só conta como enviado com a conexão ligada. Na conversa, aparecem como **Enviado automaticamente** (acima).
+| Aviso (assistência) | Na gráfica | O que o artigo acrescenta |
+|---|---|---|
+| **Equipamento recebido** | **Pedido recebido** | Quando a ordem é aberta |
+| **Em análise** | **Criação da arte** | |
+| **Orçamento enviado** | **Orçamento enviado** | Enviado de novo, com o total novo, quando a equipe muda um item ou o desconto de um orçamento já enviado |
+| **Orçamento aprovado** | **Orçamento aprovado** | |
+| **Orçamento recusado** | **Orçamento recusado** | |
+| **Aguardando peça** | **Aguardando material** | |
+| **Serviço iniciado** | **Produção iniciada** | |
+| **Pronto para retirada** | **Pronto para retirada** | Quando o serviço é concluído |
+| **Equipamento entregue** | **Pedido entregue** | |
+| **Ordem cancelada** | **Pedido cancelado** | |
+
+A gráfica é o **Tipo de negócio** *Gráfica, comunicação visual e personalizados*, escolhido na aba **Configuração**: os avisos ganham o nome e o texto padrão da gráfica.
+
+| Variável | O que vira |
+|---|---|
+| `{{cliente}}` | O nome do cliente |
+| `{{os}}` | O código da ordem, como **OS-000001** |
+| `{{equipamento}}` | O equipamento da ordem |
+| `{{situacao}}` | A situação da ordem |
+| `{{total}}`, `{{saldo}}` | O total da ordem e o que falta pagar |
+| `{{previsao}}` | A previsão de entrega |
+| `{{garantia}}` | A data até quando vale a garantia |
+| `{{link}}` | O link da página em que o cliente acompanha a ordem |
+| `{{motivo}}` | O motivo do cancelamento |
+| `{{empresa}}`, `{{pagamento}}` | "A lista da tela traz também"; o artigo não diz o que viram |
+
+Textos padrão do artigo, que servem de modelo de tom e de uso das variáveis: `Olá, {{cliente}}! Recebemos o seu {{equipamento}}. A sua ordem de serviço é a {{os}}. Acompanhe por aqui: {{link}}` (**Equipamento recebido**) e `Boa notícia, {{cliente}}! O seu {{equipamento}} ({{os}}) está pronto para retirada. Falta pagar: {{saldo}}.` (**Pronto para retirada**).
+
+- Cada texto aceita até 1000 letras. Aviso ligado com o texto vazio não salva (*"Escreva o texto do aviso ligado."*).
+- **Conexão que envia:** **A da conversa do cliente** usa a conversa que o cliente já tem; as outras opções são as conexões de WhatsApp da empresa. O aviso vai para o telefone da ordem: ordem sem telefone não recebe, e com a conexão desconectada nenhum aviso chega.
+- Para conferir: o **Histórico** da ordem registra *"Aviso enviado: Recebido"* ou *"Aviso não enviado (Recebido)"*, com o motivo. Na conversa, o aviso aparece como **Enviado automaticamente** (acima).
+- O botão **Avisar o cliente**, na página da ordem, envia na hora o aviso da etapa em que a ordem está, mesmo que ele esteja desligado.
+
+**Prova da arte (só na gráfica).** Na página do pedido, bloco **Prova da arte** › **Enviar prova da arte** › escolha o arquivo › janela **Enviar a prova da arte**. A caixa **Avisar o cliente pelo WhatsApp com o link** abre marcada e mostra o campo **Mensagem**, com o texto padrão `Olá, {{cliente}}! A prova da arte do pedido {{os}} está pronta (versão {{versao}}). Confira e aprove por aqui: {{link}}`. Variáveis da **Mensagem**: `{{cliente}}` (o nome do cliente do pedido), `{{os}}` (o número do pedido), `{{versao}}` (o número da versão da prova), `{{link}}` (a página do pedido, onde o cliente vê a prova) e `{{empresa}}` (o **Nome da gráfica**, da aba **Configuração**). A mudança na **Mensagem** vale só para aquela prova: na versão seguinte, a janela volta com o texto padrão. Administrador, supervisor e atendente enviam. Quando o aviso não é enviado, o **Histórico** do pedido diz o motivo, como *"— aviso não enviado: O cliente não tem telefone no pedido."*
+
+**Agenda dos Serviços.** Aba **Agenda** › **Configurar agenda** › **Avisos pelo WhatsApp**: **Confirmação do horário**, **Horário remarcado**, **Horário cancelado** e **Lembrete antes do horário**, "cada um com o interruptor, o texto e as variáveis". O lembrete é enviado quantas horas antes disser o campo **Lembrete (horas antes)**, de 1 a 168. O artigo não lista as variáveis desses quatro avisos: peça a lista que a tela mostra.
 
 **Não documentado**
 
-- As variáveis dos avisos e da mensagem da prova da arte, e se aceitam mustaches. Nenhuma variável de outro módulo (`{{cliente}}`, `{{link}}`…) está confirmada aqui: escreva sem variável, ou peça à pessoa a lista que a tela mostrar, se mostrar.
-- Em que tela e campo o texto é editado (as notas citam a aba **Avisos** sem descrevê-la), o nome dos avisos além de **Orçamento enviado**, se há um para cada etapa, o texto que já vem pronto e o tamanho máximo.
-- Se o link da ordem ou da prova entra sozinho na mensagem.
+- Mustaches (`{{firstName}}`, `{{ms}}`) nesses textos, e o que os campos fazem com um código que não reconhecem.
+- O que `{{empresa}}` e `{{pagamento}}` viram nos avisos por etapa, o formato de `{{previsao}}` e `{{garantia}}` e o que `{{motivo}}` mostra num cancelamento sem motivo.
+- O texto padrão dos avisos da gráfica (o artigo só dá os nomes) e os avisos nos tipos **Petshop, banho e tosa** e **Balanças comerciais e industriais**, que só a nota de 30/11/2026 (WS-30.305.0) cita, sem falar dos avisos (`references/docs/recursos/atualizacoes-2026-11-30.md`).
+- As variáveis e o tamanho máximo dos avisos da agenda dos Serviços, e o tamanho máximo da **Mensagem** da prova da arte.
 - Conexão oficial: janela de 24 horas e modelo aprovado. Pela regra geral (seção 9), mensagem comum fora da janela não é entregue: avise e peça um teste.
-- Avisos da agenda dos Serviços (horário marcado, remarcado ou cancelado).
 
-**Artigos:** [Atualizações 23/11/2026](https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-23) (`references/docs/recursos/atualizacoes-2026-11-23.md`), [Atualizações 25/11/2026](https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-25) (`references/docs/recursos/atualizacoes-2026-11-25.md`), [Links de agendamento](https://clihelper.chatmasterveloz.com/docs/links-de-agendamento) (`references/docs/recursos/links-de-agendamento.md`), [Avisos ao Cliente em Tarefas](https://clihelper.chatmasterveloz.com/docs/avisos-ao-cliente-em-tarefas) (`references/docs/recursos/avisos-ao-cliente-em-tarefas.md`), [Atualizações 17/11/2026](https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-17) (`references/docs/recursos/atualizacoes-2026-11-17.md`), [Atualizações 24/11/2026](https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-24) (`references/docs/recursos/atualizacoes-2026-11-24.md`), [Aba Confirmação em Cadastros do Consultório](https://clihelper.chatmasterveloz.com/docs/aba-confirmacao-em-cadastros-do-consultorio) (`references/docs/recursos/aba-confirmacao-em-cadastros-do-consultorio.md`), [Permissões Consultório](https://clihelper.chatmasterveloz.com/docs/permissoes-consultorio) (`references/docs/recursos/permissoes-consultorio.md`), [Aba Avisos em Reservas](https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-reservas) (`references/docs/recursos/aba-avisos-em-reservas.md`), [Agenda de reservas](https://clihelper.chatmasterveloz.com/docs/agenda-de-reservas) (`references/docs/recursos/agenda-de-reservas.md`), [Lista de Espera das Reservas](https://clihelper.chatmasterveloz.com/docs/lista-de-espera-das-reservas) (`references/docs/recursos/lista-de-espera-das-reservas.md`), [Permissões Reservas](https://clihelper.chatmasterveloz.com/docs/permissoes-reservas) (`references/docs/recursos/permissoes-reservas.md`).
+### Tarefas e Projetos
+
+Avisos ao cliente com um texto só para a empresa toda, escrito pela gestão. Cada tarefa escolhe se avisa; nos projetos, avisa a situação que estiver ligada.
+
+| | Tarefas | Projetos |
+|---|---|---|
+| Onde fica | Menu **Tarefas** › botão **Avisos ao cliente**, do administrador | Menu **Projetos** › **Avisos ao cliente**, de administrador e supervisor |
+| O que se redige | Duas mensagens: **Quando a tarefa é criada** e **Antes do horário** | A **Mensagem** de cada situação ligada em **Avisar quando entrar em "…"** |
+| Tamanho | Até 2.000 caracteres cada | Até 2.000 caracteres |
+| Texto sugerido | `{{ms}}, {{cliente}}! Está marcado: {{tarefa}}, {{quando}}.` e `{{ms}}, {{cliente}}! Lembrete: {{tarefa}} começa {{quando}}.` | `{{ms}}, {{cliente}}! Seu projeto {{projeto}} agora está na situação {{situacao}}.` |
+| Variáveis | As da tabela dos Links, acima, menos `{{local}}`: `{{cliente}}`, `{{tarefa}}`, `{{data}}`, `{{hora}}`, `{{quando}}`, `{{responsavel}}` e `{{link}}` (o link da videochamada, quando a tarefa tem uma sala de reunião) | `{{projeto}}` (o nome do projeto), `{{situacao}}` (a situação em que entrou), `{{cliente}}`, `{{responsavel}}` e `{{prazo}}` (como *30/11/2026*) |
+| Mustaches | `{{ms}}` e `{{firstName}}` | `{{ms}}` e `{{firstName}}` |
+| Quando sai | Na tarefa com **Avisar o cliente pelo WhatsApp** ligado: **Avisar ao criar a tarefa** e **Avisar antes do horário** (**60 min antes (o lembrete)**, **15 minutos**, **30 minutos**, **1 h**, **2 h**, **3 h** ou **1 dia antes**). Tarefa sem horário só tem o aviso ao criar | Quando o projeto entra na situação. Mover para a situação em que já está não envia de novo; se sai e volta, envia outra vez |
+| Por onde sai | Só WhatsApp. **Enviar pela conexão** vazio: pela conversa do cliente (ou pela conexão padrão). Contato do Messenger ou do Instagram não recebe | **Enviar pela conexão** lista as conexões ativas; vazio, pela conversa do cliente (a aberta, a última ou a Conexão padrão). Cliente sem telefone não recebe |
+| Conexão oficial | O artigo só cita o modelo no aviso de erro (*"Preencha as duas mensagens (e o modelo completo, se escolheu um)."*) | **Usar um modelo aprovado da API oficial**: fora da janela de 24 horas, só por modelo aprovado (aí se redige o template, seção 2); por QR Code, vale a **Mensagem** |
+
+- Os **Avisos das minhas tarefas no WhatsApp** (lembrete e resumo do dia, no **Perfil** de cada pessoa) vão para a própria equipe, e as notas de 20 e 21/11/2026 não descrevem texto editável neles (`references/docs/recursos/atualizacoes-2026-11-20.md`, `references/docs/recursos/atualizacoes-2026-11-21.md`).
+- Projetos, só nas notas de 29/11 (WS-30.289.0) e 30/11/2026 (WS-30.305.0): cada pergunta do modelo de projeto mostra a sua variável, como `{{campo_numero_de_convidados}}`, "para usar nos avisos ao cliente", e a lista de variáveis da janela **Avisos ao cliente** traz as perguntas dos modelos. Copie o código que a janela mostra. A nota de 29/11 cita o aviso **Ao agendar** das **Sessões** (o cliente recebe a sessão marcada, com o dia, o horário e o local) e, nas **Parcelas a receber**, o **AVISOS AO CLIENTE**, com o lembrete antes do vencimento e o aviso de atraso; se esses textos podem ser editados e com que variáveis: **não documentado** (`references/docs/recursos/atualizacoes-2026-11-29.md`, `references/docs/recursos/atualizacoes-2026-11-30.md`).
+
+**Artigos:** [Atualizações 25/11/2026](https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-25) (`references/docs/recursos/atualizacoes-2026-11-25.md`), [Links de agendamento](https://clihelper.chatmasterveloz.com/docs/links-de-agendamento) (`references/docs/recursos/links-de-agendamento.md`), [Avisos ao Cliente em Tarefas](https://clihelper.chatmasterveloz.com/docs/avisos-ao-cliente-em-tarefas) (`references/docs/recursos/avisos-ao-cliente-em-tarefas.md`), [Atualizações 17/11/2026](https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-17) (`references/docs/recursos/atualizacoes-2026-11-17.md`), [Aba Confirmação em Cadastros do Consultório](https://clihelper.chatmasterveloz.com/docs/aba-confirmacao-em-cadastros-do-consultorio) (`references/docs/recursos/aba-confirmacao-em-cadastros-do-consultorio.md`), [Permissões Consultório](https://clihelper.chatmasterveloz.com/docs/permissoes-consultorio) (`references/docs/recursos/permissoes-consultorio.md`), [Aba Avisos em Reservas](https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-reservas) (`references/docs/recursos/aba-avisos-em-reservas.md`), [Agenda de reservas](https://clihelper.chatmasterveloz.com/docs/agenda-de-reservas) (`references/docs/recursos/agenda-de-reservas.md`), [Lista de Espera das Reservas](https://clihelper.chatmasterveloz.com/docs/lista-de-espera-das-reservas) (`references/docs/recursos/lista-de-espera-das-reservas.md`), [Permissões Reservas](https://clihelper.chatmasterveloz.com/docs/permissoes-reservas) (`references/docs/recursos/permissoes-reservas.md`), [Aba Avisos em Serviços](https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-servicos) (`references/docs/recursos/aba-avisos-em-servicos.md`), [Prova da Arte nos Serviços](https://clihelper.chatmasterveloz.com/docs/prova-da-arte-nos-servicos) (`references/docs/recursos/prova-da-arte-nos-servicos.md`), [Agenda dos Serviços](https://clihelper.chatmasterveloz.com/docs/agenda-dos-servicos) (`references/docs/recursos/agenda-dos-servicos.md`), [Avisos ao Cliente em Projetos](https://clihelper.chatmasterveloz.com/docs/avisos-ao-cliente-em-projetos) (`references/docs/recursos/avisos-ao-cliente-em-projetos.md`), [Atualizações 29/11/2026](https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-29) (`references/docs/recursos/atualizacoes-2026-11-29.md`), [Atualizações 30/11/2026](https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-30) (`references/docs/recursos/atualizacoes-2026-11-30.md`).

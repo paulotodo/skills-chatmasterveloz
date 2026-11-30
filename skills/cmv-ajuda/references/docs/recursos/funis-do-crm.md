@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id 202osstAwUmmyZNVQmBgu0td8yFDLAs8GEilc-p1LLlSGlRQO, tipo v]  
+
 🧩 O **funil** é o caminho que a venda percorre na sua empresa: as etapas, em ordem, do primeiro contato ao fechamento. Cada equipe pode ter o seu — o comercial com um jeito de vender, a renovação com outro — e o Board mostra um funil de cada vez.
 
 > **[RESUMO]**
@@ -17,10 +19,6 @@
 > ➡️ Clique em **Novo funil** para criar, ou nos ícones ao lado do nome para editar, arquivar ou excluir.
 >
 > ➡️ Ajuste as etapas logo abaixo de cada funil.
-
-## Vídeo Tutorial
-
-[Vídeo Voomly — id 202osstAwUmmyZNVQmBgu0td8yFDLAs8GEilc-p1LLlSGlRQO, tipo v]  
 
 ## O que a tela mostra
 

@@ -22,7 +22,7 @@
 
 Acesse o menu **Mail Marketing  ›  Configurações**
 
-No topo, a aba mostra quantas contas de e-mail ativas da empresa podem enviar campanhas. As contas de e-mail são cadastradas no menu **Contas de E-mail**.
+No topo, a aba mostra quantas contas de e-mail ativas da empresa podem enviar campanhas, como *"2 contas de e-mail ativas podem enviar campanhas (cadastro em Contas de E-mail)."* As contas de e-mail são cadastradas no menu **Contas de E-mail**.
 
 🔘 **E-mails por minuto (padrão das novas campanhas):** o ritmo que a janela **Nova campanha** já traz preenchido. Nas palavras da tela, *"De 1 a 600. Comece devagar com uma conta nova e aumente aos poucos."* Cada campanha pode ter o seu ritmo, ajustado na própria janela.
 

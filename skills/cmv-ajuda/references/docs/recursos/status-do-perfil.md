@@ -44,6 +44,14 @@ Ideal para:
 
 ➡️ **Pelo administrador**, na tela de **Equipe**. Quando ele muda o seu status, aparece na sua tela um aviso como *"Seu status foi alterado para Ausente por Maria"*, com o nome de quem mudou.
 
+## Status automático pelo expediente
+
+Quando o administrador liga o **Status automático pelo expediente**, no menu **Configurações  ›  Opções  ›  Geral**, seção **Gerenciamento de Expediente**, o seu status passa a seguir o seu horário de trabalho.
+
+➡️ **No fim do horário** — o fim do dia, o intervalo, a folga —, o seu status vira **Offline** sozinho, logo depois do horário: com o expediente até as 18:00, às 18:01. A tela troca o status sem precisar recarregar, e nenhum aviso aparece.
+
+➡️ **No começo do horário**, o status volta a **Online** sozinho, se você estiver com o painel aberto. Com o painel fechado, ele continua **Offline**.
+
 ## Quando o administrador encerra a sua sessão
 
 O administrador também pode encerrar a sua sessão pela tela de **Equipe**. Você sai do painel na hora, em todas as abas e aparelhos, o seu status vira **Offline**, e a tela de login mostra *"Sua sessão foi encerrada por um administrador. Entre de novo para continuar."*
@@ -56,12 +64,12 @@ Para voltar, entre de novo com a sua senha e escolha o status em **Entrar como**
 >
 > **Posso atender clientes estando Ausente ou Offline?** Sim. O status só tira você da distribuição de atendimentos novos; as conversas que já estão com você continuam abertas para resposta.
 >
-> **Meu status mudou sozinho. O que aconteceu?** Um administrador pode ter mudado pela tela de **Equipe**. Nesse caso aparece na sua tela o aviso *"Seu status foi alterado para"*, com o novo status e o nome de quem mudou.
+> **Meu status mudou sozinho. O que aconteceu?** Um administrador pode ter mudado pela tela de **Equipe**. Nesse caso aparece na sua tela o aviso *"Seu status foi alterado para"*, com o novo status e o nome de quem mudou. Com o **Status automático pelo expediente** ligado, o status também muda sozinho no fim e no começo do seu horário de trabalho, sem aviso.
 >
 > **Fui desconectado com a mensagem "Sua sessão foi encerrada por um administrador".** Um administrador encerrou a sua sessão pela tela de **Equipe**. Entre de novo com a sua senha; se não conseguir, fale com ele.
 >
-> **O sistema me coloca Offline automaticamente?** Não por conta própria. O status vira **Offline** quando você usa **Sair**, no ícone 👤 do canto superior direito, ou quando um administrador encerra a sua sessão.
+> **O sistema me coloca Offline automaticamente?** Só com o **Status automático pelo expediente** ligado pela empresa: aí o status vira **Offline** no fim do seu horário de trabalho. Fora isso, o status vira **Offline** quando você usa **Sair**, no ícone 👤 do canto superior direito, ou quando um administrador encerra a sua sessão.
 >
-> **Fechei o navegador sem clicar em Sair. Continuo Online?** Sim. Fechar o navegador ou a aba não muda o seu status, e você continua aparecendo como **Online**. Para ficar Offline, use **Sair** ou mude o status antes de fechar.
+> **Fechei o navegador sem clicar em Sair. Continuo Online?** Sim. Fechar o navegador ou a aba não muda o seu status, e você continua aparecendo como **Online**. Para ficar Offline, use **Sair** ou mude o status antes de fechar. Com o **Status automático pelo expediente** ligado, o status vira **Offline** no fim do seu horário mesmo com o navegador fechado, e só volta a **Online** sozinho no começo do horário se o painel estiver aberto.
 >
 > **Escolhi Offline em Entrar como. Recebo atendimentos?** Não do rodízio. Você entra para consultar e responde o que já está com você; mude para **Online** na bolinha do canto superior direito quando quiser voltar a receber.

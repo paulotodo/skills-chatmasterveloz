@@ -36,6 +36,8 @@ A tela abre com **Como posso ajudar?**, uma explicação curta do que dá para p
 
 🔘 **Períodos:** dá para perguntar com palavras comuns — *hoje*, *ontem*, *amanhã* e *esta semana* —, e o **Assistente de IA** traz os números daquele período, como em *"Quantos atendimentos foram encerrados ontem?"*.
 
+🔘 **Abertos agora:** a pergunta pelos atendimentos abertos no momento, como *"Quais atendimentos estão abertos agora, com a situação de cada um?"*, traz os que estão *Em atendimento* e *Aguardando*, sem os encerrados.
+
 🔘 **Sugestões prontas:** perguntas para começar, como *"Quantos atendimentos foram encerrados esta semana, por atendente?"* e *"Quais tarefas minhas estão pendentes?"*.
 
 🔘 **Campo da pergunta:** *"Escreva sua pergunta (Enter envia, Shift+Enter quebra a linha)"*. **Enter** envia a pergunta; **Shift+Enter** pula a linha sem enviar.
@@ -48,7 +50,11 @@ A tela abre com **Como posso ajudar?**, uma explicação curta do que dá para p
 
 A resposta vem em texto e, quando a pergunta pede uma lista, numa tabela logo abaixo do texto. Listas, destaques e tabelas já aparecem formatados, sem símbolos soltos no meio da resposta.
 
+A resposta usa os nomes que a plataforma mostra, no texto e na tabela: a situação do atendimento aparece como *Aguardando*, *Em atendimento* ou *Encerrado*, e o canal com o nome da tela, como *WhatsApp PRO* ou *Chat Externo*. Numa lista de atendimentos, a tabela traz colunas como **Status**, **Setor**, **Atendente**, **Conexão** e **Canal**.
+
 🔘 **Linhas da tabela:** acima da tabela, quantas linhas ela mostra e quantas existem no total, como *"3 de 3 linhas"*. Quando o resultado é grande, a tabela traz só parte dele, e o total continua indicado acima dela.
+
+🔘 **Linhas agrupadas:** quando cada linha da tabela junta vários registros, a contagem diz as duas coisas — quantas linhas e quantos registros entraram na conta, como *"4 linhas · 7 registros contados"*.
 
 🔘 **só os seus:** o selo ao lado da contagem quando a tabela traz só o que é seu — os seus atendimentos, as suas tarefas.
 
@@ -86,6 +92,10 @@ Para o atendente, a pergunta sobre contatos recebe *"Desculpe, mas você não te
 > **O Assistente de IA entende uma pergunta que continua a anterior?** Sim. Ele guarda o contexto da conversa: depois de uma lista, *"e quais desses…"* responde sobre a mesma lista.
 >
 > **O Assistente de IA repete os números de uma resposta anterior?** Não. Cada pergunta é respondida com os dados do momento, mesmo no meio da conversa.
+>
+> **O Assistente de IA mostra a situação do atendimento com outro nome?** Não. A situação aparece com os nomes da tela, como *Aguardando*, *Em atendimento* e *Encerrado*, no texto e na tabela, e o canal também, como *WhatsApp PRO*.
+>
+> **O Assistente de IA conta os encerrados quando pergunto pelos atendimentos abertos agora?** Não. A pergunta pelos atendimentos abertos agora traz só os que estão *Em atendimento* e *Aguardando*.
 >
 > **O Assistente de IA pode apagar ou alterar um contato?** Não. O **Assistente de IA** só consulta, e recusa o pedido.
 >

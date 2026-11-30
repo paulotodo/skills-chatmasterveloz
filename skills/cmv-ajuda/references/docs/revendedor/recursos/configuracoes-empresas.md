@@ -6,7 +6,7 @@
 
 ---
 
-🧩 O card **Empresas** abre a lista de todas as empresas da instância — cada uma num card com plano, vencimento, limites e contadores — e o ponto de partida para editar, cobrar e criar usuário em qualquer uma delas.
+🧩 O card **Empresas** abre a lista de todas as empresas da instância — cada uma num card com plano, vencimento, limites e contadores — e o ponto de partida para editar, cobrar, criar usuário e entrar na conta de qualquer uma delas.
 
 > **[RESUMO]**
 >
@@ -16,7 +16,7 @@
 >
 > ➡️ Use a busca e os filtros para achar a empresa; clique no card para editar.
 >
-> ➡️ Os botões do card fazem o resto: usuário novo, faturas, relatório.
+> ➡️ Os botões do card fazem o resto: usuário novo, faturas, entrar na conta, relatório.
 
 ## Busca e filtros
 
@@ -42,11 +42,31 @@ Na ordem: nome da empresa, e-mail do responsável, o status (**Ativa** ou **Inat
 
 🔘 **Adicionar Usuário:** cria um usuário dentro daquela empresa, sem precisar entrar nela. A janela pede **Nome**, **Senha**, **E-Mail**, **Perfil** e **Setores**; **ADICIONAR** cria o usuário.
 
+🔘 **Entrar na conta:** entra na empresa como um dos usuários dela, sem a senha, para dar suporte. Como funciona está em **Entrar na conta de uma empresa**, logo abaixo.
+
 🔘 **Gerenciar Faturas:** a tabela das faturas da empresa, com **ID**, **Status**, **Valor**, **Vencimento**, **Detalhes** e **Ações**. As ações da linha são **Editar Valor**, **Marcar como Pago** e **Remover Fatura**.
 
 🔘 **Migração:** abre a janela **Migração de empresa — ensaio**, que mostra o que a empresa levaria numa migração para outro servidor, sem migrar nada.
 
 🔘 **Visualizar Relatório:** página nova com um relatório com informações gerais da empresa como: data de registro, conexões usadas, quantidade de mensagens, setor, usuários, grupos, campanhas e agendamentos.
+
+## Entrar na conta de uma empresa
+
+O ícone **Entrar na conta**, no card da empresa, abre a janela **Entrar na conta de** seguida do nome da empresa. Serve para ver o que o cliente vê e ajudar dentro da conta dele, sem pedir a senha a ninguém.
+
+🔘 **Entrar como:** os usuários **ativos** da empresa, cada um com nome, e-mail e perfil, os administradores primeiro. A janela já abre no administrador principal; usuário inativo não aparece na lista.
+
+Nas palavras da tela: *"Você entra sem a senha, como o usuário escolhido, com as permissões dele. O status dele não muda, e a entrada fica registrada na Auditoria das duas empresas."*
+
+🔘 **COPIAR LINK:** copia um link de entrada para abrir numa janela anônima do navegador, e a tela confirma: *"Link copiado. Abra numa janela anônima em até 60 segundos."* É o jeito de entrar na empresa sem sair da sua conta, que continua aberta na aba de sempre.
+
+🔘 **ENTRAR NESTA ABA:** entra na empresa na própria aba. Nas palavras da tela: *"O navegador guarda uma sessão só: entrar nesta aba sai da sua conta de super admin."*
+
+🔘 **CANCELAR:** fecha a janela sem entrar.
+
+⚠️ **O link do Entrar na conta vale por 60 segundos e uma vez só.** Usado ou vencido, ele abre o aviso *"Este link de acesso venceu ou já foi usado. Peça um novo na plataforma de origem."* Para entrar de novo, gere outro link pelo ícone **Entrar na conta**.
+
+Cada link gerado entra na **Auditoria** das duas empresas, mesmo que ninguém o use: na sua, com a empresa e o usuário escolhidos; na empresa acessada, com o seu nome. Quando o link é usado, o login também fica registrado na empresa acessada, marcado como entrada pelo super admin.
 
 ## Migração de empresa — ensaio
 
@@ -71,3 +91,9 @@ A janela **Migração de empresa — ensaio** é uma prévia. Nas palavras da te
 > **A empresa está Ativa, mas o administrador não consegue entrar.** São coisas diferentes: **Status** é a situação da conta; **Acesso** é a permissão de login. Abra o card e veja **Pode Acessar?**.
 >
 > **Onde crio uma empresa nova?** Não é aqui — é no card **Cadastrar Empresa**.
+>
+> **O link do Entrar na conta diz que venceu ou já foi usado.** O link vale por 60 segundos e uma vez só. Gere outro pelo ícone **Entrar na conta**, no card da empresa, e abra em até 60 segundos.
+>
+> **Entrar na conta de uma empresa muda o status do usuário escolhido?** Não. Nas palavras da tela, *"O status dele não muda"*: quem estava Offline continua Offline.
+>
+> **Um usuário não aparece no Entrar como do Entrar na conta.** A lista mostra só os usuários ativos da empresa. Usuário inativo fica de fora.

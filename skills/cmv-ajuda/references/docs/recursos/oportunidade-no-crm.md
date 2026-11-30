@@ -6,15 +6,15 @@
 
 ---
 
-🧩 Cada negociação com um cliente vira uma **oportunidade**: um card com o contato, o valor, o responsável e a etapa do funil em que ela está. É pela oportunidade que a equipe registra o que foi combinado, agenda o próximo passo e, no fim, marca a venda como ganha ou perdida.
-
-## Vídeo Tutorial
-
 [Vídeo Voomly — id yq5VqCgfAwfakhN_mrPRBxzCQkfRLJc6v2pQPXZpLwJCCfxQB, tipo v]  
+
+🧩 Cada negociação com um cliente vira uma **oportunidade**: um card com o contato, o valor, o responsável e a etapa do funil em que ela está. É pela oportunidade que a equipe registra o que foi combinado, agenda o próximo passo e, no fim, marca a venda como ganha ou perdida.
 
 ## De onde nasce uma oportunidade
 
 ➡️ **No Board**, pelo botão **Nova oportunidade**.
+
+➡️ **Na lista de oportunidades**, no menu **CRM  ›  Oportunidades** (administrador e supervisor), pelo mesmo botão **Nova oportunidade**, que abre a mesma janela do Board.
 
 ➡️ **Na conversa com o cliente**, quando quem atende cria a oportunidade a partir do atendimento.
 

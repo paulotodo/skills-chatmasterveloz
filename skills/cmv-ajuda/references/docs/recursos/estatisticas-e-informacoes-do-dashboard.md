@@ -42,6 +42,20 @@ Os indicadores seguem o período, a conexão e o recorte de **Setores**, **Atend
 
 🔘 **Total de Contatos:** todos os contatos da empresa — o mesmo total da tela **Contatos**. O **Total de Contatos** não muda com o período; com uma conexão escolhida no **Filtrar por Conexão**, conta só os contatos dela.
 
+## API Oficial: envios e custo
+
+Quando a empresa tem uma conexão da **API Oficial**, o painel **Estatísticas e Informações** ganha, logo abaixo dos indicadores, o bloco **API Oficial: envios e custo**, para o administrador e o supervisor. O bloco conta só o que foi enviado pela API Oficial. Sem conexão da API Oficial, o bloco não aparece.
+
+🔘 **Economia com Modo Híbrido:** as mensagens enviadas pela conexão vinculada no ciclo atual das conexões.
+
+🔘 **Enviadas pela API Oficial:** quantas mensagens e quantos templates foram enviados pela API Oficial.
+
+🔘 **Custo estimado da API Oficial:** o custo estimado dos envios, com quantos templates, mensagens pagas e mensagens grátis entraram na conta.
+
+🔘 **Média por atendimento:** o custo por atendimento e quantos atendimentos passaram pela API Oficial, com as **Mensagens por atendimento**.
+
+O custo depende dos preços da API Oficial, que a plataforma cadastra. Sem os preços, o bloco avisa *"Os preços da API Oficial ainda não foram cadastrados pela plataforma: aparecem só as contagens."*, e os cards de custo ficam com um traço.
+
 ## Os atendimentos por trás do número
 
 Os cards **Total de Tickets** e **Protocolos Resolvidos** abrem, com um clique, a lista dos atendimentos que entram na conta: o contato, o atendente, o Setor e a duração de cada um, com o botão **Abrir conversa**. A lista vem com o mesmo período, a mesma conexão e o mesmo recorte da tela, cem atendimentos por página. Os outros indicadores não abrem lista.
@@ -85,3 +99,7 @@ Os indicadores de **Estatísticas e Informações** são calculados quando o pai
 > **Como vejo quais atendimentos entraram no Total de Tickets do Dashboard?** Clique no card **Total de Tickets**: abre a lista dos atendimentos que começaram no período, com o botão **Abrir conversa** em cada um. O card **Protocolos Resolvidos** abre, do mesmo jeito, só os já encerrados.
 >
 > **Por que o NPS Score não mostra a tendência e os outros cards mostram?** O período de comparação não tem nenhuma avaliação: sem ela, não há NPS para comparar, e o **NPS Score** fica sem a linha.
+>
+> **O bloco API Oficial: envios e custo não aparece no Dashboard.** O bloco só aparece quando a empresa tem uma conexão da **API Oficial**, e só para o administrador e o supervisor.
+>
+> **Por que o Custo estimado da API Oficial mostra um traço?** Os preços da API Oficial ainda não foram cadastrados pela plataforma, e o bloco mostra só as contagens. Peça a quem fornece a plataforma para cadastrar os preços.

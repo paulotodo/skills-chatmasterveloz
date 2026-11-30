@@ -59,3 +59,5 @@ Para cada nó de rodízio, uma tabela traz **Operador**, **Atendimentos**, **Par
 > **O período do Relatório do Rodízio conta pelo quê?** Pelo momento em que o rodízio entregou o atendimento ao operador.
 >
 > **Por que a comparação com a meta parece errada num período antigo?** O relatório usa a meta que está no nó hoje. Se a porcentagem foi alterada depois, os dias anteriores à mudança são comparados com a meta nova.
+>
+> **Onde vejo quanto tempo um atendimento esperou na fila do rodízio?** Nos **Logs (24h)** do menu **Rodízios**, com o tipo **Espera**. Quando o rodízio usa **Aguardar na mesma fila e redistribuir assim que um desocupa**, cada atendimento que espera ganha uma linha na entrada, com a posição, e outra na saída, com o tempo de espera e para quem foi entregue — ou por que saiu sem o rodízio.

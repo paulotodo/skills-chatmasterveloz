@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/whatsapp-oficial-gestao-de-templates
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Gestão de Templates
+- **Menu:** Conexões › WhatsApp Oficial › Gestão de Templates
 
 ---
 
@@ -22,7 +22,7 @@ Ela se alcança **só pelo card da conexão oficial**, e não pelo menu lateral.
 
 ## O topo da tela
 
-🔲 **NOVO TEMPLATE:** inicia o cadastro de um modelo novo.
+🔲 **NOVO TEMPLATE:** abre o assistente que cria o template em três passos e o envia para a análise da Meta.
 
 🔲 **SINCRONIZAR:** conversa com a Meta e traz os modelos que ainda não apareceram aqui, atualizando o estado dos que já existem.
 
@@ -56,13 +56,15 @@ Cada modelo é um card, e ele mostra:
 
 ◽ **MENSAGEM:** uma prévia do texto. Onde você vê `{{1}}` e `{{2}}` são os espaços preenchidos na hora do envio com os dados do cliente.
 
-E quatro botões de ícone:
+E os botões de ícone:
 
 🔲 **Visualizar:** abre o modelo inteiro — categoria, idioma, data de criação, texto, variáveis.
 
 🔲 **Ver JSON:** mostra o modelo no formato que a integração usa.
 
 🔲 **Editar:** altera o modelo.
+
+🔲 **Trocar arquivo (edição local):** aparece só nos modelos com mídia.
 
 🔲 **Excluir:** apaga o modelo daqui **e da Meta**.
 

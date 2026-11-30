@@ -60,6 +60,8 @@ No atendimento, o painel do contato tem o bloco **Tarefas**, com as tarefas liga
 
 🔘 **Entrar na reunião:** o ícone aparece na tarefa de **Reunião** que tem onde acontecer — a sala ou o link da reunião — e abre a reunião. Sem sala e sem link, o ícone não aparece.
 
+🔘 **Oportunidade:** aparece quando o **CRM** faz parte do seu plano. A atividade de uma oportunidade do contato também entra no bloco **Tarefas**, com o nome da oportunidade entre o prazo e o responsável, e a janela da tarefa aberta pelo bloco mostra no alto **Oportunidade** e o nome da oportunidade.
+
 Sem nenhuma tarefa em aberto, o bloco **Tarefas** avisa *"Nenhuma tarefa pendente com este contato."*
 
 > **[DUVIDAS]**

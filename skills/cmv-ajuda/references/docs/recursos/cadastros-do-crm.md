@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id Ch32KXl8W11Ja24QbwgcxtzLZg0vTGjHkzotEqoC3ixaejjxU, tipo v]  
+
 🧩 De onde vêm as vendas da sua empresa, e por que algumas se perdem?
 
 Os **Cadastros do CRM** guardam as duas listas que respondem a isso: as **origens de venda** e os **motivos de perda**. Cada oportunidade escolhe uma delas, e é assim que o relatório consegue dizer qual canal traz mais negócio e onde a equipe está perdendo.
@@ -19,10 +21,6 @@ Os **Cadastros do CRM** guardam as duas listas que respondem a isso: as **origen
 > ➡️ Para uma origem nova, escreva em **Nova origem** e clique em **Adicionar**.
 >
 > ➡️ Para um motivo novo, escreva em **Novo motivo**, escolha em **Vale em** se ele serve para todos os funis ou para um só, e clique em **Adicionar**.
-
-## Vídeo Tutorial
-
-[Vídeo Voomly — id Ch32KXl8W11Ja24QbwgcxtzLZg0vTGjHkzotEqoC3ixaejjxU, tipo v]  
 
 ## Origens de venda
 

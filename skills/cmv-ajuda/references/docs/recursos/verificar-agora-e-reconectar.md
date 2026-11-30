@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/verificar-agora-e-reconectar
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Verificar agora e Reconectar
+- **Menu:** Conexões › WhatsApp Oficial › Verificar agora e Reconectar
 
 ---
 

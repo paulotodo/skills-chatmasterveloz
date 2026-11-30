@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id ePxGEnyrMA5IVqBQByoeSxRysS1bAAZvLh7EuDF8a2MV6-UME, tipo v]  
+
 🧩 Você liberou a **sugestão de resposta com IA** para um cliente e agora quer controlar o quanto ele usa. É isso que o card **Tokens de IA** faz: dá a cada empresa um saldo de créditos que vai baixando conforme o uso.
 
 ☑️ **Cobrança por uso:** venda a sugestão de IA como pacote de créditos, do tamanho que quiser.

@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/portfolio-empresarial-bm
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Portfólio Empresarial (BM)
+- **Menu:** Conexões › WhatsApp Oficial › Portfólio Empresarial (BM)
 
 ---
 
@@ -112,7 +112,7 @@ Finalize o pedido e aguarde o prazo da Meta. Em média, dois dias.
 >
 > **Posso começar a atender antes de verificar?** Pode. Conecte e atenda hoje mesmo. A verificação se faz com calma, quando a empresa sentir necessidade de aumentar os limites de envio.
 >
-> **A verificação garante o selo verde?** Não garante, mas é pré-requisito. A Meta nem analisa pedido de selo de empresa que não verificou o Portfólio antes.
+> **A verificação garante a marca de seleção azul?** Não garante, mas é pré-requisito. A marca azul ao lado do nome é da **conta comercial oficial**, que se pede à parte, no Gerenciador do WhatsApp, na aba **Perfil** do número, em **Enviar solicitação**. Além da empresa verificada, a Meta exige o nome de exibição aprovado, a verificação em duas etapas ligada no número e pelo menos 30 dias de uso da API, e analisa cada pedido. Pedido recusado só pode ser refeito depois de 30 dias.
 >
 > **A verificação é paga?** Não. O processo é gratuito. Prestação desse serviço podem ter custos de terceiros.
 >

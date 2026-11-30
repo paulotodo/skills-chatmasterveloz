@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/erros-de-entrega-do-whatsapp-oficial
 - **Categoria:** Recursos
-- **Menu:** Conexões › WhatsApp › Erros de Entrega do WhatsApp Oficial
+- **Menu:** Conexões › WhatsApp Oficial › Erros de Entrega do WhatsApp Oficial
 
 ---
 

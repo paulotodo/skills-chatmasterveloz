@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id S_GiDgxZE83WKRjBFg6fJcPJT5aRHgMii89Q98UCvouMxXMMV, tipo v]  
+
 🧩 Quanto a equipe vendeu no mês, quem vendeu mais, qual produto puxou o resultado, de onde vieram os negócios e por que os outros se perderam? O **Relatório de vendas** responde tudo isso a partir das oportunidades ganhas e perdidas no período.
 
 Venda, aqui, é oportunidade ganha, contada na data em que foi ganha.
@@ -21,10 +23,6 @@ Venda, aqui, é oportunidade ganha, contada na data em que foi ganha.
 > ➡️ Clique em **Filtrar** e navegue pelas abas.
 >
 > ➡️ Para levar os dados para uma planilha, use **Exportar CSV**.
-
-## Vídeo Tutorial
-
-[Vídeo Voomly — id S_GiDgxZE83WKRjBFg6fJcPJT5aRHgMii89Q98UCvouMxXMMV, tipo v]  
 
 ## Os filtros
 

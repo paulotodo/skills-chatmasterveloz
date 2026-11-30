@@ -32,7 +32,7 @@ Para criar alguém, basta esta aba, com **Nome**, **E-Mail** e **Senha**. As out
 
 🔘 **Restringir acesso apenas aos setores específicos:** aparece só quando o perfil é **Supervisor**, logo abaixo do campo **Perfil**. Com **SIM**, o supervisor vê só os atendimentos dos Setores marcados para ele na aba **Setores e Conexões** — os atendimentos sem Setor, por exemplo, deixam de aparecer para ele. Com **NÃO**, ele vê também esses.
 
-🔘 **Ocultar números (mostrar só os 4 últimos):** com **SIM**, a pessoa vê os telefones dos contatos mascarados, só com os quatro últimos dígitos — por exemplo, `********7154`.
+🔘 **Ocultar números (mostrar só os 4 últimos):** com **SIM**, a pessoa vê os telefones dos contatos mascarados, só com os quatro últimos dígitos — por exemplo, `********7154`. Na janela **Editar contato**, o **Número** aparece assim também, só para leitura.
 
 ⚠️ Contato sem nome salvo aparece com o próprio número no lugar do nome, e esse número continua inteiro mesmo com **Ocultar números** em **SIM**.
 

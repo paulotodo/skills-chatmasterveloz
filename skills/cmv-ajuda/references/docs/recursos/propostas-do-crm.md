@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id pxdHXd3CWD2K21VH0IBp7trFCUhMJ3Dy8xItJGoECvDyShVUa, tipo v]  
+
 🧩 A proposta comercial é o PDF que a oportunidade vira quando chega a hora de formalizar: os itens, os valores, a validade e os dados da sua empresa num documento. A tela de **Propostas** reúne todas as que foram geradas.
 
 > **[RESUMO]**
@@ -17,10 +19,6 @@
 > ➡️ Use a busca para achar a proposta pelo número, pelo cliente ou pelo vendedor.
 >
 > ➡️ Nas ações da linha, veja ou baixe o PDF.
-
-## Vídeo Tutorial
-
-[Vídeo Voomly — id pxdHXd3CWD2K21VH0IBp7trFCUhMJ3Dy8xItJGoECvDyShVUa, tipo v]  
 
 ## A lista
 

@@ -16,6 +16,8 @@
 >
 > ➡️ Configure os eventos do Pixel por Tag ou pelo bloco correspondente no construtor de fluxos.
 >
+> ➡️ Nas páginas externas da empresa (cardápio, loja, link na bio, reservas, link de agendamento e rastreio do pedido), o pixel e o Google Analytics são preenchidos pelo administrador da empresa no menu **Configurações  ›  Opções  ›  Integrações e segurança**, seções **Pixel da Meta** e **Google Analytics nas páginas externas**.
+>
 > ➡️ Para usar o formato **Mensagens do WhatsApp**, confirme que a conexão é de **API Oficial** e tem a conta (WABA) e o token preenchidos — é ela que envia o evento.
 >
 > ➡️ Para experimentar antes de valer, preencha o **Código de teste da Meta (Test Events)** na conexão e apague depois do teste.

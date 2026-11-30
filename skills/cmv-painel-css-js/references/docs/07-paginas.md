@@ -1,8 +1,8 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.215.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.293.0 -->
 
 # Páginas
 
-162 telas, uma âncora cada, no container:
+167 telas, uma âncora cada, no container:
 
 - `#custom-css-ai`
 - `#custom-css-amqp-messages`
@@ -83,6 +83,8 @@
 - `#custom-css-kanban-team`
 - `#custom-css-link-na-bio`
 - `#custom-css-links-de-agendamento`
+- `#custom-css-live-estudio`
+- `#custom-css-lives`
 - `#custom-css-login`
 - `#custom-css-loja-digital`
 - `#custom-css-mail-marketing`
@@ -91,8 +93,10 @@
 - `#custom-css-messages-backup`
 - `#custom-css-meta-template-log-detalhe`
 - `#custom-css-meta-template-logs`
+- `#custom-css-meu-dia`
 - `#custom-css-meus-numeros`
 - `#custom-css-mikweb`
+- `#custom-css-minha-agenda`
 - `#custom-css-minha-evolucao`
 - `#custom-css-minhas-entregas`
 - `#custom-css-monte-seu-plano`
@@ -107,6 +111,7 @@
 - `#custom-css-projeto`
 - `#custom-css-projetos`
 - `#custom-css-prompts`
+- `#custom-css-proposta-publica`
 - `#custom-css-propostas`
 - `#custom-css-quadro-de-atendimentos`
 - `#custom-css-queue-categories`

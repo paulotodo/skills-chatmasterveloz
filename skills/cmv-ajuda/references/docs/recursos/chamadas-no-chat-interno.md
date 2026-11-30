@@ -30,19 +30,23 @@ Ideal para:
 
 No topo de cada conversa do **Chat Interno**, os botões **Chamada de áudio** e **Chamada de vídeo** começam uma chamada com quem participa da conversa. As chamadas dependem do plano da sua empresa: sem elas, os dois botões não aparecem.
 
-🔘 **Numa conversa direta:** a outra pessoa recebe a janela *"[nome] está chamando você"*, com o nome da conversa e os botões **Recusar** e **Atender**. Se ela recusar, quem ligou recebe o aviso de que a chamada foi recusada e continua na chamada até sair. Se quem ligou sair antes, a janela de quem estava sendo chamado some.
+🔘 **Numa conversa direta:** a outra pessoa recebe a janela *"[nome] está chamando você"*, com o nome da conversa e os botões **Recusar** e **Atender**. Ao clicar em **Atender**, ela entra direto na chamada. Se ela recusar, quem ligou recebe o aviso de que a chamada foi recusada e continua na chamada até sair. Se quem ligou sair antes, a janela de quem estava sendo chamado some.
 
 🔘 **Num grupo:** os participantes recebem a janela *"[nome] iniciou uma chamada em [grupo]"*, com os botões **Ignorar** e **Atender**, mesmo que estejam em outra tela da plataforma. Enquanto a chamada continua, a conversa do grupo mostra o botão **Entrar**, com o número de pessoas que já estão nela.
 
 🔘 **Voz ou vídeo:** a janela que chama já diz se é **Chamada de voz** ou **Chamada de vídeo**.
 
+🔘 **Sem convite:** a chamada do **Chat Interno** não tem convite nem link para enviar. Entra só quem participa da conversa.
+
 ⚠️ Só entra na chamada quem participa da conversa. Nas palavras da tela: *"Você não participa desta conversa, então não pode entrar na chamada."*
 
 ## A janela da chamada
 
-🔘 **Chamada de voz:** a **Chamada de áudio** abre a janela compacta **Chamada de voz**, com o número de pessoas na chamada, **Minimizar**, **Desligar o microfone**, **Ensurdecer**, **Ligar a câmera (vira videochamada)**, **Compartilhar a tela**, **Gravar a chamada** e **Sair da chamada**. Quem liga a câmera passa para a janela de vídeo, com **Voltar para a chamada de voz**, **Ampliar**, **Tela cheia** e **Efeitos**. As outras pessoas continuam na voz e veem o aviso *"Há vídeo nesta chamada"*, com **Ver vídeo**; **Voltar para a chamada de voz** traz a janela compacta de volta.
+🔘 **Chamada de voz:** a **Chamada de áudio** abre a janela compacta **Chamada de voz**, com o número de pessoas na chamada, **Minimizar**, **Desligar o microfone**, **Ensurdecer**, **Ligar a câmera (vira videochamada)**, **Compartilhar a tela**, **Gravar a chamada** e **Sair da chamada**. Quem liga a câmera passa para a janela de vídeo, com **Voltar para a chamada de voz**, **Ampliar**, **Maximizar**, **Tela cheia**, **Abrir em janela separada** e **Efeitos**. As outras pessoas continuam na voz e veem o aviso *"Há vídeo nesta chamada"*, com **Ver vídeo**; **Voltar para a chamada de voz** traz a janela compacta de volta.
 
 🔘 **Durante a chamada:** a janela mostra quantas pessoas estão na chamada e tem **Desligar o microfone**, **Ligar a câmera** (ou **Desligar a câmera**), **Compartilhar a tela** e **Sair da chamada**. **Ampliar** aumenta a janela, e **Minimizar** deixa só uma barrinha, com o microfone e o botão de sair; **Restaurar** traz a janela de volta. No topo da conversa, quem está na chamada vê **Você está na chamada**.
+
+🔘 **Maximizar e encaixar a janela de vídeo:** na janela de vídeo, **Maximizar** faz a janela ocupar a tela toda, e **Restaurar o tamanho** a devolve ao tamanho e ao lugar de antes; o duplo clique na barra do topo maximiza e restaura do mesmo jeito. A janela maximizada se arrasta direto: sai do maximizado na hora e segue o mouse, no tamanho ampliado. Solta na borda esquerda ou direita da tela, a janela ocupa aquela metade, com uma prévia transparente do espaço durante o arrasto, e a conversa segue livre do outro lado; solta no alto, ela maximiza. A barra lembra os gestos, com o mouse parado sobre ela: *"Arraste para mover. Solte na borda da tela para encaixar; duplo clique maximiza."* A janela da chamada de voz não maximiza nem encaixa: só se move e minimiza.
 
 🔘 **Câmera, microfone e alto-falante:** o botão da janela da chamada troca o aparelho sem sair dela — a câmera, o microfone e o alto-falante, cada um numa lista com os aparelhos do computador. Nas palavras da tela: *"A escolha vale agora e fica guardada neste navegador para as próximas chamadas."* A próxima chamada aberta no mesmo navegador já começa com os aparelhos escolhidos.
 
@@ -74,6 +78,12 @@ No topo de cada conversa do **Chat Interno**, os botões **Chamada de áudio** e
 >
 > **A transcrição de uma chamada do Chat Interno não apareceu.** Confira com o administrador a opção **IA nas gravações das chamadas**, no menu **Configurações  ›  Opções  ›  Chamadas**, seção **Chamadas**, e o **Token OpenAI**, no menu **Integrações**: é essa chave que a IA das gravações usa, ou a chave de IA que a conta já tem configurada — nesse caso, o card **OPEN.AI** avisa. Com a opção em **Somente a análise**, é o esperado: a conversa recebe só a **Análise da chamada**.
 >
+> **Dá para deixar a chamada de vídeo do Chat Interno numa metade da tela?** Dá. Arraste a janela de vídeo pelo topo e solte na borda esquerda ou direita da tela: ela ocupa aquela metade, e a conversa fica livre do outro lado. O duplo clique na barra ou **Restaurar o tamanho** devolvem o tamanho de antes. A chamada de voz não tem o encaixe.
+>
 > **Dá para trocar o microfone no meio de uma chamada do Chat Interno?** Dá. Na janela da chamada, o botão **Câmera, microfone e alto-falante** abre as listas de aparelhos; a troca vale na hora, sem sair da chamada, e a próxima chamada no mesmo navegador começa com o aparelho escolhido.
 >
-> **Não consigo entrar numa chamada do Chat Interno.** Só entra na chamada quem participa da conversa em que ela começou.
+> **Preciso esperar alguém liberar a minha entrada numa chamada do Chat Interno?** Não. Quem participa da conversa entra direto na chamada ao clicar em **Atender**.
+>
+> **Dá para convidar alguém de fora da conversa para uma chamada do Chat Interno?** Não. A chamada do **Chat Interno** não tem convite nem link para enviar: entra só quem participa da conversa.
+>
+> **Não consigo entrar numa chamada do Chat Interno.** Só entra na chamada quem participa da conversa em que ela começou. Para quem não participa, a tela avisa *"Você não participa desta conversa, então não pode entrar na chamada."*

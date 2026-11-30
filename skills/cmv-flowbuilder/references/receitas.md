@@ -101,7 +101,7 @@ Com ofertas cadastradas no menu **Reservas**, o bloco **Reservas (agendar no flu
 
 ## 7. Remarketing por tag
 
-- **Entrada:** menu **Tags**, aba **Remarketing** da tag: o fluxo, o prazo (a partir de 5 minutos) e o **Setor do atendimento reaberto** (Gatilho via Remarketing de Tag (`references/docs/recursos/gatilho-via-remarketing-de-tag.md`)).
+- **Entrada:** menu **Tags**, aba **Remarketing** da tag: o fluxo, o prazo (a partir de 5 minutos) e o **Setor do atendimento reaberto** (Gatilho via Remarketing de Tag (`references/docs/recursos/gatilho-via-remarketing-de-tag.md`)). A partir da WS-30.225.0, a aba tem o campo **O que enviar**: **Um fluxo de automação** ou **Um template aprovado (API Oficial)**, escolhido em **Escolher template** e enviado pela conexão WhatsApp Oficial, também fora da janela de 24 horas; nas outras conexões não há template, o envio não acontece, e o registro do remarketing diz o motivo (nota de 26/11/2026: `references/docs/recursos/atualizacoes-2026-11-26.md`; o artigo do gatilho ainda não traz o campo). Quem só quer mandar uma mensagem pronta não precisa de fluxo; o texto do template é da `cmv-mensagens`.
 - **Esqueleto:**
   ```
   Início → Conteúdo ("oi, ficou alguma dúvida?") → Menu (quero continuar / agora não; ELSE e Sem resposta)
@@ -110,7 +110,7 @@ Com ofertas cadastradas no menu **Reservas**, o bloco **Reservas (agendar no flu
     [Sem resposta]    → Encerrar
   ```
 - **Perguntar:** qual tag dispara, quem a coloca (atendente ou outro fluxo), o prazo, o canal.
-- **Cuidado:** o remarketing dispara mesmo com o cliente em conversa com um atendente e pode atropelar a conversa. Alguns blocos só funcionam no **Aguardando**; o artigo indica um Trocar Fluxo no começo, com o aviso de que a conversa sai das mãos da equipe. Dedução, não frase do artigo do gatilho: no WhatsApp Oficial, se o prazo passar de 24 horas desde a última mensagem do cliente, a primeira mensagem do fluxo tende a precisar ser um **Template**, porque o artigo do bloco diz que ele é o único jeito de o fluxo falar com quem não escreveu nas últimas 24 horas (`references/docs/recursos/bloco-template.md`). O artigo do remarketing não trata disso: avise e mande testar. Tirar a tag antes do prazo cancela o disparo.
+- **Cuidado:** o remarketing dispara mesmo com o cliente em conversa com um atendente e pode atropelar a conversa. Alguns blocos só funcionam no **Aguardando**; o artigo indica um Trocar Fluxo no começo, com o aviso de que a conversa sai das mãos da equipe. Dedução, não frase do artigo do gatilho: no WhatsApp Oficial, se o prazo passar de 24 horas desde a última mensagem do cliente, a primeira mensagem do fluxo tende a precisar ser um **Template**, porque o artigo do bloco diz que ele é o único jeito de o fluxo falar com quem não escreveu nas últimas 24 horas (`references/docs/recursos/bloco-template.md`). O artigo do remarketing não trata disso: avise e mande testar. Tirar a tag antes do prazo cancela o disparo. Remarketing que não saiu: nos **Logs de Remarketing**, o motivo de cada envio que não aconteceu aparece no registro e no filtro **Motivo** (nota de 27/11/2026, WS-30.236.0: `references/docs/recursos/atualizacoes-2026-11-27.md`).
 - **JSON:** sim, com o tipo `marcador` no lugar do Remover Tag (e do Template, se houver), ou roteiro. O artigo do Remover Tag não diz quantas saídas o bloco tem: mande conferir no editor.
 
 ## 8. Chamada a sistema externo
@@ -124,7 +124,8 @@ Com ofertas cadastradas no menu **Reservas**, o bloco **Reservas (agendar no flu
 ## 9. Comentário do Instagram
 
 - **Entrada:** Setor próprio para comentários, com **Palavras-Chave e Gatilhos**, e a conexão do Instagram com **Habilitar ação para comentários** (Gatilho via Comentário do Instagram (`references/docs/recursos/gatilho-via-comentario-do-instagram.md`)).
-- **Atalho:** as Automações Rápidas (`references/docs/recursos/automacoes-rapidas.md`) criam três modelos prontos, como rascunho. Sugira antes de montar do zero. Não são a tela **Automações do Instagram** da nota de 25/11/2026 (armadilha 17 do `SKILL.md`).
+- **Atalho:** as Automações Rápidas (`references/docs/recursos/automacoes-rapidas.md`) criam três modelos prontos, como rascunho. Sugira antes de montar do zero. Não são a tela **Automações do Instagram** (armadilha 17 do `SKILL.md`).
+- **Outra entrada, pela tela Automações do Instagram** (`references/docs/recursos/automacoes-do-instagram.md`): comentário no post, palavra no Direct ou resposta ao story, com **Executar fluxo do FlowBuilder** no passo **Faça**. A resposta pública e o Direct continuam sendo opções da própria automação; o fluxo começa no atendimento do Direct, logo depois da resposta automática (Direct e story), ou quando a pessoa responde o Direct (comentário). Ele recebe as variáveis `%instagram_…%` (nota de 26/11/2026: `references/docs/recursos/atualizacoes-2026-11-26.md`; detalhes e o que não está documentado, na armadilha 17). Esqueleto: `Início → Conteúdo → Menu ou Pergunta → …`, como numa triagem.
 - **Esqueleto:** `Início → Responder Comentário (várias frases) → Conteúdo (mensagem no Direct) → [É Seguidor?] → …`
 - **Cuidado:** saudação do Setor vazia, senão o comentário recebe duas respostas públicas. O fluxo desse Setor também responde a mensagens do Direct. Responder Comentário e É Seguidor? dependem da opção **Automação Instagram** do plano (`references/blocos.md`).
 - **JSON:** não; roteiro ou Automações rápidas.
@@ -133,5 +134,5 @@ Com ofertas cadastradas no menu **Reservas**, o bloco **Reservas (agendar no flu
 
 - **Entrada:** menu **Respostas Rápidas**, campo **Fluxo de Automação** (Gatilho via Resposta Rápida (`references/docs/recursos/gatilho-via-resposta-rapida.md`)).
 - **Esqueleto:** `Início → Pergunta → Variável → … → Msg Interna (dados coletados) → Encerrar Mensagem Rápida`
-- **Cuidado:** termine em **Encerrar Mensagem Rápida** (ou Trocar Fluxo). Um Encerrar comum fecha o atendimento do atendente.
+- **Cuidado:** termine em **Encerrar Mensagem Rápida** (ou Trocar Fluxo). Um Encerrar comum fecha o atendimento do atendente. Segundo as notas de 27 e 29/11/2026, a resposta rápida com fluxo escolhido não tem campo **Mensagem** e salva sem mensagem: o que o cliente recebe é o que o fluxo envia (`references/docs/recursos/atualizacoes-2026-11-27.md`, `references/docs/recursos/atualizacoes-2026-11-29.md`). O artigo Resposta Rápida de Fluxo, que não está nesta pasta, ainda manda escrever na Mensagem o atalho entre colchetes: se a pessoa vir o campo, vale o artigo; o cadastro da resposta rápida é da `cmv-ajuda`.
 - **JSON:** não para o último bloco; roteiro, ou JSON com marcador no fim.

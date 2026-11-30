@@ -20,6 +20,8 @@ No celular em pé, a visão de tabela mostra um bloco por oportunidade, com o n�
 
 Use **Pesquisar...** para procurar uma oportunidade.
 
+O botão **Nova oportunidade**, no alto da lista, abre a janela **Adicionar Oportunidade**, a mesma do Board: dá para criar a negociação sem sair da lista.
+
 A lista mostra só as oportunidades que a pessoa já enxerga no CRM: dois supervisores podem ver listas diferentes, conforme os funis que cada um acessa.
 
 O atendente não tem esse item no menu: ele trabalha pelo Board.
@@ -59,6 +61,8 @@ A janela **Oportunidades excluídas** mostra cada oportunidade com o funil, o co
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
+>
+> **Dá para criar uma oportunidade direto na lista de Oportunidades?** Dá. Clique em **Nova oportunidade**, no alto da lista do menu **CRM  ›  Oportunidades**: abre a janela **Adicionar Oportunidade**, com os mesmos campos do Board. Depois de salvar, a janela continua aberta, como **Editar Oportunidade**.
 >
 > **Excluí uma oportunidade sem querer. Tem como recuperar?** Sim: no menu **CRM  ›  Board**, clique em **Excluídas** e em **Restaurar**. A oportunidade volta à mesma etapa, com o histórico. Só não volta a oportunidade apagada com **Excluir de vez**.
 >
