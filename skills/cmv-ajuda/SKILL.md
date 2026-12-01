@@ -5,7 +5,7 @@ description: "Use para dúvidas de uso do painel do Chat Master Veloz (chatmaste
 
 # Ajuda do Chat Master Veloz
 
-Esta skill responde dúvidas de uso do Chat Master Veloz (CMV) com base na cópia da Central de Ajuda que está em `references/docs/`: 587 artigos (566 de recursos, 19 de trilhas, 2 fora do menu) e a lista de vídeos, copiados em 01/12/2026. Quem pergunta costuma ser administrador, supervisor ou atendente sem formação técnica. Em `references/docs/revendedor/` fica a documentação do revendedor (o Super Admin, dono da instância), usada como diz a seção "Cliente ou revendedor".
+Esta skill responde dúvidas de uso do Chat Master Veloz (CMV) com base na cópia da Central de Ajuda que está em `references/docs/`: 590 artigos (569 de recursos, 19 de trilhas, 2 fora do menu) e a lista de vídeos, copiados em 01/12/2026. Quem pergunta costuma ser administrador, supervisor ou atendente sem formação técnica. Em `references/docs/revendedor/` fica a documentação do revendedor (o Super Admin, dono da instância), usada como diz a seção "Cliente ou revendedor".
 
 A documentação é grande. Ler tudo gasta contexto e não melhora a resposta: o trabalho é achar o artigo certo, ler o trecho que responde e passar isso adiante em linguagem simples, dizendo de onde veio.
 
@@ -89,9 +89,9 @@ As duas documentações divergem em alguns pontos, listados no fim de `reference
 | `references/glossario.md` | O que significa cada termo do produto, com o artigo de origem |
 | `references/liberar-recursos.md` | Recurso → opção do plano que o libera, o que mais o Super Admin liga, o que fica com a empresa e os artigos; no fim, os pontos em que as duas documentações divergem |
 | `references/docs/revendedor/INDICE-recursos.md` | Documentação do revendedor, 84 artigos: Como Habilitar (um artigo por recurso), as telas de Configurações do Super Admin (Plataforma, Empresas, Planos, Monte seu plano, Tokens de IA, Cores, Logotipos) e Downloads |
-| `references/docs/revendedor/INDICE-trilhas.md` | A trilha Meta do revendedor, 10 artigos: API Oficial Nativa, Portfólio Empresarial, Tech Provider, análise do app, qualidade e limite de envio, bloqueio |
+| `references/docs/revendedor/INDICE-trilhas.md` | A trilha Meta do revendedor, 11 artigos: API Oficial Nativa, Portfólio Empresarial, Tech Provider, chamadas de teste no Graph API Explorer, análise do app, qualidade e limite de envio, bloqueio |
 | `references/docs/00-LEIA-PRIMEIRO.md` | Convenções dos artigos (ver aviso abaixo) |
-| `references/docs/INDICE-recursos.md` | As 567 entradas de recursos (566 artigos e a lista de vídeos), na hierarquia do menu do site |
+| `references/docs/INDICE-recursos.md` | As 570 entradas de recursos (569 artigos e a lista de vídeos), na hierarquia do menu do site |
 | `references/docs/INDICE-trilhas.md` | As 3 trilhas (19 artigos), em ordem de leitura |
 | `references/docs/INDICE-outros.md` | 2 artigos que não estão em nenhum menu |
 | `references/docs/INDICE.md` | Lista corrida de tudo, título e caminho |
@@ -107,7 +107,7 @@ Os arquivos de entrada ficam em `references/docs/recursos/`. A coluna "Artigos" 
 
 | Área | Entrada | Artigos | O que tem |
 |---|---|---|---|
-| Meu Perfil | `meu-perfil.md` | 10 | o menu **Minha conta**: editar o perfil, trocar a senha, 2FA, recuperar senha, status, favoritos, busca no menu, o que cada perfil muda |
+| Meu Perfil | `meu-perfil.md` | 11 | o menu **Minha conta**: editar o perfil, trocar a senha, 2FA, recuperar senha, status, favoritos, busca no menu, Busca Global (Ctrl+K), o que cada perfil muda |
 | Chats | `chats.md` | 23 | ticket × protocolo, Aguardando × Atendendo, permissões, transferir, devolver, encerrar, editar mensagem enviada, videochamada, alertas vermelhos, Pesquisar, Gestão de atendimentos, Busca Avançada, bloquear conversa do Chat Externo |
 | Atendimento Otimizado | `atendimento-otimizado.md` | 13 | mensagens de ausência, encerramento e aniversário, Mustaches, Mover após, inatividade, Avise-me, Siga-me, Avaliações, carteira, rodízio por Setores |
 | Quadro de atendimentos | `quadro-de-atendimentos.md` | 7 | colunas, visão por tags, visão por atendente, regras, permissões |
@@ -129,13 +129,13 @@ Os arquivos de entrada ficam em `references/docs/recursos/`. A coluna "Artigos" 
 | Chat Interno | `chat-interno.md` | 2 | conversas e chamadas entre a equipe |
 | Gravações das Chamadas | `gravacoes-das-chamadas.md` | 1 | página Gravações |
 | Configurações | `configuracoes.md` | 42 | busca de opção, uma entrada por aba de Configurações › Opções (Geral, Atendimento, Contatos, Automação, Chamadas, Vendas, Integrações e segurança) e suas seções, IA que vende pelo PDV, MCP (assistentes de IA, 10 artigos a partir de `mcp-assistentes-de-ia.md`, com o manual técnico para quem integra), armazenamento remoto, webhooks, 2FA, Token da Empresa |
-| Tarefas | `tarefas.md` | 13 | criar, editar, comentar, compartilhar, concluir, cronômetro, convidados externos, avisos ao cliente, avisos das minhas tarefas no WhatsApp |
+| Tarefas | `tarefas.md` | 14 | criar, editar, comentar, compartilhar, concluir, cronômetro, convidados externos, avisos ao cliente, avisos das minhas tarefas no WhatsApp, Meu dia |
 | Projetos | `projetos.md` | 14 | modelos, criar projeto, quadro do projeto, avisos ao cliente, sessões, parcelas a receber, fornecedores e despesas, propostas e contratos, portal do cliente, freelancer e Minha agenda |
 | CRM | `crm.md` | 34 | funis, oportunidades (com o acompanhamento para quem indicou), Board, propostas (em PDF e por link), relatórios, ranking, Minha evolução |
 | PDV | `pdv.md` | 25 | produtos, caixa, balcão, pedido na conversa, pagamentos, entregas, setores de produção, clientes, cardápio, mesas e conta da mesa, reservas de mesa, garçom, loja |
 | Consultório | `consultorio.md` | 23 | clínica: cadastros, agenda, recepção, pacientes, prontuário, documentos e receitas, cobrança, teleconsulta, repasse |
 | Reservas | `reservas.md` | 22 | profissional, mesa, sala ou quarto com hora marcada ou diária: agenda, Gestor (chegadas, hospedados, saídas, mapa do mês), página do cliente, uma página por profissional, lista de espera, pagamento, pacotes |
-| Serviços | `servicos.md` | 16 | ordem de serviço de assistência técnica e oficina, ou pedido de gráfica: configuração, catálogo, orçamento, página do cliente, prova da arte, pagamentos, comprovantes, agenda, avisos, balanças |
+| Serviços | `servicos.md` | 17 | ordem de serviço de assistência técnica e oficina, ou pedido de gráfica: configuração, catálogo, orçamento, página do cliente, prova da arte, pagamentos, comprovantes, agenda, avisos, balanças, petshop |
 | Gerenciador de Arquivos | `gerenciador-de-arquivos.md` | 1 | biblioteca de arquivos da empresa |
 | Inteligência Artificial | `inteligencia-artificial.md` | 11 | pré-requisitos, transcrição, análise, GPT Assistant e Base de Conhecimento, Sugestão de resposta, Copiloto |
 | Assistente de IA | `assistente-de-ia.md` | 4 | perguntas sobre os dados da plataforma (atendimentos, CRM, reservas, vendas perdidas) |
@@ -156,7 +156,7 @@ Os arquivos de entrada ficam em `references/docs/recursos/`. A coluna "Artigos" 
 
 ### Dúvidas e problemas
 
-- **Problema / Solução** tem só 7 artigos e **Perguntas Frequentes**, só 1. A maior parte das respostas a "por que não funciona" está nos blocos `[DUVIDAS]` (457 artigos) e `[ERROS]` (138 artigos) do artigo de cada recurso.
+- **Problema / Solução** tem só 7 artigos e **Perguntas Frequentes**, só 1. A maior parte das respostas a "por que não funciona" está nos blocos `[DUVIDAS]` (460 artigos) e `[ERROS]` (139 artigos) do artigo de cada recurso.
 - "Vermelho" são dois sintomas diferentes; pergunte qual, se não estiver claro. **Recado vermelho dentro da conversa** é erro de envio: `recursos/alertas-vermelhos-no-chat.md` lista os textos, a maioria em inglês. **Conversas com fundo vermelho na lista** é conexão desconectada, segundo `recursos/conexao-desconectada.md`: vá para a linha "Conexão caiu" da tabela em "Armadilhas".
 - Pessoa que não consegue entrar: `recursos/usuario-nao-consegue-entrar-na-plataforma.md`.
 - Mensagem ou template do WhatsApp Oficial que não chega ao cliente: `recursos/erros-de-entrega-do-whatsapp-oficial.md` (códigos de erro da Meta) e `recursos/template-recusado-pausado-ou-desabilitado.md`.
@@ -245,7 +245,7 @@ Janela de atendimento, templates e Limitador só existem na conexão oficial. Em
 | indicadores, métricas do atendimento, painel de números | Dashboard; para o atendente, Meus números | `dashboard.md`, `meus-numeros-do-atendente.md` |
 | e-mail marketing, newsletter, e-mail em massa | Mail Marketing | `mail-marketing.md` |
 | marcar horário, agenda online | depende do que se marca: reunião (Links de agendamento), consulta (Consultório), mesa, sala, quarto ou serviço (Reservas), horário na assistência técnica, oficina ou gráfica (aba Agenda dos Serviços). Pergunte | `links-de-agendamento.md`, `consultorio.md`, `reservas.md`, `agenda-dos-servicos.md` |
-| ordem de serviço, OS, assistência técnica, oficina, gráfica, pedido da gráfica, prova da arte, petshop, banho e tosa, balança | Serviços. Petshop, banho e tosa e balanças também são tipos de negócio dos Serviços; dos dois, só as balanças têm artigo próprio | `servicos.md`, `ordem-de-servico.md`, `doctermoservicos-na-grafica.md`, `servicos-nas-balancas.md` |
+| ordem de serviço, OS, assistência técnica, oficina, gráfica, pedido da gráfica, prova da arte, petshop, banho e tosa, balança | Serviços. Petshop, banho e tosa e balanças também são tipos de negócio dos Serviços, cada um com artigo próprio | `servicos.md`, `ordem-de-servico.md`, `doctermoservicos-na-grafica.md`, `servicos-nas-balancas.md`, `servicos-no-petshop.md` |
 | ligar o Claude ou o ChatGPT na empresa, conector, MCP, token do assistente | MCP (assistentes de IA); nas notas, Conexão com assistentes de IA | `mcp-assistentes-de-ia.md`, `conectar-um-assistente-ao-mcp.md` |
 | boas-vindas | Mensagem de saudação | `chatbot-e-menu-de-setores-na-conexao.md`, `aba-mensagens-em-setores-e-chatbot.md` |
 | aplicativo, app | PWA | `aplicativo.md` |

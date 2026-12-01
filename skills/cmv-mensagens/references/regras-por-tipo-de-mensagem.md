@@ -821,7 +821,7 @@ Textos padrão do artigo, que servem de modelo de tom e de uso das variáveis: `
 
 - Mustaches (`{{firstName}}`, `{{ms}}`) nesses textos, e o que os campos fazem com um código que não reconhecem.
 - O que `{{empresa}}` e `{{pagamento}}` viram nos avisos por etapa, o formato de `{{previsao}}` e `{{garantia}}` e o que `{{motivo}}` mostra num cancelamento sem motivo.
-- O texto padrão dos avisos da gráfica (o artigo só dá os nomes) e os avisos nos tipos **Petshop, banho e tosa** e **Balanças comerciais e industriais**, que só a nota de 30/11/2026 (WS-30.305.0) cita, sem falar dos avisos (`references/docs/recursos/atualizacoes-2026-11-30.md`).
+- O texto padrão dos avisos da gráfica (o artigo só dá os nomes) e os avisos nos tipos **Petshop, banho e tosa** e **Balanças comerciais e industriais**: a nota de 30/11/2026 (WS-30.305.0) não fala dos avisos (`references/docs/recursos/atualizacoes-2026-11-30.md`), e os artigos que os dois tipos ganharam em 01/12/2026 na Central (Serviços no Petshop e Serviços nas Balanças, fora desta cópia) não trazem texto de aviso; o do petshop só diz que o botão **Avisar o cliente** vira **Avisar o tutor** e reenvia o aviso da etapa.
 - As variáveis e o tamanho máximo dos avisos da agenda dos Serviços, e o tamanho máximo da **Mensagem** da prova da arte.
 - Conexão oficial: janela de 24 horas e modelo aprovado. Pela regra geral (seção 9), mensagem comum fora da janela não é entregue: avise e peça um teste.
 
