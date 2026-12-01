@@ -1,4 +1,4 @@
-# Índice — Trilhas (10 artigos)
+# Índice — Trilhas (11 artigos)
 
 Na ordem e na hierarquia do menu do site.
 
@@ -7,6 +7,7 @@ Na ordem e na hierarquia do menu do site.
   - [Portfólio Empresarial (BM)](trilhas/portfolio-empresarial-bm.md)
   - [Tech Provider](trilhas/tech-provider.md)
   - [Análise do App do WhatsApp](trilhas/analise-do-app-da-whatsapp.md)
+  - [Chamadas de Teste no Graph API Explorer](trilhas/chamadas-de-teste-no-graph-api-explorer.md)
   - [Análise do App do Facebook](trilhas/analise-do-app-do-facebook.md)
   - [Análise do App do Instagram](trilhas/analise-do-app-do-instagram.md)
   - [Publicar o App e Ligar na Plataforma](trilhas/publicar-o-app-e-ligar-na-plataforma.md)

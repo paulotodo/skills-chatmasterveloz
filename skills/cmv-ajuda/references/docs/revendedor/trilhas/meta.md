@@ -46,6 +46,8 @@ Priorize a **Nativa** para clientes novos. Por ser construção interna da nossa
 
 ⚡ **Tech Provider** — criar o seu aplicativo e pedir a Verificação de Acesso.
 
+⚡ **Chamadas de Teste no Graph API Explorer** — as chamadas que liberam o pedido de acesso avançado de cada permissão.
+
 ⚡ **Análise do App do WhatsApp** — as permissões, os textos e os vídeos que a Meta exige.
 
 ⚡ **Análise do App do Facebook** — o mesmo processo, para o Messenger.
@@ -54,7 +56,7 @@ Priorize a **Nativa** para clientes novos. Por ser construção interna da nossa
 
 ⚡ **Publicar o App e Ligar na Plataforma** — o que fazer depois da aprovação: publicar o aplicativo e trazer as chaves para cá.
 
-⚡ **Qualidade e Limite de Envio do Número** — quantos contatos novos por dia, como o limite sobe e o que derruba a nota do número.
+⚡ **Qualidade do Número e Limite de Envio da Conta** — quantos contatos novos por dia, como o limite sobe e o que derruba a nota do número.
 
 ⚡ **Bloqueio WhatsApp** — o que fazer quando um número é bloqueado.
 
@@ -76,8 +78,9 @@ Priorize a **Nativa** para clientes novos. Por ser construção interna da nossa
 2. [Portfólio Empresarial (BM)](../trilhas/portfolio-empresarial-bm.md)
 3. [Tech Provider](../trilhas/tech-provider.md)
 4. [Análise do App do WhatsApp](../trilhas/analise-do-app-da-whatsapp.md)
-5. [Análise do App do Facebook](../trilhas/analise-do-app-do-facebook.md)
-6. [Análise do App do Instagram](../trilhas/analise-do-app-do-instagram.md)
-7. [Publicar o App e Ligar na Plataforma](../trilhas/publicar-o-app-e-ligar-na-plataforma.md)
-8. [Qualidade do Número e Limite de Envio da Conta](../trilhas/qualidade-e-limite-de-envio-do-numero.md)
-9. [Bloqueio WhatsApp](../trilhas/bloqueio-whatsapp.md)
+5. [Chamadas de Teste no Graph API Explorer](../trilhas/chamadas-de-teste-no-graph-api-explorer.md)
+6. [Análise do App do Facebook](../trilhas/analise-do-app-do-facebook.md)
+7. [Análise do App do Instagram](../trilhas/analise-do-app-do-instagram.md)
+8. [Publicar o App e Ligar na Plataforma](../trilhas/publicar-o-app-e-ligar-na-plataforma.md)
+9. [Qualidade do Número e Limite de Envio da Conta](../trilhas/qualidade-e-limite-de-envio-do-numero.md)
+10. [Bloqueio WhatsApp](../trilhas/bloqueio-whatsapp.md)

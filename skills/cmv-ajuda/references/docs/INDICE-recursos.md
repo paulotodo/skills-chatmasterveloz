@@ -1,4 +1,4 @@
-# Índice — Recursos (567 artigos)
+# Índice — Recursos (570 artigos)
 
 Na ordem e na hierarquia do menu do site.
 
@@ -106,6 +106,7 @@ Na ordem e na hierarquia do menu do site.
   - [Cronômetro das Tarefas](recursos/cronometro-das-tarefas.md)
   - [Avisos ao Cliente em Tarefas](recursos/avisos-ao-cliente-em-tarefas.md)
   - [Avisos das Minhas Tarefas no WhatsApp](recursos/avisos-das-minhas-tarefas-no-whatsapp.md)
+  - [Meu dia](recursos/meu-dia.md)
 - [Tags](recursos/tags.md)
   - [Visão Geral Tags](recursos/visao-geral-tags.md)
   - [Tags de Atendimento](recursos/tags-de-atendimento.md)
@@ -290,6 +291,7 @@ Na ordem e na hierarquia do menu do site.
   - [Status do Perfil](recursos/status-do-perfil.md)
   - [Favoritos no Menu](recursos/favoritos-no-menu.md)
   - [Busca no Menu](recursos/busca-no-menu.md)
+  - [Busca Global (Ctrl+K)](recursos/busca-global-ctrlk.md)
 - [Configurações](recursos/configuracoes.md)
   - [Visão Geral Configurações](recursos/visao-geral-configuracoes.md)
   - [Permissões Configurações](recursos/permissoes-configuracoes.md)
@@ -496,6 +498,7 @@ Na ordem e na hierarquia do menu do site.
   - [Aba Peças e serviços em Serviços](recursos/aba-pecas-e-servicos-em-servicos.md)
   - [Serviços na Gráfica](recursos/doctermoservicos-na-grafica.md)
   - [Serviços nas Balanças](recursos/servicos-nas-balancas.md)
+  - [Serviços no Petshop](recursos/servicos-no-petshop.md)
   - [Aba Avisos em Serviços](recursos/aba-avisos-em-servicos.md)
   - [Ordem de Serviço](recursos/ordem-de-servico.md)
   - [Orçamento da Ordem de Serviço](recursos/orcamento-da-ordem-de-servico.md)

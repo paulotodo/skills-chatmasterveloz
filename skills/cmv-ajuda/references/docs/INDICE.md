@@ -1,8 +1,8 @@
-# Artigos incluídos nesta skill (689)
+# Artigos incluídos nesta skill (693)
 
 - [Chat Master Veloz — documentação da plataforma (Central de Ajuda)](00-LEIA-PRIMEIRO.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs>
 - [Índice — artigos fora do menu (2)](INDICE-outros.md)
-- [Índice — Recursos (567 artigos)](INDICE-recursos.md)
+- [Índice — Recursos (570 artigos)](INDICE-recursos.md)
 - [Índice — Trilhas (19 artigos)](INDICE-trilhas.md)
 - [Adicionar Tag](outros/adicionar-tag.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/adicionar-tag>
 - [Tipos de Tags](outros/tipos-de-tags.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/tipos-de-tags>
@@ -188,6 +188,7 @@
 - [Board de Oportunidades](recursos/board-de-oportunidades.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/board-de-oportunidades>
 - [Bot e FlowBuilder Nativo em Configurações](recursos/bot-e-flowbuilder-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bot-e-flowbuilder-em-configuracoes>
 - [Busca Avançada em Chats](recursos/busca-avancada-em-chats.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/busca-avancada-em-chats>
+- [Busca Global (Ctrl+K)](recursos/busca-global-ctrlk.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/busca-global-ctrlk>
 - [Busca no Menu](recursos/busca-no-menu.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/busca-no-menu>
 - [Cadastros do CRM](recursos/cadastros-do-crm.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/cadastros-do-crm>
 - [Caixa de E-mail Compartilhada: Pastas e Endereços Aceitos](recursos/caixa-de-e-mail-compartilhada-pastas-e-enderecos-aceitos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/caixa-de-e-mail-compartilhada-pastas-e-enderecos-aceitos>
@@ -370,6 +371,7 @@
 - [Mesas e Comandas](recursos/mesas-e-comandas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/mesas-e-comandas>
 - [Metas e limites do Dashboard](recursos/metas-e-limites-do-dashboard.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/metas-e-limites-do-dashboard>
 - [Métricas do Instagram](recursos/metricas-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/metricas-do-instagram>
+- [Meu dia](recursos/meu-dia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/meu-dia>
 - [Meu Perfil](recursos/meu-perfil.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/meu-perfil>
 - [Meus números do atendente](recursos/meus-numeros-do-atendente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/meus-numeros-do-atendente>
 - [Minha evolução](recursos/minha-evolucao.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/minha-evolucao>
@@ -493,6 +495,7 @@
 - [Rodízios](recursos/rodizios.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/rodizios>
 - [Segurança em Configurações](recursos/seguranca-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/seguranca-em-configuracoes>
 - [Serviços nas Balanças](recursos/servicos-nas-balancas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/servicos-nas-balancas>
+- [Serviços no Petshop](recursos/servicos-no-petshop.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/servicos-no-petshop>
 - [Serviços](recursos/servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/servicos>
 - [- Servidores MCP da Empresa](recursos/servidores-mcp-da-empresa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/servidores-mcp-da-empresa>
 - [Sessões do Projeto](recursos/sessoes-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/sessoes-do-projeto>
@@ -573,7 +576,7 @@
 - [WhatsApp Oficial](recursos/whatsapp-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/whatsapp-oficial>
 - [WhatsApp QR Code](recursos/whatsapp-qr-code.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/whatsapp-qr-code>
 - [Índice — Recursos (84 artigos)](revendedor/INDICE-recursos.md)
-- [Índice — Trilhas (10 artigos)](revendedor/INDICE-trilhas.md)
+- [Índice — Trilhas (11 artigos)](revendedor/INDICE-trilhas.md)
 - [Pré-Requisitos das APIs](revendedor/api/pre-requisitos-apis.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/pre-requisitos-apis>
 - [Âncoras CSS](revendedor/recursos/ancoras-css.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/ancoras-css>
 - [Canais e e-mail em Plataforma](revendedor/recursos/canais-e-e-mail-em-plataforma.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/canais-e-e-mail-em-plataforma>
@@ -664,6 +667,7 @@
 - [Análise do App do Instagram](revendedor/trilhas/analise-do-app-do-instagram.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/analise-do-app-do-instagram>
 - [API Oficial Nativa](revendedor/trilhas/api-oficial-nativa.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/api-oficial-nativa>
 - [Bloqueio WhatsApp](revendedor/trilhas/bloqueio-whatsapp.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/bloqueio-whatsapp>
+- [Chamadas de Teste no Graph API Explorer](revendedor/trilhas/chamadas-de-teste-no-graph-api-explorer.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/chamadas-de-teste-no-graph-api-explorer>
 - [Meta](revendedor/trilhas/meta.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/meta>
 - [Portfólio Empresarial (BM)](revendedor/trilhas/portfolio-empresarial-bm.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/portfolio-empresarial-bm>
 - [Publicar o App e Ligar na Plataforma](revendedor/trilhas/publicar-o-app-e-ligar-na-plataforma.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/publicar-o-app-e-ligar-na-plataforma>
