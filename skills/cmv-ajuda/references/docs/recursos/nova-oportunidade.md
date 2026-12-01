@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/nova-oportunidade
 - **Categoria:** Recursos
-- **Menu:** Chats / Tickets › – Nova Oportunidade
+- **Menu:** Chats › – Nova Oportunidade
 
 ---
 

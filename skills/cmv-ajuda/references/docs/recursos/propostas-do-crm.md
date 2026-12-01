@@ -26,15 +26,17 @@ Cada linha mostra **Número**, **Cliente**, **Vendedor**, **Status**, o total e 
 
 🔘 **Vendedor:** quem gerou a proposta — não necessariamente o responsável pela oportunidade.
 
-🔘 **Status:** a proposta nasce como **Rascunho**.
+🔘 **Status:** a proposta nasce como **Rascunho** e passa a **Enviada** quando é enviada pelo **Enviar ao cliente**; copiar o link da proposta não muda o status. Quando o cliente responde pelo link da proposta, ela passa a **Aceita** ou **Recusada**.
 
 🔘 **Total:** quando nenhuma proposta da lista tem cobrança mensal ou anual, o valor fica numa coluna só, **Total**. Quando alguma tem, ele se divide em **Total único** e, conforme as propostas da lista, **Mensalidade** e **Anuidade**. O valor anual aparece com */ano*, como *R$ 1.200,00/ano*.
 
 🔘 **Configurar:** o botão do topo, com os dados da empresa que aparecem no PDF, as observações prontas e a opção de agrupar os itens por cobrança.
 
+🔘 **Página da proposta:** o botão do topo, só do administrador, que troca a aparência da página em que o cliente vê a proposta pelo link e a aceita ou recusa.
+
 ## As ações
 
-🔘 **Enviar ao cliente:** manda o PDF no atendimento de origem da oportunidade.
+🔘 **Enviar ao cliente:** manda o PDF no atendimento de origem da oportunidade. Na confirmação, a caixa **Enviar também o link da proposta** já vem marcada: com ela, o PDF chega com o link da proposta na legenda, para o cliente aceitar ou recusar pela página.
 
 🔘 **Ver PDF:** abre o PDF em outra aba.
 
@@ -57,5 +59,9 @@ Administrador e supervisor veem todas as propostas da empresa. O atendente vê s
 > **Gerei a proposta duas vezes. Ela foi substituída?** Não. Cada geração cria uma proposta nova, com outro número.
 >
 > **Excluí a oportunidade. A proposta some?** Não. A proposta continua na lista.
+>
+> **O cliente pode aceitar a proposta sem a equipe?** Pode, pelo link da proposta. O link vai junto com o PDF no **Enviar ao cliente**, com a caixa **Enviar também o link da proposta** marcada, e também se copia na oportunidade, em **Propostas desta oportunidade**, no **Copiar o link da proposta**.
+>
+> **Copiei o link da proposta. Ela passa a Enviada?** Não. Copiar o link não muda o status: a proposta passa a **Enviada** pelo **Enviar ao cliente**.
 >
 > **Por que a lista de propostas não tem a coluna Mensalidade ou Anuidade?** Essas colunas só aparecem quando alguma proposta da lista tem item de cobrança mensal ou anual. Sem nenhuma, a lista mostra uma coluna só, **Total**.

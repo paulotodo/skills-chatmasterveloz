@@ -24,9 +24,9 @@ As colunas valem para a visão por **Colunas** do quadro. Na visão por **Tags**
 
 Escreva o nome no campo **Nome da nova coluna**, escolha o tipo e a cor, e clique em **ADICIONAR COLUNA**.
 
-🔘 **Coluna de atendimento:** a classificação clássica. O atendimento que entra aqui **continua aberto** — segue na lista de atendimentos, nos relatórios e recebendo mensagem. Serve para dizer por que o atendimento está parado: *Aguardando peça*, *Enviado ao financeiro*, *Retornar amanhã*. É também o **único tipo de coluna para onde as regras do quadro movem um card**.
+🔘 **Coluna de atendimento:** a classificação clássica. O atendimento que entra aqui **continua aberto** — segue na lista de atendimentos, nos relatórios e recebendo mensagem. Serve para dizer por que o atendimento está parado: *Aguardando peça*, *Enviado ao financeiro*, *Retornar amanhã*. É para ela que as regras do quadro levam o card **depois que o atendimento é aceito**.
 
-🔘 **Coluna de fila (pendente):** guarda atendimentos que **ainda não foram aceitos**. Arrastar um card pendente para ela organiza a espera **sem aceitar** o atendimento — ele continua sem dono, disponível para quem pegar.
+🔘 **Coluna de fila (pendente):** guarda atendimentos que **ainda não foram aceitos**. Arrastar um card pendente para ela organiza a espera **sem aceitar** o atendimento — ele continua sem dono, disponível para quem pegar. As **regras da equipe** também podem levar para a coluna de fila do próprio quadro o card que ainda espera em **Pendentes**, do mesmo jeito: sem aceitar o atendimento.
 
 🔘 **Coluna automática por fila (pendente):** você escolhe um ou mais Setores, no campo **Setores**, e a coluna **se enche sozinha** com os pendentes deles, sem ninguém arrastar. Sem nenhum Setor escolhido, o **ADICIONAR COLUNA** fica desativado.
 
@@ -36,7 +36,7 @@ Na coluna automática, cada pessoa vê só os pendentes dos Setores dela.
 
 ⚠️ **Cada Setor só pode estar em uma coluna automática por quadro.** A tela recusa a segunda com *Uma das filas já está em outra coluna automática deste quadro.*
 
-⚠️ **Sem nenhuma coluna de atendimento, as regras do quadro não têm para onde mover.** O editor de regras avisa *"Nenhuma coluna de atendimento disponível"* — crie uma aqui primeiro.
+⚠️ **As regras do quadro só levam o card para as colunas que o quadro tem.** Para a regra da equipe organizar quem espera em **Pendentes**, o quadro precisa de uma coluna de fila; para organizar o que já foi aceito, de uma coluna de atendimento. Sem nenhuma das duas, o editor da regra da equipe avisa *"Nenhuma coluna disponível neste quadro. Crie uma coluna de fila ou de atendimento na configuração do quadro."* — crie aqui a que faltar.
 
 ## A ordem das colunas
 
@@ -76,7 +76,7 @@ A classificação é de cada quadro: o mesmo atendimento pode estar numa coluna 
 >
 > **Posso excluir a coluna Pendentes?** Não. Ela e a coluna de atendimento são fixas em todo quadro. A primeira nem renomear aceita.
 >
-> **Qual a diferença entre a coluna de fila e a coluna automática por fila?** Na de fila você arrasta os pendentes à mão, para organizar a espera do seu jeito. A automática se enche sozinha com os pendentes dos Setores que você escolheu — e, com um Setor só, o arrasto para ela passa a transferir de Setor.
+> **Qual a diferença entre a coluna de fila e a coluna automática por fila?** Na de fila, o card entra quando alguém arrasta o pendente à mão ou quando uma regra da equipe o leva, para organizar a espera do seu jeito. A automática se enche sozinha com os pendentes dos Setores que você escolheu — e, com um Setor só, o arrasto para ela passa a transferir de Setor.
 >
 > **Um card apareceu numa coluna automática e eu não consigo tirar.** Ele está ali por causa do Setor do atendimento. Para tirá-lo, transfira o atendimento de Setor — a própria tela avisa isso quando você tenta.
 >

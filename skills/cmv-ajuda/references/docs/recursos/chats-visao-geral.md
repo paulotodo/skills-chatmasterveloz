@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/chats-visao-geral
 - **Categoria:** Recursos
-- **Menu:** Chats / Tickets › Chats – Visão Geral
+- **Menu:** Chats › Chats – Visão Geral
 
 ---
 

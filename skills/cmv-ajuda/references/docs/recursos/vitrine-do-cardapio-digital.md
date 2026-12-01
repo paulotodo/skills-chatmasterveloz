@@ -42,7 +42,7 @@ O modelo **Vitrine** tem capa grande, produtos em grade com foto e categorias na
 
 🔘 **Foto da categoria:** a categoria com imagem mostra a foto ao lado do nome, no botão da categoria no topo da loja e no título da seção dela. A imagem se escolhe no **Editar categoria**, no menu **PDV  ›  Produtos  ›  Mais ações  ›  Categorias**, em JPG, PNG ou WEBP de até 1,5 MB.
 
-🔘 **Galeria do produto:** as fotos extras do cadastro do produto aparecem na janela dele, com o aviso de quantas são, como *"11 fotos · arraste para ver"*, e o cliente passa de uma foto para a outra arrastando.
+🔘 **Galeria do produto:** na lista, o produto mostra só a foto principal. Clicado, a janela dele traz a foto principal e as fotos extras do cadastro, com o aviso de quantas são, como *"4 fotos · arraste ou use as setas"*. O cliente passa as fotos arrastando, pelas setas **Foto anterior** e **Próxima foto** ou pelas bolinhas de cada foto, no computador e no celular. Depois da última foto, **Próxima foto** volta para a primeira.
 
 ## Onde e quando cada produto aparece
 

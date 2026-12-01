@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/transferir-ticket
 - **Categoria:** Recursos
-- **Menu:** Chats / Tickets › – Transferir Ticket
+- **Menu:** Chats › – Transferir Ticket
 
 ---
 

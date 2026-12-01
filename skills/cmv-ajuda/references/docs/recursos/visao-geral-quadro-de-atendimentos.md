@@ -56,7 +56,7 @@ Cada card traz o contato, a última mensagem, o Setor, a conexão e a data — e
 
 🔘 **A estrela** fixa o card no topo da coluna. Clique de novo para soltar. **O que você fixa é só seu** — ninguém mais vê a sua ordem, então dá para priorizar sem bagunçar a tela de quem atende junto. Quando o atendimento é encerrado e o cliente volta, o atendimento novo **chega sem a estrela**.
 
-🔘 **Organizado pela regra:** quando foi uma regra do quadro que levou o card para a coluna, ele mostra o nome da regra.
+🔘 **Organizado pela regra:** um raio ao lado do nome mostra que foi uma regra do quadro que levou o card para a coluna. Passando o mouse, aparecem o nome da regra e a hora em que ela agiu; se alguém arrasta o card depois, o raio sai.
 
 🔘 **Dois cliques** no card abrem a conversa numa janela por cima do quadro. Num card pendente, a janela traz o botão **Aceitar**. O topo da janela tem as mesmas ações do topo da conversa em **Chats**, do jeito escolhido no campo **Ações do topo do ticket**, no menu **Configurações  ›  Opções  ›  Atendimento**: com **Agrupadas**, **Resolver**, **Transferir Ticket** e **Mais** aparecem com o nome, e a lista do **Mais** abre por cima da janela.
 
@@ -78,7 +78,7 @@ Arraste e solte na coluna desejada. **O que acontece depois depende do tipo da c
 
 🔘 **De volta para Pendentes:** a tela pergunta **"Devolver para a fila?"** — o atendimento volta a ficar pendente, sem responsável, e qualquer um da fila pode pegar.
 
-🔘 **Para uma coluna de fila (pendente):** o card pendente fica nessa coluna, ainda pendente e sem dono, e a tela não pergunta nada.
+🔘 **Para uma coluna de fila (pendente):** o card pendente fica nessa coluna, ainda pendente e sem dono, e a tela não pergunta nada. As regras da equipe também podem trazer para cá quem espera no Aguardando.
 
 🔘 **Para uma coluna automática de um Setor:** a tela pergunta **"Transferir de fila?"** e avisa para qual Setor ele vai. O atendimento volta a ficar pendente e sem dono.
 
@@ -88,7 +88,7 @@ Na visão por **Tags**, as colunas são as tags: arrastar o card põe ou troca a
 
 ⚠️ **O cliente não é avisado de nada disso.** Ele não enxerga o quadro, e mudar um card de coluna não dispara mensagem para ele.
 
-⚠️ **Mover à mão vence a regra.** Se uma regra levou o card para uma coluna e você o arrasta para outra, ele fica onde você pôs.
+⚠️ **Mover à mão e as regras do quadro.** Se uma regra levou o card para uma coluna e você o arrasta para outra, ele fica onde você pôs: a regra age uma vez em cada fase do atendimento. Antes de a regra agir, o card arrastado só fica onde foi posto quando a regra tem a caixa **Não mover cards que alguém posicionou à mão** marcada. E, quando o atendimento é aceito, as regras conferem o card de novo e podem levá-lo para a coluna delas.
 
 ## Por que um card não sai da coluna automática
 

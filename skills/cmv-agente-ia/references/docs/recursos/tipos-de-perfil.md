@@ -96,6 +96,8 @@ O que o plano da empresa não libera não aparece para ninguém, nem para o admi
 | **Prompts OPEN.AI**, **GPT Análises**, **Sugestão de resposta IA**, **FlowBuilder Nativo**, **Categorias**, **Webhooks \| Triggers** e **Gerenciador de Arquivos** | ✔️ | ❌ | ❌ | ❌ |
 | **Financeiro**, **Configurações**, **Logs Pixel (META)**, **Gestão de Links** e **Integrações** | ✔️ | ❌ | ❌ | ❌ |
 
+Na tela **Posts Instagram**, as abas **POSTS** e **MÉTRICAS**, os números dos cards e o **Ordenar por** aparecem para o administrador e para quem ele marcar em **Quem vê as métricas**, na aba **MÉTRICAS**: **Supervisor** e **Operador**.
+
 **Itens que a sua plataforma pode mostrar ou esconder**                           
 
 | Item | Admin | Supervisor | User | Com Acesso Limitado |
@@ -140,6 +142,10 @@ O que o plano da empresa não libera não aparece para ninguém, nem para o admi
 | **Mail Marketing:** editar a aba **Configurações** | ✔️ | ❌ (vê sem editar) | — | — |
 
 ➡️ **Botão Novo:** depende de **Pode iniciar novos atendimentos**, na aba **Permissões** do cadastro. Com **NÃO**, a pessoa não abre atendimento novo: o botão **Novo** some da lista de atendimentos, e cada linha de **Contatos** perde **Iniciar conversa**. Aceitar, responder e transferir continuam iguais.
+
+➡️ **Ver os atendimentos do Setor:** o atendente não tem o filtro **Usuários**, mas, com **Operador Acessa Todos os Atendimentos do Setor?** ligada, no menu **Configurações  ›  Opções  ›  Atendimento**, a lista dele ganha o botão que alterna entre os atendimentos dele e os de todo o Setor a que pertence.
+
+➡️ **Número completo do contato:** com **Ocultar números (mostrar só os 4 últimos)** em **SIM**, na aba **Geral** do cadastro, o telefone do contato aparece mascarado para a pessoa, só com os quatro últimos dígitos — também dentro da conversa, no menu **Chats**.
 
 ## Acesso e avisos                                          
 

@@ -1,8 +1,8 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.293.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.325.0 -->
 
 # Modais
 
-411 modais. Todos carregam também `custom-css-modal`, então `.custom-css-modal { border-radius: 12px; }` pega os 411 de uma vez.
+418 modais. Todos carregam também `custom-css-modal`, então `.custom-css-modal { border-radius: 12px; }` pega os 418 de uma vez.
 
 - `.custom-css-modal-accept-ticket`
 - `.custom-css-modal-acessos-do-usuario`
@@ -14,6 +14,8 @@
 - `.custom-css-modal-announcement-alert`
 - `.custom-css-modal-announcement-stats`
 - `.custom-css-modal-announcements-popover`
+- `.custom-css-modal-atendimentos-tags-em-massa`
+- `.custom-css-modal-autorizacao-do-supervisor`
 - `.custom-css-modal-avisos-da-tarefa`
 - `.custom-css-modal-avisos-das-parcelas`
 - `.custom-css-modal-avisos-do-projeto`
@@ -240,8 +242,11 @@
 - `.custom-css-modal-fornecedor`
 - `.custom-css-modal-fornecedores`
 - `.custom-css-modal-forward-message`
+- `.custom-css-modal-gamificacao-campanhas`
 - `.custom-css-modal-gamificacao-config`
 - `.custom-css-modal-gerar-proposta`
+- `.custom-css-modal-gestao-confirmar`
+- `.custom-css-modal-gestao-resultado`
 - `.custom-css-modal-gravacoes-espiar`
 - `.custom-css-modal-grupo-criar`
 - `.custom-css-modal-grupo-editar`
@@ -291,7 +296,9 @@
 - `.custom-css-modal-minha-evolucao-metas`
 - `.custom-css-modal-minha-evolucao-painel`
 - `.custom-css-modal-minha-evolucao-pedidos`
+- `.custom-css-modal-minha-evolucao-pedidos-recusar`
 - `.custom-css-modal-minha-evolucao-premios`
+- `.custom-css-modal-minha-evolucao-resgate-confirmar`
 - `.custom-css-modal-modal-users`
 - `.custom-css-modal-modelos-de-contrato`
 - `.custom-css-modal-new-connection`

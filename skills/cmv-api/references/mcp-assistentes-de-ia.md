@@ -2,7 +2,7 @@
 
 Use este arquivo quando o pedido é ligar o Claude, o ChatGPT, o Cursor, o n8n ou um agente próprio aos dados do atendimento, ou receber os avisos do **Webhook do MCP**.
 
-- **A fonte são os artigos da Central**, da seção **MCP (assistentes de IA)**: `recursos/mcp-assistentes-de-ia.md` (apresentação), `recursos/visao-geral-mcp-assistentes-de-ia.md`, `recursos/permissoes-mcp-assistentes-de-ia.md`, `recursos/conectar-um-assistente-ao-mcp.md`, `recursos/tokens-do-mcp.md`, `recursos/limites-do-token-do-mcp.md`, `recursos/o-que-o-assistente-faz-pelo-mcp.md`, `recursos/atividade-do-mcp-e-aprovacoes.md`, `recursos/servidores-mcp-da-empresa.md` e `api/webhook-do-mcp.md`. Abra o artigo do assunto antes de responder. Todos os caminhos são relativos a `references/docs/`.
+- **A fonte são os artigos da Central**, da seção **MCP (assistentes de IA)**: `recursos/mcp-assistentes-de-ia.md` (apresentação), `recursos/visao-geral-mcp-assistentes-de-ia.md`, `recursos/permissoes-mcp-assistentes-de-ia.md`, `recursos/conectar-um-assistente-ao-mcp.md`, `recursos/tokens-do-mcp.md`, `recursos/limites-do-token-do-mcp.md`, `recursos/o-que-o-assistente-faz-pelo-mcp.md`, `recursos/atividade-do-mcp-e-aprovacoes.md`, `recursos/servidores-mcp-da-empresa.md`, `recursos/manual-tecnico-do-mcp.md` (para quem liga agente próprio, n8n ou outro sistema direto no servidor) e `api/webhook-do-mcp.md`. Abra o artigo do assunto antes de responder. Todos os caminhos são relativos a `references/docs/`.
 - **O que ainda vem só da tela Guia do MCP**, vista em 25/11/2026 na versão WS-30.215.0, só leitura, está marcado como "do guia": principalmente os nomes das ferramentas (seção 6), o acesso de gestão da plataforma (seção 5) e o exemplo do aviso `acao-executada` (seção 8). Podem ter mudado com a versão: diga a data e mande conferir no guia do painel da pessoa (a versão instalada aparece no fim do menu do ícone do perfil).
 - **não documentado** = nem os artigos nem o guia dizem (seção 10). Diga isso à pessoa; não invente parâmetro de ferramenta nem formato de aviso.
 
@@ -42,7 +42,7 @@ Pedido de "meu sistema manda mensagem", "meu ERP cria ticket": é API. Pedido de
 
 - É o campo **Endereço do servidor MCP** da seção, com o botão de copiar ao lado (`recursos/visao-geral-mcp-assistentes-de-ia.md`); quem não é administrador o acha no começo do **Guia do MCP** (`recursos/conectar-um-assistente-ao-mcp.md`).
 - "É o mesmo para toda a equipe: quem define o que o assistente vê é o login ou o token de cada pessoa." (`recursos/visao-geral-mcp-assistentes-de-ia.md`)
-- Os exemplos do artigo usam `https://api2.chatmasterveloz.com/mcp`. Na instalação vista em 25/11/2026 o guia mostrava `https://api.chatmasterveloz.com/mcp`. Por isso não deduza o endereço: mande copiar o que a tela da pessoa mostra. Nos exemplos daqui, o marcador é `https://SEU-BACKEND/mcp`.
+- Os exemplos dos artigos (`recursos/conectar-um-assistente-ao-mcp.md`, `recursos/manual-tecnico-do-mcp.md`) usam `https://api2.chatmasterveloz.com/mcp`, e o manual técnico fecha com "O endereço é o **Endereço do servidor MCP** da sua empresa." Na instalação vista em 25/11/2026 o guia mostrava `https://api.chatmasterveloz.com/mcp`. Por isso não deduza o endereço: mande copiar o que a tela da pessoa mostra. Nos exemplos daqui, o marcador é `https://SEU-BACKEND/mcp`.
 
 ## 4. Como conectar em cada cliente
 
@@ -82,8 +82,51 @@ claude mcp add --transport http atendimento https://SEU-BACKEND/mcp --header "Au
 ```
 
 - O bloco JSON é o do artigo, que o dá para "clientes que aceitam JSON (Cursor, VS Code, Claude Desktop com servidor remoto)". Mande copiar o da tela, que já vem com o endereço e o token, e conferir o formato na documentação do cliente usado.
-- O artigo cita o n8n e os agentes com SDK entre os que usam token, sem passo a passo de cada um.
+- Para o n8n, os agentes com SDK e outros sistemas que usam token, o que existe é o manual técnico, logo abaixo; não há passo a passo de cada um.
 - **"O assistente diz que não está autorizado":** o acesso foi revogado na lista, o token está errado ou a conexão pelo login venceu. Conectar de novo pelo login, ou pedir um token novo ao administrador.
+
+### Direto no servidor: agente próprio, n8n ou outro sistema
+
+Artigo: `recursos/manual-tecnico-do-mcp.md`, que descreve a seção **Para quem integra (manual técnico)** do **Guia do MCP**.
+
+- **Chamada:** `POST` no **Endereço do servidor MCP**, com o corpo em JSON-RPC 2.0, uma mensagem ou uma lista delas. Cabeçalhos `Content-Type: application/json` e `Accept: application/json, text/event-stream`. A resposta vem sempre em JSON; a chamada só com notificações, sem nada para responder, recebe HTTP 202.
+- **Sem sessão:** o servidor não guarda sessão. Cada chamada traz o token e se resolve sozinha.
+- **Identificação:** por token, no cabeçalho `Authorization: Bearer mcp_…`, ou por login (OAuth 2.1), para clientes que fazem o login sozinhos: a descoberta fica em `/.well-known/oauth-protected-resource` e `/.well-known/oauth-authorization-server`, com registro dinâmico de cliente, PKCE e revogação.
+- **Versões do protocolo:** `2025-06-18`, `2025-03-26` e `2024-11-05`. No `initialize`, o servidor usa a versão pedida, se conhecer; senão, a mais nova.
+- **Métodos:** `initialize`, `ping`, `tools/list`, `tools/call`, `prompts/list` e `prompts/get`. A ordem do artigo: `initialize` e depois `tools/list`, para ver as ferramentas desse acesso.
+- **Limite:** até 120 chamadas por minuto por token; passou disso, HTTP 429: esperar o minuto virar e tentar de novo.
+
+| HTTP | Código | Quando acontece (do artigo) |
+|---|---|---|
+| 401 | -32001 | Sem token, ou token inválido, revogado ou de usuário desativado. O cabeçalho `WWW-Authenticate` aponta a descoberta do login (OAuth) |
+| 403 | -32002 | O MCP não está no plano da empresa |
+| 429 | -32003 | Chamadas demais no minuto, para o mesmo token |
+| 200 | -32601 | Método que o servidor não atende |
+| 200 | -32602 | Ferramenta ou atalho que não existe para o acesso, ou argumento obrigatório faltando |
+| 200 | `isError: true` | A ferramenta respondeu com erro e o motivo no texto |
+
+O primeiro exemplo do artigo, *Começar (initialize)*, com o token em variável de ambiente e as opções do molde desta skill:
+
+```bash
+: "${CMV_MCP_TOKEN:?defina a variável CMV_MCP_TOKEN antes de rodar}"
+
+curl -sS --max-time 30 -w '\nHTTP %{http_code}\n' \
+  -X POST 'https://SEU-BACKEND/mcp' \
+  -H "Authorization: Bearer $CMV_MCP_TOKEN" \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  --data '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"meu-agente","version":"1.0"}}}'
+```
+
+Os outros três exemplos do artigo mudam só o corpo:
+
+```text
+{"jsonrpc":"2.0","id":2,"method":"tools/list"}
+{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"buscar_atendimentos","arguments":{"filtros":{"status":"pending"},"limite":5}}}
+{"jsonrpc":"2.0","id":4,"method":"prompts/get","params":{"name":"resumo_do_dia","arguments":{}}}
+```
+
+O artigo não mostra a resposta de nenhuma dessas chamadas: mostre a resposta crua e não invente campos.
 
 ## 5. O que cada acesso alcança, o token e os limites
 
@@ -92,8 +135,9 @@ claude mcp add --transport http atendimento https://SEU-BACKEND/mcp --header "Au
 **O perfil da pessoa vale sempre** (`recursos/permissoes-mcp-assistentes-de-ia.md`):
 
 - Cada acesso age como o usuário dono dele: o do administrador alcança os atendimentos da empresa; o do atendente, só os dele. Fora disso, o assistente recebe "Atendimento não encontrado, ou fora do que o usuário deste token enxerga."
-- O perfil também decide as ferramentas. O assistente do administrador tem todas. O do supervisor não cria nem mexe em Conexões, não monta fluxos e não altera Setores, tags, respostas rápidas nem as permissões da equipe. O do atendente, além disso, não consulta Conexões, fluxos, Setores, tags nem webhooks; com **Acesso Limitado**, fica com menos ferramentas de consulta ainda.
+- O perfil também decide as ferramentas. O assistente do administrador tem todas. O do supervisor não cria nem mexe em Conexões, não monta fluxos e não altera Setores, tags, respostas rápidas, os usuários nem as permissões da equipe. O do atendente, além disso, não consulta Conexões, fluxos, Setores, tags nem webhooks; com **Acesso Limitado**, fica com menos ferramentas de consulta ainda.
 - O acesso que só lê não envia nem altera nada, qualquer que seja o perfil.
+- Ao conectar, o assistente recebe instruções que seguem o acesso: o que só lê é avisado de que só consulta, e as ações não aparecem para ele; o que pode agir é avisado de que também responde clientes e cuida dos cadastros.
 
 **Gestão da plataforma (do guia).** "Só para o operador da plataforma: gere as empresas (plano, vencimento, bloqueio), os planos (com a liberação dos módulos) e os usuários de todas as empresas desta instalação." O guia fala em "operador da plataforma"; não usa os nomes revendedor nem Super Admin, que são os desta skill para quem administra a instância. Nos artigos, só o aviso `plataforma-alterada` do webhook cita essa gestão.
 
@@ -103,7 +147,7 @@ claude mcp add --transport http atendimento https://SEU-BACKEND/mcp --header "Au
 - Aparece uma vez só: "Copie agora: por segurança, o token não aparece de novo. Se perder, revogue e gere outro." Depois do **Já copiei**, a lista mostra só o começo dele.
 - **Revogar** corta o acesso na hora e não tem volta; o mesmo botão revoga o assistente conectado pelo login. Usuário desativado: o token para de valer na hora.
 - A empresa pode ter até 50 tokens ativos.
-- Vai no cabeçalho `Authorization`, como `Bearer` e o token. No guia visto em 25/11/2026 o exemplo era `Bearer mcp_...`; o artigo escreve `Bearer SEU_TOKEN` (`recursos/conectar-um-assistente-ao-mcp.md`).
+- Vai no cabeçalho `Authorization`, como `Bearer` e o token. O manual técnico escreve `Authorization: Bearer mcp_…`; os exemplos, `Bearer SEU_TOKEN` (`recursos/manual-tecnico-do-mcp.md`, `recursos/conectar-um-assistente-ao-mcp.md`).
 - **Não é token de API.** O token do MCP não é o Token da Conexão nem o Token da Empresa, e nenhum artigo diz que um sirva no lugar do outro.
 
 **Limites do acesso** (`recursos/limites-do-token-do-mcp.md`), no botão **Limites** da lista ou ao gerar o token; valem também para quem conectou pelo login:
@@ -115,9 +159,11 @@ claude mcp add --transport http atendimento https://SEU-BACKEND/mcp --header "Au
 | **Só funciona em dias e horários definidos** | No fuso da empresa. Fora da janela, o token não consulta nem age |
 | **Exigir aprovação antes de enviar ao cliente** | A mensagem, o template, o agendamento ou o link de pagamento esperam alguém da equipe aprovar na **Atividade do MCP** (aba **Aguardando aprovação**, botões **APROVAR E ENVIAR** e **RECUSAR**); aprovam o administrador e o supervisor (`recursos/atividade-do-mcp-e-aprovacoes.md`) |
 
+Além dos limites escolhidos pelo administrador, cada token tem um teto fixo: até 120 chamadas por minuto; passou disso, a resposta é HTTP 429, e o caminho é esperar o minuto virar e tentar de novo.
+
 ## 6. Ferramentas por grupo
 
-Os nomes são os do guia, visto em 25/11/2026 (WS-30.215.0); os artigos descrevem o que o assistente faz em texto corrido (`recursos/o-que-o-assistente-faz-pelo-mcp.md`) e não trazem a lista de nomes. Nenhum dos dois traz os parâmetros: não escreva chamada de ferramenta à mão.
+Os nomes são os do guia, visto em 25/11/2026 (WS-30.215.0); os artigos descrevem o que o assistente faz em texto corrido (`recursos/o-que-o-assistente-faz-pelo-mcp.md`) e não trazem a lista de nomes. Nenhum dos dois traz os parâmetros. A única chamada com argumentos é o exemplo do manual técnico (`buscar_atendimentos`, seção 4); para as outras, não escreva os argumentos à mão: o manual manda conferir com `tools/list` as ferramentas que o token tem (`recursos/manual-tecnico-do-mcp.md`).
 
 | Grupo | Ferramentas |
 |---|---|
@@ -130,8 +176,9 @@ Os nomes são os do guia, visto em 25/11/2026 (WS-30.215.0); os artigos descreve
 | Cadastros e configurações | `setores_listar`, `setor_criar`, `setor_editar`, `setor_configurar_horario`, `tags_listar`, `tag_criar`, `tag_editar`, `usuarios_setores`, `usuario_permissoes`, `usuario_diagnosticar_acesso`, `respostas_rapidas_listar`, `resposta_rapida_criar` ("Cria uma resposta rápida de texto"), `avaliacoes_listar`, `avaliacao_criar` ("pronta para o bloco de avaliação do FlowBuilder"), `webhooks_listar`, `webhook_testar`, `webhook_ver_entregas` ("dos webhooks do CRM e do Consultório"), `templates_diagnosticar`, `modulos_verificar` ("Mostra os módulos ligados e desligados no plano") |
 | Para gerir a plataforma (só o operador da plataforma) | `plataforma_instalacao`, `plataforma_listar_empresas`, `plataforma_ver_empresa`, `plataforma_criar_empresa`, `plataforma_editar_empresa`, `plataforma_bloquear_empresa`, `plataforma_listar_planos`, `plataforma_criar_plano`, `plataforma_editar_plano`, `plataforma_listar_usuarios`, `plataforma_criar_usuario`, `plataforma_editar_usuario` |
 
-- **Entraram depois do guia visto, só nas notas** (sem o nome da ferramenta): em 26/11/2026 (`recursos/atualizacoes-2026-11-26.md`, WS-30.225.0), para o acesso de administrador com **Pode agir**, criar usuários da equipe, com o perfil e os Setores; trocar a senha de um usuário, só depois da confirmação, encerrando na hora as sessões abertas dele; editar respostas rápidas sem perder o arquivo, o fluxo ou o Setor ligados a elas; e subir imagem, áudio, vídeo e documento para os blocos do FlowBuilder Nativo. Em 29/11/2026 (`recursos/atualizacoes-2026-11-29.md`, WS-30.289.0), consultar os produtos, com a foto, e os **Atalhos prontos**, "como o resumo do dia e os atendimentos parados". Para os nomes, mande ver o guia do painel.
-- **Confirmação** (`recursos/o-que-o-assistente-faz-pelo-mcp.md`): nas ações sensíveis (as permissões e os Setores de uma pessoa, publicar fluxo, excluir ou reiniciar uma Conexão), a primeira chamada não muda nada; o assistente recebe o resumo e um código, que vale 10 minutos e só para aquele pedido, e repete com o código depois do sim.
+- **Entraram depois do guia visto** (`recursos/o-que-o-assistente-faz-pelo-mcp.md` descreve, sem o nome da ferramenta), para o acesso do administrador que pode agir: criar um usuário (atendente, supervisor ou administrador), já com os Setores, dentro do limite de usuários do plano; trocar a senha de um usuário, só depois da confirmação, encerrando na hora as sessões abertas dele (a senha nunca volta na resposta do assistente nem aparece na **Atividade do MCP**); editar respostas rápidas (o atalho, a categoria, se vale para a empresa toda e o texto da resposta só de texto), sem mexer no arquivo, no fluxo e no Setor ligados a elas; e subir imagem, áudio, vídeo e documento para os blocos do fluxo, por um link ou pelo próprio arquivo. As Conexões excluídas não aparecem nas listas do assistente nem no diagnóstico da empresa. Só na nota de 29/11/2026 (`recursos/atualizacoes-2026-11-29.md`, WS-30.289.0): consultar os produtos, com a foto. Para os nomes, mande ver o guia do painel ou chamar `tools/list`.
+- **Atalhos prontos** (`recursos/o-que-o-assistente-faz-pelo-mcp.md`): roteiros prontos para os pedidos mais comuns ("no Claude, aparecem como atalhos; em outros clientes, como "prompts""). Cada um só aparece quando o acesso tem as ferramentas de que ele precisa: `resumo_do_dia`, `atendimentos_parados`, `minhas_tarefas`, `por_que_nao_recebe`, `revisar_configuracao` e `criar_fluxo`. Direto no servidor, são o `prompts/list` e o `prompts/get` (seção 4).
+- **Confirmação** (`recursos/o-que-o-assistente-faz-pelo-mcp.md`): nas ações sensíveis (as permissões, os Setores e a senha de uma pessoa, publicar fluxo, excluir ou reiniciar uma Conexão), a primeira chamada não muda nada; o assistente recebe o resumo e um código, que vale 10 minutos e só para aquele pedido, e repete com o código depois do sim.
 - **Fluxos, sempre em rascunho:** o assistente cria fluxo novo inativo e ajusta fluxo em uso só no rascunho; publicar e restaurar versão pedem confirmação. O desenho do fluxo em si continua sendo da skill `cmv-flowbuilder`.
 - **O que fica registrado:** cada ação entra na **Atividade do MCP** e no **Registro de Atividades**; as consultas não entram. Na conversa, a mensagem do assistente traz o nome do token, a marca *(IA)* e a pessoa em nome de quem ele agiu.
 - **Combinar com outros conectores (do guia):** "O servidor MCP oferece só as ferramentas desta plataforma. Quem junta as coisas é o assistente".
@@ -223,9 +270,9 @@ Da skill (seção Segurança do `SKILL.md`), valendo aqui também:
 | Pergunta | O que existe |
 |---|---|
 | Qual é o corpo de cada aviso do webhook? | O artigo dá o nome e a descrição dos dez. Só `acao-executada` tem exemplo, e ele vem do guia visto em 25/11/2026. |
-| Quais são os parâmetros de cada ferramenta, e o que cada uma devolve? | Nada. O guia traz o nome e, em algumas, uma frase; os artigos, o que o assistente faz, em texto. |
-| Como se chamam as ferramentas que entraram em 26 e 29/11/2026, e o que são os **Atalhos prontos**? | Só as notas, sem nomes (seção 6). |
-| O passo a passo do n8n e dos agentes com SDK | O artigo os cita entre os que usam token no cabeçalho; não detalha nenhum. |
+| Quais são os parâmetros de cada ferramenta, e o que cada uma devolve? | Só o exemplo de `buscar_atendimentos` do manual técnico (seção 4), sem a resposta. O guia traz o nome e, em algumas, uma frase; os artigos, o que o assistente faz, em texto. O manual manda conferir com `tools/list` as ferramentas que o token tem. |
+| Como se chamam as ferramentas que entraram depois do guia visto em 25/11/2026? | Os artigos dizem o que elas fazem, sem os nomes; só os seis atalhos prontos têm nome (seção 6). |
+| O passo a passo do n8n e dos agentes com SDK | O manual técnico dá o protocolo (seção 4): endereço, cabeçalhos, métodos, limite e erros. Não há passo a passo do nó do n8n nem de um SDK. |
 | Como o revendedor usa o acesso de gestão da plataforma? | Só a frase do guia (seção 5) e o aviso `plataforma-alterada`. A documentação do revendedor só traz a opção do plano. |
 | O que o servidor MCP da empresa precisa oferecer para a IA do atendimento? | Só o transporte HTTP, o endereço `https://` e o token (seção 7). |
 
@@ -233,7 +280,7 @@ Para o formato de um aviso, o caminho honesto é capturar um aviso real no recep
 
 ## 11. Como entregar
 
-- **Não há cURL para montar.** A entrega é o passo a passo do cliente que a pessoa usa (seção 4), com o endereço que a tela dela mostra.
+- **Para o Claude, o ChatGPT, o Claude Code e o Cursor não há cURL para montar:** a entrega é o passo a passo do cliente que a pessoa usa (seção 4), com o endereço que a tela dela mostra. Para agente próprio, n8n ou outro sistema direto no servidor, parta dos exemplos do manual técnico (seção 4), com o token em variável de ambiente.
 - **Antes de começar:** o MCP no plano da empresa (Suporte), o **Endereço do servidor MCP** e, para cliente sem entrada por login, o token gerado pelo administrador.
 - **Diga o que o acesso alcança:** só ler ou também agir, o perfil da pessoa dona dele e os limites que valem (seção 5).
 - **Para receber os avisos:** o receptor é um POST com JSON, como na receita de `references/moldes-de-codigo.md`, mas os campos são outros (seção 8) e a assinatura tem de ser conferida.

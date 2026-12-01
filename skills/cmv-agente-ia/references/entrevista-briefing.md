@@ -57,10 +57,10 @@ Perguntas:
 
 - Quem escreve para vocês? (Pessoa física ou empresa, faixa de idade, já cliente ou primeiro contato.)
 - O que essas pessoas mais perguntam? Quais são as cinco ou dez dúvidas mais comuns?
-- Os clientes costumam mandar áudio?
+- Os clientes costumam mandar áudio? E foto ou arquivo (o pedido, um comprovante, um PDF)?
 - A IA vai atender em conversa privada, em grupo, ou nos dois?
 
-Por que perguntar: o público define vocabulário e paciência; as dúvidas mais comuns viram a base de conhecimento; o áudio decide ligar **Ativar Transcrição de Áudio** no Setor da IA (com ela, a IA responde ao que foi falado); grupo pede o **Gatilho para Acionar em Grupos**, a escolha de quem responde no grupo e as travas de grupo liberadas (`references/configuracao-painel.md`, "Opcional: usar o assistente em um grupo").
+Por que perguntar: o público define vocabulário e paciência; as dúvidas mais comuns viram a base de conhecimento; o áudio decide ligar **Ativar Transcrição de Áudio** no Setor da IA (com ela, a IA responde ao que foi falado); foto e arquivo decidem a opção **Interpretar imagens e arquivos** do prompt (ligada, a IA lê o que o cliente envia e responde sobre ele; `references/comandos-e-capacidades.md`, seção 2) e pedem uma regra no prompt sobre o que fazer com eles; grupo pede o **Gatilho para Acionar em Grupos**, a escolha de quem responde no grupo e as travas de grupo liberadas (`references/configuracao-painel.md`, "Opcional: usar o assistente em um grupo").
 
 Se não souber: peça que role as conversas dos últimos dias e copie as perguntas que mais se repetem, ou que pergunte a quem atende. Sem isso, escreva a base só com o que foi informado e deixe a transferência como saída para o resto.
 
@@ -74,7 +74,7 @@ Perguntas:
 - Prazos, entrega, garantia, troca, cancelamento: quais são as regras?
 - Links que ela pode enviar (site, catálogo, localização).
 
-Por que perguntar: o assistente sabe o que está escrito no campo **Prompt** e o que estiver na **Base de Conhecimento** ligada a ele (itens digitados ou lidos de arquivo .pdf, .docx, .txt, .md ou .csv; site não). Tudo que ele pode afirmar precisa estar num dos dois, com as palavras certas. Se a pessoa tem um material pronto (tabela de preços, perguntas frequentes), ele pode ir para a base. Duas exceções: com a opção **A IA do atendimento vende pelo catálogo do PDV** ligada, o preço, o estoque e a foto dos produtos vêm do cadastro do PDV; e, com um servidor MCP da empresa cadastrado, a IA consulta o sistema dela (`references/comandos-e-capacidades.md`, seção 10).
+Por que perguntar: o assistente sabe o que está escrito no campo **Prompt** e o que estiver na **Base de Conhecimento** ligada a ele (itens digitados ou lidos de arquivo .pdf, .docx, .txt, .md ou .csv; site não). Tudo que ele pode afirmar precisa estar num dos dois, com as palavras certas. Se a pessoa tem um material pronto (tabela de preços, perguntas frequentes), ele pode ir para a base. Três exceções: com a opção **A IA do atendimento vende pelo catálogo do PDV** ligada, o preço, o estoque e a foto dos produtos vêm do cadastro do PDV; com um servidor MCP da empresa cadastrado, a IA consulta o sistema dela (`references/comandos-e-capacidades.md`, seção 10); e, com **Interpretar imagens e arquivos** ligada no prompt, a IA lê a foto ou o arquivo que o próprio cliente envia (seção 2 do mesmo arquivo).
 
 Se não souber: o que a pessoa não souber informar agora fica fora da base, e o prompt manda dizer que a equipe confirma e transferir. Para preço, o padrão seguro é não informar e encaminhar. Nunca preencha com valores "de exemplo" na versão final.
 
@@ -180,6 +180,7 @@ Pode encerrar o atendimento sozinha: sim / não
 Agendamento: não se aplica / coleta e transfere / comando de agenda (tipo e duração)
 Venda pelo PDV: não se aplica / a IA monta o pedido e a equipe confirma / a IA confirma (com ou sem link de pagamento)
 Áudio dos clientes: frequente / raro
+Fotos e arquivos dos clientes: a IA lê / não lê
 Resposta: texto / voz
 
 A confirmar (presumi um padrão): ...

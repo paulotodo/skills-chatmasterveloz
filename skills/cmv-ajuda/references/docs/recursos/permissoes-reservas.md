@@ -18,6 +18,8 @@
 | Botões **Nova reserva** e **Pacotes** na **Agenda de reservas** | sim | sim | sim |
 | **Vender pacote** e **Cancelar** na janela **Pacotes dos clientes** | sim | aparecem | aparecem |
 
+O **Gestor** da **Agenda de reservas** — as abas do dia, o mapa do mês, a entrada e a saída do hóspede — é usado pelo administrador e pelo supervisor. O aviso de pedido de cancelamento do cliente chega no sino de notificações do administrador e do supervisor.
+
 Com **Acesso Limitado** ligado no cadastro da pessoa, a **Agenda de reservas** não aparece no menu dela.
 
 ## O recurso ligado a um usuário

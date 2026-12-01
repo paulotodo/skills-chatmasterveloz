@@ -45,7 +45,7 @@ Não são regras da plataforma; são o que faz um robô de atendimento ser toler
          → Tag (qualificado) → [Oportunidade] → Msg Interna (resumo com as variáveis) → Conteúdo (aviso) → Setor ou Rodízio
   ```
 - **Perguntar:** quais dados qualificam, o que é um lead bom, quem recebe, se há CRM para a Oportunidade (ela pede a opção **CRM** no plano).
-- **Cuidado:** a Variável vem logo depois da Pergunta ou do Menu. Oportunidade num trecho que roda uma vez. Preencha **Sem resposta** nas Perguntas, no editor.
+- **Cuidado:** a Variável vem logo depois da Pergunta ou do Menu. Oportunidade num trecho que roda uma vez; com **Rodízio** no campo **Responsável** dela, o próprio bloco já distribui o atendimento (`references/blocos.md`). Preencha **Sem resposta** nas Perguntas, no editor.
 - **JSON:** sim. Oportunidade entra como `marcador`. Rodízio não tem formato observado, e o artigo não descreve as saídas dele no desenho: ponha um Setor no arquivo e diga para trocar pelo Rodízio no editor.
 
 ## 3. Horário de expediente
@@ -101,7 +101,7 @@ Com ofertas cadastradas no menu **Reservas**, o bloco **Reservas (agendar no flu
 
 ## 7. Remarketing por tag
 
-- **Entrada:** menu **Tags**, aba **Remarketing** da tag: o fluxo, o prazo (a partir de 5 minutos) e o **Setor do atendimento reaberto** (Gatilho via Remarketing de Tag (`references/docs/recursos/gatilho-via-remarketing-de-tag.md`)). A partir da WS-30.225.0, a aba tem o campo **O que enviar**: **Um fluxo de automação** ou **Um template aprovado (API Oficial)**, escolhido em **Escolher template** e enviado pela conexão WhatsApp Oficial, também fora da janela de 24 horas; nas outras conexões não há template, o envio não acontece, e o registro do remarketing diz o motivo (nota de 26/11/2026: `references/docs/recursos/atualizacoes-2026-11-26.md`; o artigo do gatilho ainda não traz o campo). Quem só quer mandar uma mensagem pronta não precisa de fluxo; o texto do template é da `cmv-mensagens`.
+- **Entrada:** menu **Tags**, aba **Remarketing** da tag: o fluxo, o prazo (a partir de 5 minutos) e o **Setor do atendimento reaberto** (Gatilho via Remarketing de Tag (`references/docs/recursos/gatilho-via-remarketing-de-tag.md`)). A partir da WS-30.225.0, a aba tem o campo **O que enviar**: **Um fluxo de automação** ou **Um template aprovado (API Oficial)**, escolhido em **ESCOLHER TEMPLATE** e enviado pela conexão WhatsApp Oficial, também fora da janela de 24 horas; nas outras conexões não há template, o envio não acontece, e o registro do remarketing diz o motivo, **Conexão sem template (não é da API oficial)** (Remarketing em Tags (`references/docs/recursos/remarketing-em-tags.md`); o artigo do gatilho ainda não traz o campo). Quem só quer mandar uma mensagem pronta não precisa de fluxo; o texto do template é da `cmv-mensagens`.
 - **Esqueleto:**
   ```
   Início → Conteúdo ("oi, ficou alguma dúvida?") → Menu (quero continuar / agora não; ELSE e Sem resposta)
@@ -125,7 +125,7 @@ Com ofertas cadastradas no menu **Reservas**, o bloco **Reservas (agendar no flu
 
 - **Entrada:** Setor próprio para comentários, com **Palavras-Chave e Gatilhos**, e a conexão do Instagram com **Habilitar ação para comentários** (Gatilho via Comentário do Instagram (`references/docs/recursos/gatilho-via-comentario-do-instagram.md`)).
 - **Atalho:** as Automações Rápidas (`references/docs/recursos/automacoes-rapidas.md`) criam três modelos prontos, como rascunho. Sugira antes de montar do zero. Não são a tela **Automações do Instagram** (armadilha 17 do `SKILL.md`).
-- **Outra entrada, pela tela Automações do Instagram** (`references/docs/recursos/automacoes-do-instagram.md`): comentário no post, palavra no Direct ou resposta ao story, com **Executar fluxo do FlowBuilder** no passo **Faça**. A resposta pública e o Direct continuam sendo opções da própria automação; o fluxo começa no atendimento do Direct, logo depois da resposta automática (Direct e story), ou quando a pessoa responde o Direct (comentário). Ele recebe as variáveis `%instagram_…%` (nota de 26/11/2026: `references/docs/recursos/atualizacoes-2026-11-26.md`; detalhes e o que não está documentado, na armadilha 17). Esqueleto: `Início → Conteúdo → Menu ou Pergunta → …`, como numa triagem.
+- **Outra entrada, pela tela Automações do Instagram** (`references/docs/recursos/automacoes-do-instagram.md`): comentário no post, palavra no Direct ou resposta ao story, com **Executar fluxo do FlowBuilder** no passo **Faça**. A resposta pública e o Direct continuam sendo opções da própria automação; o fluxo começa no atendimento do Direct, logo depois da resposta automática (Direct e story), ou quando a pessoa responde o Direct, em até 7 dias (comentário, que por isso pede **Enviar um Direct** ligado). Ele recebe as variáveis `%instagram_…%` (detalhes e o que não está documentado, na armadilha 17). Esqueleto: `Início → Conteúdo → Menu ou Pergunta → …`, como numa triagem.
 - **Esqueleto:** `Início → Responder Comentário (várias frases) → Conteúdo (mensagem no Direct) → [É Seguidor?] → …`
 - **Cuidado:** saudação do Setor vazia, senão o comentário recebe duas respostas públicas. O fluxo desse Setor também responde a mensagens do Direct. Responder Comentário e É Seguidor? dependem da opção **Automação Instagram** do plano (`references/blocos.md`).
 - **JSON:** não; roteiro ou Automações rápidas.

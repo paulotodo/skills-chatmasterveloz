@@ -72,6 +72,8 @@ Cada mensagem também tem **Responder**, para responder citando aquela mensagem.
 
 🔘 **Figurinhas:** o botão, ao lado do **Emoji**, mostra as figurinhas da empresa, por pasta. Um clique envia a figurinha na conversa. Sem nenhuma cadastrada, a tela diz *"Nenhuma figurinha cadastrada. Peça a um administrador para criar as pastas em Figurinhas."* O atendente usa as mesmas figurinhas, sem o botão **Gerenciar figurinhas**.
 
+🔘 **Enviar arquivo:** o clipe da caixa de mensagem abre a janela **Enviar Arquivo**, com o nome do arquivo e um campo de legenda. O arquivo aparece na conversa na hora, também pelo celular, sem atualizar a página. Quando o aparelho não consegue tocar um áudio ou um vídeo, o balão mostra o link *"Este aparelho não toca este arquivo. Toque para baixar."*
+
 🔘 **Citar um atendimento:** escreva **#** seguido do número do **protocolo** na mensagem. A mensagem ganha um card com o número, o contato, a situação, o Setor e, quando há, o atendente; dois números geram dois cards. Número que não existe mostra *"atendimento não encontrado"*. O ícone **Espiar a conversa**, no card, abre a conversa em uma janela. Quem não tem acesso ao atendimento vê o card, e o ícone avisa *"Atendimento em uso por outro setor!"*.
 
 ## Buscar na conversa

@@ -61,3 +61,12 @@ A plataforma desenvolveu algumas alternativas — dá para usar todas ao mesmo t
 > **Meus templates também mudam?** O template de utilidade enviado **dentro** de uma conversa já aberta passa a ser cobrado na mesma data. Template continua sendo o único jeito de falar com o cliente fora da janela.
 >
 > **Se eu responder mais rápido, pago menos?** Não. Não é o relógio que conta, é a quantidade de mensagens. Responder em cinco mensagens curtas custa mais que responder em uma.
+
+## Artigos desta seção
+
+1. [Medir quanto você já enviou no mês](../trilhas/medir-quanto-voce-ja-enviou-no-mes.md)
+2. [Juntar as mensagens do atendente em uma só](../trilhas/juntar-as-mensagens-do-atendente-em-uma-so.md)
+3. [Reduzir a quantidade de mensagem que passa pela API oficial](../trilhas/reduzir-a-quantidade-de-mensagem-que-passa-pela-api-oficial.md)
+4. [Modo Alternativo (chat externo dentro do WhatsApp)](../trilhas/modo-alternativo-chat-externo-dentro-do-whatsapp.md)
+5. [Atender pelo Web Chat do seu site](../trilhas/atender-pelo-web-chat-do-seu-site.md)
+6. [Baixe o guia da cobrança da meta (PDF)](../trilhas/baixe-o-guia-da-cobranca-da-meta-pdf.md)

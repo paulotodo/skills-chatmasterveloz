@@ -36,15 +36,15 @@ A seção **Outras páginas** fica na aba **Página**, abaixo do **Salvar** da p
 
 Clique em **Nova página** e preencha:
 
-🔘 **Nome da página:** nas palavras da tela, *"Aparece no alto da página (ex.: Dra. Ana Souza)."*
+🔘 **Nome da página:** nas palavras da tela, *"Aparece no alto da página (ex.: Dra. Ana Souza)."* Cabe até 120 caracteres: a partir daí, o campo não aceita mais letras.
 
 🔘 **Endereço:** o final do link, com 3 a 60 letras, números e hífen. O campo se corrige ao digitar: letra maiúscula vira minúscula, espaço vira hífen, o acento cai e os sinais saem. Com o endereço digitado, a ajuda do campo mostra o link completo.
 
-🔘 **Quem aparece nesta página:** um ou mais profissionais ou locais. Nas palavras da tela, *"Só esses profissionais ou locais aparecem — e só a agenda deles pode ser marcada por este link."*
+🔘 **Quem aparece nesta página:** um ou mais profissionais ou locais. Nas palavras da tela, *"Só esses profissionais ou locais aparecem — e só a agenda deles pode ser marcada por este link."* A lista traz só os profissionais e locais ativos.
 
-🔘 **Serviços:** os serviços que a página oferece. Nas palavras da tela, *"Deixe vazio para mostrar todos os serviços que eles atendem."*
+🔘 **Serviços:** os serviços que a página oferece. Nas palavras da tela, *"Deixe vazio para mostrar todos os serviços que eles atendem."* A lista traz só os serviços ativos.
 
-🔘 **Descrição:** o texto do topo da página. Vazia, vale a descrição da página geral.
+🔘 **Descrição:** o texto do topo da página, com até 2.000 caracteres. Vazia, vale a descrição da página geral.
 
 🔘 **Página no ar:** já vem ligada na página nova. Desligada, quem abre o link lê *"Esta página de reservas não está disponível."*
 
@@ -66,7 +66,9 @@ Na aba **Recursos**, cada recurso tem o botão **Copiar o link só deste (só a 
 
 A seção **Outras páginas** mostra cada página com **Página**, **Endereço**, **Quem atende**, **Serviços** e **Situação**, **No ar** ou **Fora do ar**. Cada linha tem os botões **Copiar o link**, **Editar** e **Remover**.
 
-🔘 **Editar:** abre a janela **Editar página**, com os mesmos campos da **Nova página**. Para tirar a página do ar sem apagar, desligue **Página no ar** e salve: a lista mostra **Fora do ar**, e quem abre o link lê *"Esta página de reservas não está disponível."* Religada, a página volta a abrir no mesmo link.
+🔘 **Editar:** abre a janela **Editar página**, com os mesmos campos da **Nova página**. Para tirar a página do ar sem apagar, desligue **Página no ar** e salve: a lista mostra **Fora do ar**, e quem abre o link lê *"Esta página de reservas não está disponível."* Religada, a página volta a abrir no mesmo link. Com a página fora do ar, a **Minha reserva** de quem reservou por ela continua abrindo e cancelando.
+
+⚠️ Se todos os profissionais e locais da página foram desligados em **Ativo**, a janela **Editar página** avisa *"Nenhum dos escolhidos está ativo: a página no ar abriria sem ninguém para reservar. Escolha um ativo ou tire a página do ar."*, e o **Salvar** fica desligado enquanto **Página no ar** estiver ligada.
 
 🔘 **Remover:** a tela pergunta e avisa, nas palavras dela, *"O link para de funcionar. As reservas feitas por ele continuam na agenda."* Confirmado, a tela avisa *"Página removida."*
 
@@ -84,6 +86,8 @@ Depois de reservar, o botão **Ver minha reserva** abre a **Minha reserva** no e
 
 ➡️ *"Este endereço de página já está em uso. Escolha outro."* — o endereço já é de outra página, ou é o da página geral. A janela fica aberta para trocar.
 
+➡️ *"A empresa chegou ao limite de páginas. Remova uma que não usa mais."* — a empresa já tem 200 outras páginas, contando as que estão fora do ar. A janela fica aberta; removida uma página da lista, a nova é aceita.
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
@@ -98,6 +102,8 @@ Depois de reservar, o botão **Ver minha reserva** abre a **Minha reserva** no e
 >
 > **Quero tirar a página de um profissional do ar por uns dias, sem apagar.** Na lista **Outras páginas**, clique em **Editar**, desligue **Página no ar** e salve. Para voltar, ligue de novo: o link é o mesmo.
 >
+> **Quantas outras páginas de reservas a empresa pode ter?** Até 200, contando as que estão fora do ar. Na 201ª, o **Salvar** da **Nova página** é recusado com *"A empresa chegou ao limite de páginas. Remova uma que não usa mais."*
+>
 > **Cliquei duas vezes em Copiar o link só deste, na aba Recursos. Criei duas páginas?** Não. A primeira vez cria a página e copia o link; as outras vezes só copiam o link da mesma página.
 
 > **[ERROS]**
@@ -109,3 +115,9 @@ Depois de reservar, o botão **Ver minha reserva** abre a **Minha reserva** no e
 > **O Salvar da Nova página não libera:** falta o **Nome da página**, o **Endereço** com 3 caracteres ou mais, ou um profissional ou local em **Quem aparece nesta página**. **Solução:** preencha o que a linha de baixo da janela pede e clique em **Salvar**.
 >
 > **O cliente lê "Esta página de reservas não está disponível." no link de um profissional:** a página está fora do ar. **Solução:** na lista **Outras páginas**, clique em **Editar**, ligue **Página no ar** e salve.
+>
+> **"A empresa chegou ao limite de páginas. Remova uma que não usa mais.":** a empresa chegou a 200 outras páginas, e as que estão fora do ar também contam. **Solução:** na lista **Outras páginas**, clique em **Remover** numa página que não é mais usada e salve a nova de novo.
+>
+> **O Salvar da Editar página não libera, com "Nenhum dos escolhidos está ativo":** todos os profissionais ou locais da página estão desligados em **Ativo**. **Solução:** escolha um profissional ou local ativo em **Quem aparece nesta página**, ou desligue **Página no ar**, e clique em **Salvar**.
+>
+> **O link de um profissional abre com "Ainda não há horários para reservar por aqui.":** quem está em **Quem aparece nesta página** não tem horário para oferecer, como um profissional ou local desligado em **Ativo**. **Solução:** no menu **Reservas**, aba **Recursos**, confira se o recurso está **Ativo**, ou clique em **Editar** na página e escolha quem atende.

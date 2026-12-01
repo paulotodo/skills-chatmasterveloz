@@ -42,11 +42,13 @@ A diária não usa a grade de horários da aba **Horários**. Nas palavras da te
 
 ## Na Agenda de reservas
 
-Na **Nova reserva** de uma diária, a equipe escolhe **Entrada**, **Saída**, **Pessoas** e **Recurso**. O bloco **Estadia** mostra a conta antes de salvar, como *"3 noite(s) · total R$ 600,00 · entrada às 14:00, saída às 12:00"*.
+Na **Nova reserva** de uma diária, a equipe escolhe **Entrada**, **Saída**, **Pessoas** e **Recurso**, e pode anotar os hóspedes em **Adultos** e **Crianças**. O bloco **Estadia** mostra a conta antes de salvar, como *"3 noite(s) · total R$ 600,00 · entrada às 14:00, saída às 12:00"*.
 
 Na visão **Semana**, a estadia aparece em cada um dos dias dela, com as datas de entrada e de saída, como *18/11 → 21/11*.
 
 A diária não tem a opção **Repetir esta reserva**, e as ofertas por diária ficam fora dos pacotes.
+
+No **Gestor** da **Agenda de reservas**, a equipe acompanha o dia da pousada — as chegadas, os hospedados e as saídas —, registra a entrada e a saída do hóspede com um clique e vê o **Mapa do mês**, em que cada estadia forma uma faixa na linha da acomodação.
 
 ## Na página de reservas
 
@@ -63,5 +65,7 @@ Os avisos ao cliente aceitam `{{dataSaida}}` e `{{noites}}`. Acrescente as duas 
 > **O quarto está livre, mas a página não deixa escolher a data.** Confira os bloqueios do quarto no menu **Reservas**, aba **Bloqueios**, e se outra estadia ocupa aquela noite. Na diária, só os dois fecham uma data.
 >
 > **O cliente quer ficar mais noites do que a oferta permite.** A estadia é recusada fora do **Mínimo de noites** e do **Máximo de noites**. Ajuste os dois na oferta, no menu **Reservas**, aba **Ofertas**.
+>
+> **Onde registro que o hóspede chegou ou saiu?** No **Gestor** da **Agenda de reservas**: **Registrar entrada** na aba **Chegadas de hoje** e **Registrar saída** na aba **Hospedados**.
 >
 > **Preciso cadastrar horários para o quarto na aba Horários?** Não. A oferta por diária não usa a grade: basta o quarto em **Quem atende / onde**.

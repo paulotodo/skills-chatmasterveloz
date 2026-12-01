@@ -58,6 +58,10 @@ Bearer {seutokenaqui}
 
 ➡️ **“userId”:** ID do atendente.
 
+◽ **No lugar do `userId`, um rodízio:** troque o `userId` por `rodizioId`, o ID de um rodízio cadastrado. O atendimento do `ticketId` — ou, sem ele, o atendimento aberto mais recente do `contactId` — é distribuído com as regras do rodízio, e a oportunidade nasce com quem o recebeu. Sem ninguém disponível, ela nasce sem responsável. `userId` e `rodizioId` juntos são recusados.
+
+◽ **“forcar”:** só com `rodizioId`. `true` redistribui o atendimento que já tem dono; sem ele, o atendimento e a oportunidade ficam com quem já atendia.
+
 ➡️ **“name”:** nome da oportunidade.
 
 ◽ Sem este campo, o título vira **Oportunidade** seguido do número do ticket.

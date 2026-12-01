@@ -76,7 +76,7 @@ Não recomendado. Saudação sem motivo concreto é texto de relacionamento, e o
 
 ### Mensagem de Ausência do atendente
 
-Onde: ícone de pessoa no canto superior direito › **Perfil** › campo **Mensagem de Ausência**. Vale enquanto o status estiver **Ausente** e é enviada a cada mensagem do cliente: lembre o usuário de voltar o status ao retornar.
+Onde: menu **Minha conta › Perfil**, no canto direito da barra de cima › campo **Mensagem de Ausência**. Vale enquanto o status estiver **Ausente** (em **Offline**, não é enviada) e é enviada a cada mensagem do cliente: lembre o usuário de voltar o status ao retornar.
 
 ```
 Olá! Estou fora do computador agora e volto às [14h]. Pode deixar sua mensagem aqui que eu respondo assim que voltar. Se for urgente, fale com [canal alternativo].
@@ -343,7 +343,7 @@ Obrigado pela nota! O que mais pesou para você escolher esse número?
 
 ### Pesquisa nativa da plataforma (Avaliações)
 
-Onde: menu **Avaliações** › **Adicionar** (`references/docs/recursos/avaliacoes.md`). O atendente envia pelo botão **Resolver e Enviar Avaliação** (**Encerrar com avaliação** no pop-up de encerrar, pela nota de atualização de 20/11/2026), depois de ligar **Enviar Avaliações** em **Configurações › Opções › Automação**, seção **Avaliações** (`references/docs/recursos/avaliacoes-em-configuracoes.md`).
+Onde: menu **Avaliações** › **Adicionar** (`references/docs/recursos/avaliacoes.md`). O atendente envia pelo botão **Encerrar com avaliação**, na janela de encerrar o atendimento (o cliente recebe primeiro a despedida e, em seguida, a pergunta com as opções), depois de ligar **Enviar Avaliações** em **Configurações › Opções › Automação**, seção **Avaliações** (`references/docs/recursos/avaliacoes-em-configuracoes.md`).
 
 Campo **Mensagem de Avaliação**:
 

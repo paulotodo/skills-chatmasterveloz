@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/abrir-chat-por-link-personalizado
 - **Categoria:** Recursos
-- **Menu:** Chats / Tickets › Abrir Chat por Link Personalizado
+- **Menu:** Chats › Abrir Chat por Link Personalizado
 
 ---
 

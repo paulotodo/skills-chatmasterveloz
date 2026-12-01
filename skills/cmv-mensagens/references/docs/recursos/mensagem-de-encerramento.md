@@ -26,7 +26,7 @@
 >
 > ➡️ Se a despedida é obrigatória, opcional ou desligada, quem decide é o campo **Despedida ao encerrar** do atendente, do Setor e da Conexão de WhatsApp — e, por último, a empresa.
 >
-> ➡️ Na tela de chat, ao fechar um ticket, clique na opção **“Resolver Com Mensagem de Encerramento”**.
+> ➡️ Na tela de chat, ao encerrar um atendimento, clique em **Encerrar com despedida**.
 
 ## Como configurar a Mensagem de Encerramento
 
@@ -43,10 +43,10 @@ Fica no menu **Conexões**: edite a conexão e abra a aba **Mensagens**, campo *
 
 ### 💬 No Setor
 
-A mensagem do Setor dá aos atendimentos dele uma despedida própria — a do Financeiro diferente da do Suporte, por exemplo.
+A mensagem do Setor dá aos atendimentos dele uma despedida própria — a da Cobrança diferente da do Suporte, por exemplo.
 
 Fica no menu **Setores & Chatbot**: edite o Setor e abra a aba **Mensagens**, campo **Mensagem de despedida do setor**. Nas palavras da tela: *"Vale quando o atendente não tem a dele; sem nenhuma, vai a Mensagem de Finalização da conexão."*  
-- *Exemplo:* "O Financeiro agradece o seu contato! Seu atendimento foi encerrado."
+- *Exemplo:* "A Cobrança agradece o seu contato! Seu atendimento foi encerrado."
 
 ### 💬 No atendente
 
@@ -78,10 +78,13 @@ Nas palavras da tela: *"Vale a primeira que não segue: a do usuário, a do seto
 ## Como utilizar a Mensagem de Encerramento
 
 Na tela de chat, ao clicar para finalizar o atendimento, o sistema perguntará como você deseja encerrar:  
-- **"Resolver Sem Mensagem de Encerramento"**: O ticket é fechado silenciosamente (útil para mensagens de spam ou conversas que não exigem despedida).
-- **"Resolver Com Mensagem de Encerramento"**: O sistema fecha o ticket e dispara automaticamente a mensagem configurada (escolha sempre esta opção para um atendimento formal).
+- **Encerrar sem despedida**: O ticket é fechado silenciosamente (útil para mensagens de spam ou conversas que não exigem despedida).
+- **Encerrar com despedida**: O sistema fecha o ticket e dispara automaticamente a mensagem configurada (escolha sempre esta opção para um atendimento formal).
+- **Encerrar com avaliação**: O sistema envia a despedida, como no **Encerrar com despedida**, e em seguida a avaliação escolhida na janela, antes de fechar o ticket.
 
-⚠️ Quando a despedida é obrigatória para o atendimento — pela regra do atendente, do Setor, da Conexão ou da empresa —, o **Resolver Sem Mensagem de Encerramento** não aparece: o atendente só encerra com a mensagem de despedida. Com a regra da empresa, os encerramentos automáticos do sistema seguem como estão.
+Com as avaliações desligadas para a empresa, a janela se chama *Encerrando o atendimento!* e traz só as duas primeiras opções.
+
+⚠️ Quando a despedida é obrigatória para o atendimento — pela regra do atendente, do Setor, da Conexão ou da empresa —, o **Encerrar sem despedida** não aparece: o atendente só encerra com a mensagem de despedida. Com a regra da empresa, os encerramentos automáticos do sistema seguem como estão.
 
 > **[DUVIDAS]**
 >
@@ -91,7 +94,7 @@ Na tela de chat, ao clicar para finalizar o atendimento, o sistema perguntará c
 >
 > **Posso usar apenas a mensagem do atendente e apagar a da Conexão?** Não! Para que a mensagem do atendente funcione, o campo "Mensagem de conclusão" lá na Conexão **precisa** estar preenchido. A conexão precisa ter uma mensagem base para liberar a funcionalidade.
 >
-> **Por que o Resolver Sem Mensagem de Encerramento sumiu só nos atendimentos de um Setor?** Aquele Setor está com **Despedida ao encerrar** em **Sempre enviar a despedida (obrigatória)**. O mesmo acontece quando a regra obrigatória está no cadastro do atendente ou na Conexão de WhatsApp.
+> **Por que o Encerrar sem despedida sumiu só nos atendimentos de um Setor?** Aquele Setor está com **Despedida ao encerrar** em **Sempre enviar a despedida (obrigatória)**. O mesmo acontece quando a regra obrigatória está no cadastro do atendente ou na Conexão de WhatsApp.
 >
 > **Coloquei Nunca enviar despedida no atendente. O cliente recebe a despedida?** Não, mesmo com o Setor ou a Conexão em **Sempre enviar a despedida (obrigatória)**: vale a regra do atendente, a primeira que não segue.
 
@@ -99,8 +102,8 @@ Na tela de chat, ao clicar para finalizar o atendimento, o sistema perguntará c
 >
 > #### Erros Comuns
 >
-> **Deixar a mensagem da Conexão vazia e preencher só a do atendente:** O atendente tem uma mensagem no próprio cadastro, atende o cliente, clica em "Resolver Com Mensagem", mas o cliente não recebe nada. Isso acontece porque o administrador esqueceu de preencher o texto base no menu Conexões.
+> **Deixar a mensagem da Conexão vazia e preencher só a do atendente:** O atendente tem uma mensagem no próprio cadastro, atende o cliente, clica em **Encerrar com despedida**, mas o cliente não recebe nada. Isso acontece porque o administrador esqueceu de preencher o texto base no menu Conexões.
 >
-> **Clicar no botão errado por pressa:** O atendente clica instintivamente em "Resolver *Sem* Mensagem" para fechar o chat rápido. **Solução:** escolha **Sempre enviar a despedida (obrigatória)** em **Despedida ao encerrar** — no cadastro do atendente, do Setor ou da Conexão de WhatsApp — ou ligue a **Despedida obrigatória ao encerrar?** da empresa, no menu **Configurações  ›  Opções  ›  Atendimento**, seção **Atendimento e operador**: a opção sem mensagem deixa de aparecer.
+> **Clicar no botão errado por pressa:** O atendente clica instintivamente em **Encerrar sem despedida** para fechar o chat rápido. **Solução:** escolha **Sempre enviar a despedida (obrigatória)** em **Despedida ao encerrar** — no cadastro do atendente, do Setor ou da Conexão de WhatsApp — ou ligue a **Despedida obrigatória ao encerrar?** da empresa, no menu **Configurações  ›  Opções  ›  Atendimento**, seção **Atendimento e operador**: a opção sem mensagem deixa de aparecer.
 >
 > **Colocar perguntas na Mensagem de Encerramento:** Escrever textos como "Seu chamado foi encerrado, ficou alguma dúvida?". Se o cliente responder "Sim", o bot abrirá um *novo ticket* imediatamente, gerando retrabalho. A mensagem de encerramento deve ser uma afirmação final, sem instigar o cliente a continuar a conversa.

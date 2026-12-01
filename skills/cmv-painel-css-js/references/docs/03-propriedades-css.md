@@ -1,10 +1,10 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.293.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.325.0 -->
 
 # Propriedades que o CSS pode mandar
 
 Quase tudo aqui é só alvo de estilo, mas há um ponto em que o CSS **decide**:
 
-Formato: um título `###` por **Propriedade** (16 itens), com os campos Onde · O que faz abaixo.
+Formato: um título `###` por **Propriedade** (26 itens), com os campos Onde · O que faz abaixo.
 
 ### `--ticket-actions-visiveis`
 
@@ -55,6 +55,56 @@ Formato: um título `###` por **Propriedade** (16 itens), com os campos Onde · 
 
 - **Onde:** o mesmo cartão (ou `:root`, para todos)
 - **O que faz:** o fundo, a cor da borda e a sombra do cartão, sem `!important`. A plataforma nunca as define: sem elas, cada tipo usa as cores de sempre
+
+### `--flow-node-texto` · `--flow-node-corpo-fundo` · `--flow-node-item-fundo`
+
+- **Onde:** o cartão do bloco (`.custom-css-flow-node`), ou `:root`, para todos
+- **O que faz:** a cor do texto do título, do corpo e das linhas (Verdadeiro/Falso, opções); o fundo do corpo (`.custom-css-flow-node-corpo`); e o das linhas que têm fundo (`.custom-css-flow-node-item`). A plataforma nunca as define: sem elas, as cores de sempre de cada tipo — junto com a `--flow-node-fundo`, o bloco inteiro muda (30.299.0)
+
+### `--campo-fundo` · `--campo-borda` · `--campo-borda-hover` · `--campo-borda-foco` · `--campo-texto` · `--campo-rotulo`
+
+- **Onde:** `:root` (todas as telas) ou a raiz de uma tela
+- **O que faz:** os campos de todas as telas, sem depender de `.MuiOutlinedInput-root` nem de `!important`: o fundo e o contorno do campo (parado, com o mouse em cima e em uso), o texto digitado e o rótulo. O erro e o desabilitado continuam com as cores deles. Sem elas, as cores de sempre de cada tema (30.299.0)
+
+### `--dashboard-destaque-atencao` · `--dashboard-destaque-sucesso` · `--dashboard-destaque-info` · `--dashboard-destaque-neutro`
+
+- **Onde:** `:root` (ou o cartão, com `[data-destaque]`)
+- **O que faz:** as cores de destaque dos números e dos cartões das seções do Dashboard: âmbar `#f59e0b`, verde `#10b981`, ciano `#06b6d4` e cinza `#94a3b8` — as de hoje, como reserva (30.299.0)
+
+### `--section-header-titulo`
+
+- **Onde:** `.custom-css-section-header` (ou `:root`)
+- **O que faz:** a cor do título e do ícone das faixas das seções de Configurações. Sem ela, branco. Com `[data-faixa="clara"]`, só nas faixas claras (30.299.0)
+
+### `--campo-arredondamento`
+
+- **Onde:** `:root` (todas as telas) ou a raiz de uma tela
+- **O que faz:** o arredondamento da borda dos campos, sem `!important`. Sem ela, `4px` — ou o raio que a tela já usava (30.323.0)
+
+### `--tom-info-fundo` · `--tom-info-borda` · `--tom-info-texto` · `--tom-sucesso-*` · `--tom-erro-*` · `--tom-neutro-*`
+
+- **Onde:** `:root` (ou o elemento, com `[data-tom]`)
+- **O que faz:** as peças com fundo de aviso: a dica do Adicionar contato, a situação das contas de e-mail e os motivos dos Contatos duplicados. Sem elas, as cores claras de sempre no claro, e as do escuro no escuro (30.323.0)
+
+### `--superficie-previa`
+
+- **Onde:** `:root`
+- **O que faz:** a moldura das prévias: a do editor de modelo do Mail Marketing e o celular das Automações do Instagram. Sem ela, a clara de sempre no claro e `--mui-paper-2` no escuro (30.323.0)
+
+### `--dashboard-alerta-critico` · `--dashboard-alerta-atencao` · `--dashboard-alerta-info` (e `-fundo` em cada)
+
+- **Onde:** `:root` (ou o cartão, com `[data-alerta]`)
+- **O que faz:** a cor do selo, do ícone e do botão, e o fundo dos cartões de Alertas Ativos no Dashboard. Sem elas, as de sempre no claro e versões legíveis no escuro (30.323.0)
+
+### `--dashboard-destaque-economia` · `--dashboard-destaque-acima-da-media`
+
+- **Onde:** `:root`
+- **O que faz:** o valor da economia com o modo híbrido e o número do Ranking de Agentes acima da média do time. Sem elas, `#065f46` e `#c2410c` no claro, `#6ee7b7` e `#fdba74` no escuro (30.323.0)
+
+### `--ticket-preview-largura`
+
+- **Onde:** o cartão do ticket (`.custom-css-ticket-item`) ou `:root`
+- **O que faz:** a largura máxima da prévia da última mensagem (`.ticket-preview-text`). A mensagem vem inteira e o corte (com reticências) é do CSS, no fim da linha; sem ela, a linha toda (30.299.0)
 
 ### `--ticket-min-height`
 

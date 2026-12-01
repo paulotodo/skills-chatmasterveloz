@@ -40,7 +40,7 @@ Clique em **Transcrever Áudio**: a janela **Áudio Transcrito** mostra o texto 
 
 ## Os áudios enviados pela equipe
 
-Os áudios que a equipe envia ao cliente também ganham transcrição quando a empresa liga **Transcrever os áudios enviados pela equipe**, no menu **Configurações  ›  Opções  ›  Atendimento**, seção **Conversa**. A transcrição chega num balão **Transcrição do áudio**, logo abaixo do áudio, e fica só no painel, para a equipe ler: o cliente não a recebe.
+Os áudios que a equipe envia ao cliente também ganham transcrição quando a empresa liga **Transcrever os áudios enviados pela equipe**, no menu **Configurações  ›  Opções  ›  Atendimento**, seção **Conversa**. A transcrição aparece dentro do próprio balão do áudio, com o rótulo **Transcrição do áudio** e o texto logo abaixo do tocador, sem mensagem a mais na conversa. Ela fica só no painel, para a equipe ler: o cliente não a recebe.
 
 > **[DUVIDAS]**
 >
@@ -51,3 +51,5 @@ Os áudios que a equipe envia ao cliente também ganham transcrição quando a e
 > **Com a Ativar Transcrição de Áudio ligada, a IA do Setor entende o áudio do cliente?** Entende, no WhatsApp, no WebChat e no Chat Externo: a IA lê o texto da transcrição e responde ao que o cliente falou.
 >
 > **O cliente recebe a transcrição do áudio que o atendente enviou?** Não. Com **Transcrever os áudios enviados pela equipe** ligada, a transcrição fica só no painel, para a equipe ler.
+>
+> **Onde aparece a transcrição do áudio que o atendente enviou?** Dentro do próprio balão do áudio, com o rótulo **Transcrição do áudio** e o texto abaixo do tocador. Não entra uma mensagem a mais na conversa.

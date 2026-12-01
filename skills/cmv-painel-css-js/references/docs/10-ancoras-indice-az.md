@@ -1,10 +1,22 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.293.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.325.0 -->
 
-# Âncoras específicas, de A a Z (3358)
+# Âncoras específicas, de A a Z (3517)
 
 Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada área contém está em `09-ancoras-por-area.md`.
 
 - `.custom-css-abrir-leads-do-anuncio` — áreas: `RelatorioAnuncios`
+- `.custom-css-acompanhamento-front-proprio` — áreas: `AcompanhamentoDaOportunidade`
+- `.custom-css-acompanhamento-publico-dados` — áreas: `AcompanhamentoPublico`
+- `.custom-css-acompanhamento-publico-etapa` — áreas: `AcompanhamentoPublico`
+- `.custom-css-acompanhamento-publico-etapas` — áreas: `AcompanhamentoPublico`
+- `.custom-css-acompanhamento-publico-historico` — áreas: `AcompanhamentoPublico`
+- `.custom-css-acompanhamento-publico-linha` — áreas: `AcompanhamentoPublico`
+- `.custom-css-acompanhamento-publico-nao-encontrado` — áreas: `AcompanhamentoPublico`
+- `.custom-css-acompanhamento-publico-oportunidade` — áreas: `AcompanhamentoPublico`
+- `.custom-css-acompanhamento-publico-pagina-propria` — áreas: `AcompanhamentoPublico`
+- `.custom-css-acompanhamento-publico-passo` — áreas: `AcompanhamentoPublico`
+- `.custom-css-acompanhamento-publico-situacao` — áreas: `AcompanhamentoPublico`
+- `.custom-css-acompanhamento-publico-topo` — áreas: `AcompanhamentoPublico`
 - `.custom-css-agenda-dia-da-semana` — áreas: `Schedules`
 - `.custom-css-agenda-dia-numero` — áreas: `Schedules`
 - `.custom-css-agenda-dia` — áreas: `Schedules`
@@ -102,10 +114,23 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-atendimentos-paginacao` — áreas: `Atendimentos`
 - `.custom-css-atendimentos-par` — áreas: `Atendimentos`
 - `.custom-css-atendimentos-resumo` — áreas: `Atendimentos`
+- `.custom-css-atendimentos-rodape-motivo` — áreas: `Atendimentos`
+- `.custom-css-atendimentos-rodape-perdidas` — áreas: `Atendimentos`
 - `.custom-css-atendimentos-rodape-vendas` — áreas: `Atendimentos`
+- `.custom-css-atendimentos-selecao-quantidade` — áreas: `Atendimentos`
+- `.custom-css-atendimentos-selecao` — áreas: `Atendimentos`
+- `.custom-css-atendimentos-selecionar-pagina` — áreas: `Atendimentos`
+- `.custom-css-atendimentos-selecionar` — áreas: `Atendimentos`
 - `.custom-css-atendimentos-tabela` — áreas: `Atendimentos`
+- `.custom-css-atendimentos-tags-em-massa-andamento` — áreas: `Atendimentos`
+- `.custom-css-atendimentos-tags-em-massa-campo` — áreas: `Atendimentos`
+- `.custom-css-atendimentos-tags-em-massa-dica` — áreas: `Atendimentos`
+- `.custom-css-atendimentos-tags-em-massa-falhas` — áreas: `Atendimentos`
+- `.custom-css-atendimentos-tags-em-massa-resultado` — áreas: `Atendimentos`
+- `.custom-css-atendimentos-tags-em-massa-tag` — áreas: `Atendimentos`
 - `.custom-css-atendimentos-valor` — áreas: `Atendimentos`
 - `.custom-css-atendimentos-vazio` — áreas: `Atendimentos`
+- `.custom-css-atendimentos-venda-perdida` — áreas: `Atendimentos`
 - `.custom-css-atividade-descricao` — áreas: `AtividadesDaOportunidade`
 - `.custom-css-atividade-link` — áreas: `AtividadesDaOportunidade`
 - `.custom-css-atividade-mcp-abas` — áreas: `AtividadeDoMcp`
@@ -126,6 +151,15 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-atividades-form` — áreas: `AtividadesDaOportunidade`
 - `.custom-css-atividades-historico` — áreas: `AtividadesDaOportunidade`
 - `.custom-css-atividades` — áreas: `AtividadesDaOportunidade`
+- `.custom-css-autorizacao-do-supervisor-autorizar` — áreas: `JanelaDeAutorizacao`
+- `.custom-css-autorizacao-do-supervisor-aviso` — áreas: `JanelaDeAutorizacao`
+- `.custom-css-autorizacao-do-supervisor-codigo` — áreas: `JanelaDeAutorizacao`
+- `.custom-css-autorizacao-do-supervisor-explicacao` — áreas: `JanelaDeAutorizacao`
+- `.custom-css-autorizacao-do-supervisor-motivo` — áreas: `JanelaDeAutorizacao`
+- `.custom-css-autorizacao-do-supervisor-sem-supervisores` — áreas: `JanelaDeAutorizacao`
+- `.custom-css-autorizacao-do-supervisor-supervisor` — áreas: `JanelaDeAutorizacao`
+- `.custom-css-autorizacao-do-supervisor-titulo` — áreas: `JanelaDeAutorizacao`
+- `.custom-css-autorizacao-do-supervisor-voltar` — áreas: `JanelaDeAutorizacao`
 - `.custom-css-autorizar-mcp-acao` — áreas: `AutorizarMcp`
 - `.custom-css-autorizar-mcp-cartao` — áreas: `AutorizarMcp`
 - `.custom-css-autorizar-mcp-erro` — áreas: `AutorizarMcp`
@@ -182,6 +216,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-avisos-do-projeto-conexao` — áreas: `AvisosDoProjetoModal`
 - `.custom-css-avisos-do-projeto-etapa` — áreas: `AvisosDoProjetoModal`
 - `.custom-css-avisos-do-projeto-faltas` — áreas: `AvisosDoProjetoModal`
+- `.custom-css-avisos-do-projeto-variaveis-das-perguntas` — áreas: `AvisosDoProjetoModal`
 - `.custom-css-avisos-do-projeto-variaveis` — áreas: `AvisosDoProjetoModal`
 - `.custom-css-avisos-do-projeto-variavel` — áreas: `AvisosDoProjetoModal`
 - `.custom-css-balcao-ajuste-da-forma` — áreas: `Balcao`
@@ -203,11 +238,15 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-busca-contato-nome` — áreas: `OpcaoDoContatoComTags`
 - `.custom-css-busca-contato-opcao` — áreas: `OpcaoDoContatoComTags`
 - `.custom-css-busca-contato-tag` — áreas: `OpcaoDoContatoComTags`
+- `.custom-css-busca-global-atalho` — áreas: `BuscaGlobal`
 - `.custom-css-busca-global-botao` — áreas: `BuscaGlobal`
+- `.custom-css-busca-global-caixa` — áreas: `BuscaGlobal`
 - `.custom-css-busca-global-dica` — áreas: `BuscaGlobal`
 - `.custom-css-busca-global-grupo` — áreas: `BuscaGlobal`
 - `.custom-css-busca-global-inicio` — áreas: `BuscaGlobal`
 - `.custom-css-busca-global-lista` — áreas: `BuscaGlobal`
+- `.custom-css-busca-global-na-barra` — áreas: `BuscaGlobal`
+- `.custom-css-busca-global-papel` — áreas: `BuscaGlobal`
 - `.custom-css-busca-global-resultado` — áreas: `BuscaGlobal`
 - `.custom-css-busca-global-vazio` — áreas: `BuscaGlobal`
 - `.custom-css-busca-global` — áreas: `BuscaGlobal`
@@ -462,7 +501,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-composer-field` — áreas: `helpers`, `MessageInputCustom`, `MessageInputCustomHub`
 - `.custom-css-composer-figurinhas` — áreas: `MessageInputCustomHub`
 - `.custom-css-composer-forcar-hibrido` — áreas: `MessageInputCustomHub`
-- `.custom-css-composer` — áreas: `MessageInputCustom`, `MessageInputCustomHub`
+- `.custom-css-composer` — áreas: `helpers`, `MessageInputCustom`, `MessageInputCustomHub`
 - `.custom-css-compositor-travado` — áreas: `ConexaoPausada`
 - `.custom-css-conciliacao-conexoes` — áreas: `ConciliacaoConexoes`
 - `.custom-css-conexao-codigo-de-teste` — áreas: `WhatsAppModal`
@@ -693,6 +732,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-conta-meta` — áreas: `ContaMetaDaConexao`
 - `.custom-css-contact-avatar` — áreas: `ContactDrawer`, `TicketInfo`, `TicketListItemCustom`, `TicketListItemCustomGroup`
 - `.custom-css-contact-drawer` — áreas: `ContactDrawer`
+- `.custom-css-contact-modal-dica` — áreas: `ContactModal`
 - `.custom-css-contact-modal-fora-da-avaliacao` — áreas: `ContactModal`
 - `.custom-css-contact-modal-secao` — áreas: `ContactModal`
 - `.custom-css-contact-status` — áreas: `Contacts`
@@ -705,6 +745,8 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-contacts-coluna-email` — áreas: `Contacts`
 - `.custom-css-contacts-coluna-numero` — áreas: `Contacts`
 - `.custom-css-contacts-coluna-ultima-interacao` — áreas: `Contacts`
+- `.custom-css-contacts-duplicates-lid` — áreas: `ContactsDuplicates`
+- `.custom-css-contacts-duplicates-motivo` — áreas: `ContactsDuplicates`
 - `.custom-css-contacts-duplicates-search-clear` — áreas: `ContactsDuplicates`
 - `.custom-css-contacts-duplicates-search` — áreas: `ContactsDuplicates`
 - `.custom-css-contacts-email` — áreas: `Contacts`
@@ -788,11 +830,13 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-convidados-externos-ajuda` — áreas: `ConvidadosExternos`
 - `.custom-css-convidados-externos-confirma-remover` — áreas: `ConvidadosExternos`
 - `.custom-css-convidados-externos-convidar` — áreas: `ConvidadosExternos`
+- `.custom-css-convidados-externos-corpo` — áreas: `ConvidadosExternos`
 - `.custom-css-convidados-externos-form` — áreas: `ConvidadosExternos`
 - `.custom-css-convidados-externos-front-proprio` — áreas: `ConvidadosExternos`
 - `.custom-css-convidados-externos-linha` — áreas: `ConvidadosExternos`
 - `.custom-css-convidados-externos-lista` — áreas: `ConvidadosExternos`
 - `.custom-css-convidados-externos-pagina-propria` — áreas: `ConvidadosExternos`
+- `.custom-css-convidados-externos-rodape` — áreas: `ConvidadosExternos`
 - `.custom-css-convidados-externos-sem-vaga` — áreas: `ConvidadosExternos`
 - `.custom-css-convidados-externos-titulo` — áreas: `ConvidadosExternos`
 - `.custom-css-convidados-externos-uso` — áreas: `ConvidadosExternos`
@@ -905,6 +949,11 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-dash-card` — áreas: `DashboardNew`, `Pipeline`
 - `.custom-css-dashboard-abandono-numero` — áreas: `Dashboard`
 - `.custom-css-dashboard-abandono` — áreas: `Dashboard`
+- `.custom-css-dashboard-acoes` — áreas: `DashboardNew`
+- `.custom-css-dashboard-alerta-acao` — áreas: `Dashboard`
+- `.custom-css-dashboard-alerta-contagem` — áreas: `Dashboard`
+- `.custom-css-dashboard-alerta-selo` — áreas: `Dashboard`
+- `.custom-css-dashboard-alerta` — áreas: `Dashboard`
 - `.custom-css-dashboard-alertas` — áreas: `Dashboard`
 - `.custom-css-dashboard-api-oficial-cartao` — áreas: `Dashboard`
 - `.custom-css-dashboard-api-oficial-partes` — áreas: `Dashboard`
@@ -1042,12 +1091,14 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-editor-de-imagem-texto-pronto` — áreas: `EditorDeImagem`
 - `.custom-css-editor-de-imagem-texto` — áreas: `EditorDeImagem`
 - `.custom-css-editor-de-imagem-topo` — áreas: `EditorDeImagem`
+- `.custom-css-editor-texto-rico-caixa` — áreas: `TextoRico`
 - `.custom-css-editor-texto-rico-mencoes` — áreas: `TextoRico`
 - `.custom-css-editor-texto-rico` — áreas: `TextoRico`
 - `.custom-css-email-account-enderecos` — áreas: `EmailAccountModal`
 - `.custom-css-email-account-imagem-escolher` — áreas: `ImagemDaContaDeEmail`
 - `.custom-css-email-account-imagem-tirar` — áreas: `ImagemDaContaDeEmail`
 - `.custom-css-email-account-imagem` — áreas: `ImagemDaContaDeEmail`
+- `.custom-css-email-account-situacao` — áreas: `EmailAccountsSection`
 - `.custom-css-email-conta-imagem` — áreas: `ImagemDaContaDeEmail`
 - `.custom-css-emails-busca-so-trazidos` — áreas: `Emails`
 - `.custom-css-emails-busca-trazer-anteriores` — áreas: `Emails`
@@ -1090,7 +1141,12 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-encerramento-etapa` — áreas: `EncerramentoComVenda`
 - `.custom-css-encerramento-etapas` — áreas: `EncerramentoComVenda`
 - `.custom-css-encerramento-observacao` — áreas: `EncerramentoComVenda`
+- `.custom-css-encerramento-perda-motivo` — áreas: `EncerramentoComVenda`
+- `.custom-css-encerramento-perda-sugestao` — áreas: `EncerramentoComVenda`
+- `.custom-css-encerramento-perda-sugestoes` — áreas: `EncerramentoComVenda`
+- `.custom-css-encerramento-perda` — áreas: `EncerramentoComVenda`
 - `.custom-css-encerramento-proximo` — áreas: `EncerramentoComVenda`
+- `.custom-css-encerramento-resumo-perda` — áreas: `EncerramentoComVenda`
 - `.custom-css-encerramento-resumo-valor` — áreas: `EncerramentoComVenda`
 - `.custom-css-encerramento-resumo` — áreas: `EncerramentoComVenda`
 - `.custom-css-encerramento-rodape` — áreas: `EncerramentoComVenda`
@@ -1102,6 +1158,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-encerramento-tag-nome` — áreas: `EncerramentoComVenda`
 - `.custom-css-encerramento-tag-tipo` — áreas: `EncerramentoComVenda`
 - `.custom-css-encerramento-tag-valor` — áreas: `EncerramentoComVenda`
+- `.custom-css-encerramento-tag-venda-perdida` — áreas: `EncerramentoComVenda`
 - `.custom-css-encerramento-tag` — áreas: `EncerramentoComVenda`
 - `.custom-css-encerramento-tags` — áreas: `EncerramentoComVenda`
 - `.custom-css-encerramento-valor` — áreas: `EncerramentoComVenda`
@@ -1330,7 +1387,15 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-gerar-proposta-origem` — áreas: `GerarPropostaDialog`
 - `.custom-css-gerar-proposta-pronta` — áreas: `GerarPropostaDialog`
 - `.custom-css-gerar-proposta-texto` — áreas: `GerarPropostaDialog`
+- `.custom-css-gestao-aplicar` — áreas: `GestaoDeAtendimentos`
+- `.custom-css-gestao-confirmar` — áreas: `GestaoDeAtendimentos`
+- `.custom-css-gestao-filtrar` — áreas: `GestaoDeAtendimentos`
+- `.custom-css-gestao-linha` — áreas: `GestaoDeAtendimentos`
+- `.custom-css-gestao-mais` — áreas: `GestaoDeAtendimentos`
+- `.custom-css-gestao-pulados` — áreas: `GestaoDeAtendimentos`
 - `.custom-css-gestao-setor-chip` — áreas: `GestaoDeAtendimentos`
+- `.custom-css-gestao-so-a-pagina` — áreas: `GestaoDeAtendimentos`
+- `.custom-css-gestao-todos` — áreas: `GestaoDeAtendimentos`
 - `.custom-css-google-analytics-ajuda` — áreas: `Settings`
 - `.custom-css-google-analytics-paginas` — áreas: `Settings`
 - `.custom-css-google-analytics-salvar` — áreas: `Settings`
@@ -1390,6 +1455,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-guia-mcp-webhook-exemplo` — áreas: `GuiaDoMcp`
 - `.custom-css-gupshup-instrucoes` — áreas: `GupshupModal`
 - `.custom-css-gupshup-url` — áreas: `GupshupModal`
+- `.custom-css-historico-pedido-cancelamento-autorizado-por` — áreas: `PedidosDoContato`
 - `.custom-css-historico-pedido-cancelamento` — áreas: `PedidosDoContato`
 - `.custom-css-horario-chave-do-dia` — áreas: `SchedulesForm`
 - `.custom-css-horario-local-da-faixa` — áreas: `HorarioSemanalDeTrabalho`
@@ -1572,13 +1638,34 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-link-na-bio-aviso-subpagina` — áreas: `LinkNaBio`
 - `.custom-css-link-na-bio-botao` — áreas: `LinkNaBio`
 - `.custom-css-link-na-bio-botoes` — áreas: `LinkNaBio`
-- `.custom-css-link-na-bio-cliques` — áreas: `LinkNaBio`
+- `.custom-css-link-na-bio-cliques` — áreas: `MetricasDoLinkNaBio`
 - `.custom-css-link-na-bio-codigo` — áreas: `LinkNaBio`
 - `.custom-css-link-na-bio-cores` — áreas: `LinkNaBio`
 - `.custom-css-link-na-bio-enviar-foto` — áreas: `LinkNaBio`
 - `.custom-css-link-na-bio-estilo-padrao` — áreas: `LinkNaBio`
 - `.custom-css-link-na-bio-estilo` — áreas: `LinkNaBio`
 - `.custom-css-link-na-bio-foto-atual` — áreas: `LinkNaBio`
+- `.custom-css-link-na-bio-metricas-agrupar` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas-calor` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas-celula` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas-credito` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas-dispositivo` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas-dispositivos` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas-filtros` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas-grafico` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas-horarios` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas-locais` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas-local` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas-numero` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas-origem` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas-origens` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas-pagina` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas-periodo` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas-picos` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas-tabela` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas-vazio` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas-ver-tabela` — áreas: `MetricasDoLinkNaBio`
+- `.custom-css-link-na-bio-metricas` — áreas: `MetricasDoLinkNaBio`
 - `.custom-css-link-na-bio-nova-pagina` — áreas: `LinkNaBio`
 - `.custom-css-link-na-bio-nova-principal` — áreas: `LinkNaBio`
 - `.custom-css-link-na-bio-nova-subpagina` — áreas: `LinkNaBio`
@@ -1691,6 +1778,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-mail-marketing-menu-de-blocos` — áreas: `MailMarketingModeloEditor`
 - `.custom-css-mail-marketing-modelos` — áreas: `MailMarketing`
 - `.custom-css-mail-marketing-motivo` — áreas: `MailMarketingRelatorio`
+- `.custom-css-mail-marketing-previa-moldura` — áreas: `MailMarketingModeloEditor`
 - `.custom-css-mail-marketing-previa` — áreas: `MailMarketingModeloEditor`
 - `.custom-css-mail-marketing-progresso` — áreas: `MailMarketingRelatorio`
 - `.custom-css-mail-marketing-teste` — áreas: `MailMarketingCampanhaModal`, `MailMarketingModeloEditor`
@@ -1746,7 +1834,12 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-mensagem-reenvio` — áreas: `MessagesList`
 - `.custom-css-mensagem-transcricao` — áreas: `MessagesList`
 - `.custom-css-menu-busca-resultados` — áreas: `layout`
-- `.custom-css-menu-busca-vazia` — áreas: `layout`
+- `.custom-css-menu-busca-sistema-buscando` — áreas: `BuscaGlobal`
+- `.custom-css-menu-busca-sistema-grupo` — áreas: `BuscaGlobal`
+- `.custom-css-menu-busca-sistema-resultado` — áreas: `BuscaGlobal`
+- `.custom-css-menu-busca-sistema` — áreas: `BuscaGlobal`
+- `.custom-css-menu-busca-vazia` — áreas: `BuscaGlobal`
+- `.custom-css-menu-busca-ver-tudo` — áreas: `BuscaGlobal`
 - `.custom-css-menu-busca` — áreas: `layout`
 - `.custom-css-menu-chamada-fundo` — áreas: `Chamada`
 - `.custom-css-menu-conexoes-acoes` — áreas: `Connections`
@@ -1788,6 +1881,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-meu-dia-atalho` — áreas: `MeuDia`
 - `.custom-css-meu-dia-atalhos` — áreas: `MeuDia`
 - `.custom-css-meu-dia-atualizar` — áreas: `MeuDia`
+- `.custom-css-meu-dia-da-equipe` — áreas: `MeuDia`
 - `.custom-css-meu-dia-mencao` — áreas: `MeuDia`
 - `.custom-css-meu-dia-mencoes` — áreas: `MeuDia`
 - `.custom-css-meu-dia-nova-tarefa` — áreas: `MeuDia`
@@ -1798,9 +1892,13 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-meu-dia-oportunidades` — áreas: `MeuDia`
 - `.custom-css-meu-dia-prioridade` — áreas: `MeuDia`
 - `.custom-css-meu-dia-resumo` — áreas: `MeuDia`
+- `.custom-css-meu-dia-tarefa-contato` — áreas: `MeuDia`
+- `.custom-css-meu-dia-tarefa-oportunidade` — áreas: `MeuDia`
+- `.custom-css-meu-dia-tarefa-projeto` — áreas: `MeuDia`
 - `.custom-css-meu-dia-tarefa` — áreas: `MeuDia`
 - `.custom-css-meu-dia-tarefas` — áreas: `MeuDia`
 - `.custom-css-meu-dia-vazio` — áreas: `MeuDia`
+- `.custom-css-meu-dia-ver-dia-de` — áreas: `MeuDia`
 - `.custom-css-meu-dia-ver-todas` — áreas: `MeuDia`
 - `.custom-css-meus-numeros-comparacao` — áreas: `MeusNumeros`
 - `.custom-css-meus-numeros-numero` — áreas: `MeusNumeros`
@@ -1882,6 +1980,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-notification-banner` — áreas: `PushPermissionBanner`
 - `.custom-css-opcao-conexoes-do-encaminhamento` — áreas: `Settings`
 - `.custom-css-opcao-despedida-obrigatoria` — áreas: `Settings`
+- `.custom-css-opcao-espiar-ajuda` — áreas: `Settings`
 - `.custom-css-opcao-ia-confirma-pedido` — áreas: `Settings`
 - `.custom-css-opcao-ia-link-de-pagamento` — áreas: `Settings`
 - `.custom-css-opcao-ia-vende-no-pdv` — áreas: `Settings`
@@ -1893,8 +1992,21 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-oportunidade-aba-historico` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-abas` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-acoes-do-topo` — áreas: `OportunidadesModal`
+- `.custom-css-oportunidade-acompanhamento-abrir` — áreas: `AcompanhamentoDaOportunidade`
+- `.custom-css-oportunidade-acompanhamento-cancelar-revogacao` — áreas: `AcompanhamentoDaOportunidade`
+- `.custom-css-oportunidade-acompanhamento-confirma-revogar` — áreas: `AcompanhamentoDaOportunidade`
+- `.custom-css-oportunidade-acompanhamento-confirmar-revogacao` — áreas: `AcompanhamentoDaOportunidade`
+- `.custom-css-oportunidade-acompanhamento-copiar` — áreas: `AcompanhamentoDaOportunidade`
+- `.custom-css-oportunidade-acompanhamento-gerar` — áreas: `AcompanhamentoDaOportunidade`
+- `.custom-css-oportunidade-acompanhamento-link` — áreas: `AcompanhamentoDaOportunidade`
+- `.custom-css-oportunidade-acompanhamento-mostra-valor` — áreas: `AcompanhamentoDaOportunidade`
+- `.custom-css-oportunidade-acompanhamento-pagina-propria` — áreas: `AcompanhamentoDaOportunidade`
+- `.custom-css-oportunidade-acompanhamento-revogar` — áreas: `AcompanhamentoDaOportunidade`
+- `.custom-css-oportunidade-acompanhamento-visto` — áreas: `AcompanhamentoDaOportunidade`
+- `.custom-css-oportunidade-acompanhamento` — áreas: `AcompanhamentoDaOportunidade`
 - `.custom-css-oportunidade-agrupar-por-cobranca` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-alterar-conexao` — áreas: `OportunidadesModal`
+- `.custom-css-oportunidade-alterar-contato` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-anexos` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-btn-excluir` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-btn-fechar` — áreas: `OportunidadesModal`
@@ -1906,6 +2018,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-oportunidade-campos-livres-titulo` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-campos-livres` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-cancelar-conexao` — áreas: `OportunidadesModal`
+- `.custom-css-oportunidade-cancelar-contato` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-card-contato` — áreas: `Oportunidades`
 - `.custom-css-oportunidade-card-funil` — áreas: `Oportunidades`
 - `.custom-css-oportunidade-card-icone` — áreas: `Oportunidades`
@@ -1917,6 +2030,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-oportunidade-comentarios-lateral` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-comentarios` — áreas: `ComentariosDaOportunidade`
 - `.custom-css-oportunidade-confirmar-conexao` — áreas: `OportunidadesModal`
+- `.custom-css-oportunidade-confirmar-contato` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-data-alterar` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-data-do-fechamento` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-data-resumo` — áreas: `OportunidadesModal`
@@ -1928,6 +2042,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-oportunidade-item` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-lado-a-lado` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-nova-conexao` — áreas: `OportunidadesModal`
+- `.custom-css-oportunidade-novo-contato` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-origem` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-produto-item` — áreas: `ProdutosDaOportunidade`
 - `.custom-css-oportunidade-produtos-itens` — áreas: `ProdutosDaOportunidade`
@@ -1945,6 +2060,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-oportunidade-responsavel` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-tabela-dos-itens` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-troca-de-conexao` — áreas: `OportunidadesModal`
+- `.custom-css-oportunidade-troca-de-contato` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-unidade-chip` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-unidades-ajuda` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-unidades-limpar` — áreas: `OportunidadesModal`
@@ -1968,6 +2084,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-origem-do-link-na-bio-botao` — áreas: `OrigemDoLinkNaBio`
 - `.custom-css-origem-do-link-na-bio-quando` — áreas: `OrigemDoLinkNaBio`
 - `.custom-css-origem-do-link-na-bio` — áreas: `OrigemDoLinkNaBio`
+- `.custom-css-page-acompanhamento-publico` — áreas: `AcompanhamentoPublico`
 - `.custom-css-page-answer-from-ia` — áreas: `AnswerFromIASettings`
 - `.custom-css-page-assistente` — áreas: `Assistente`
 - `.custom-css-page-atividade-do-mcp` — áreas: `AtividadeDoMcp`
@@ -2012,6 +2129,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-page-reservas-agenda` — áreas: `ReservasAgenda`
 - `.custom-css-page-reservas-publica` — áreas: `ReservasPublica`
 - `.custom-css-page-reservas` — áreas: `Reservas`
+- `.custom-css-page-roteiros-dos-eventos` — áreas: `RoteirosDosEventos`
 - `.custom-css-page-sala-convidado` — áreas: `SalaDoConvidado`
 - `.custom-css-page-servicos-agenda-publica` — áreas: `ServicosAgendaPublica`
 - `.custom-css-page-servicos-agendamento-publico` — áreas: `ServicosAgendamentoPublico`
@@ -2049,6 +2167,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-parcelas-plano` — áreas: `ParcelasDoProjeto`
 - `.custom-css-parcelas-resumo` — áreas: `ParcelasDoProjeto`
 - `.custom-css-pedido-ajuste-da-forma` — áreas: `PedidoDoPdvModal`
+- `.custom-css-pedido-cancelamento-autorizado-por` — áreas: `PedidoDoPdvModal`
 - `.custom-css-pedido-cancelamento` — áreas: `PedidoDoPdvModal`
 - `.custom-css-pedido-confirmar-so-o-link` — áreas: `PedidoDoPdvModal`
 - `.custom-css-pedido-pdv-cep` — áreas: `PedidoDoPdvModal`
@@ -2222,6 +2341,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-projeto-modelo-etapa-descricao` — áreas: `ProjetoModelosModal`
 - `.custom-css-projeto-modelo-etapa` — áreas: `ProjetoModelosModal`
 - `.custom-css-projeto-modelo-ocultar-valor` — áreas: `ProjetoModelosModal`
+- `.custom-css-projeto-modelo-preco` — áreas: `ProjetoModelosModal`
 - `.custom-css-projeto-modelo-produtos-ajuda` — áreas: `ProjetoModelosModal`
 - `.custom-css-projeto-modelo-produtos` — áreas: `ProjetoModelosModal`
 - `.custom-css-projeto-modelo-responsavel` — áreas: `ProjetoModelosModal`
@@ -2267,6 +2387,8 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-projetos-visao` — áreas: `Projetos`
 - `.custom-css-prompt-agente-desligado` — áreas: `PromptModal`
 - `.custom-css-prompt-excluir-em-uso` — áreas: `Prompts`
+- `.custom-css-prompt-interpreta-arquivos-ajuda` — áreas: `PromptModal`
+- `.custom-css-prompt-interpreta-arquivos` — áreas: `PromptModal`
 - `.custom-css-prompt-modelo-do-provedor` — áreas: `GPTModel`
 - `.custom-css-prompts-cartao` — áreas: `Prompts`
 - `.custom-css-prompts-titulo` — áreas: `Prompts`
@@ -2277,6 +2399,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-proposta-config-pronta` — áreas: `PropostaConfigModal`
 - `.custom-css-proposta-config-prontas` — áreas: `PropostaConfigModal`
 - `.custom-css-proposta-config-remover-pronta` — áreas: `PropostaConfigModal`
+- `.custom-css-proposta-enviar-com-link` — áreas: `Propostas`
 - `.custom-css-proposta-publica-aceitar` — áreas: `PropostaPublica`
 - `.custom-css-proposta-publica-acoes` — áreas: `PropostaPublica`
 - `.custom-css-proposta-publica-apresentacao` — áreas: `PropostaPublica`
@@ -2430,6 +2553,8 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-quickmessage-favorita` — áreas: `QuickMessages`
 - `.custom-css-rastreio-front-proprio` — áreas: `Settings`
 - `.custom-css-rastreio-pagina-propria` — áreas: `Rastreio`
+- `.custom-css-rating-close-corpo` — áreas: `TicketActionButtonsCustom`, `TicketActionButtonsCustomMobile`
+- `.custom-css-rating-close-titulo` — áreas: `TicketActionButtonsCustom`, `TicketActionButtonsCustomMobile`
 - `.custom-css-ratings-report-resposta-pergunta` — áreas: `RatingsReport`
 - `.custom-css-ratings-report-resposta-texto` — áreas: `RatingsReport`
 - `.custom-css-ratings-report-resposta` — áreas: `RatingsReport`
@@ -2449,12 +2574,20 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-regra-editor-condicao` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regra-editor-contatos` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regra-editor-corpo` — áreas: `RegrasDoQuadroModal`
+- `.custom-css-regra-editor-destino-aguardando-rotulo` — áreas: `RegrasDoQuadroModal`
+- `.custom-css-regra-editor-destino-aguardando` — áreas: `RegrasDoQuadroModal`
+- `.custom-css-regra-editor-destino-atendimento-rotulo` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regra-editor-destino` — áreas: `RegrasDoQuadroModal`
+- `.custom-css-regra-editor-destinos-por-fase` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regra-editor-falta` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regra-editor-minutos` — áreas: `RegrasDoQuadroModal`
+- `.custom-css-regra-editor-nao-mover-na-fase` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regra-editor-nome` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regra-editor-palavras` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regra-editor-pessoas` — áreas: `RegrasDoQuadroModal`
+- `.custom-css-regra-editor-respeita-manual` — áreas: `RegrasDoQuadroModal`
+- `.custom-css-regra-editor-sem-coluna-aguardando` — áreas: `RegrasDoQuadroModal`
+- `.custom-css-regra-editor-sem-coluna-atendimento` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regra-editor-sem-destino` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regra-editor-tipo` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regra-editor-titulo` — áreas: `RegrasDoQuadroModal`
@@ -2465,6 +2598,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-regras-quadro-aba-minhas` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regras-quadro-abas` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regras-quadro-ajuda-equipe` — áreas: `RegrasDoQuadroModal`
+- `.custom-css-regras-quadro-ajuda-webhook` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regras-quadro-ajuda` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regras-quadro-btn-ativa` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regras-quadro-btn-descer` — áreas: `RegrasDoQuadroModal`
@@ -2482,6 +2616,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-regras-quadro-lista-minhas` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regras-quadro-regra-condicoes` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regras-quadro-regra-desligada` — áreas: `RegrasDoQuadroModal`
+- `.custom-css-regras-quadro-regra-destino-aguardando` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regras-quadro-regra-destino` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regras-quadro-regra-nome` — áreas: `RegrasDoQuadroModal`
 - `.custom-css-regras-quadro-regra-trava` — áreas: `RegrasDoQuadroModal`
@@ -2808,6 +2943,17 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-roteiro-novo` — áreas: `RoteiroDoProjeto`
 - `.custom-css-roteiro-pagina-propria` — áreas: `RoteiroDoProjeto`
 - `.custom-css-roteiro-situacao` — áreas: `RoteiroDoProjeto`
+- `.custom-css-roteiros-dos-eventos-aba` — áreas: `RoteirosDosEventos`
+- `.custom-css-roteiros-dos-eventos-abas` — áreas: `RoteirosDosEventos`
+- `.custom-css-roteiros-dos-eventos-abrir-projeto` — áreas: `RoteirosDosEventos`
+- `.custom-css-roteiros-dos-eventos-atrasados` — áreas: `RoteirosDosEventos`
+- `.custom-css-roteiros-dos-eventos-evento` — áreas: `RoteirosDosEventos`
+- `.custom-css-roteiros-dos-eventos-fora-do-plano` — áreas: `RoteirosDosEventos`
+- `.custom-css-roteiros-dos-eventos-proximo` — áreas: `RoteirosDosEventos`
+- `.custom-css-roteiros-dos-eventos-quando` — áreas: `RoteirosDosEventos`
+- `.custom-css-roteiros-dos-eventos-roteiro` — áreas: `RoteirosDosEventos`
+- `.custom-css-roteiros-dos-eventos-vazio` — áreas: `RoteirosDosEventos`
+- `.custom-css-roteiros-dos-eventos-ver` — áreas: `RoteirosDosEventos`
 - `.custom-css-sala-convidado-aguardando-anfitriao` — áreas: `SalaDoConvidado`
 - `.custom-css-sala-convidado-aguardando` — áreas: `SalaDoConvidado`
 - `.custom-css-sala-convidado-cartao` — áreas: `SalaDoConvidado`
@@ -2904,6 +3050,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-servicos-configuracao-aprovacao-pelo-link` — áreas: `Servicos`
 - `.custom-css-servicos-configuracao-aprovacao` — áreas: `Servicos`
 - `.custom-css-servicos-configuracao-numero` — áreas: `Servicos`
+- `.custom-css-servicos-configuracao-padroes` — áreas: `Servicos`
 - `.custom-css-servicos-configuracao-pagamento` — áreas: `Servicos`
 - `.custom-css-servicos-configuracao-pagina-da-ordem` — áreas: `Servicos`
 - `.custom-css-servicos-configuracao-salvar` — áreas: `Servicos`
@@ -3072,11 +3219,15 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-settings-menu-item` — áreas: `SettingsCustom`
 - `.custom-css-settings-menu` — áreas: `SettingsCustom`
 - `.custom-css-settings-meus-numeros` — áreas: `Settings`
+- `.custom-css-settings-modosenha-ajuda` — áreas: `Settings`
 - `.custom-css-settings-notificacao-externa` — áreas: `Settings`
 - `.custom-css-settings-notificacao-resumo` — áreas: `Settings`
+- `.custom-css-settings-opcao-ajuda` — áreas: `Settings`
+- `.custom-css-settings-opcao` — áreas: `Settings`
 - `.custom-css-settings-plataforma-grupo` — áreas: `Settings`
 - `.custom-css-settings-precos-api-oficial` — áreas: `Settings`
 - `.custom-css-settings-reenvio-do-encerramento` — áreas: `Settings`
+- `.custom-css-settings-reenvio-do-modelo-da-api` — áreas: `Settings`
 - `.custom-css-settings-sala-propria-do-convidado` — áreas: `Settings`
 - `.custom-css-settings-sala-propria-endereco` — áreas: `Settings`
 - `.custom-css-settings-sala-propria-modelo` — áreas: `Settings`
@@ -3135,6 +3286,9 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-tag-venda-conta-como-venda` — áreas: `TagModal`
 - `.custom-css-tag-venda-obrigatorio` — áreas: `TagModal`
 - `.custom-css-tag-venda-pedir-valor` — áreas: `TagModal`
+- `.custom-css-tag-venda-perdida-motivo-obrigatorio` — áreas: `TagModal`
+- `.custom-css-tag-venda-perdida-motivos` — áreas: `TagModal`
+- `.custom-css-tag-venda-perdida` — áreas: `TagModal`
 - `.custom-css-tag-venda` — áreas: `TagModal`
 - `.custom-css-tags-stats-toggle` — áreas: `TagsStats`
 - `.custom-css-tags-stats` — áreas: `TagsStats`
@@ -3233,9 +3387,10 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-ticket-files-resumo` — áreas: `TicketFilesModal`
 - `.custom-css-ticket-files-visualizador` — áreas: `TicketFilesModal`
 - `.custom-css-ticket-header` — áreas: `TicketHeader`
-- `.custom-css-ticket-info-avatar` — áreas: `TicketInfo`
+- `.custom-css-ticket-info-abaixo-do-operador` — áreas: `TicketInfo`
+- `.custom-css-ticket-info-avatar` — áreas: `BarraDeAcoes`, `TicketInfo`
 - `.custom-css-ticket-info-nome` — áreas: `TicketInfo`
-- `.custom-css-ticket-info` — áreas: `TicketInfo`
+- `.custom-css-ticket-info` — áreas: `BarraDeAcoes`, `TicketInfo`
 - `.custom-css-ticket-item` — áreas: `TicketListItemCustom`, `TicketListItemCustomGroup`
 - `.custom-css-ticket-list` — áreas: `TicketsListCustom`, `TicketsListGroup`
 - `.custom-css-ticket-presence` — áreas: `TicketInfo`
@@ -3290,11 +3445,15 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-usuario-campo-extra-2-rotulo` — áreas: `CamposExtras`
 - `.custom-css-usuario-campo-extra-2` — áreas: `CamposExtras`
 - `.custom-css-usuario-campos-extras` — áreas: `CamposExtras`
+- `.custom-css-usuario-codigo-de-autorizacao` — áreas: `UserModal`
 - `.custom-css-usuario-freelancer` — áreas: `UserModal`
+- `.custom-css-usuario-pode-cancelar-pedidos` — áreas: `UserModal`
+- `.custom-css-usuario-pode-cancelar-reservas` — áreas: `UserModal`
 - `.custom-css-usuario-pode-espiar` — áreas: `UserModal`
 - `.custom-css-usuario-pode-iniciar-atendimentos` — áreas: `UserModal`
 - `.custom-css-usuario-quadros-ajuda-gestao` — áreas: `UserModal`
 - `.custom-css-usuario-ver-ranking` — áreas: `UserModal`
+- `.custom-css-ver-pedido-cancelamento-autorizado-por` — áreas: `VerPedidoDoPainel`
 - `.custom-css-ver-pedido-cancelamento` — áreas: `VerPedidoDoPainel`
 - `.custom-css-ver-pedido-cep` — áreas: `VerPedidoDoPainel`
 - `.custom-css-ver-pedido-cidade` — áreas: `VerPedidoDoPainel`

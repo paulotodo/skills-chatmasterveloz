@@ -25,11 +25,13 @@ O supervisor e o atendente não têm a seção nas Opções nem os botões que a
 
 ➡️ **Cada acesso age como o usuário dono dele.** O assistente vê e faz o que essa pessoa vê e faz no painel. O acesso do administrador alcança os atendimentos da empresa; o do atendente, só os dele. Num atendimento de outra pessoa, o assistente do atendente recebe *"Atendimento não encontrado, ou fora do que o usuário deste token enxerga."*
 
-➡️ **O perfil também decide as ferramentas.** O assistente do administrador tem todas. O do supervisor não cria nem mexe em Conexões, não monta fluxos e não altera Setores, tags, respostas rápidas nem as permissões da equipe. O do atendente, além disso, não consulta Conexões, fluxos, Setores, tags nem webhooks.
+➡️ **O perfil também decide as ferramentas.** O assistente do administrador tem todas. O do supervisor não cria nem mexe em Conexões, não monta fluxos e não altera Setores, tags, respostas rápidas, os usuários nem as permissões da equipe. O do atendente, além disso, não consulta Conexões, fluxos, Setores, tags nem webhooks.
 
 ➡️ **Acesso Limitado.** O atendente com **Acesso Limitado** no cadastro fica com ainda menos ferramentas de consulta.
 
 ➡️ **Só ler vale por cima do perfil.** O acesso que só lê não envia nem altera nada, qualquer que seja o perfil da pessoa.
+
+➡️ **O assistente sabe o que o acesso permite.** Ao conectar, o assistente recebe instruções que seguem o acesso. O que só lê é avisado de que só consulta (*"Este token só lê (não tem o "Pode agir")…"*), e as ações não aparecem para ele; o que pode agir é avisado de que também responde clientes e cuida dos cadastros (*"Este token lê e também age (tem o "Pode agir")…"*).
 
 ➡️ **Usuário desativado.** A tela avisa que, com o usuário desativado, o token dele para de valer na hora.
 
@@ -43,4 +45,6 @@ O supervisor e o atendente não têm a seção nas Opções nem os botões que a
 >
 > **Por que o assistente do atendente não acha um atendimento que eu, administrador, vejo?** Porque o acesso age como o atendente: ele alcança os atendimentos do atendente, como no painel dele.
 >
-> **O assistente do supervisor não consegue criar uma Conexão. Falta configurar algo?** Não. Criar e mexer em Conexões, montar fluxos e mudar Setores, tags e permissões são ferramentas só do acesso do administrador.
+> **O assistente do supervisor não consegue criar uma Conexão. Falta configurar algo?** Não. Criar e mexer em Conexões, montar fluxos e mudar Setores, tags, usuários e permissões são ferramentas só do acesso do administrador.
+>
+> **O assistente do MCP sabe que o token dele só lê?** Sim. Ao conectar, as instruções que o assistente recebe dizem se o token só lê ou se também pode agir, e o token que só lê não recebe as ferramentas de ação.

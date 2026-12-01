@@ -44,9 +44,9 @@ O quadro lembra, neste navegador, se você o deixou em **Colunas**, em **Tags** 
 
 ## O que acontece ao arrastar um card na visão por Atendentes
 
-🔘 **Para a coluna de uma pessoa:** a tela pergunta *"Transferir para"*, com o nome da pessoa, e explica que o atendimento passa para ela, no mesmo Setor, e fica aguardando ela aceitar — nas palavras da tela, *"como o Transferir da conversa"*. **OK** confirma; **CANCELAR** deixa tudo como estava. Confirmado, o card vai na hora para a coluna dela, com o selo **Aguardando aceitar**.
+🔘 **Para a coluna de uma pessoa:** a tela pergunta *"Transferir para"*, com o nome da pessoa, e explica que o atendimento passa para ela, no mesmo Setor, e fica aguardando ela aceitar — nas palavras da tela, *"como o Transferir da conversa"*. **OK** confirma; **CANCELAR** deixa tudo como estava. Confirmado, o card vai na hora para a coluna dela, com o selo **Aguardando aceitar**. A comparação da tela vale quando o **Transferir Ticket** da conversa também deixa o atendimento aguardando a pessoa aceitar — o que depende das opções **Aguardando com dono: só ele vê?** e **Transferência para operador deixa no Aguardando (MEUS)?**, no menu **Configurações**. Com uma delas desligada, o **Transferir Ticket** da conversa entrega o atendimento direto na aba **Atendendo** da pessoa.
 
-🔘 **Quando a pessoa aceita:** ela encontra o atendimento na aba **AGUARDANDO (MEUS)** do menu **Chats** e na coluna dela no quadro. Aceito, o atendimento abre com ela, o selo some e o card continua na coluna dela.
+🔘 **Quando a pessoa aceita:** ela encontra o atendimento na coluna dela no quadro e no menu **Chats**: na aba **AGUARDANDO (MEUS)**, quando a empresa liga **Aguardando com dono: só ele vê?**; com essa opção desligada, a aba **AGUARDANDO (MEUS)** não existe e o atendimento aguardando com dono aparece na aba **AGUARDANDO** dela. Aceito, o atendimento abre com ela, o selo some e o card continua na coluna dela.
 
 🔘 **De volta para Pendentes:** a tela pergunta *"Devolver para a fila?"* — o atendimento volta a ficar pendente, sem responsável, e qualquer um da fila pode pegar.
 

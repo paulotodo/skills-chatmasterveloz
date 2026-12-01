@@ -14,7 +14,7 @@
 >
 > ➡️ Cadastre os produtos no menu **PDV  ›  Produtos**.
 >
-> ➡️ Ajuste avisos, taxas de entrega e limite de desconto no menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**.
+> ➡️ Ajuste avisos, taxas de entrega e limite de desconto no menu **PDV  ›  Opções do PDV**.
 >
 > ➡️ Cada pessoa que recebe pagamentos abre o caixa do turno no menu **PDV  ›  Caixa**.
 >
@@ -24,7 +24,7 @@
 
 ## O que tem no menu
 
-🔘 **Pedidos:** a lista dos pedidos, com busca e filtros, de onde cada pedido é aberto.
+O menu começa pelas telas de venda e segue com o caixa, os cadastros, o relatório e as opções:
 
 🔘 **Balcão:** a venda direto no caixa, sem atendimento, para quem compra na loja.
 
@@ -32,13 +32,17 @@
 
 🔘 **Painel de pedidos:** o painel da cozinha, com os pedidos em andamento, do novo ao entregue.
 
-🔘 **Caixa:** o caixa do turno, com fundo de troco, sangria, suprimento e fechamento.
+🔘 **Pedidos:** a lista dos pedidos, com busca e filtros, de onde cada pedido é aberto.
 
-🔘 **Produtos:** os produtos e serviços vendidos pelo PDV, com o estoque de cada um e a ficha de insumos do produto composto, que faz a venda baixar do estoque os insumos, e não o próprio produto.
+🔘 **Caixa:** o caixa do turno, com fundo de troco, sangria, suprimento e fechamento.
 
 🔘 **Clientes:** a consulta de cada cliente que já fez pedido, com o saldo de cashback, os pedidos, os cupons usados e os produtos que ele mais pede.
 
+🔘 **Produtos:** os produtos e serviços vendidos pelo PDV, com o estoque de cada um e a ficha de insumos do produto composto, que faz a venda baixar do estoque os insumos, e não o próprio produto.
+
 🔘 **Relatório do PDV:** as vendas, os recebimentos e os cancelamentos do período, com exportação.
+
+🔘 **Opções do PDV:** abre o menu **Configurações  ›  Opções  ›  Vendas** já na seção **PDV**: avisos ao cliente, taxa de entrega por bairro, frete por faixa de CEP, frete pelos Correios, desconto e taxa por forma de pagamento, limite de desconto, taxa de serviço da mesa, comissão do garçom, painel de pedidos, mapa do rastreio e meios de pagamento online. O webhook do PDV fica no menu **Configurações  ›  Opções  ›  Integrações e segurança**, seção **Webhooks e integrações**.
 
 ## Fora do menu
 
@@ -50,8 +54,6 @@ Com as **Ações do topo do ticket** em **Agrupadas**, o **Pedido** e o **Consul
 
 🔘 **Pedidos**, no painel do contato: os pedidos do cliente, quantas compras ele já fez e quanto já gastou.
 
-🔘 **Opções do PDV**, no menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**: avisos ao cliente, taxa de entrega por bairro, frete por faixa de CEP, frete pelos Correios, desconto e taxa por forma de pagamento, limite de desconto, taxa de serviço da mesa, comissão do garçom, painel de pedidos, mapa do rastreio e meios de pagamento online. O webhook do PDV fica no menu **Configurações  ›  Opções  ›  Integrações e segurança**, seção **Webhooks e integrações**.
-
 🔘 **Minhas entregas**: a tela de quem entra com o perfil **Entregador**.
 
 🔘 **Mesas e Comandas**: a tela de quem entra com o perfil **Garçom**, com o salão e a comissão dele.
@@ -62,6 +64,6 @@ Com as **Ações do topo do ticket** em **Agrupadas**, o **Pedido** e o **Consul
 >
 > #### Dúvidas Comuns
 >
-> **O meu menu PDV tem menos itens que o do meu colega.** Os itens variam com o perfil: **Produtos** e **Relatório do PDV** aparecem para administrador e supervisor.
+> **O meu menu PDV tem menos itens que o do meu colega.** Os itens variam com o perfil: **Produtos** e **Relatório do PDV** aparecem para administrador e supervisor, e **Opções do PDV**, só para o administrador.
 >
 > **Onde fica o botão para começar um pedido?** No topo da conversa com o cliente, no botão **Pedido**; com as **Ações do topo do ticket** em **Agrupadas**, ele fica no botão **Mais**, no grupo **ORGANIZAÇÃO**. Cada clique começa um pedido novo; um pedido que já existe é reaberto pelo menu **PDV  ›  Pedidos**.

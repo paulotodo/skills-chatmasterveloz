@@ -46,6 +46,10 @@ Fora da janela, o token não consulta nem age. O assistente recebe, por exemplo,
 
 A aprovação vale para o que vai ao cliente. A nota interna, que só a equipe vê, é escrita na hora.
 
+## Chamadas por minuto
+
+Além dos limites escolhidos pelo administrador, cada token tem um teto fixo de chamadas. Nas palavras do **Guia do MCP**: *"Até 120 chamadas por minuto por token. Passou disso, a resposta é HTTP 429 — espere o minuto virar e tente de novo."*
+
 ## Quando o limite está errado
 
 Com um limite inválido, a tela avisa *"Confira os limites: o teto é um número inteiro, e o horário precisa de ao menos um dia e começar antes de terminar."*, e os botões **Gerar token** e **SALVAR** ficam desligados até corrigir.
@@ -57,6 +61,8 @@ Com um limite inválido, a tela avisa *"Confira os limites: o teto é um número
 > **Escolhi um Setor e uma Conexão nos limites do token e o assistente não acha nenhum atendimento.** Com os dois escolhidos, o atendimento precisa estar no Setor **e** na Conexão ao mesmo tempo. Se o que você quer é um ou outro, deixe só um dos dois campos preenchido.
 >
 > **O assistente parou de responder às 18h. O que houve?** O token está com **Só funciona em dias e horários definidos** marcado. Fora da janela, ele não consulta nem age; ajuste **Das** e **Até** no botão **Limites**.
+>
+> **O assistente do MCP recebeu um erro 429. O que houve?** O token passou de 120 chamadas no minuto. Espere o minuto virar e tente de novo; o teto vale para cada token.
 >
 > **A nota interna conta nas Mensagens ao cliente por dia?** Não. O teto conta o que vai ao cliente: mensagens, templates e agendamentos.
 >

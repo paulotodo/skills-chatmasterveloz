@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/informacoes-do-contato
 - **Categoria:** Recursos
-- **Menu:** Chats / Tickets › Informações do Contato
+- **Menu:** Chats › Informações do Contato
 
 ---
 

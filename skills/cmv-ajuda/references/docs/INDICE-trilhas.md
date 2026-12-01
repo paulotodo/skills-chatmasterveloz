@@ -1,12 +1,17 @@
-# Índice — Trilhas (14 artigos)
+# Índice — Trilhas (19 artigos)
 
 Na ordem e na hierarquia do menu do site.
 
 - [Primeiros Passos](trilhas/primeiros-passos.md)
-  - [Visão Geral do Sistema](trilhas/visao-geral-do-sistema.md)
-  - [Adicionar a Primeira Conexão](trilhas/adicionar-a-primeira-conexao.md)
-  - [Vincular um Setor à Conexão](trilhas/vincular-um-setor-a-conexao.md)
-  - [Definir Equipe e permissões](trilhas/definir-equipe-e-permissoes.md)
+  - [Primeiro Acesso à Plataforma](trilhas/primeiro-acesso-a-plataforma.md)
+  - [Conheça a Tela da Plataforma](trilhas/conheca-a-tela-da-plataforma.md)
+  - [Como o Atendimento se Organiza](trilhas/como-o-atendimento-se-organiza.md)
+  - [Conecte o Seu Canal de Atendimento](trilhas/conecte-o-seu-canal-de-atendimento.md)
+  - [Crie os Setores do Atendimento](trilhas/crie-os-setores-do-atendimento.md)
+  - [Cadastre a Sua Equipe](trilhas/cadastre-a-sua-equipe.md)
+  - [Ajustes do Primeiro Dia](trilhas/ajustes-do-primeiro-dia.md)
+  - [Teste o Atendimento como Cliente](trilhas/teste-o-atendimento-como-cliente.md)
+  - [Seu Primeiro Atendimento do Começo ao Fim](trilhas/seu-primeiro-atendimento-do-comeco-ao-fim.md)
 - [A cobrança do WhatsApp Oficial mudou](trilhas/a-cobranca-do-whatsapp-oficial-mudou.md)
   - [Medir quanto você já enviou no mês](trilhas/medir-quanto-voce-ja-enviou-no-mes.md)
   - [Juntar as mensagens do atendente em uma só](trilhas/juntar-as-mensagens-do-atendente-em-uma-so.md)

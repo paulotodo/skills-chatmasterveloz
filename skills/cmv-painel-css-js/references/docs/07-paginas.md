@@ -1,9 +1,10 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.293.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.325.0 -->
 
 # Páginas
 
-167 telas, uma âncora cada, no container:
+169 telas, uma âncora cada, no container:
 
+- `#custom-css-acompanhamento-publico`
 - `#custom-css-ai`
 - `#custom-css-amqp-messages`
 - `#custom-css-announcement-history`
@@ -135,6 +136,7 @@
 - `#custom-css-reservas-agenda`
 - `#custom-css-reservas-publica`
 - `#custom-css-rodizios`
+- `#custom-css-roteiros-dos-eventos`
 - `#custom-css-sala-convidado`
 - `#custom-css-sales-ranking`
 - `#custom-css-schedules`

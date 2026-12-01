@@ -52,17 +52,19 @@ No menu Configurações
 
 ## Enviar Avaliações
 
-Ativando essa funcionalidade, ao encerrar um atendimento aparecerá um botão "**Resolver e Enviar Avaliação**".
+Ativando essa funcionalidade, a janela que abre ao encerrar um atendimento pergunta *"Deseja deixar uma avaliação de atendimento para o cliente?"* e traz três botões: **Encerrar com despedida**, **Encerrar sem despedida** e **Encerrar com avaliação**. Com a opção desligada, a janela se chama *"Encerrando o atendimento!"* e fica só com os dois botões da despedida.
 
-Para utilizar esse novo botão é obrigatório escolher **um menu de avaliação** (que deve ser previamente cadastrado no menu principal → Avaliações)
+Para usar o **Encerrar com avaliação** é obrigatório escolher a avaliação no campo **Escolha um menu de avaliação**, na mesma janela. A avaliação precisa estar cadastrada antes, no menu **Avaliações**.
+
+Ao clicar em **Encerrar com avaliação**, o cliente recebe primeiro a mensagem de despedida e, em seguida, a pergunta da avaliação com as opções de resposta. No Chat Externo, as opções chegam como botões na página do cliente e, depois da resposta, a página avisa *"Atendimento encerrado. Envie uma mensagem para começar outro."*
 
 ![imagem](https://clihelper.chatmasterveloz.com/docs-imagem/20817-configs-avaliar-sim.jpg)
 
 ## Obrigatório Avaliar?
 
-Com essa função ativa, ao encerrar um atendimento o atendente terá apenas como opção o botão "**Resolver e Enviar Avaliação**".
+Com essa função ativa, na janela de encerrar os botões **Encerrar com despedida** e **Encerrar sem despedida** ficam desativados: o atendente só encerra pelo **Encerrar com avaliação**.
 
-Ou seja, para encerrar o atendimento é obrigatório utilizar esse botão combinado com a escolha de **um menu de avaliação** (que deve ser previamente cadastrado no menu principal → Avaliações)
+Ou seja, para encerrar o atendimento é obrigatório escolher a avaliação em **Escolha um menu de avaliação** (cadastrada antes no menu **Avaliações**).
 
 ![imagem](https://clihelper.chatmasterveloz.com/docs-imagem/20817-configs-avaliar-obrigatorio.jpg)
 
@@ -80,7 +82,7 @@ Será enviado ao cliente algo como: `https://avaliachat.com.br/23453/55119999988
 >
 > #### Atenção
 >
-> Mesmo sendo uma avaliação externa, para encerrar o atendimento, o sistema também obrigará escolher um menu de avaliação (que deve ser previamente cadastrado no menu principal Avaliações )
+> Mesmo sendo uma avaliação externa, para encerrar o atendimento, o sistema também obrigará escolher um menu de avaliação (cadastrado antes no menu **Avaliações**)
 >
 > O sistema irá ignorar a avaliação interna, e enviar a sua URL.
 

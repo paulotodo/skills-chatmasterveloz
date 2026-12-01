@@ -48,9 +48,11 @@ Acesse o menu **Link na Bio**:
 
 🔘 **Descrição:** até 300 caracteres.
 
-🔘 **Foto (endereço da imagem):** o endereço de uma imagem que já está na internet, começando com `http://` ou `https://`.
+🔘 **Foto (endereço da imagem):** o endereço de uma imagem que já está na internet, começando com `http://` ou `https://`. Ou **Enviar foto**, que manda uma imagem do computador — JPG, PNG ou WebP, de até 5 MB — e põe o endereço dela no campo. **Tirar a foto** tira a foto da página.
 
 🔘 **Abrir a página:** aparece depois que a página é salva e está no ar.
+
+🔘 **Título, favicon e prévia do link:** aparece depois que a página é salva. Define o **Título da página**, o **Nome do site**, a **Descrição**, o **Favicon (ícone da aba)** e a **Imagem de compartilhamento**, com o endereço de um arquivo ou **Enviar arquivo**. O endereço precisa começar com `https://`. O arquivo enviado para o favicon ou para a imagem só vale depois do **Salvar** da janela: nas palavras da tela, *"Arquivo enviado. Clique em Salvar para usar (Cancelar descarta)."* Salvo, a aba do navegador passa a mostrar o título e o ícone da empresa.
 
 ⚠️ Trocar o **Endereço da página** tira o endereço antigo do ar na hora. Atualize o link nas redes e nos materiais de divulgação no mesmo momento. Os toques continuam nos botões.
 
@@ -62,7 +64,7 @@ A empresa pode ter várias páginas no **Link na Bio**, cada uma com o próprio 
 
 🔘 **Nova página:** abre a janela **Nova página**, com **Título** e **Endereço da página**. Cada página tem o próprio endereço.
 
-🔘 **Nova subpágina:** cria uma página dentro da página aberta, com o endereço da principal na frente — por exemplo `/bio/empresa/eventos`. Não existe subpágina de subpágina: com uma subpágina aberta, o botão fica desabilitado.
+🔘 **Nova subpágina:** cria uma página dentro da página aberta, com o endereço da principal na frente — por exemplo `/bio/empresa/eventos`. Não existe subpágina de subpágina: com uma subpágina aberta, o botão fica desabilitado. A subpágina nasce com a mesma aparência da página principal: o tema, as cores, a fonte e a forma dos botões.
 
 🔘 **Apagar página:** apaga a página aberta e as subpáginas dela. A janela *"Apagar esta página?"* avisa que elas saem do ar e são apagadas, e isso não tem volta.
 
@@ -119,6 +121,24 @@ Enquanto ninguém tocar em nada, a tela mostra *"Nenhum toque ainda."*
 O Link na Bio pode ser medido no Pixel da Meta e no Google Analytics 4. Os dois ficam no menu **Configurações  ›  Opções  ›  Integrações e segurança**, nas seções **Pixel da Meta** e **Google Analytics nas páginas externas**, cada uma com a sua lista de páginas: **Páginas que rastreiam**, no Pixel, e **Páginas que medem**, no Google Analytics. Com o **Link na Bio** desmarcado numa lista, o Link na Bio fica fora daquela medição.
 
 Cada visita à página do Link na Bio conta no Pixel como *PageView* e no Google Analytics como *page_view*. Cada toque num botão conta como contato: no Pixel, *Lead*, e no Google Analytics, *generate_lead*, com o texto do botão.
+
+## Cores, fonte e botões
+
+A seção **Cores, fonte e botões** muda a aparência da página sem escrever código. Nas palavras da tela: *"Escolha um tema pronto e ajuste as cores, a fonte e a forma dos botões, sem escrever código. Se a página tiver CSS próprio, ele continua valendo por cima."*
+
+🔘 **Tema:** oito temas prontos — **Claro**, **Escuro**, **Oceano**, **Pôr do sol**, **Natureza**, **Elegante**, **Doce** e **Neon** —, cada um com as cores, a fonte e a forma dos botões. Mexer em qualquer ajuste depois troca o tema para **Personalizado**.
+
+🔘 **Cores:** **Fundo**, **Texto**, **Botões**, **Texto dos botões** e **Botão do WhatsApp**, cada uma com o seletor de cor.
+
+🔘 **Fundo em degradê:** o fundo passa de uma cor para outra, até a cor de **Fim do degradê**.
+
+🔘 **Fonte:** a fonte dos textos e dos botões, ou **A do aparelho**.
+
+🔘 **Forma dos botões:** **Arredondado**, **Pílula** ou **Quadrado**.
+
+🔘 **Voltar à aparência padrão:** tira o tema e os ajustes, e a página volta à aparência de sempre.
+
+A prévia em formato de celular, ao lado, muda na hora, antes de salvar. Clique em **Salvar** para a página pública ganhar a aparência nova.
 
 ## Aparência do Link na Bio
 
@@ -211,6 +231,10 @@ Os dois eventos trazem também `companyId`, o número da empresa, `enviadoEm`, a
 > **Tirar o Link na Bio do ar apaga os toques?** Não. Quando **Página no ar** é ligada de novo, a página volta com os mesmos toques.
 >
 > **Os toques nos botões do Link na Bio aparecem no Pixel da Meta?** Aparecem, com o **Link na Bio** marcado em **Páginas que rastreiam**: cada toque conta como *Lead*, com o texto do botão. No Google Analytics, com o **Link na Bio** marcado em **Páginas que medem**, o mesmo toque conta como *generate_lead*.
+>
+> **Como mudo as cores e a fonte da página do Link na Bio sem escrever código?** Na seção **Cores, fonte e botões**, escolha um **Tema** e ajuste as cores, a fonte e a forma dos botões; a prévia mostra o resultado, e o **Salvar** publica.
+>
+> **Posso enviar a foto da página do Link na Bio do meu computador?** Pode. Ao lado do campo **Foto (endereço da imagem)**, clique em **Enviar foto** e escolha uma imagem JPG, PNG ou WebP de até 5 MB.
 
 > **[ERROS]**
 >

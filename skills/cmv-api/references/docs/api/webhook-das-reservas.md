@@ -24,12 +24,14 @@ O **Webhook das Reservas** cobre só as Reservas. As conversas com os clientes s
 
 ## O nome do evento
 
-Tudo chega no mesmo endereço, e o nome do evento vai no cabeçalho `X-Reservas-Evento`. O mesmo nome vem no corpo do aviso, em **`acao`**.                                                                              
+Tudo chega no mesmo endereço, e o nome do evento vai no cabeçalho `X-Reservas-Evento`. O mesmo nome vem no corpo do aviso, em **`acao`**.                                                                                          
 
 | Evento | O que aconteceu |
 |---|---|
 | `reserva-criada` · `reserva-alterada` · `reserva-remarcada` | uma reserva foi criada, mudou ou foi remarcada |
 | `reserva-confirmada` · `reserva-concluida` · `reserva-nao-compareceu` · `reserva-cancelada` | a reserva foi confirmada, concluída, marcada como não compareceu ou cancelada |
+| `reserva-chegada` · `reserva-saida` | a entrada ou a saída do hóspede foi registrada |
+| `cancelamento-solicitado` | o cliente pediu o cancelamento pela página |
 | `serie-criada` · `serie-cancelada` | uma série de reservas foi criada ou cancelada |
 | `aviso-enviado` · `aviso-nao-enviado` | um aviso ao cliente foi enviado, ou não pôde ser enviado |
 | `avisos-alterados` | os avisos da aba **Avisos** mudaram |
@@ -44,6 +46,7 @@ Tudo chega no mesmo endereço, e o nome do evento vai no cabeçalho `X-Reservas-
 | `disponibilidade-alterada` | os horários de um recurso mudaram |
 | `bloqueio-criado` · `bloqueio-alterado` · `bloqueio-removido` | um bloqueio foi criado, mudou ou foi removido |
 | `configuracao-alterada` | a configuração das Reservas mudou |
+| `pagina-criada` · `pagina-alterada` · `pagina-removida` | uma das outras páginas de reservas foi criada, mudou ou foi removida |
 | `agenda-externa-falhou` | a ligação de um recurso com a agenda de fora falhou |
 
 ## O que chega no corpo

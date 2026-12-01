@@ -6,7 +6,7 @@
 
 ---
 
-🧩 Cria **uma regra da equipe** num quadro, que vale para quem usa o quadro e roda antes das regras de cada pessoa.
+🧩 Cria **uma regra da equipe** num quadro, que roda antes das regras de cada pessoa e também organiza os cards do **Aguardando**.
 
 **API:** Todas
 
@@ -33,7 +33,9 @@ Bearer {seutokenaqui}
 ```javascript
 {
     "nome": "Esperando há 1 hora",
+    "colunaAguardandoId": 12,
     "colunaId": 15,
+    "respeitaManual": true,
     "combinacao": "TODAS",
     "condicoes": [
         {
@@ -52,7 +54,17 @@ Bearer {seutokenaqui}
 
 ➡️ **“nome”:** o nome da regra. **Obrigatório.**
 
-➡️ **“colunaId”:** a coluna para onde a regra leva o card — sempre uma **Coluna de atendimento**. A coluna **Pendentes** e as colunas de fila são recusadas.
+➡️ **“colunaAguardandoId”:** a coluna para onde a regra leva o card enquanto o atendimento está em **Aguardando** — sempre uma **Coluna de fila (pendente)** do próprio quadro. A regra só troca a coluna: o atendimento continua pendente, sem atendente e no mesmo Setor.
+
+◽ A coluna **Pendentes**, as colunas de atendimento, as colunas automáticas por fila e as colunas de outro quadro são recusadas.
+
+➡️ **“colunaId”:** a coluna para onde a regra leva o card quando o atendimento já tem atendente — sempre uma **Coluna de atendimento** do próprio quadro. A coluna **Pendentes** e as colunas de fila são recusadas aqui.
+
+◽ Informe ao menos um dos dois destinos, `colunaAguardandoId` ou `colunaId`. Para a regra não agir numa das fases, deixe o campo dela de fora ou mande `null`; sem nenhum dos dois, a regra é recusada.
+
+◽ Cada regra age uma vez em cada fase: no **Aguardando** e, de novo, quando o atendimento é aceito.
+
+➡️ **“respeitaManual”:** `true` deixa o card que uma pessoa arrastou onde ela o pôs; `false` deixa a regra mover também esse card. Sem ele, vale `true`.
 
 ➡️ **“combinacao”:** `TODAS` move quando todas as condições valem; `QUALQUER`, quando basta uma. Sem ela, vale `TODAS`.
 
@@ -80,7 +92,9 @@ Bearer {seutokenaqui}
 
 ◽ Lista vazia é recusada.
 
-◽ A regra da equipe só age nos atendimentos de quem tem o quadro atribuído.
+◽ Em atendimento, a regra da equipe só age nos atendimentos de quem tem o quadro atribuído — e, com `usuarioIds`, só nos dessas pessoas.
+
+◽ No **Aguardando**, a regra alcança toda a fila, mesmo num quadro sem ninguém atribuído: o atendimento ainda não tem dono, e o `usuarioIds` não limita essa fase.
 
 ◽ A regra nasce ligada, no fim da lista da equipe.
 
@@ -104,7 +118,9 @@ curl_setopt_array($curl, array(
   CURLOPT_CUSTOMREQUEST => 'POST',
   CURLOPT_POSTFIELDS =>'{
     "nome": "Esperando há 1 hora",
+    "colunaAguardandoId": 12,
     "colunaId": 15,
+    "respeitaManual": true,
     "combinacao": "TODAS",
     "condicoes": [
         {
@@ -132,5 +148,5 @@ echo $response;
 cURL:
 
 ```bash
-curl -X POST 'https://api2.chatmasterveloz.com/api/ticket-quadros/{quadroId}/regras' -H 'Authorization: Bearer {seutokenaqui}' -H 'Content-Type: application/json' --data '{"nome":"Esperando há 1 hora","colunaId":15,"combinacao":"TODAS","condicoes":[{"tipo":"CLIENTE_ESPERANDO","minutos":60}],"usuarioIds":[8,17]}'
+curl -X POST 'https://api2.chatmasterveloz.com/api/ticket-quadros/{quadroId}/regras' -H 'Authorization: Bearer {seutokenaqui}' -H 'Content-Type: application/json' --data '{"nome":"Esperando há 1 hora","colunaAguardandoId":12,"colunaId":15,"respeitaManual":true,"combinacao":"TODAS","condicoes":[{"tipo":"CLIENTE_ESPERANDO","minutos":60}],"usuarioIds":[8,17]}'
 ```

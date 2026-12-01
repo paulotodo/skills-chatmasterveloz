@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/convidar-operadores-na-conversa
 - **Categoria:** Recursos
-- **Menu:** Chats / Tickets › Convidar Operadores na Conversa
+- **Menu:** Chats › Convidar Operadores na Conversa
 
 ---
 
@@ -28,13 +28,15 @@ Ideal para:
 
 ## Como convidar
 
-O botão **Convidar operadores** aparece para quem está com o atendimento e para administradores e supervisores.
+O botão **Convidar operadores** aparece para quem está com o atendimento e para administradores e supervisores. Com as **Ações do topo do ticket** em **Agrupadas**, ele fica no botão **Mais**, no grupo **ATENDIMENTO**, com a linha *"Chama outro atendente para ajudar"*; com **Todas à mostra**, fica entre os botões do topo ou, quando não cabe, no ⋯ **Mais ações**.
 
-🔘 **Buscar operador...:** procura o colega pelo nome. Escolhido, o botão **Convidar** grava o convite e avisa *"Operador convidado"*.
+🔘 **Buscar operador...:** procura o colega pelo nome. O botão **Convidar** fica desativado até você escolher alguém; com o colega escolhido, ele grava o convite e avisa *"Operador convidado"*.
 
 🔘 **Já convidados:** a lista de quem já está no atendimento, com o número entre parênteses e, embaixo de cada nome, quem fez o convite (*"convidado por Fulano"*). Sem ninguém, aparece *"Ainda ninguém convidado"*.
 
 🔘 **Remover:** o ícone ao lado de cada nome tira o colega do atendimento e avisa *"Convite removido"*.
+
+Na lista de atendimentos da tela de Chats, o atendimento com convidados ganha um selo com o número deles, como **+1**.
 
 ## O que acontece ao finalizar
 

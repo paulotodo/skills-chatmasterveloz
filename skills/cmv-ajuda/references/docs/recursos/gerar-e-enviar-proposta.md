@@ -20,13 +20,13 @@
 >
 > ➡️ Confira o PDF, que abre em outra aba.
 >
-> ➡️ Para enviar, acesse o menu **CRM  ›  Propostas** e use **Enviar ao cliente**.
+> ➡️ Para enviar, acesse o menu **CRM  ›  Propostas**, clique em **Enviar ao cliente** e confirme com a caixa **Enviar também o link da proposta** marcada: o PDF vai com o link para o cliente aceitar ou recusar.
 
 ## Gerar a proposta
 
 O botão **Gerar proposta** fica no rodapé da oportunidade e abre a janela **Gerar proposta**. Ao clicar em **Gerar**, a plataforma avisa *"Proposta gerada:"* com o número, no formato **PROP**, ano e sequência, e abre o PDF em outra aba.
 
-Na própria oportunidade, a seção **Propostas desta oportunidade** passa a mostrar cada proposta, com o número, o status, a data e o total.
+Na própria oportunidade, a seção **Propostas desta oportunidade** passa a mostrar cada proposta, com o número, o status, a data e o total, e os botões **Ver PDF**, **Copiar o link da proposta**, **Abrir a página da proposta** e **Anexar o PDF de apresentação**.
 
 ⚠️ Cada clique em **Gerar** cria uma proposta nova, com outro número. A anterior continua na lista.
 
@@ -64,9 +64,15 @@ Em **Observações da proposta**, a janela pergunta qual texto vai na seção **
 
 No menu **CRM  ›  Propostas**, o ícone **Enviar ao cliente** pede confirmação: *"O PDF será enviado no atendimento de origem, pelo canal daquele atendimento. O cliente recebe na hora e não é possível desfazer."*
 
+Na mesma confirmação, a caixa *"Enviar também o link da proposta (o cliente aceita ou recusa pela página, e você recebe o aviso)"* já vem marcada. Com ela, o PDF chega com a legenda *Segue a proposta*, o número e o link da proposta, para o cliente aceitar ou recusar pela página. Depois do envio, a tela confirma *"Proposta enviada ao cliente!"* e a proposta passa a **Enviada**.
+
 ⚠️ A proposta precisa estar ligada a uma conversa. Isso acontece quando a oportunidade é criada pelo botão **Nova Oportunidade**, dentro do atendimento. Oportunidade criada direto no Board fica sem conversa, e o envio é recusado com *"Esta proposta não está ligada a um atendimento, então não há para onde enviá-la."*
 
 ⚠️ Proposta de atendimento do **Chat Externo** não é enviada. A plataforma recusa com *"Propostas não podem ser enviadas pelo canal Chat Externo: o documento traz os dados do cadastro do cliente, e o telefone informado na página não é verificado."*
+
+## Enviar o link da proposta
+
+O link deixa o cliente ver a proposta pelo celular e responder — aceitar ou recusar, com o motivo. Ele vai junto com o PDF no **Enviar ao cliente**, com a caixa **Enviar também o link da proposta** marcada, e também se copia na oportunidade: em **Propostas desta oportunidade**, clique em **Copiar o link da proposta** e cole na conversa. Copiar o link não muda o status da proposta, que passa a **Enviada** pelo **Enviar ao cliente**. A resposta do cliente chega no sininho de notificações e no histórico da oportunidade.
 
 > **[DUVIDAS]**
 >
@@ -74,7 +80,9 @@ No menu **CRM  ›  Propostas**, o ícone **Enviar ao cliente** pede confirmaç�
 >
 > **Como deixo a oportunidade ligada a uma conversa?** Crie a oportunidade pelo botão **Nova Oportunidade**, dentro do atendimento com o cliente. Aberta no Board, ela mostra a conexão da conversa no topo — ou *Sem conversa vinculada*.
 >
-> **O que quer dizer Rascunho?** É o status com que toda proposta nasce.
+> **O que quer dizer Rascunho?** É o status com que toda proposta nasce. Ela passa a **Enviada** pelo **Enviar ao cliente**; copiar o link não muda o status.
+>
+> **O Enviar ao cliente manda o link da proposta?** Manda, com a caixa **Enviar também o link da proposta** marcada na confirmação — ela já vem marcada. O PDF chega com o link na legenda, e o cliente aceita ou recusa pela página.
 >
 > **Como escolho a observação de uma proposta?** Ao clicar em **Gerar proposta**, a janela oferece a **Observação padrão da empresa**, as **Informações adicionais desta oportunidade** ou **Uma observação pronta**. Em **Texto que vai na proposta**, dá para ajustar o texto antes de clicar em **Gerar**.
 >

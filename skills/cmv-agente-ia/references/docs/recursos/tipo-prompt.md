@@ -131,6 +131,10 @@ Quando o cliente pede para falar com uma pessoa, a IA envia a **Mensagem de Tran
 
 Com a opção **Ativar Transcrição de Áudio** ligada no cadastro do Setor, o áudio do cliente é transcrito e a IA responde ao conteúdo dele, no WhatsApp, no WebChat e no Chat Externo. No WhatsApp e no WebChat, o texto transcrito fica junto da mensagem de áudio, na conversa; no Chat Externo, chega numa mensagem à parte, marcada **Transcrição do áudio**.
 
+## Responder com os produtos do PDV
+
+Quando o **PDV** faz parte do seu plano, o prompt também pode responder com os produtos cadastrados ali. Com a opção **A IA do atendimento vende pelo catálogo do PDV** ligada, no menu **Configurações  ›  Opções  ›  Automação**, seção **IA que vende pelo PDV**, a IA responde o preço e o estoque com o cadastro do produto e envia a foto na conversa, com o nome e o preço na legenda. Na mesma seção ficam o pedido que a IA monta, quem o confirma e o link de pagamento.
+
 ## Consultar os sistemas da empresa
 
 Se disponível no seu plano, o prompt pode consultar um sistema da empresa — um ERP, uma agenda, um estoque — por um servidor MCP. O servidor é cadastrado no menu **Configurações  ›  Opções  ›  Integrações e segurança**, em **Servidores MCP da empresa (para a IA do atendimento)**, onde se escolhe em quais prompts ele vale e quais ferramentas a IA pode usar. Com o servidor ligado, a IA usa essas ferramentas para responder; o que elas não cobrem, ela responde que não tem a informação.

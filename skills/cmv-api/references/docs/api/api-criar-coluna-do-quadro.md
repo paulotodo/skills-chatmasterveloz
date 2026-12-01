@@ -46,9 +46,9 @@ Bearer {seutokenaqui}
 
 ➡️ **“tipo”:** opcional. O que a coluna faz com o atendimento que entra nela:
 
-◽ `LIVRE` — **Coluna de atendimento**, o padrão. O atendimento continua aberto, e a coluna só classifica. É o único tipo para onde as regras do quadro levam um card.
+◽ `LIVRE` — **Coluna de atendimento**, o padrão. O atendimento continua aberto, e a coluna só classifica. É para onde as regras do quadro levam o card do atendimento que já tem atendente.
 
-◽ `PENDENTE_LIVRE` — **Coluna de fila (pendente)**. Guarda atendimentos ainda não aceitos, sem aceitar: eles continuam sem dono.
+◽ `PENDENTE_LIVRE` — **Coluna de fila (pendente)**. Guarda atendimentos ainda não aceitos, sem aceitar: eles continuam sem dono. A regra da equipe pode levar para ela o card que ainda está em **Aguardando**.
 
 ◽ `PENDENTE_FILA` — **Coluna automática por fila (pendente)**. Recebe sozinha os pendentes dos Setores informados em `queueIds`, como `"queueIds": [32]`. Sem Setor, é recusada.
 

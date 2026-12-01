@@ -24,6 +24,8 @@ Ideal para:
 
 ☑️ **Lembrete da reunião:** o cliente recebe pelo WhatsApp a confirmação ao marcar, o lembrete antes da reunião e a mensagem de depois, sem ninguém digitar.
 
+☑️ **Marcação com número confirmado:** o cliente só marca depois de digitar o código que chega no WhatsApp informado.
+
 > **[RESUMO]**
 >
 > #### Resumo Prático
@@ -45,6 +47,8 @@ Acesse o menu **Links de agendamento**, clique em **Novo link** e preencha:
 🔘 **Ativo (a página aceita marcação):** ligado, a página recebe marcações. Desligado, o link fica **Pausado**.
 
 🔘 **Descrição:** o texto que aparece na página, acima dos horários. Até 2.000 caracteres.
+
+🔘 **Confirmar o número por código no WhatsApp:** nas palavras da tela, *"Antes de marcar, o cliente recebe um código no WhatsApp e digita na página: ninguém marca com o número de outra pessoa."* O código é enviado pela **Conexão dos avisos** do link, na seção **Avisos e automações**.
 
 🔘 **Duração (min):** quanto tempo dura cada reunião, de 5 a 480 minutos.
 
@@ -120,9 +124,37 @@ Com **Locais de atendimento** cadastrados, a duração aparece só com os minuto
 
 ➡️ **Marcar:** o botão traz o dia e a hora, como *Marcar 16/11/2026 às 10:00*, e só libera com o nome e o WhatsApp com DDD.
 
-Depois de marcar, a página mostra *"Reunião marcada!"*, o dia e a hora e o **Link da videochamada**, com o recado *"Guarde este link: é por ele que você entra na reunião, no dia e na hora marcados."* Na reunião num local presencial, a confirmação traz *Local:*, com o nome e o endereço, no lugar do link da videochamada. O horário marcado some da página para os próximos clientes. Se outra pessoa pega o horário antes, a página avisa *"Este horário acabou de ser ocupado. Escolha outro."*
+Com **Confirmar o número por código no WhatsApp** ligada no link, o **Marcar** dá lugar ao aviso *"Para marcar, confirme o seu WhatsApp com o código que vamos enviar."* e ao botão **Receber o código no WhatsApp**. O cliente recebe pelo WhatsApp uma mensagem com o código e o nome do link, e a página diz para qual número foi, como *"Enviamos um código para o WhatsApp com final 4496. Ele vale por 10 minutos."*
+
+Em seguida, o cliente digita o código no campo **Código de 6 dígitos** e clica em **Confirmar e marcar**. O **WhatsApp (com DDD)** fica travado, e abaixo do campo ficam **Mandar outro código** e **Usar outro número**. Pedir outro código na mesma hora dá *"Espere um minuto para pedir outro código."*
+
+Com o código errado, a página avisa *"Código errado. Confira e digite de novo."* Na quinta tentativa errada seguida, o código é bloqueado e deixa de valer, mesmo o certo. Com o código certo, a reunião é marcada como sem a confirmação: *"Reunião marcada!"*, o dia e a hora e o **Link da videochamada**.
+
+Depois de marcar, a página mostra *"Reunião marcada!"*, o dia e a hora e o **Link da videochamada**, com o recado *"Guarde este link: é por ele que você entra na reunião, no dia e na hora marcados."* Na reunião num local presencial, a confirmação traz *Local:*, com o nome e o endereço, no lugar do link da videochamada. O horário marcado some da página para os próximos clientes. Se outra pessoa pega o horário antes, a página avisa *"Este horário acabou de ser ocupado. Escolha outro."* Os horários recarregam sem o que foi pego, e o nome, o WhatsApp, o e-mail e o que o cliente escreveu continuam preenchidos: é só escolher outro horário e marcar.
+
+A página também segura as marcações em série. Com muitas marcações em pouco tempo, ela avisa *"Muitas marcações em pouco tempo. Espere um pouco e tente de novo."*; com um telefone que já tem as marcações que cabem no link, *"Este telefone já tem as marcações que cabem neste link. Para mudar, fale com a empresa."*
 
 Antes da hora, o link da videochamada abre uma página que diz quando a reunião começa e quantos minutos antes o link abre.
+
+## A página com o visual da empresa
+
+O botão **Página pública**, ao lado de **Novo link**, troca a página que o cliente abre para marcar por uma página da própria empresa, em HTML, CSS e JS. Vale para todos os links de agendamento. Nas palavras da tela: *"O código roda isolado, sem acesso ao painel, e recebe os dados em window.**AGENDAMENTO**; para os outros dias e para marcar, use a API pública (Agendamento público, na documentação da API). Vazio, fica a nossa página."*
+
+🔘 **HTML**, **CSS** e **JS:** as três abas do código. Sem nada publicado, elas já abrem com o modelo inicial, para a empresa mudar a partir dele.
+
+🔘 **Ver prévia:** mostra ao lado a página com dados de exemplo, sem publicar. Na prévia, o JS da empresa não recebe o endereço da API pública: o que ele busca na API só aparece na página publicada.
+
+🔘 **Recomeçar do modelo inicial:** devolve as três abas ao modelo.
+
+🔘 **Publicar:** põe a página da empresa no ar, com o aviso *"Página publicada: os clientes já veem o seu front."* A janela passa a dizer *"Em uso: o front próprio da sua empresa."* A aba que não muda continua com o código do modelo inicial. O **Publicar** não confere o código: um CSS com erro é publicado, e o navegador ignora a parte quebrada. Confira o resultado em **Ver prévia** antes de publicar.
+
+🔘 **Voltar à nossa página:** aparece com a página da empresa em uso. Antes de voltar, a tela pergunta *"Voltar à nossa página?"* e explica: *"O seu código sai do ar e os clientes passam a ver a nossa página. Ele fica guardado: para trazê-lo de volta, abra este editor, clique em "Recuperar o meu último código" e publique."* Confirmado, a tela avisa *"Pronto: a página voltou a ser a nossa."*, e o cliente volta a ver a página padrão. **Cancelar** mantém a página da empresa no ar.
+
+🔘 **Recuperar o meu último código:** põe de volta nas abas o último código que a empresa publicou, sem publicar. O cliente só volta a ver a página da empresa depois do **Publicar**.
+
+Na página publicada, o JS da empresa recebe em `window.__AGENDAMENTO__` o endereço da API pública do link, no campo `api`. Chamado com `?de=AAAA-MM-DD&ate=AAAA-MM-DD`, esse endereço devolve os dias do período com os horários livres de cada um. O código roda isolado: não tem acesso à página do painel, aos cookies nem ao armazenamento do navegador.
+
+O cliente abre a página da empresa no mesmo endereço do link de agendamento. O aviso do horário que outra pessoa pegou antes, com os horários recarregados e os dados mantidos, vem do JS do modelo inicial: quem reescreve o JS precisa manter esse tratamento.
 
 ## Onde a reunião marcada aparece
 
@@ -170,6 +202,8 @@ O endereço precisa ser um endereço `http://` ou `https://` válido. Fora disso
 >
 > **O cliente também conversa com a empresa por outro canal. Por onde vão os avisos do link de agendamento?** Pelo WhatsApp. A **Conexão dos avisos** só oferece conexões de WhatsApp e, vazia, os avisos vão pela conversa de WhatsApp do cliente, mesmo que ele tenha um atendimento mais novo em outro canal.
 >
+> **Como evito que alguém marque reunião pelo link de agendamento com o número de outra pessoa?** Em **Editar link**, ligue **Confirmar o número por código no WhatsApp** e salve. Antes de marcar, o cliente recebe um código no WhatsApp e só marca depois de digitá-lo na página.
+>
 > **Como lembro o cliente da reunião marcada pelo link de agendamento?** Em **Editar link**, na seção **Avisos e automações**, clique em **Adicionar aviso**, escolha **Antes da reunião** e quanto tempo antes, escreva o **Texto** e salve.
 >
 > **Remarquei a reunião marcada pelo link de agendamento. Os lembretes mudam de horário?** Mudam. Os avisos de antes, do dia e de depois da reunião acompanham o horário novo da tarefa.
@@ -178,11 +212,15 @@ O endereço precisa ser um endereço `http://` ou `https://` válido. Fora disso
 >
 > **Uma tarefa que já está na agenda tira o horário da página do link de agendamento?** Tira, quando o tipo dela está marcado em **O que ocupa o horário** e ela tem hora marcada.
 >
+> **Posso deixar a página do link de agendamento com o visual da empresa?** Pode. No menu **Links de agendamento**, clique em **Página pública**, mude o HTML, o CSS e o JS a partir do modelo inicial, confira em **Ver prévia** e clique em **Publicar**. A página da empresa vale para todos os links.
+>
 > **Dá para pôr a página do link de agendamento no site da empresa?** Dá. Na lista, clique em **Copiar o código para o site** e cole o código na página do site onde a agenda deve aparecer.
 >
 > **Atendo em mais de uma unidade. O cliente escolhe o local da reunião pelo link de agendamento?** Escolhe. Em **Editar link**, cadastre as unidades em **Locais de atendimento** e escolha o **Local** de cada faixa em **Dias e horários de atendimento**. A página pergunta **Onde você prefere?** e mostra só os horários do local escolhido.
 >
 > **Como mando o endereço da unidade no aviso da reunião marcada pelo link de agendamento?** Escreva `{{local}}` no **Texto** do aviso: no local presencial, ele traz o nome e o endereço do local.
+>
+> **Voltei à nossa página no link de agendamento. Perdi o código da página da empresa?** Não. O código fica guardado: abra **Página pública**, clique em **Recuperar o meu último código** e clique em **Publicar**.
 
 > **[ERROS]**
 >

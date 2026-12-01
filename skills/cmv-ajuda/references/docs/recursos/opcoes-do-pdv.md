@@ -10,13 +10,13 @@
 
 🧩 As **Opções do PDV** decidem como o PDV se comporta na sua empresa: se vende sem estoque, por onde o cliente paga a distância, o desconto ou a taxa de cada forma de pagamento, até quanto de desconto o atendente pode dar, o que o cliente recebe a cada etapa do pedido, quanto custa a entrega em cada bairro, faixa de CEP ou pelos Correios, como o painel da cozinha marca os pedidos atrasados, o nome de cada etapa do painel, como o pedido é impresso na impressora térmica e, nas mesas do salão, a taxa de serviço e a comissão do garçom.
 
-As **Opções do PDV** ficam juntas no menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**, menos o **Webhook do PDV**, que fica na aba **Integrações e segurança**. Só o administrador abre esse menu e as muda.
+As **Opções do PDV** ficam juntas no menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**, menos o **Webhook do PDV**, que fica na aba **Integrações e segurança**. Só o administrador abre esse menu e as muda. O item **Opções do PDV**, no fim do menu **PDV**, é o atalho dele: abre a aba **Vendas** já na seção **PDV**.
 
 > **[RESUMO]**
 >
 > #### Resumo Prático
 >
-> ➡️ Acesse o menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**. A fileira de subtítulos no topo da aba leva direto a cada parte.
+> ➡️ Acesse o menu **PDV  ›  Opções do PDV**, que abre o menu **Configurações  ›  Opções  ›  Vendas** já na seção **PDV**. A fileira de subtítulos no topo da aba leva direto a cada parte.
 >
 > ➡️ Ajuste cada opção e clique no **Salvar** dela. Os avisos são salvos juntos, em **Salvar avisos**.
 
@@ -119,6 +119,8 @@ Os textos aceitam as variáveis `{{numero}}` (o número do pedido), `{{total}}`,
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
+>
+> **Não vejo o item Opções do PDV no menu PDV.** O item aparece só para o administrador, que é quem muda as **Opções do PDV**. Para o supervisor e o atendente, o menu termina antes dele.
 >
 > **Liguei a opção Pronto para retirada e o cliente com entrega não recebeu o aviso.** É o esperado: o aviso **Pronto para retirada** vale só para o pedido de retirada no local. No pedido com entrega, o cliente recebe o aviso **Saiu para entrega**.
 >

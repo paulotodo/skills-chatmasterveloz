@@ -30,6 +30,8 @@ Antes da **Equipe**, vale o cadastro da pessoa. No menu **Equipe**, edite a pess
 
 🔘 **Pode acessar os Projetos em SIM:** o item volta, e o que a pessoa vê dentro de **Projetos** segue a **Equipe** e o perfil, como na tabela acima.
 
+🔘 **Freelancer em Sim:** a pessoa não tem o menu **Projetos**: vê só **Minha agenda**, com as sessões em que está escalada, e as tarefas dela.
+
 ## O que o atendente faz no projeto
 
 🔘 **Situações:** escolher as situações dos projetos — as colunas do quadro por situação — é da gestão. O atendente não vê o botão **Situações** na lista de projetos.
@@ -58,6 +60,18 @@ No projeto ligado a uma venda, com a opção **Ocultar o valor da venda para que
 
 🔘 Só a gestão liga e desliga a opção de ocultar o valor. Quem executa e quem vendeu não têm a opção na janela **Editar projeto**.
 
+## Quem vê as parcelas, as despesas e os contratos
+
+Os blocos **Parcelas a receber**, **Despesas e margem** e **Propostas e contratos** da página do projeto seguem o valor: quem não vê o valor do projeto não vê os três blocos.                                          
+
+| O quê | Administrador | Supervisor | Atendente |
+|---|---|---|---|
+| Parcelas, despesas, propostas e contratos | vê e mexe | vê e mexe | vê e mexe, quando vê o valor do projeto |
+| **Avisos ao cliente** das parcelas e **Modelos de contrato** | sim | sim | não |
+| **Fornecedores** | lê e cadastra | lê e cadastra | só lê |
+| **Página própria** do documento e do portal | sim | não | não |
+| **Portal do cliente** | sim | sim | não |
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
@@ -77,5 +91,9 @@ No projeto ligado a uma venda, com a opção **Ocultar o valor da venda para que
 > **O atendente pode apagar um projeto?** Só o projeto que ele mesmo criou. Nos outros, o botão **Apagar projeto** não aparece para ele.
 >
 > **Tirei o vendedor da Equipe do projeto. Ele deixa de ver o projeto?** Não. Quem vendeu continua vendo o projeto que nasceu da venda dele, com o valor, mesmo fora da **Equipe**.
+>
+> **Por que o atendente não vê as parcelas do projeto?** Ele não vê o valor do projeto. Quem não vê o valor não vê os blocos **Parcelas a receber**, **Despesas e margem** e **Propostas e contratos**.
+>
+> **O freelancer vê os projetos em que trabalha?** Não pelo menu **Projetos**, que ele não tem. Ele vê, na Minha agenda, as sessões em que está escalado, com as informações do projeto marcadas **Para o freelancer**.
 >
 > **Quem executa o projeto consegue desligar o Ocultar o valor da venda para quem executa?** Não. Só a gestão liga e desliga a opção **Ocultar o valor da venda para quem executa**.

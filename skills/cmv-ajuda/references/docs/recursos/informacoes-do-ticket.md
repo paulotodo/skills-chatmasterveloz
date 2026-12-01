@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/informacoes-do-ticket
 - **Categoria:** Recursos
-- **Menu:** Chats / Tickets › Informações do Ticket
+- **Menu:** Chats › Informações do Ticket
 
 ---
 

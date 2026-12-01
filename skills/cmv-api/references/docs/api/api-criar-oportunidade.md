@@ -54,6 +54,12 @@ Bearer {seutokenaqui}
 
 ➡️ **“userId”:** opcional. ID do responsável, que precisa ser usuário da mesma empresa.
 
+◽ **No lugar do `userId`, um rodízio:** informe `rodizioId`, o ID de um rodízio cadastrado, e o atendimento em `ticketId` (ID do Ticket) — ou só o `contactId`, que vale pelo atendimento aberto mais recente do contato. O atendimento é distribuído com as regras do rodízio, e a oportunidade nasce com quem o recebeu. Sem ninguém disponível, ela nasce sem responsável.
+
+◽ `userId` e `rodizioId` juntos são recusados. Também são recusados o `rodizioId` sem atendimento (nem `ticketId`, nem contato com atendimento aberto) e o rodízio que não existe.
+
+◽ **“forcar”:** só com `rodizioId`. `true` redistribui o atendimento que já tem dono; sem ele, o atendimento e a oportunidade ficam com quem já atendia.
+
 ➡️ **“name”:** opcional. Título do card.
 
 ➡️ **“message”:** opcional. Observações.

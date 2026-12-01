@@ -6,7 +6,7 @@
 
 ---
 
-🧩 A aba **Avisos** monta as mensagens automáticas ao cliente: a reserva confirmada, remarcada ou cancelada, os lembretes antes do horário e a vaga da lista de espera. Cada mensagem é enviada sozinha na conversa do cliente quando a reserva muda.
+🧩 A aba **Avisos** monta as mensagens automáticas ao cliente: a reserva confirmada, remarcada ou cancelada, a reserva mantida depois de um pedido de cancelamento, os lembretes antes do horário e a vaga da lista de espera. Cada mensagem é enviada sozinha na conversa do cliente quando a reserva muda.
 
 Todos os avisos começam desligados: ligue os que quiser e ajuste o texto.
 
@@ -37,6 +37,8 @@ O aviso vai para o telefone da reserva. Reserva sem telefone não recebe aviso.
 🔘 **Reserva remarcada:** enviado quando o horário ou o recurso da reserva muda.
 
 🔘 **Reserva cancelada:** enviado quando a reserva é cancelada, pela equipe ou pelo cliente. O motivo do cancelamento entra no texto pela variável `{{motivo}}`.
+
+🔘 **Pedido de cancelamento recusado:** enviado quando o cliente pede o cancelamento pela página e a equipe clica em **Manter a reserva**. O texto padrão avisa que o pedido foi recebido e que a reserva continua valendo, com o link da **Minha reserva**. Na diária, o `{{hora}}` do texto vira a hora da entrada. Com este aviso desligado, o **Manter a reserva** não envia nada ao cliente.
 
 ## Os lembretes
 
@@ -83,5 +85,7 @@ No detalhe de cada reserva, na **Agenda de reservas**, o bloco **Mensagens ao cl
 > **Liguei os avisos e o cliente não recebeu nada.** Abra a reserva na **Agenda de reservas** e confira o bloco **Mensagens ao cliente**. Uma reserva sem telefone aparece como **não enviado (a reserva não tem telefone)**.
 >
 > **O hóspede da diária recebeu só a data de entrada.** Acrescente `{{dataSaida}}` e `{{noites}}` ao texto do aviso na aba **Avisos** e salve. As próximas mensagens já levam a saída e as noites.
+>
+> **Cliquei em Manter a reserva e o cliente não recebeu nada.** Ligue o aviso **Pedido de cancelamento recusado** na aba **Avisos** e salve. O botão **Manter a reserva** não pergunta se é para avisar o cliente: quem decide é esse aviso, ligado ou desligado.
 >
 > **Como a página passa a oferecer a lista de espera?** Ligue o aviso **Vaga na lista de espera** na aba **Avisos**. Ligado, a página oferece a lista quando o dia está lotado.

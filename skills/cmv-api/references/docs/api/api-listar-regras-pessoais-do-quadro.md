@@ -40,7 +40,9 @@ Bearer {seutokenaqui}
 
 ◽ A resposta tem duas listas, na ordem em que valem: `minhas`, as regras da pessoa, e `doAdmin`, as regras da equipe que valem para ela.
 
-◽ Cada regra traz `id`, `nome`, `ativo`, `ordem`, `combinacao`, `condicoes`, a `coluna` de destino e o `quadro`.
+◽ Cada regra traz `id`, `nome`, `ativo`, `ordem`, `combinacao`, `condicoes`, o `respeitaManual`, a `coluna` de destino e o `quadro`.
+
+◽ As regras da equipe trazem também a `colunaAguardando`, o destino do card enquanto o atendimento está em **Aguardando**. Vem `null` quando a regra não age nessa fase, e sempre `null` nas regras pessoais.
 
 ◽ Em `rotulos`, os nomes das tags, Setores, contatos e Conexões usados nas condições.
 

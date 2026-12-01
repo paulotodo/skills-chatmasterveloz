@@ -13,11 +13,11 @@ plataforma:recursos/incorporar-atendimento-em-outro-sistema.md
 plataforma:recursos/links-de-agendamento.md   # Webhook do agendamento
 plataforma:recursos/link-na-bio.md            # Webhook do Link na Bio
 plataforma:recursos/web-chat.md               # URL de Webhook e URL de Webhook Secundário do WebChat
-plataforma:recursos/*mcp*.md                  # os nove artigos da seção MCP (assistentes de IA): references/mcp-assistentes-de-ia.md
+plataforma:recursos/*mcp*.md                  # os dez artigos da seção MCP (assistentes de IA), com o manual técnico: references/mcp-assistentes-de-ia.md
 plataforma:recursos/atualizacoes-2026-11-21.md  # Rodízio que aguarda na fila: a nota diverge do artigo da API
 plataforma:recursos/atualizacoes-2026-11-25.md  # Pedido por m², transcrição do áudio enviado e marca Enviado externamente: nas notas, sem artigo de API
-plataforma:recursos/atualizacoes-2026-11-26.md  # Rodízio na oportunidade pela integração e ferramentas novas do MCP: nas notas, sem artigo
-plataforma:recursos/atualizacoes-2026-11-29.md  # Autenticação do Webhook Trigger e ferramentas novas do MCP: nas notas, sem artigo
+plataforma:recursos/atualizacoes-2026-11-29.md  # Consulta dos produtos pelos assistentes do MCP: na nota, sem artigo
+plataforma:recursos/atualizacoes-2026-12-01.md  # Reenvio automático do template enviado pela API e estado do atendimento em Aguardando no webhook da conexão: na nota, sem artigo
 # Documentação do revendedor: APIs e webhooks administrativos (token da empresa do Super Admin).
 # Vai para references/docs/revendedor/; api/pre-requisitos-apis.md existe nos dois sites, com textos diferentes.
 revendedor:INDICE-api.md

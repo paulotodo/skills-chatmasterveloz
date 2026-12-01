@@ -6,7 +6,7 @@
 
 ---
 
-🧩 A aba **Configuração** diz como a assistência ou a gráfica trabalha: o tipo de negócio, o nome que o cliente vê, a numeração das ordens de serviço e as regras do orçamento, do pagamento e do estoque. São essas regras que decidem quais etapas a ordem pode seguir.
+🧩 A aba **Configuração** diz como o negócio trabalha: o tipo de negócio, o nome que o cliente vê, a numeração das ordens de serviço e as regras do orçamento, do pagamento e do estoque. São essas regras que decidem quais etapas a ordem pode seguir.
 
 > **[RESUMO]**
 >
@@ -14,19 +14,31 @@
 >
 > ➡️ Acesse o menu **Serviços** e abra a aba **Configuração**.
 >
-> ➡️ Escolha o **Tipo de negócio**, preencha o **Nome da assistência** e ajuste a numeração, a garantia e a validade do orçamento.
+> ➡️ Escolha o **Tipo de negócio**. No petshop e nas balanças, o botão dos padrões preenche o resto da aba com a configuração sugerida.
+>
+> ➡️ Preencha o **Nome da assistência** e ajuste a numeração, a garantia e a validade do orçamento.
 >
 > ➡️ Escolha a **Baixa das peças no estoque**, ligue ou desligue as regras e clique em **Salvar**.
 
 ## O tipo de negócio
 
-🔘 **Tipo de negócio:** o primeiro campo da aba. Ele decide o vocabulário de todo o menu **Serviços**: as abas, os campos, as situações, os avisos e os comprovantes. São duas opções, cada uma com a ajuda da tela:
+🔘 **Tipo de negócio:** o primeiro campo da aba. Ele decide o vocabulário de todo o menu **Serviços**: as abas, os campos, as situações, os avisos e os comprovantes. São quatro opções, cada uma com a ajuda da tela:
 
 ◽ **Assistência técnica e oficinas:** *"A ordem de serviço com o equipamento, a marca, o modelo, o nº de série e o defeito relatado."*
 
 ◽ **Gráfica, comunicação visual e personalizados:** *"O pedido com o produto, a tiragem, o formato, as medidas, o material, as cores e o acabamento — e a conta do metro quadrado nos itens."*
 
+◽ **Petshop, banho e tosa:** *"O atendimento do pet com a espécie, a raça, o nome, o porte e o peso, o estado na chegada e o serviço pedido pelo tutor."*
+
+◽ **Balanças comerciais e industriais:** *"A ordem de serviço da balança com o tipo, a marca, o modelo, o nº de série, o lacre e o laudo da calibração."*
+
 ⚠️ Os nomes só mudam depois de clicar em **Salvar**. Escolhido e não salvo, o **Tipo de negócio** novo ainda não vale, e as abas seguem com os nomes do tipo anterior.
+
+## Os padrões do petshop e das balanças
+
+🔘 **Usar os padrões do petshop** e **Usar os padrões das balanças:** com o **Tipo de negócio** no petshop ou nas balanças, o botão aparece logo abaixo do campo e preenche a aba com a configuração sugerida para aquele negócio: o prefixo, a garantia padrão, a validade do orçamento, a baixa no estoque, as três regras, os tipos e os dois termos. O nome e o **Próximo número** ficam como estavam. Na assistência e na gráfica não há botão.
+
+⚠️ O botão dos padrões escreve por cima do que a aba já tinha, inclusive os termos que a empresa escreveu, e só preenche: a configuração sugerida vale depois de clicar em **Salvar**. Confira a aba antes de salvar.
 
 ## O nome e a numeração
 
@@ -104,4 +116,6 @@ As regras passam a falar da produção: **Exigir a aprovação do orçamento** d
 >
 > **Escolhi Gráfica no Tipo de negócio e a tela continua falando de ordem de serviço.** Os nomes só mudam depois de salvar: clique em **Salvar** na aba **Configuração**, e as abas, os campos e os botões passam a falar de pedido.
 >
-> **Trocar o Tipo de negócio apaga a configuração ou as ordens de serviço?** Não. O nome, o prefixo, a numeração e as regras continuam como estavam, e as ordens já abertas seguem na lista, com os nomes do tipo escolhido. O pedido da gráfica visto no tipo da assistência mostra as especificações dentro do bloco **Equipamento**.
+> **Trocar o Tipo de negócio apaga a configuração ou as ordens de serviço?** Não. O nome, o prefixo, a numeração e as regras continuam como estavam, e as ordens já abertas seguem na lista, com os nomes do tipo escolhido. O pedido da gráfica visto no tipo da assistência mostra as especificações dentro do bloco **Equipamento**. O que troca a configuração é o botão dos padrões, no petshop e nas balanças: ele escreve o prefixo, as regras e os termos da configuração sugerida por cima dos que estavam na aba.
+>
+> **Cliquei no botão dos padrões e a configuração não mudou.** O botão só preenche a aba **Configuração**: a configuração sugerida passa a valer depois de clicar em **Salvar**.

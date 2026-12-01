@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/novo-chat
 - **Categoria:** Recursos
-- **Menu:** Chats / Tickets › Novo Chat
+- **Menu:** Chats › Novo Chat
 
 ---
 

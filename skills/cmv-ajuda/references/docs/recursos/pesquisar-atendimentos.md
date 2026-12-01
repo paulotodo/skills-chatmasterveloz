@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/pesquisar-atendimentos
 - **Categoria:** Recursos
-- **Menu:** Chats / Tickets › Pesquisar Atendimentos
+- **Menu:** Chats › Pesquisar Atendimentos
 
 ---
 

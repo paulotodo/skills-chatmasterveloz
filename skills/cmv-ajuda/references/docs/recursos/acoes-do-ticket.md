@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/acoes-do-ticket
 - **Categoria:** Recursos
-- **Menu:** Chats / Tickets › Ações do Ticket
+- **Menu:** Chats › Ações do Ticket
 
 ---
 

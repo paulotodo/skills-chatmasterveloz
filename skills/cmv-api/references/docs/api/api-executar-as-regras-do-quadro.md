@@ -6,7 +6,7 @@
 
 ---
 
-🧩 Aplica **as regras do quadro agora** nos atendimentos abertos, como o botão **Executar regras agora** da tela.
+🧩 Aplica **as regras do quadro agora**, como o botão **Executar regras agora** da tela.
 
 **API:** Todas
 
@@ -38,13 +38,15 @@ Bearer {seutokenaqui}
 
 ◽ O `quadroId` vai no próprio endereço: é o `id` do quadro.
 
-◽ Entram os atendimentos abertos, com atendente, de quem tem o quadro atribuído. Os que estão em **Aguardando** ficam de fora.
+◽ Entram os atendimentos abertos, com atendente, de quem tem o quadro atribuído.
 
-◽ A resposta diz o que aconteceu: `avaliados` e `movidos` (quantos atendimentos), `usuariosNoQuadro` (quantas pessoas têm o quadro atribuído) e `limitado`.
+◽ Quando alguma regra ligada do quadro tem destino no **Aguardando**, entram também os atendimentos que esperam na fila — mesmo que ninguém tenha o quadro atribuído.
+
+◽ A resposta diz o que aconteceu: `avaliados` e `movidos` (quantos atendimentos), `usuariosNoQuadro` (quantas pessoas têm o quadro atribuído), `comAguardando` (`true` quando os atendimentos em **Aguardando** entraram) e `limitado`.
 
 ◽ `limitado` em `true`: só os atendimentos mais recentes foram avaliados. Os demais continuam sendo organizados quando o cliente escrever.
 
-◽ Com `usuariosNoQuadro` em `0`, nada é avaliado: ninguém tem o quadro atribuído.
+◽ Com `usuariosNoQuadro` em `0` e nenhuma regra com destino no **Aguardando**, nada é avaliado.
 
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.
 

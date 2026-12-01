@@ -32,7 +32,7 @@ Quem tem o link abre a página da ordem de serviço sem login. Ela mostra:
 
 ➡️ O nome da assistência, o código da ordem e a situação.
 
-➡️ A saudação com o nome do cliente: *"Olá, Maria! Acompanhe aqui a sua ordem de serviço."* No **Tipo de negócio** *Gráfica, comunicação visual e personalizados*, a saudação diz *"Olá, Maria! Acompanhe aqui o seu pedido."*
+➡️ A saudação com o nome do cliente: *"Olá, Maria! Acompanhe aqui a sua ordem de serviço."* No **Tipo de negócio** *Gráfica, comunicação visual e personalizados*, a saudação diz *"Olá, Maria! Acompanhe aqui o seu pedido."* No tipo *Balanças comerciais e industriais*, a saudação é a mesma da assistência; no tipo *Petshop, banho e tosa*, a página fala do pet.
 
 ➡️ O equipamento e o defeito relatado, a entrada e a previsão de entrega.
 

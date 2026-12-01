@@ -51,11 +51,13 @@ Com a opção **Operador Visualiza Prévias** desligada, os cards não mostram a
 
 Para administrador e supervisor, as regras do quadro ficam em duas abas, **Minhas regras** e **Regras da equipe**.
 
-🔘 **Regras da equipe:** criadas por administrador ou supervisor para um quadro, valem para quem usa aquele quadro — todos, ou só as pessoas marcadas — e **rodam antes** das regras de cada pessoa. Quem usa o quadro **vê essas regras, mas não altera**.
+🔘 **Regras da equipe:** criadas por administrador ou supervisor para um quadro, valem para quem usa aquele quadro — todos, ou só as pessoas marcadas; no Aguardando, para toda a fila — e **rodam antes** das regras de cada pessoa. Quem usa o quadro **vê essas regras, mas não altera**.
 
 🔘 **Minhas regras:** as regras de cada pessoa, que só valem para os atendimentos dela.
 
-**Quem usa o quadro** é quem o tem atribuído no cadastro. A regra da equipe só move atendimentos dessas pessoas — o atendimento de quem não tem o quadro atribuído fica de fora. Administrador e supervisor, que não recebem atribuição, também ficam de fora: para os próprios atendimentos, os dois usam **Minhas regras**.
+**Quem usa o quadro** é quem o tem atribuído no cadastro. Depois que o atendimento é aceito, a regra da equipe só move atendimentos dessas pessoas — o atendimento de quem não tem o quadro atribuído fica de fora. Administrador e supervisor, que não recebem atribuição, também ficam de fora: para os próprios atendimentos, os dois usam **Minhas regras**.
+
+A exceção é o **Aguardando**. Enquanto o atendimento espera, ele ainda não tem dono, então a regra da equipe com coluna para essa fase vale para toda a fila — mesmo num quadro sem ninguém atribuído. Só a regra da equipe organiza o Aguardando; as regras de cada pessoa ficam nas colunas de atendimento.
 
 O atendente com quadro atribuído também cria as próprias regras. Para ele a janela não tem abas: mostra **Da equipe (rodam antes das suas)**, só para leitura, e **Suas regras**, com o botão **Nova regra**.
 
@@ -86,6 +88,8 @@ Acesse o menu **Equipe  ›  editar o usuário  ›  aba Setores e Conexões** e
 > **Preciso atribuir quadro para o supervisor?** Não. Administrador e supervisor enxergam todos os quadros da empresa.
 >
 > **O atendente pode mudar uma regra da equipe?** Não. Ele vê as regras da equipe do quadro que usa, mas só administrador e supervisor criam e alteram.
+>
+> **O atendente pode criar uma regra que organize o Aguardando?** Não. Só a regra da equipe, criada por administrador ou supervisor, organiza quem espera no Aguardando; a regra do atendente usa só as colunas de atendimento.
 >
 > **O atendente pode transferir um atendimento de Setor arrastando?** Pode, se o quadro dele tiver uma coluna automática de um Setor só. A confirmação aparece para ele igual aparece para o gestor.
 >

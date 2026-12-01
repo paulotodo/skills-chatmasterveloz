@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/editar-mensagem-enviada-ao-cliente
 - **Categoria:** Recursos
-- **Menu:** Chats / Tickets › Editar Mensagem Enviada ao Cliente
+- **Menu:** Chats › Editar Mensagem Enviada ao Cliente
 
 ---
 

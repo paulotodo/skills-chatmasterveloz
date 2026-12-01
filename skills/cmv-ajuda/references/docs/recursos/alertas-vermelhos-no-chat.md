@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/alertas-vermelhos-no-chat
 - **Categoria:** Recursos
-- **Menu:** Chats / Tickets › Alertas Vermelhos no Chat
+- **Menu:** Chats › Alertas Vermelhos no Chat
 
 ---
 

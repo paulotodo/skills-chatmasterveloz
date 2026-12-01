@@ -32,9 +32,9 @@ Ideal para:
 
 🟢 **Online:** você recebe atendimentos novos do rodízio.
 
-🟡 **Ausente:** você fica fora do rodízio. Com esse status, você pode usar uma resposta automática — a **Mensagem de Ausência** — e até o **Siga-Me**, os dois configurados no seu **Perfil**.
+🟡 **Ausente:** você fica fora do rodízio. Com esse status, o cliente que escreve num atendimento que está com você recebe a sua **Mensagem de Ausência**, quando ela está preenchida no seu **Perfil**.
 
-🔴 **Offline:** você também fica fora do rodízio.
+🔴 **Offline:** você também fica fora do rodízio, e a **Mensagem de Ausência** não é enviada. Com o **Ativar Siga-Me** em **SIM** no seu **Perfil**, a mensagem que o cliente manda num atendimento seu é encaminhada para o WhatsApp do **Telefone** do seu cadastro.
 
 ## Onde o status muda
 
@@ -68,7 +68,7 @@ Para voltar, entre de novo com a sua senha e escolha o status em **Entrar como**
 >
 > **Fui desconectado com a mensagem "Sua sessão foi encerrada por um administrador".** Um administrador encerrou a sua sessão pela tela de **Equipe**. Entre de novo com a sua senha; se não conseguir, fale com ele.
 >
-> **O sistema me coloca Offline automaticamente?** Só com o **Status automático pelo expediente** ligado pela empresa: aí o status vira **Offline** no fim do seu horário de trabalho. Fora isso, o status vira **Offline** quando você usa **Sair**, no ícone 👤 do canto superior direito, ou quando um administrador encerra a sua sessão.
+> **O sistema me coloca Offline automaticamente?** Só com o **Status automático pelo expediente** ligado pela empresa: aí o status vira **Offline** no fim do seu horário de trabalho. Fora isso, o status vira **Offline** quando você usa **Sair**, no menu **Minha conta**, ou quando um administrador encerra a sua sessão.
 >
 > **Fechei o navegador sem clicar em Sair. Continuo Online?** Sim. Fechar o navegador ou a aba não muda o seu status, e você continua aparecendo como **Online**. Para ficar Offline, use **Sair** ou mude o status antes de fechar. Com o **Status automático pelo expediente** ligado, o status vira **Offline** no fim do seu horário mesmo com o navegador fechado, e só volta a **Online** sozinho no começo do horário se o painel estiver aberto.
 >

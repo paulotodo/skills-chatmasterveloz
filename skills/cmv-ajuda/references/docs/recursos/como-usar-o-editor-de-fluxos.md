@@ -28,7 +28,7 @@ O editor abre pelo card do fluxo, no ícone de ferramenta. É nele que você adi
 
 O botão **+**, no canto superior esquerdo, abre a janela **Escolha uma Ação**, com todos os blocos disponíveis e o campo **Buscar ação...** para achar um bloco pelo nome.
 
-Clique no bloco: abre a janela **Adicionar bloco**, seguida do nome do bloco, como *Adicionar bloco: Menu*. Preencha e clique em **Adicionar**, e o bloco aparece no desenho. Alguns blocos não têm o que configurar e entram direto no desenho, já com as saídas.
+Clique no bloco: abre a janela **Adicionar bloco**, seguida do nome do bloco, como *Adicionar bloco: Menu*. Preencha e clique em **Adicionar**, e o bloco aparece no meio da parte do desenho que está na tela, onde você está trabalhando, mesmo depois de arrastar o quadro para outro ponto do fluxo. Alguns blocos não têm o que configurar e entram direto no desenho, já com as saídas.
 
 ⚠️ Cada fluxo tem limite de **45 MB**, e o selo ao lado do **SALVAR FLUXO** mostra quanto o fluxo já ocupa. A partir de 36 MB, o editor avisa quanto do limite já foi usado a cada bloco novo e a cada vez que você salva. Acima de 45 MB, ele não deixa adicionar blocos nem salvar, e sugere dividir o trabalho em fluxos menores.
 
@@ -38,7 +38,7 @@ Clique no bloco: abre a janela **Adicionar bloco**, seguida do nome do bloco, co
 
 ◽ **Editar:** duplo clique no bloco abre a janela dele de novo, com o título **Editar bloco**, seguido do nome do bloco.
 
-◽ **Duplicar** e **Excluir:** os dois ícones no canto superior direito do bloco. Para excluir, também dá para clicar no bloco e apertar a tecla **Delete** ou **Backspace**.
+◽ **Duplicar** e **Excluir:** os dois ícones no canto superior direito do bloco. A cópia feita pelo **Duplicar** aparece no meio da parte do desenho que está na tela, por cima do que estiver ali, e não ao lado do bloco original: arraste a cópia para o lugar. Para excluir, também dá para clicar no bloco e apertar a tecla **Delete** ou **Backspace**.
 
 ◽ **Ligar:** cada bloco tem um ponto de entrada à esquerda e um ou mais pontos de saída à direita. Clique num ponto de saída e arraste até o ponto de entrada do bloco seguinte. Bloco com mais de uma saída, como a **Condição** com **Verdadeiro** e **Falso**, precisa de uma ligação em cada saída.
 
@@ -47,6 +47,8 @@ Clique no bloco: abre a janela **Adicionar bloco**, seguida do nome do bloco, co
 ## A barra do editor
 
 No alto, à direita, ficam as ferramentas do editor:
+
+🔘 **Voltar à lista de fluxos:** o primeiro ícone da barra leva de volta à lista do menu **FlowBuilder Nativo**. Sem mudança para salvar, volta direto; com mudança não salva, pergunta antes de sair.
 
 🔘 **Desfazer (Ctrl+Z)** e **Refazer (Ctrl+Shift+Z):** o **Desfazer** volta a última mudança no desenho, como um bloco apagado por engano ou movido de lugar, e o **Refazer** devolve o que foi desfeito. O atalho **Ctrl+Y** também refaz.
 
@@ -88,7 +90,9 @@ Enquanto ninguém salva, o fluxo que atende os clientes continua o mesmo.
 
 ## Se você sair sem salvar
 
-Sair do editor sem clicar em **SALVAR FLUXO** não grava nada: o fluxo que atende os clientes continua sendo o último salvo. Se você tentar fechar a aba ou sair da página com mudanças não salvas, o navegador pergunta se quer mesmo sair.
+Sair do editor sem clicar em **SALVAR FLUXO** não grava nada: o fluxo que atende os clientes continua sendo o último salvo.
+
+Pelo **Voltar à lista de fluxos**, com mudança não salva, a plataforma pergunta *"Há alterações não salvas neste fluxo. Sair mesmo assim?"*: **Cancelar** fica no editor, e **OK** volta à lista sem gravar nada. Se você tentar fechar a aba ou sair da página com mudanças não salvas, o navegador pergunta se quer mesmo sair.
 
 O editor guarda uma cópia do desenho **no navegador**. Ao reabrir o fluxo, se essa cópia for mais nova que a versão salva e tiver mais blocos que ela, aparece a janela **Recuperação de Fluxo**, com a quantidade de blocos e a data do **Backup local** e a quantidade de blocos do **Servidor**:
 
@@ -124,6 +128,8 @@ O editor guarda uma cópia do desenho **no navegador**. Ao reabrir o fluxo, se e
 >
 > **Saí do editor sem clicar em SALVAR FLUXO. Perdi o que fiz?** O que não foi salvo não chegou ao fluxo que atende os clientes. Se você reabrir o fluxo no mesmo navegador e a cópia guardada tiver mais blocos que a versão salva, a janela **Recuperação de Fluxo** oferece trazê-la de volta.
 >
+> **Como volto do editor para a lista de fluxos?** Pelo ícone **Voltar à lista de fluxos**, o primeiro da barra do editor. Com mudança não salva, ele pergunta *"Há alterações não salvas neste fluxo. Sair mesmo assim?"*: **Cancelar** fica no editor, e **OK** sai sem gravar.
+>
 > **Apaguei um bloco do fluxo por engano. Como recupero?** Antes de salvar, use **Desfazer (Ctrl+Z)**. Se já salvou, abra **Versões** e restaure uma versão anterior.
 >
 > **Restaurei uma versão em Versões. Preciso salvar?** Não para valer: a restauração já grava a versão escolhida no fluxo. O topo do editor continua mostrando **ALTERAÇÕES NÃO SALVAS**, e salvar só cria mais uma versão na lista.
@@ -133,6 +139,8 @@ O editor guarda uma cópia do desenho **no navegador**. Ao reabrir o fluxo, se e
 > **Tem atalho para salvar o fluxo no editor?** Tem: **Ctrl+S** salva, como o botão **SALVAR FLUXO**.
 >
 > **Como acho um bloco num fluxo grande?** Use **Buscar blocos (Ctrl+F)** na barra do editor. A busca procura pelo tipo do bloco, pelo conteúdo ou pelo ID.
+>
+> **Onde aparece o bloco que eu adiciono ou duplico no editor de fluxos?** No meio da parte do desenho que está na tela. Se você arrastou o quadro para outro ponto do fluxo, o bloco novo aparece ali, e não ao lado do **Início** nem do bloco original: arraste-o para o lugar e ligue as saídas.
 
 > **[ERROS]**
 >

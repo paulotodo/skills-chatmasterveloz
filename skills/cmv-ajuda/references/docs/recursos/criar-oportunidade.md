@@ -54,6 +54,8 @@ O botão **Nova oportunidade** abre a janela **Adicionar Oportunidade**, no Boar
 
 🔘 **Anexos:** ficam disponíveis depois que a oportunidade é salva.
 
+🔘 **Acompanhamento para quem indicou:** na oportunidade já salva, aberta pelo card, a aba **Dados Gerais** mostra o bloco entre os anexos e as propostas, com o link para quem indicou a venda acompanhar a negociação, sem login.
+
 ## Depois de salvar
 
 A janela continua aberta, já na aba **Atividades**, para agendar o próximo passo com o cliente.

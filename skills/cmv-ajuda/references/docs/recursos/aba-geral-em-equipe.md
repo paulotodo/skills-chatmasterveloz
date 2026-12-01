@@ -16,7 +16,7 @@ Para criar alguém, basta esta aba, com **Nome**, **E-Mail** e **Senha**. As out
 >
 > ➡️ Acesse o menu **Equipe** e clique em **Adicionar usuário**, ou no lápis de uma pessoa.
 >
-> ➡️ Preencha **Nome**, **E-Mail**, **Senha** e escolha o **Perfil**. Salve.
+> ➡️ Preencha **Nome**, **E-Mail**, **Senha** e escolha o **Perfil**. Clique em **ADICIONAR** (no cadastro novo) ou em **SALVAR** (ao editar).
 >
 > ➡️ Depois de salvo, volte para enviar a foto e ajustar o resto.
 
@@ -24,7 +24,7 @@ Para criar alguém, basta esta aba, com **Nome**, **E-Mail** e **Senha**. As out
 
 🔘 **Foto:** aparece só dentro da plataforma, para a equipe: no card da pessoa e, no lugar das iniciais, nas telas que mostram quem é o responsável. A tela avisa: *"Visível somente dentro da aplicação - não é enviada para o cliente."* **Enviar foto** abre a escolha da imagem, e a foto sobe na hora, com o aviso *"Foto atualizada"*, sem esperar o **Salvar** da janela: fechar a janela em **Cancelar** não desfaz a troca. Com a foto no lugar, os botões viram **Trocar foto** e **Remover**, que tira a foto com o aviso *"Foto removida"*. O botão **Enviar foto** só destrava depois que a pessoa foi salva.
 
-🔘 **Nome**, **Telefone** e **E-Mail:** o e-mail é o login.
+🔘 **Nome**, **Telefone** e **E-Mail:** o e-mail é o login, e cada e-mail é de uma pessoa só: um e-mail que já está em outro cadastro é recusado com *"Este e-mail já é usado por outro usuário."*, e a janela continua aberta. O **Nome** precisa ter pelo menos 2 caracteres.
 
 🔘 **Senha:** a senha inicial, obrigatória para criar a pessoa. Para trocar depois, use **Trocar Senha** no card. Quando a plataforma exige senha forte (opção **Exigir senha forte**), a senha precisa ter no mínimo 8 caracteres, com maiúscula, minúscula, número e caractere especial.
 
@@ -44,13 +44,13 @@ Para criar alguém, basta esta aba, com **Nome**, **E-Mail** e **Senha**. As out
 
 ## Mensagens
 
-🔘 **Despedida ao encerrar:** a regra da despedida nos atendimentos desta pessoa. **Seguir a do setor, da conexão e da empresa** deixa a decisão para o Setor, a Conexão e a empresa; **Sempre enviar a despedida (obrigatória)** faz a pessoa só encerrar com a despedida, e o **Resolver sem Mensagem de Encerramento** some; **Nunca enviar despedida** encerra sem enviar a despedida ao cliente. Nas palavras da tela: *"Vale a primeira que não segue: a do usuário, a do setor, a da conexão; sem nenhuma, a da empresa (Opções)."* A regra da pessoa vence a do Setor e a da Conexão.
+🔘 **Despedida ao encerrar:** a regra da despedida nos atendimentos desta pessoa. **Seguir a do setor, da conexão e da empresa** deixa a decisão para o Setor, a Conexão e a empresa; **Sempre enviar a despedida (obrigatória)** faz a pessoa só encerrar com a despedida, e o **Encerrar sem despedida** some; **Nunca enviar despedida** encerra sem enviar a despedida ao cliente. Nas palavras da tela: *"Vale a primeira que não segue: a do usuário, a do setor, a da conexão; sem nenhuma, a da empresa (Opções)."* A regra da pessoa vence a do Setor e a da Conexão.
 
 🔘 **Mensagem de Despedida:** o texto enviado ao cliente quando esta pessoa encerra um atendimento com a despedida. Vale antes da **Mensagem de despedida do setor** e do texto de encerramento da Conexão.
 
-🔘 **Mensagem de Ausência:** o texto enviado quando o cliente escreve e a pessoa não está disponível.
+🔘 **Mensagem de Ausência:** o texto enviado quando o cliente escreve num atendimento que está com esta pessoa e ela está em **Ausente**. Com ela **Offline**, ou com o atendimento ainda sem atendente, a mensagem não é enviada.
 
-🔘 **Ativar Siga-Me:** encaminha as mensagens dos atendimentos desta pessoa para o WhatsApp particular dela, que responde de lá sem entrar na plataforma. Exige o número preenchido em formato internacional.
+🔘 **Ativar Siga-Me:** encaminha as mensagens dos atendimentos desta pessoa para o WhatsApp particular dela — por exemplo, com ela **Offline** —, e ela responde de lá sem entrar na plataforma. Exige o **Telefone** preenchido em formato internacional.
 
 ## Horário de Trabalho
 
@@ -86,7 +86,7 @@ Para criar alguém, basta esta aba, com **Nome**, **E-Mail** e **Senha**. As out
 >
 > **Cadastrei um administrador e ele entrou com o menu de atendente.** O **Perfil** do cadastro novo vem como **User**. Troque para **Admin** e salve: o menu dele muda na hora.
 >
-> **Salvei sem senha e o cadastro não foi criado.** A **Senha** é obrigatória: sem ela, a plataforma recusa o cadastro com o aviso *password is a required field* e a janela fecha. Abra **Adicionar usuário** de novo e preencha a senha.
+> **Salvei sem senha e o cadastro não foi criado.** A **Senha** é obrigatória para criar a pessoa: sem ela, o campo **Senha** avisa *Obrigatório* e a janela **Adicionar Usuário** continua aberta, com o que você já preencheu. Preencha a senha e clique em **ADICIONAR**.
 >
 > **Não consigo enviar a foto.** A pessoa ainda não foi salva. Salve primeiro; o botão destrava depois.
 >
@@ -108,4 +108,4 @@ Para criar alguém, basta esta aba, com **Nome**, **E-Mail** e **Senha**. As out
 >
 > **A empresa ligou o horário padrão. O Horário de Trabalho do cadastro da pessoa ainda vale?** Sim. O **Horário de Trabalho** do cadastro vence o **Horário padrão para todos os usuários** da empresa: quem tem horário próprio continua com o seu.
 >
-> **Como faço um atendente sempre enviar a despedida ao encerrar?** Em **Despedida ao encerrar**, escolha **Sempre enviar a despedida (obrigatória)**: nos atendimentos dele, o **Resolver sem Mensagem de Encerramento** some, mesmo que o Setor ou a Conexão estejam em **Nunca enviar despedida**.
+> **Como faço um atendente sempre enviar a despedida ao encerrar?** Em **Despedida ao encerrar**, escolha **Sempre enviar a despedida (obrigatória)**: nos atendimentos dele, o **Encerrar sem despedida** some, mesmo que o Setor ou a Conexão estejam em **Nunca enviar despedida**.

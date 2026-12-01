@@ -22,7 +22,7 @@
 
 ## O que uma oportunidade guarda
 
-⚡ **Dados Gerais** — contato, funil, etapa, responsável, origem, produtos e valor, anexos e propostas.
+⚡ **Dados Gerais** — contato, funil, etapa, responsável, origem, produtos e valor, anexos, o acompanhamento para quem indicou a venda e as propostas.
 
 ⚡ **Atividades** — os próximos passos agendados com o cliente.
 

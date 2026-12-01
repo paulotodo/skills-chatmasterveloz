@@ -6,7 +6,7 @@
 
 ---
 
-🧩 **Remarketing em Tag (Automação)** permite agendar o disparo automático de um fluxo de mensagens sempre que uma tag for vinculada. É ideal para fazer cobranças, lembretes, follow-ups ou recuperação de vendas sem ação manual.
+🧩 **Remarketing em Tag (Automação)** permite agendar o disparo automático de um fluxo de mensagens — ou de um template aprovado da API oficial do WhatsApp — sempre que uma tag for vinculada. É ideal para fazer cobranças, lembretes, follow-ups ou recuperação de vendas sem ação manual.
 
 ☑️ **Recuperação de Vendas:** configure o sistema para enviar uma mensagem "E aí, ficou alguma dúvida?" automaticamente 30 minutos após o cliente parar de responder (basta adicionar uma tag como "10min" ou "Aguardando").
 
@@ -20,7 +20,7 @@
 >
 > ➡️ Acesse o menu **Tags**.
 >
-> ➡️ Ao adicionar ou Editar uma tag, na aba **Remarketing**, defina o **Fluxo de Automação, quando e as restrições** de envio.
+> ➡️ Ao adicionar ou editar uma tag, na aba **Remarketing**, escolha **O que enviar** — um fluxo ou um template aprovado — e defina **quando** e as restrições de envio.
 
 ## Como configurar uma automação de Remarketing de Tag
 
@@ -32,7 +32,11 @@ Acesse o menu **Tags  ›  ícone Lápis da tag  ›  aba Remarketing**
 
 **“Automação e Remarketing”:**
 
-🔘 **Fluxos de Automação:** selecione qual fluxo será disparado. *Pré-requisito: o fluxo já deve ter sido criado anteriormente no menu de FlowBuilder Nativo.*
+🔘 **O que enviar:** **Um fluxo de automação** ou **Um template aprovado (API Oficial)**.
+
+🔘 **Fluxos de Automação:** com **Um fluxo de automação**, selecione qual fluxo será disparado. *Pré-requisito: o fluxo já deve ter sido criado anteriormente no menu de FlowBuilder Nativo.*
+
+🔘 **Template:** com **Um template aprovado (API Oficial)**, o botão **ESCOLHER TEMPLATE** abre a mesma janela do bloco **Template** do fluxo, a partir da **Conexão WhatsApp Oficial**. Escolhido, o template aparece com o idioma e o botão **TROCAR TEMPLATE**. Nas palavras da tela: *"Sai pela API oficial do WhatsApp (Meta ou Gupshup), mesmo fora da janela de 24 horas. Nas outras conexões não há template: o envio não sai e o registro do remarketing diz por quê."*
 
 🔘 **Quando?:** defina o tempo de espera (delay) entre a marcação da tag e o disparo da mensagem. *Exemplo: "A partir de 10 minutos" significa que o sistema contará 10 minutos após você colocar a tag antes de enviar o fluxo.* O menor prazo é **A partir de 5 minutos**, e as opções sobem de 5 em 5 minutos.
 
@@ -54,7 +58,7 @@ O atendimento volta ao **Aguardando**, sem atendente, quando o cliente responde 
 
 No envio, a conversa ganha uma nota, só para a equipe, que conta o que aconteceu: qual tag venceu, qual fluxo foi enviado e em que Setor o atendimento volta quando o cliente responder. Por exemplo: *"🏷️ Remarketing: a tag "Aguardando retorno" venceu e o fluxo "Recuperação" foi enviado ao cliente. O atendimento continua encerrado; quando o cliente responder, ele volta ao Aguardando no Setor "Vendas"."* A nota aparece mesmo com **Registrar Logs de Ação dos Atendimentos?** em **Não**.
 
-O administrador acompanha cada remarketing no menu **Logs de Remarketing**. O envio aparece como **Disparado**, e o envio para um atendimento encerrado traz a explicação *"Disparo silencioso: o atendimento … fica encerrado até o contato responder."* O remarketing que não foi enviado aparece com o motivo. Nas palavras da tela, *"Os registros são apagados automaticamente depois de 48 horas."*
+O administrador acompanha cada remarketing no menu **Logs de Remarketing**. O envio aparece como **Disparado**, e o envio para um atendimento encerrado traz a explicação *"Disparo silencioso: o atendimento … fica encerrado até o contato responder."* O remarketing que não foi enviado aparece com o motivo — com o template numa conexão que não é da API oficial, **Conexão sem template (não é da API oficial)**. Nas palavras da tela, *"Os registros são apagados automaticamente depois de 48 horas."*
 
 > **[DUVIDAS]**
 >
@@ -74,6 +78,8 @@ O administrador acompanha cada remarketing no menu **Logs de Remarketing**. O en
 >
 > **Como a equipe sabe que o remarketing foi enviado para um atendimento encerrado?** Pela nota que a conversa ganha no envio, só para a equipe: ela diz qual tag venceu, qual fluxo foi enviado e em que Setor o atendimento volta quando o cliente responder. O menu **Logs de Remarketing** também registra o envio como **Disparado**.
 >
+> **O remarketing da tag pode enviar um template da API oficial do WhatsApp?** Pode: na aba **Remarketing** da tag, em **O que enviar**, escolha **Um template aprovado (API Oficial)** e o template em **ESCOLHER TEMPLATE**. Nas palavras da tela, ele é enviado pela API oficial do WhatsApp mesmo fora da janela de 24 horas; nas outras conexões, não é enviado, e o registro do remarketing diz por quê.
+>
 > **Posso ter vários remarketings ao mesmo tempo?** Sim. Um mesmo cliente pode ter a tag "Boleto Pendente" (que dispara em 1 dia) e a tag "Cliente VIP" (que dispara em 1 mês). Os cronômetros rodam em paralelo.
 >
 > **O fluxo substitui o atendimento atual?** Sim. Se o cliente estiver conversando com um atendente e o remarketing disparar, o robô pode “atropelar” a conversa. Porém o atendimento continua em **Atendendo**.
@@ -81,3 +87,11 @@ O administrador acompanha cada remarketing no menu **Logs de Remarketing**. O en
 > **Por que alguns blocos não funcionam no fluxo do Remarketing de Tag?** Alguns blocos só funcionam com a conversa no **Aguardando**. Se o Remarketing de Tag for acionado com o atendimento em **Atendendo**, esses blocos podem travar a automação.
 >
 > Você pode utilizar o bloco **Trocar Fluxo** em seu fluxo atual, para que a conversa seja direcionada para o **Aguardando**, onde os blocos funcionam corretamente. **Atenção**: tenha em mente que a conversa sairá do atendimento de sua equipe.
+
+> **[ERROS]**
+>
+> #### Erros Comuns
+>
+> **"Escolha o template que o remarketing envia.":** a tag está com **Um template aprovado (API Oficial)** em **O que enviar**, sem template escolhido. **Solução:** clique em **ESCOLHER TEMPLATE** e escolha o template, ou volte para **Um fluxo de automação**.
+>
+> **"Nenhuma conexão WhatsApp Oficial disponível!":** a janela do template não acha conexão da API oficial do WhatsApp na empresa. **Solução:** o template só é enviado por uma conexão da API oficial; sem ela, use **Um fluxo de automação**.

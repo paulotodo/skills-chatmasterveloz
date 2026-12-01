@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/devolver-ao-setor
 - **Categoria:** Recursos
-- **Menu:** Chats / Tickets › – Devolver ao Setor
+- **Menu:** Chats › – Devolver ao Setor
 
 ---
 

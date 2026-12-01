@@ -19,6 +19,8 @@ A aba tem duas seções, **Contatos** e **Carteiras de Clientes**, e este artigo
 > ➡️ Na seção **Contatos**, ajuste o compartilhamento, a importação e a exportação, a validação e os campos adicionais.
 >
 > ➡️ Na seção **Carteiras de Clientes**, escolha **Sim** em **Carteira de Clientes** para ligar o modelo.
+>
+> A engrenagem no topo da tela **Contatos**, à direita, abre esta aba direto. Só o administrador tem a engrenagem.
 
 ## Contatos
 

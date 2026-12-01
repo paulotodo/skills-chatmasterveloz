@@ -1,4 +1,4 @@
-# Artigos incluídos nesta skill (96)
+# Artigos incluídos nesta skill (98)
 
 - [Aba Avisos em Reservas](recursos/aba-avisos-em-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-reservas>
 - [Aba Avisos em Serviços](recursos/aba-avisos-em-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-servicos>
@@ -21,6 +21,7 @@
 - [Atualizações 27/11/2026](recursos/atualizacoes-2026-11-27.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-27>
 - [Atualizações 29/11/2026](recursos/atualizacoes-2026-11-29.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-29>
 - [Atualizações 30/11/2026](recursos/atualizacoes-2026-11-30.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-30>
+- [Atualizações 01/12/2026](recursos/atualizacoes-2026-12-01.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-01>
 - [Automações do Instagram](recursos/automacoes-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/automacoes-do-instagram>
 - [Avaliações em Configurações](recursos/avaliacoes-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avaliacoes-em-configuracoes>
 - [Avaliações](recursos/avaliacoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avaliacoes>
@@ -65,6 +66,7 @@
 - [Nova Campanha API Oficial](recursos/nova-campanha-api-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/nova-campanha-api-oficial>
 - [Nova Campanha](recursos/nova-campanha.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/nova-campanha>
 - [Número bloqueado no WhatsApp](recursos/numero-bloqueado-no-whatsapp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/numero-bloqueado-no-whatsapp>
+- [Parcelas a Receber do Projeto](recursos/parcelas-a-receber-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/parcelas-a-receber-do-projeto>
 - [Permissões Consultório](recursos/permissoes-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-consultorio>
 - [Permissões Mail Marketing](recursos/permissoes-mail-marketing.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-mail-marketing>
 - [Permissões Reservas](recursos/permissoes-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-reservas>

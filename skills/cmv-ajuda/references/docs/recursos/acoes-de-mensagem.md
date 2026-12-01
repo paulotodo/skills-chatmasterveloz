@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/acoes-de-mensagem
 - **Categoria:** Recursos
-- **Menu:** Chats / Tickets › Ações de Mensagem
+- **Menu:** Chats › Ações de Mensagem
 
 ---
 

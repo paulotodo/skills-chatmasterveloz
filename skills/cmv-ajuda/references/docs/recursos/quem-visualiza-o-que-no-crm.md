@@ -8,7 +8,7 @@
 
 🧩 O CRM não mostra a mesma coisa para todo mundo, nem deixa todo mundo fazer o mesmo. O que cada pessoa vê, cria, edita e exclui depende de três coisas: o **perfil** dela, os **funis liberados** para ela e as opções de cada funil. Entender essa combinação resolve a dúvida mais comum: *"meu vendedor abriu o Board e não vê nada"*.
 
-## O que cada perfil faz                                                                                                                                                      
+## O que cada perfil faz                                                                                                                                                                  
 
 | No CRM | Administrador | Supervisor | Atendente |
 |---|---|---|---|
@@ -22,6 +22,8 @@
 | Trocar o responsável da oportunidade | sim | sim | não |
 | Excluir oportunidade | sim | sim | não |
 | Devolver venda ganha ou perdida ao funil | sim | não | não |
+| **Acompanhamento para quem indicou**: gerar e revogar o link da oportunidade | sim | sim | sim |
+| **Página do acompanhamento**: o visual da página que quem indicou abre | sim | não | não |
 | Propostas na lista | todas | todas | só as próprias |
 | Excluir proposta de outra pessoa | sim | sim | não |
 | **Dados da proposta** (botão **Configurar**) | sim | sim | sim |

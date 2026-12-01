@@ -34,6 +34,7 @@ Bearer {seutokenaqui}
 {
     "nome": "Boleto para o Financeiro",
     "colunaId": 11,
+    "respeitaManual": true,
     "combinacao": "TODAS",
     "condicoes": [
         {
@@ -58,6 +59,10 @@ Bearer {seutokenaqui}
 ➡️ **“colunaId”:** a coluna para onde a regra leva o card — sempre uma **Coluna de atendimento**. A coluna **Pendentes** e as colunas de fila são recusadas.
 
 ◽ O quadro é o da coluna.
+
+◽ A regra pessoal não organiza o **Aguardando**: o `colunaAguardandoId` só vale na regra da equipe e, aqui, é recusado.
+
+➡️ **“respeitaManual”:** `true` deixa o card que uma pessoa arrastou onde ela o pôs; `false` deixa a regra mover também esse card. Sem ele, vale `true`.
 
 ➡️ **“combinacao”:** `TODAS` move quando todas as condições valem; `QUALQUER`, quando basta uma. Sem ela, vale `TODAS`.
 
@@ -104,6 +109,7 @@ curl_setopt_array($curl, array(
   CURLOPT_POSTFIELDS =>'{
     "nome": "Boleto para o Financeiro",
     "colunaId": 11,
+    "respeitaManual": true,
     "combinacao": "TODAS",
     "condicoes": [
         {
@@ -134,5 +140,5 @@ echo $response;
 cURL:
 
 ```bash
-curl -X POST 'https://api2.chatmasterveloz.com/api/ticket-quadros/regras?userId={userId}' -H 'Authorization: Bearer {seutokenaqui}' -H 'Content-Type: application/json' --data '{"nome":"Boleto para o Financeiro","colunaId":11,"combinacao":"TODAS","condicoes":[{"tipo":"TEXTO","palavras":["boleto","segunda via"]},{"tipo":"CLIENTE_ESPERANDO","minutos":30}]}'
+curl -X POST 'https://api2.chatmasterveloz.com/api/ticket-quadros/regras?userId={userId}' -H 'Authorization: Bearer {seutokenaqui}' -H 'Content-Type: application/json' --data '{"nome":"Boleto para o Financeiro","colunaId":11,"respeitaManual":true,"combinacao":"TODAS","condicoes":[{"tipo":"TEXTO","palavras":["boleto","segunda via"]},{"tipo":"CLIENTE_ESPERANDO","minutos":30}]}'
 ```

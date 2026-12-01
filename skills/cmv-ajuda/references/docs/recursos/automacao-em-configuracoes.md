@@ -25,3 +25,5 @@ Acesse o menu **Configurações  ›  Opções  ›  Automação**.
 > #### Dúvidas Comuns
 >
 > **Onde ficaram as opções do bot e a Mensagem de Aniversário?** Na aba **Automação**: as opções do bot estão na seção **Bot e FlowBuilder Nativo**, e a **Mensagem de Aniversário** virou um campo da seção **Mensagens automáticas**.
+>
+> **Onde ficou a IA que vende pelo PDV?** Na aba **Vendas**, logo depois da seção **PDV**. O atalho **Opções do PDV**, no fim do menu do PDV, abre a aba.

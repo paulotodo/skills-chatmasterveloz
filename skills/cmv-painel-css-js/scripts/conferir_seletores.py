@@ -102,6 +102,13 @@ def carregar_catalogo():
                 if n in ARQUIVOS_DO_CATALOGO and not m.group(2).endswith("-"):
                     tipos[m.group(2)].add(m.group(1))
             nomes += RE_DATA.findall(linha) + RE_VAR.findall(linha) + RE_SOLTA.findall(linha)
+            if n == "03" and linha.startswith("### "):
+                # o título abrevia famílias: `--tom-sucesso-*` (as irmãs por inteiro dão os finais) e "(e `-fundo` em cada)"
+                # shortcut: o final é o último pedaço da irmã; se o 03 abreviar de outro jeito, trate o caso aqui
+                inteiras = [v for v in RE_VAR.findall(linha) if not v.endswith("-")]
+                finais = {v.rsplit("-", 1)[1] for v in inteiras}
+                nomes += [p + f for p in re.findall(r"`(--[\w-]+-)\*`", linha) for f in finais]
+                nomes += [v + s for s in re.findall(r"`(-[\w-]+)` em cada", linha) for v in inteiras]
             for nome in nomes:
                 if nome.endswith("-"):  # `.custom-css-modal-<nome>`, `--mui-*`: é padrão, não nome
                     continue
@@ -397,6 +404,11 @@ def autoteste(cat):
     assert not p and len(a) == 1 and '[data-menu="data-inventado"]: valor não conferido' in a[0], (p, a)
     assert {".custom-css-ticket-item", "#custom-css-contacts", "data-status", "data-theme", "data-menu",
             "--mui-paper", "--mui-primary", ".ticket-name"} <= set(u), u
+
+    # famílias que o título do 03 abrevia: os nomes por inteiro valem, o final inventado não
+    p, a, u = roda(":root { --tom-sucesso-fundo: #ecfdf5; --dashboard-alerta-critico-fundo: #450a0a; "
+                   "--tom-sucesso-inventada: 1; }")
+    assert len(p) == 1 and "--tom-sucesso-inventada" in p[0], p
 
     # CSS errado: cada linha tem de ser acusada
     p, a, u = roda("""

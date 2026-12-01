@@ -22,7 +22,7 @@
 
 🔘 **Enviar logo:** *PNG ou JPG, até 2 MB. Aparece no topo do PDF.*
 
-🔘 **Nome da empresa**, **CNPJ / Documento**, **Endereço**, **Telefone**, **E-mail** e **Site:** formam o cabeçalho do PDF. Em branco, o PDF começa direto pelo título da proposta.
+🔘 **Nome da empresa**, **CNPJ / Documento**, **Endereço**, **Telefone**, **E-mail** e **Site:** formam o cabeçalho do PDF. Em branco, o PDF começa direto pelo título da proposta. O **Nome da empresa** aparece também no topo da página que o cliente abre pelo link da proposta; em branco, a página mostra o nome da empresa na plataforma.
 
 🔘 **Validade (dias):** define o **Válida até** do PDF. *"Em branco usa 15 dias."*
 

@@ -74,7 +74,9 @@ Bearer {seutokenaqui}
 
 ⚠️ Em `TEXTO`, as palavras vão numa lista, em `palavras`. Texto corrido, como `"texto": "boleto, pix"`, é recusado.
 
-◽ Mudam também o `colunaId`, a `combinacao` e, na regra da equipe, o `usuarioIds`.
+◽ Mudam também o `colunaId`, o `respeitaManual`, a `combinacao` e, na regra da equipe, o `usuarioIds` e o `colunaAguardandoId` — o destino no **Aguardando**, só da regra da equipe.
+
+◽ Na regra da equipe, `null` em `colunaAguardandoId` ou em `colunaId` tira o destino daquela fase. A regra precisa ficar com ao menos um dos dois: tirar o último é recusado.
 
 ◽ Mande só o que vai mudar. A resposta traz a regra como ficou.
 

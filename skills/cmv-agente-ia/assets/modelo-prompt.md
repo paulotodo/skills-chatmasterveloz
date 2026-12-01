@@ -34,7 +34,7 @@ A mecânica da plataforma vem dos artigos. O resto é boa prática geral de reda
 | Proteção das instruções | Boa prática | |
 | Exemplos de resposta | Boa prática | |
 
-Os campos **Setor para Atendimento Humano (Transbordo)** e **Mensagem de Transbordo** não vão dentro do prompt: são campos da janela, preenchidos no passo a passo (`references/configuracao-painel.md`).
+Os campos **Setor para Atendimento Humano (Transbordo)** e **Mensagem de Transbordo** não vão dentro do prompt: são campos da janela, preenchidos no passo a passo (`references/configuracao-painel.md`). A opção **Interpretar imagens e arquivos** também é da janela: ligada, como já vem no prompt novo, a IA lê as fotos e os arquivos que o cliente envia (`references/comandos-e-capacidades.md`, seção 2). Se o negócio recebe foto, comprovante ou documento, escreva no prompt o que a IA faz com eles e o que vai para a equipe (boa prática).
 
 ## Escolhas de redação e o porquê
 

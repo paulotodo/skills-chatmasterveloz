@@ -46,13 +46,15 @@ Se o ponto é só impedir que a pessoa inicie atendimentos, o caminho fica no me
 
 ## Impedir que o atendente veja conversas que não são dele
 
-Este é o pedido mais comum, e ele depende de três opções ao mesmo tempo. Deixar uma ligada anula o efeito das outras, então confira as três:
+Este é o pedido mais comum, e ele depende de três pontos ao mesmo tempo: duas opções da empresa e a permissão de espiar de cada pessoa. Deixar um deles liberado anula o efeito dos outros, então confira os três:
 
-🔘 **Operador Acessa Todos os Atendimentos do Setor?** — em **Não**, o atendente só enxerga os atendimentos que são dele. Em **Sim**, ele enxerga tudo do **Setor** a que pertence.
+🔘 **Operador Acessa Todos os Atendimentos do Setor?** — em **Não**, a lista do atendente fica só com os atendimentos que são dele, e some o botão que alterna para os do Setor (*Mostrando apenas meus atendimentos*). Em **Sim**, ele enxerga tudo do **Setor** a que pertence.
 
-🔘 **Operador Pode Espiar Conversa? (Olhinho)** — em **Não**, some o botão que permite abrir uma conversa em andamento só para leitura.
+🔘 **Operador Pode Espiar Conversa? (Olhinho)** — fala do olho de **Espiar Conversa**, o botão da lista que abre uma conversa em andamento só para leitura. Quem decide se cada pessoa vê o olho é a permissão **Pode espiar conversas**, no cadastro dela (veja o aviso logo abaixo).
 
-🔘 **Operador Visualiza Prévias?** — em **Não**, o atendente deixa de ver o trecho da última mensagem na lista de conversas.
+🔘 **Operador Visualiza Prévias?** — em **Não**, o atendente deixa de ver o trecho da última mensagem na lista de conversas. A mesma opção decide o espiar do atendente pelo padrão do perfil: em **Não**, o ícone de olho para espiar as conversas some da lista dele.
+
+⚠️ No espiar, o cadastro de cada pessoa vale por cima das opções da empresa. Em **Pode espiar conversas**, na aba **Permissões** do menu **Equipe  ›  editar o usuário**, **Padrão do perfil** segue a regra da empresa — administrador e supervisor espiam, e o atendente só com **Operador Visualiza Prévias?** ligada. **Sim** libera o espiar só para aquela pessoa, mesmo com a opção da empresa desligada; **Não** tira o espiar dela, qualquer que seja o perfil.
 
 ## Limitar o acesso ao histórico
 
@@ -64,13 +66,13 @@ Este é o pedido mais comum, e ele depende de três opções ao mesmo tempo. Dei
 
 ⚠️ Repare no alcance exato desta opção: ela tira **os botões de importar e exportar**, não o acesso à área de Contatos. Quem decide se a pessoa entra em Contatos é o cadastro dela, no menu **Equipe  ›  editar o usuário**. As duas têm nomes parecidos e governam alvos diferentes — um atendente pode continuar entrando em Contatos e mesmo assim não conseguir exportar nada.
 
-🔘 **Operador Visualiza Grupos?** — em **Não**, os grupos de WhatsApp saem da lista do atendente.
+🔘 **Operador Visualiza Grupos?** — em **Não**, some da lista do atendente o botão **Visualização: Individual/Grupos**, por onde se alterna para os grupos de WhatsApp.
 
 ## Controlar o que o atendente decide ao responder
 
 🔘 **Operador Escolhe Conexão?** — em **Não**, o sistema define por qual Conexão a mensagem é enviada, e o atendente não pode trocar.
 
-🔘 **Operador Pode Escolher Enviar a Assinatura?** — define se o atendente pode ligar ou desligar a assinatura nas mensagens dele.
+🔘 **Operador Pode Escolher Enviar a Assinatura?** — define se o atendente pode ligar ou desligar a assinatura nas mensagens dele, pelo botão **Assinar mensagem**. Em **Não**, o botão some e as mensagens dele vão sempre assinadas.
 
 🔘 **Operador Inicia Chat Interno?** — controla se o atendente pode puxar conversa com colegas pelo chat interno da plataforma.
 
@@ -88,13 +90,13 @@ Este é o pedido mais comum, e ele depende de três opções ao mesmo tempo. Dei
 >
 > #### Dúvidas Comuns
 >
-> **Consigo liberar uma permissão só para um atendente?** Não pela seção **Atendimento e operador**. As opções dessa seção valem para todos os atendentes da empresa ao mesmo tempo. Para diferenciar pessoa a pessoa, use o cadastro daquele usuário no menu **Equipe  ›  editar o usuário** — é lá que ficam o Tipo de Perfil e o Acesso Limitado.
+> **Consigo liberar uma permissão só para um atendente?** Não pela seção **Atendimento e operador**. As opções dessa seção valem para todos os atendentes da empresa ao mesmo tempo. Para diferenciar pessoa a pessoa, use o cadastro daquele usuário no menu **Equipe  ›  editar o usuário** — é lá que ficam o Tipo de Perfil, o Acesso Limitado e o **Pode espiar conversas**.
 >
-> **Liberei a permissão no cadastro do atendente e mesmo assim o botão não apareceu. Por quê?** Porque as opções da empresa são as únicas que podem remover uma capacidade da função de atendente, e o cadastro individual não devolve o que elas tiraram. Confira primeiro no menu **Configurações  ›  Opções  ›  Atendimento**, seção **Atendimento e operador**.
+> **Liberei a permissão no cadastro do atendente e mesmo assim o botão não apareceu. Por quê?** Porque o cadastro individual não devolve o que as opções da empresa tiraram da função de atendente. A exceção é o espiar: **Pode espiar conversas** em **Sim**, no cadastro, libera o espiar mesmo com **Operador Visualiza Prévias?** desligada. Confira primeiro no menu **Configurações  ›  Opções  ›  Atendimento**, seção **Atendimento e operador**.
 >
 > **O atendente continua vendo as conversas antigas dele mesmo se eu bloquear o histórico?** A opção **Operador Visualiza Históricos?** controla o acesso a atendimentos encerrados. Os atendimentos abertos em nome dele continuam acessíveis normalmente.
 >
-> **Bloqueei tudo e o atendente ainda vê conversas de outros. Por quê?** Provavelmente uma das três opções de visualização ficou ligada. Confira **Operador Acessa Todos os Atendimentos do Setor?**, **Operador Pode Espiar Conversa? (Olhinho)** e **Operador Visualiza Prévias?** — as três juntas.
+> **Bloqueei tudo e o atendente ainda vê conversas de outros. Por quê?** Provavelmente um dos três pontos de visualização ficou liberado. Confira **Operador Acessa Todos os Atendimentos do Setor?** e **Operador Visualiza Prévias?**, no menu **Configurações  ›  Opções  ›  Atendimento**, e, no cadastro dele, se **Pode espiar conversas** não está em **Sim**.
 >
 > **Qual a diferença entre o Acesso Limitado e desligar as opções uma a uma?** O Acesso Limitado é um corte geral: a pessoa fica só com a tela de conversas. As opções da seção **Atendimento e operador** são cirúrgicas: você tira um recurso específico e mantém o resto. Use o primeiro quando a função é só responder; use as segundas quando quer ajustar um ponto.
 >
@@ -110,7 +112,7 @@ Este é o pedido mais comum, e ele depende de três opções ao mesmo tempo. Dei
 >
 > **Procurar a causa na camada errada:** mexer no cadastro de uma pessoa quando o recurso sumiu para a equipe inteira — ou o contrário — faz você girar em falso. **Solução:** sumiu para todos, é no menu **Configurações  ›  Opções**; sumiu para um, é no menu **Equipe  ›  editar o usuário**.
 >
-> **Bloquear só o "Olhinho" e achar que resolveu:** o atendente para de espiar, mas continua enxergando as conversas na lista se **Operador Acessa Todos os Atendimentos do Setor?** estiver em Sim. **Solução:** trate as três opções de visualização como um conjunto.
+> **Tirar só o espiar e achar que resolveu:** com **Pode espiar conversas** em **Não**, o atendente para de espiar, mas continua enxergando as conversas na lista se **Operador Acessa Todos os Atendimentos do Setor?** estiver em Sim. **Solução:** trate os três pontos de visualização como um conjunto.
 >
 > **Usar o Acesso Limitado para resolver um bloqueio pequeno:** o campo corta o menu inteiro, e o atendente perde onze áreas de uma vez — inclusive a capacidade de iniciar um atendimento. **Solução:** para bloquear um ponto específico, use a opção correspondente no menu **Configurações  ›  Opções**; para tirar só o início de atendimentos, **Pode iniciar novos atendimentos** em **NÃO**, no menu **Equipe  ›  editar o usuário**.
 >

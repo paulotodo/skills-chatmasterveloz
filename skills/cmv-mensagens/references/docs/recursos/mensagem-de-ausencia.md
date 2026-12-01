@@ -18,21 +18,23 @@
 >
 > #### Resumo Prático
 >
-> ➡️ Em **Perfil**, configure sua **Mensagem de Ausência**.
+> ➡️ No menu **Minha conta  ›  Perfil**, escreva a sua **Mensagem de Ausência** e clique em **SALVAR**.
 >
 > ➡️ Sempre que precisar sair altere seu **Status** para ausente.
 >
 > ➡️ A mensagem é enviada sempre que estiver **ausente**, e **receber uma mensagem** de um cliente onde você é o **atendente**.
 >
+> ➡️ Com o status em **Offline**, a **Mensagem de Ausência** não é enviada: ela vale só para **Ausente**.
+>
 > Para utilizar esse recurso, primeiro você deixa o texto pronto (gravado no seu perfil) e, no dia a dia, apenas "liga e desliga" o seu status.
 
 ## Configurar Mensagem de Ausência
 
-No canto superior direito da plataforma, clique no ícone de "pessoa" e selecione a opção **Perfil**.
+Acesse o menu **Minha conta  ›  Perfil**, no canto direito da barra de cima da plataforma.
 
 No campo **Mensagem de Ausência** defina uma mensagem a ser enviada a cada interação do cliente com um ticket que esse perfil seja o atendente.
 
-![imagem](https://clihelper.chatmasterveloz.com/docs-imagem/25482-status-ausente.jpg) ![imagem](https://clihelper.chatmasterveloz.com/docs-imagem/25482-status-perfil-300x167.jpg) ![imagem](https://clihelper.chatmasterveloz.com/docs-imagem/25482-editar-meu-perfil.jpg)**🔘 Mensagem de Ausência:**
+![Bolinha de status amarela, de Ausente, ao lado do botão da conta na barra de cima](https://clihelper.chatmasterveloz.com/docs-imagem/25482-status-ausente.jpg) ![Menu do botão da conta aberto na barra de cima, com o item Perfil](https://clihelper.chatmasterveloz.com/docs-imagem/25482-status-perfil-300x167.jpg) ![Janela de editar o perfil com o campo Mensagem de Ausência](https://clihelper.chatmasterveloz.com/docs-imagem/25482-editar-meu-perfil.jpg)**🔘 Mensagem de Ausência:**
 
 *Sugestão de Ouro:* "Olá! No momento estou em horário de almoço (ou ausente), mas retorno em breve. Se for urgente, por favor, deixe os detalhes abaixo ou acesse nossa central de ajuda em: [seu link]".
 
@@ -46,13 +48,15 @@ Use o botão de Status para avisar o sistema que você saiu:
 
 A partir deste momento, quando um cliente que está em seu atendimento enviar uma mensagem, receberá a resposta automática configurada.
 
-![imagem](https://clihelper.chatmasterveloz.com/docs-imagem/25482-status-online.jpg) ![imagem](https://clihelper.chatmasterveloz.com/docs-imagem/25482-status-geral.jpg)
+![Bolinha de status verde, de Online, ao lado do botão da conta](https://clihelper.chatmasterveloz.com/docs-imagem/25482-status-online.jpg) ![Menu da bolinha de status com as opções Online, Ausente e Offline](https://clihelper.chatmasterveloz.com/docs-imagem/25482-status-geral.jpg)
 
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
 >
 > **Essa mensagem é enviada para clientes novos que acabaram de chamar no WhatsApp?** Não. A sua Mensagem de Ausência pessoal só é disparada dentro dos tickets em que **você já é o atendente responsável**.
+>
+> **A Mensagem de Ausência é enviada quando fico Offline?** Não. A **Mensagem de Ausência** só é enviada com o status em **Ausente**. Com o status em **Offline**, o cliente não recebe a ausência; para receber no seu WhatsApp as mensagens dos clientes dos seus atendimentos quando estiver **Offline**, ligue o **Ativar Siga-Me** no seu **Perfil**.
 >
 > **A mensagem é enviada toda vez que o cliente mandar um texto?** Sim. Enquanto o seu status estiver como "Ausente", o sistema enviará a resposta automática a cada nova interação do cliente naquele ticket. Por isso, é importante voltar o status para "Online" assim que você retornar ao computador.
 

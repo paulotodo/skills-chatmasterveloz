@@ -32,7 +32,7 @@ Acesse o menu **Tarefas** e clique no ícone **comentários** (💬) da tarefa. 
 
 🔘 **Comentário:** digite sua observação, feedback ou atualização sobre o progresso da tarefa. A barra de formatação do campo tem negrito, itálico, sublinhado, tachado, lista numerada, lista com marcadores, link, citação e bloco de código, e o comentário é gravado com a formatação. **Tela cheia** abre o campo numa janela maior, com a mesma barra; **Concluir** volta com o texto. No **link**, selecione a palavra e clique no botão de link: o balão pede *"Digite o link:"* e grava com **Salvar**. Clicar no link já gravado mostra *"Abrir o link:"*, com **Editar** e **Remover**.
 
-🔘 **Anexar arquivo:** junta um arquivo ao comentário. O nome do arquivo aparece antes de enviar; depois, o arquivo fica embaixo do texto do comentário e entra também na lista **Anexos** da tarefa, com quem anexou, a data e o tamanho.
+🔘 **Anexar arquivo:** junta um arquivo ao comentário. O nome do arquivo aparece antes de enviar; depois, o arquivo aparece como um selo com o clipe e o nome, logo abaixo do texto e dentro do próprio comentário, sem cobrir o comentário anterior, e entra também na lista **Anexos** da tarefa, com quem anexou, a data e o tamanho.
 
 🔘 **Adicionar comentário:** envia o comentário. A tela confirma *"Comentário adicionado!"*.
 
@@ -42,7 +42,7 @@ Com a tarefa aberta para editar, os comentários ficam na aba **Comentários**, 
 
 A escolha dos comentários em aba ou na lateral fica guardada neste navegador, não na conta, e vale para as outras janelas que têm comentários. Em tela estreita, o ícone some e os comentários voltam para a aba.
 
-A aba **Comentários** e a lateral têm o mesmo campo da janela **Comentários** da lista, com a barra de formatação, **Tela cheia** e **Anexar arquivo**. Ali, o botão de enviar é o **Comentar**, que fica desativado enquanto o campo está vazio. O campo lembra: *"Escreva um comentário sobre esta tarefa… Use @ para mencionar alguém"*. Na tarefa sem comentários, a aba mostra *"Nenhum comentário ainda. O que for combinado sobre esta tarefa fica aqui."*
+A aba **Comentários** e a lateral têm o mesmo campo da janela **Comentários** da lista, com a barra de formatação, **Tela cheia** e **Anexar arquivo**. Ali, o botão de enviar é o **Comentar**, com o **Anexar arquivo** ao lado, e ele fica desativado enquanto o campo está vazio. Depois de enviado, o anexo aparece logo abaixo do texto do comentário, tanto na aba quanto na lateral. O campo lembra: *"Escreva um comentário sobre esta tarefa… Use @ para mencionar alguém"*. Na tarefa sem comentários, a aba mostra *"Nenhum comentário ainda. O que for combinado sobre esta tarefa fica aqui."*
 
 Escolhido um arquivo, **Comentar** já fica disponível: o comentário só com o arquivo, sem texto, é gravado com o texto *Anexo*.
 
@@ -88,6 +88,6 @@ A tarefa atribuída a alguém chega na hora para essa pessoa, com o aviso *📋 
 >
 > **Fui mencionado num comentário de tarefa. Onde vejo?** Clique no aviso *📣 Você foi mencionado em uma tarefa*, ou na notificação do sino: a janela **Comentários** daquela tarefa abre com o comentário.
 >
-> **Dá para anexar um arquivo no comentário da tarefa?** Dá. Clique em **Anexar arquivo**, escolha o arquivo e envie o comentário. O arquivo fica embaixo do comentário e também nos **Anexos** da tarefa. Só com o arquivo, sem texto, o comentário é gravado como *Anexo*.
+> **Dá para anexar um arquivo no comentário da tarefa?** Dá. Clique em **Anexar arquivo**, escolha o arquivo e envie o comentário. O arquivo aparece logo abaixo do texto, dentro do próprio comentário, e também nos **Anexos** da tarefa. Só com o arquivo, sem texto, o comentário é gravado como *Anexo*.
 >
 > **Os comentários sumiram da aba Comentários da tarefa. Onde estão?** Na lateral direita da janela da tarefa: neste navegador, os comentários foram postos ali. O ícone ao lado do título, *"Mostrar os comentários em aba"*, devolve a aba **Comentários**.

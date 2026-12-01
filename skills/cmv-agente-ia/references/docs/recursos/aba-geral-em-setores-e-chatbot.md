@@ -30,6 +30,8 @@
 
 🔘 **Ordenação do BOT:** um número que define a posição do Setor na lista da tela **Setores & Chatbot** e no menu de Setores que a Conexão envia ao cliente quando aponta para dois ou mais Setores. O número menor vem primeiro. Na lista, ele aparece como prioridade **Alta** (1 a 3), **Média** (4 a 6) ou **Baixa** (7 em diante). Campo obrigatório.
 
+Num Setor novo, a **Cor** e a **Ordenação do BOT** já vêm preenchidas com uma sugestão, que pode ser trocada.
+
 🔘 **Arquivo de Capa:** imagem de capa do Setor, escolhida entre os arquivos do **Gerenciador de Arquivos**.
 
 ## Campos extras
@@ -42,7 +44,7 @@
 
 🔘 **Rodízio de Atendentes:** passado o **Tempo de Escala**, sorteia a conversa entre os atendentes do Setor escolhido em **Mover** e a entrega ao sorteado já em atendimento. Funciona quando o cliente chega a este Setor pelo menu do chatbot.
 
-🔘 **Notificar Operador no WhatsApp:** avisa no WhatsApp pessoal os usuários do Setor que têm **Telefone** cadastrado quando uma conversa nova chega a ele e fica em **Aguardando**, e também quando o rodízio entrega a conversa ao atendente sorteado.
+🔘 **Notificar Operador no WhatsApp:** avisa no WhatsApp pessoal os usuários do Setor que têm **Telefone** cadastrado quando uma conversa nova chega a ele e fica em **Aguardando**, e também quando o rodízio entrega a conversa ao atendente sorteado. O aviso vale para os atendimentos de todos os canais: os do WhatsApp avisam pela própria Conexão; os dos outros canais, pela conexão de avisos do perfil do usuário, pela Conexão padrão do usuário ou pela Conexão padrão da empresa. O texto do aviso é a **Mensagem de Notificação Externa**, no menu **Configurações  ›  Opções  ›  Automação**, que pode trazer um resumo do atendimento feito pela IA.
 
 🔘 **Tempo de Escala:** tempo que o sistema aguarda antes de escalar o atendimento. As opções vão de **Desativado** a **60 minutos** (2, 5, 10, 15, 30, 45 ou 60).
 
@@ -104,7 +106,7 @@ O grupo do Setor nasce quando o Setor é salvo com a opção ligada, e muda de n
 >
 > #### Dúvidas Comuns
 >
-> **Quais campos são obrigatórios?** Três, todos na aba Geral: **Nome**, **Ordenação do BOT** e **Cor**. O sistema não deixa salvar sem eles. O restante do cadastro pode ficar vazio e ser ajustado depois.
+> **Quais campos são obrigatórios?** Três, todos na aba Geral: **Nome**, **Ordenação do BOT** e **Cor**. O sistema não deixa salvar sem eles. O restante do cadastro pode ficar vazio e ser ajustado depois. Num Setor novo, a **Cor** e a **Ordenação do BOT** já vêm sugeridas.
 >
 > **Liguei o Motivo de Encerramento Obrigatório e o atendente não consegue finalizar. Por quê?** Provavelmente não existem tags do tipo **Encerramento** cadastradas. O campo obriga a escolher um motivo, e se a lista está vazia não há o que escolher. Crie as tags no menu **Tags**, com o tipo **Encerramento**.
 >
@@ -117,6 +119,8 @@ O grupo do Setor nasce quando o Setor é salvo com a opção ligada, e muda de n
 > **Para que serve deixar "Grupos de templates" vazio?** Vazio, o Setor mostra todos os templates da Conexão. Preencher só faz sentido quando você quer que aquele Setor use apenas parte deles.
 >
 > **O campo "Grupos de templates" abre vazio. Por quê?** Porque nenhum grupo foi criado ainda. Ele lista grupos, e não os templates em si. Crie os grupos no menu **Conexões  ›  editar a Conexão oficial  ›  Gestão de Templates  ›  GRUPOS** e eles passam a aparecer aqui.
+>
+> **O Notificar Operador no WhatsApp avisa os atendimentos que chegam por outros canais?** Avisa. O aviso vale para os atendimentos de todos os canais: os do WhatsApp avisam pela própria Conexão, e os dos outros canais, pela conexão de avisos do perfil do usuário, pela Conexão padrão do usuário ou pela Conexão padrão da empresa.
 >
 > **Como tiro o grupo que escolhi?** Abra o campo e clique de novo no grupo que está marcado — ele desmarca. Não existe uma opção "sem grupo" na lista.
 >

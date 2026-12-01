@@ -69,3 +69,15 @@ Priorize a **Nativa** para clientes novos. Por ser construção interna da nossa
 > **Posso ter clientes usando Nativa e outros usando Hub?** Sim. O sistema é híbrido: o Cliente A pode rodar na Nativa e o Cliente B via NotificameHub, ao mesmo tempo.
 >
 > **Os recursos como botões e listas funcionam nos dois caminhos?** Sim. As duas integrações suportam os recursos avançados da API Oficial do WhatsApp.
+
+## Artigos desta seção
+
+1. [API Oficial Nativa](../trilhas/api-oficial-nativa.md)
+2. [Portfólio Empresarial (BM)](../trilhas/portfolio-empresarial-bm.md)
+3. [Tech Provider](../trilhas/tech-provider.md)
+4. [Análise do App do WhatsApp](../trilhas/analise-do-app-da-whatsapp.md)
+5. [Análise do App do Facebook](../trilhas/analise-do-app-do-facebook.md)
+6. [Análise do App do Instagram](../trilhas/analise-do-app-do-instagram.md)
+7. [Publicar o App e Ligar na Plataforma](../trilhas/publicar-o-app-e-ligar-na-plataforma.md)
+8. [Qualidade do Número e Limite de Envio da Conta](../trilhas/qualidade-e-limite-de-envio-do-numero.md)
+9. [Bloqueio WhatsApp](../trilhas/bloqueio-whatsapp.md)

@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/encerrar-ticket
 - **Categoria:** Recursos
-- **Menu:** Chats / Tickets › – Encerrar Ticket
+- **Menu:** Chats › – Encerrar Ticket
 
 ---
 

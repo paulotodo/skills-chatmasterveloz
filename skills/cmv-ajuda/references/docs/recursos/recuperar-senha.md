@@ -12,28 +12,40 @@
 >
 > #### Resumo Prático
 >
-> ➡️ Acesse o link Recuperar Senha na tela de login..
+> ➡️ Acesse o link **Recuperar Senha** na tela de login.
 >
-> ➡️ Digite seu e-mail cadastrado para receber um **token** de Recuperação de Senha.
+> ➡️ Digite seu e-mail cadastrado para receber um **código** de recuperação de senha.
+>
+> ➡️ Digite o código recebido e crie a sua **Nova Senha**.
 
 ## Como recuperar sua senha
 
-🔲 Na tela de login clique em **Recuperar Senha.**
+🔲 Na tela de login clique em **Recuperar Senha**.
 
-![Formulário Recuperação de Senha.](https://clihelper.chatmasterveloz.com/docs-imagem/22846-recuperar-senha-1024x741.jpg)🔘 Digite seu **e-mail cadastrado** na plataforma (o mesmo utilizado para fazer login)
+![Formulário Recuperação de Senha.](https://clihelper.chatmasterveloz.com/docs-imagem/22846-recuperar-senha-1024x741.jpg)
 
-🔘 Você receberá um **token** temporário em seu e-mail ou whatsapp.
+🔘 Digite seu **e-mail cadastrado** na plataforma (o mesmo utilizado para fazer login) e clique em **Enviar**. A tela responde *"Se este e-mail estiver cadastrado, o código chega em instantes. Ele vale por 30 minutos."* — a mesma mensagem para qualquer e-mail, cadastrado ou não.
 
-🔘 Digite o **token** recebido no campo Token.
+🔘 Você receberá um **código** por e-mail ou por WhatsApp — quem decide é a sua empresa, na opção **Modo de Recuperação de Senha**, que pode ser **Somente E-Mail**, **Somente WhatsApp** ou **E-Mail & WhatsApp**. Pelo WhatsApp, a mensagem diz que é o código para criar uma nova senha, com o nome da sua empresa.
+
+🔘 A tela muda para **Criar Nova Senha**. Digite o código no campo **Código recebido**. O código vale por **30 minutos**.
 
 🔘 Digite sua **Nova Senha**, e repita no campo **Confirmar Senha**.
 
-🔲 Clique em **Enviar** para registrar sua Nova Senha.
+🔲 Clique em **Enviar** para registrar sua Nova Senha e entre com ela na tela de login.
+
+⚠️ Se o código não chegar, o administrador da sua empresa troca a sua senha na hora: no menu **Equipe**, ele clica no botão **Trocar Senha** do seu card e define a nova senha. Quando o código não pode ser enviado, os administradores recebem um aviso no sino de notificações, com o nome de quem pediu.
 
 > **[DUVIDAS]**
 >
-> ### Dúvidas Comuns
+> #### Dúvidas Comuns
 >
-> **Não recebi o e-mail de recuperação, e agora?** Verifique a caixa de Spam ou seu WhatsApp. Se não estiver lá, entre em contato com nosso suporte.
+> **Não recebi o código de recuperação de senha, e agora?** Confira se digitou o e-mail do seu login: a tela mostra a mesma mensagem para qualquer e-mail, cadastrado ou não. Depois verifique a caixa de Spam e, se a sua empresa usa o WhatsApp para isso, as suas mensagens. Se o código não estiver em nenhum dos dois, peça ao administrador da sua empresa para trocar a sua senha no menu **Equipe**.
 >
-> **Existe requisito de senha forte?** Não, porém é recomendado utilizar uma senha com no mínimo 6 caracteres, variando entre letras, números e caracteres especiais.
+> **Apareceu "Código inválido ou vencido. Confira o código ou peça um novo." ao criar a nova senha. E agora?** O código digitado não confere ou já passou dos 30 minutos: confira os números ou peça um código novo em **Recuperar Senha**.
+>
+> **Apareceu "Muitas tentativas. Aguarde alguns minutos e tente de novo." E agora?** Foram muitas tentativas seguidas com o código errado: espere alguns minutos antes de tentar de novo.
+>
+> **Recebo o código por e-mail ou por WhatsApp?** Depende da sua empresa: a opção **Modo de Recuperação de Senha** define se o código chega por e-mail, por WhatsApp ou pelos dois. Para o WhatsApp, o seu cadastro precisa ter o **Telefone**.
+>
+> **Existe tamanho mínimo para a nova senha?** Sim: na troca de senha, a plataforma pede pelo menos 5 caracteres, e pode pedir uma senha forte, se estiver configurada para isso. O recomendado é uma senha mais longa, misturando letras, números e caracteres especiais.

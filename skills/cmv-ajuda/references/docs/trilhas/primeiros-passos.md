@@ -6,28 +6,30 @@
 
 ---
 
-*Do zero ao WhatsApp conectado em cinco etapas curtas.*
+🧩 Acabou de receber o acesso e não sabe por onde começar? O painel parece cheio de botões, a equipe pergunta onde responder e a primeira mensagem de cliente já pode estar a caminho.
 
-**👋 Bem-vindo ao Chat Master Veloz**
+**Bem-vindo ao Chat Master Veloz.** Esta trilha leva você do primeiro acesso ao primeiro atendimento, um passo de cada vez. Ela não ensina tudo o que a plataforma faz: ensina o essencial para começar com o pé direito, seja numa loja, numa clínica, num restaurante ou numa empresa de serviços.
 
-Parabéns! Você acaba de dar o passo mais importante para profissionalizar o atendimento da sua empresa. Sabemos que encarar um painel novo cheio de botões pode parecer intimidante no início, mas não se preocupe: nós desenhamos um passo a passo simples para tornar tudo mais fácil para você.
+## Como a trilha funciona
 
-O objetivo desta seção não é ensinar *tudo* o que o sistema faz (afinal, são muitos detalhes), mas sim focar no **Essencial para começar**.
+⚡ **Dois caminhos:** um para quem vai **montar o atendimento** — o responsável pela empresa, que conecta o canal, organiza os Setores e cadastra a equipe — e outro para quem vai **atender** no dia a dia. Comece pelo seu.
 
-**Nossa promessa:** Se você seguir os guias abaixo na ordem, em poucos minutos você terá seu WhatsApp conectado, seus departamentos criados e sua equipe pronta para atender.
+⚡ **Um passo por artigo:** cada passo mostra onde clicar, na ordem em que você vai precisar, e termina com o que precisa estar pronto antes de seguir.
 
-🚀 **O que vem por aí?**
+⚡ **A ordem importa:** a mensagem do cliente só aparece para quem está no Setor certo. Pular um passo é o jeito mais comum de alguém da equipe entrar e não ver nenhuma conversa.
 
-Preparamos uma jornada expressa dividida em 5 etapas curtas:
+## O que esta trilha não cobre
 
-**☑️ Visão Geral do Sistema:** Uma visão rápida para você entender a lógica de "Quem atende quem" e não cometer erros básicos de organização.
+Cada tela da plataforma tem o seu artigo completo, campo a campo, na seção **Recursos** desta documentação. Aqui fica só o caminho de quem está começando — quando quiser ir além, é lá que estão os detalhes.
 
-**☑️ Conectando seu Canal:** O passo prático. Vamos integrar sua conexão de WhatsApp na plataforma.
+## Artigos desta seção
 
-**☑️ Criando Departamentos (Filas):** Vamos organizar a casa. Você aprenderá a criar as "Filas" (Comercial, Suporte, Financeiro) para onde os clientes serão direcionados.
-
-**☑️ Montando a Equipe (Usuários):** A hora de trazer reforços. Vamos criar os logins dos seus atendentes e definir quais filas cada um pode acessar.
-
-💡 **Dica de Ouro:** Não pule etapas!
-
-Está pronto para transformar seu atendimento? Clique no link abaixo para começar pelo **Visão Geral do Sistema**.
+1. [Primeiro Acesso à Plataforma](../trilhas/primeiro-acesso-a-plataforma.md)
+2. [Conheça a Tela da Plataforma](../trilhas/conheca-a-tela-da-plataforma.md)
+3. [Como o Atendimento se Organiza](../trilhas/como-o-atendimento-se-organiza.md)
+4. [Conecte o Seu Canal de Atendimento](../trilhas/conecte-o-seu-canal-de-atendimento.md)
+5. [Crie os Setores do Atendimento](../trilhas/crie-os-setores-do-atendimento.md)
+6. [Cadastre a Sua Equipe](../trilhas/cadastre-a-sua-equipe.md)
+7. [Ajustes do Primeiro Dia](../trilhas/ajustes-do-primeiro-dia.md)
+8. [Teste o Atendimento como Cliente](../trilhas/teste-o-atendimento-como-cliente.md)
+9. [Seu Primeiro Atendimento do Começo ao Fim](../trilhas/seu-primeiro-atendimento-do-comeco-ao-fim.md)

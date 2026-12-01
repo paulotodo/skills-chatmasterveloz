@@ -12,7 +12,8 @@ plataforma:recursos/atualizacoes-2026-11-26.md  # automação do Instagram que i
 plataforma:recursos/atualizacoes-2026-11-27.md  # card do fluxo mostra Setor e Conexões, busca por Setor e Conexão, aviso ao sair do editor sem salvar, Logs de Remarketing, resposta rápida com fluxo sem campo Mensagem
 plataforma:recursos/atualizacoes-2026-11-28.md  # variáveis na Msg Interna, campos próprios do formulário do WebChat que viram variável do fluxo
 plataforma:recursos/atualizacoes-2026-11-29.md  # respostas rápidas das Automações do Instagram que iniciam fluxo, autenticação do Webhooks | Triggers
-plataforma:recursos/automacoes-do-instagram.md  # a tela Automações do Instagram: modelos e os passos Quando, Faça e Ajustes
+plataforma:recursos/automacoes-do-instagram.md  # a tela Automações do Instagram: modelos, os passos Quando, Faça e Ajustes, o fluxo que ela inicia e as variáveis dele
+plataforma:recursos/remarketing-em-tags.md  # aba Remarketing da tag: O que enviar (fluxo ou template aprovado)
 plataforma:api/api-criar-fluxo.md  # única descrição oficial da estrutura do arquivo: nodes e connections
 plataforma:recursos/aguardando-x-atendendo.md  # estados do atendimento; o fluxo atende no Aguardando
 # Documentação do revendedor (Super Admin): a opção FLOW do plano e os blocos que dependem de outras opções.

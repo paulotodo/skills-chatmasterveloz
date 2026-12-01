@@ -44,6 +44,10 @@ Depois de ganha ou perdida, a oportunidade trava campos: o atendente encontra **
 
 Só o administrador tira uma venda ganha ou perdida da etapa final e a devolve para uma etapa em andamento: arrastando o card de volta, no Board, ou trocando a **Etapa do Funil** dentro da oportunidade e clicando em **Salvar**. Para os outros perfis aparece o aviso *"Só administradores podem devolver uma venda ganha ou perdida ao funil."*
 
+## O acompanhamento de quem indicou a venda
+
+Quando a oportunidade tem o link do **Acompanhamento para quem indicou**, a página do link acompanha o fim da negociação: mostra **Venda concluída** na oportunidade ganha e **Não avançou** na perdida, e volta a **Em andamento** quando a venda é devolvida ao funil.
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns

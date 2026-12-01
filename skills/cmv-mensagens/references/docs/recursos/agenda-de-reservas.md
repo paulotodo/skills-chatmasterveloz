@@ -6,7 +6,7 @@
 
 ---
 
-🧩 A **Agenda de reservas** é onde a equipe marca, confirma e acompanha as reservas. Ela mostra o dia, com uma coluna por recurso, a semana inteira ou uma lista com busca e filtros, e só oferece os horários livres de verdade: a grade do recurso, as pausas, os bloqueios e as outras reservas já estão descontados.
+🧩 A **Agenda de reservas** é onde a equipe marca, confirma e acompanha as reservas. Ela mostra o dia, com uma coluna por recurso, a semana inteira, uma lista com busca e filtros ou o **Gestor**, com as chegadas, os hospedados e as saídas do dia, e só oferece os horários livres de verdade: a grade do recurso, as pausas, os bloqueios e as outras reservas já estão descontados.
 
 > **[RESUMO]**
 >
@@ -25,6 +25,8 @@
 🔘 **Dia** e **Semana:** a agenda de um dia, com uma coluna por recurso ativo, ou um bloco por dia da semana. Onde não há reserva, a agenda mostra **Livre**.
 
 🔘 **Lista:** as reservas de um período numa tabela, com busca e filtros.
+
+🔘 **Gestor:** as abas do dia — chegadas, hospedados, saídas, pagamentos pendentes e pedidos de cancelamento —, cada uma com o número ao lado, e o **Mapa do mês** por acomodação. É no **Gestor** que a equipe registra a entrada e a saída do hóspede.
 
 🔘 **Recurso:** o filtro para ver todos os recursos ou só um.
 
@@ -64,6 +66,10 @@ Clicar na linha abre o detalhe da reserva, com os mesmos botões da agenda. O pe
 
 🔘 **Horário:** os botões com os horários livres do dia, que já respeitam a grade, a pausa e a duração da oferta.
 
+🔘 **Adultos** e **Crianças:** quantos hóspedes, para a reserva que precisa separar os dois.
+
+🔘 **Observação interna:** um texto só para a equipe. Nas palavras da tela: *"Só a equipe vê. O cliente não recebe este texto."*
+
 🔘 **Nome do cliente**, **Telefone**, **E-mail** e **Observação:** os dados do cliente. O telefone liga a reserva ao contato que já tem esse número; sem telefone, a reserva é salva, mas o cliente não recebe os avisos.
 
 🔘 **Confirmar só depois do sinal pago:** aparece na oferta com sinal. Nas palavras da tela, *"A reserva fica aguardando o sinal e segura o horário até o prazo. Paga, vira confirmada e o cliente recebe a confirmação; sem o pagamento, cai sozinha."* Enquanto espera, a visão **Lista** mostra a reserva como **Aguardando sinal**; sem o pagamento no prazo, ela fica **Cancelada**, com o motivo *"O sinal não foi pago no prazo"*.
@@ -80,11 +86,15 @@ Os botões mudam com a situação:
 
 ➡️ **Confirmada:** **Editar**, **Concluir**, **Não compareceu** e **Cancelar**.
 
+➡️ **Hospedado**, depois do **Registrar entrada** no **Gestor**: **Editar**, **Registrar saída**, **Desfazer entrada** e **Cancelar**. O **Não compareceu** não aparece com o hóspede hospedado: para marcá-lo, clique antes em **Desfazer entrada**.
+
 ➡️ **Concluída**, **Não compareceu** e **Cancelada:** só o pagamento e **Fechar**.
+
+➡️ Com pedido de cancelamento do cliente, o detalhe mostra quando ele pediu e o motivo, e ganha **Manter a reserva**, que tira o pedido. Com o aviso **Pedido de cancelamento recusado** ligado na aba **Avisos**, o **Manter a reserva** também avisa o cliente de que a reserva continua valendo.
 
 🔘 **Confirmar**, **Concluir** e **Não compareceu:** valem na hora, sem pergunta, e não têm volta. A tela avisa *"Reserva confirmada."*, *"Reserva concluída."* ou *"Marcada como não compareceu."*
 
-🔘 **Cancelar:** abre o **Motivo do cancelamento (opcional)**, com **Voltar** e **Cancelar a reserva**. O motivo vai no aviso de cancelamento ao cliente.
+🔘 **Cancelar:** abre o **Motivo do cancelamento (opcional)**, com **Voltar** e **Cancelar a reserva**. O motivo vai no aviso de cancelamento ao cliente. Com valor já pago, o bloco **Estorno** registra o que foi devolvido: **Sem estorno**, **Estorno total** ou **Estorno parcial**, e por onde o valor voltou ao cliente.
 
 🔘 **Editar:** abre a reserva para trocar o dia, o horário, o recurso ou os dados. O horário de agora vem marcado como **ATUAL**. Mudar o horário ou o recurso remarca a reserva, e o cliente recebe o aviso **Reserva remarcada**, quando ele está ligado na aba **Avisos**.
 
@@ -105,5 +115,7 @@ Os botões mudam com a situação:
 > **Como acho uma reserva pelo código ou pelo telefone do cliente?** Na **Agenda de reservas**, abra a visão **Lista** e digite o código, o telefone ou o nome em **Buscar cliente, telefone ou código**. Se a reserva for de outro período, ajuste **De** e **Até**.
 >
 > **A Nova reserva não mostra nenhum horário.** Escolha antes **O que vai ser reservado** e o **Dia**. Se continuar vazio, o recurso não atende naquele dia, está bloqueado ou está todo ocupado.
+>
+> **Onde registro a entrada e a saída do hóspede?** No **Gestor** da **Agenda de reservas**: na aba **Chegadas de hoje**, **Registrar entrada**; na aba **Hospedados**, **Registrar saída**.
 >
 > **O cliente precisa trocar o horário. Cancelo e marco de novo?** Não precisa. Abra a reserva, clique em **Editar** e escolha o horário novo.

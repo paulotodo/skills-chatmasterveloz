@@ -20,6 +20,8 @@
 >
 > ➡️ Clique em **Modelos** para montar o que a empresa repete.
 >
+> ➡️ Clique em **Portal do cliente** para dar aos clientes o link onde eles acompanham os projetos.
+>
 > ➡️ Clique em **Novo projeto** para começar um projeto.
 >
 > ➡️ Escolha **Ver em lista** ou **Ver em quadro (por situação)** para ver os projetos numa lista ou em colunas por situação.
@@ -43,6 +45,8 @@
 🔘 **Avisos ao cliente:** abre a janela dos avisos que o cliente do projeto recebe quando o projeto entra numa situação, com a mensagem de cada situação e a Conexão do envio. O botão não aparece para o atendente.
 
 🔘 **Modelos:** abre os modelos de projeto, com as etapas e as tarefas que já nascem prontas. O botão não aparece para o atendente.
+
+🔘 **Portal do cliente:** abre a janela do portal, o link em que o cliente acompanha os projetos dele, entrando com o telefone e um código que chega no WhatsApp. O botão não aparece para o atendente.
 
 🔘 **Novo projeto:** abre a janela de criação do projeto.
 
@@ -70,6 +74,8 @@ O **quadro por situação** mostra uma coluna para cada situação dos projetos,
 
 O quadro por situação organiza os projetos entre si. Dentro de cada projeto, o **Quadro** mostra as etapas e as tarefas daquele projeto, o painel **Sobre o projeto** reúne a descrição, os anexos, os comentários e o **Histórico** do que mudou no projeto, e a engrenagem **Ações do projeto** tem os **Convidados externos**, o link para alguém de fora da empresa acompanhar o projeto sem login.
 
+No **Sobre o projeto** ficam também as **Informações do projeto**, as respostas das perguntas do modelo, e o **Link de entrega**, onde o cliente recebe o trabalho pronto. Entre o **Sobre o projeto** e o **Quadro**, a página do projeto traz os blocos **Sessões**, **Parcelas a receber**, **Despesas e margem** e **Propostas e contratos**. Quem não vê o valor do projeto não vê as parcelas, as despesas nem as propostas e contratos.
+
 ## As situações dos projetos
 
 As situações dos projetos são as colunas do quadro por situação, as opções do filtro **Situação** e as do campo **Situação** da janela do projeto. Para escolher as situações, acesse o menu **Projetos** e clique em **Situações**. Nas palavras da janela **Situações dos projetos**: *"As colunas do quadro de Projetos, na ordem. Tirar uma situação leva os projetos dela para a primeira."*
@@ -96,6 +102,8 @@ Clique em **Salvar**. A tela confirma *"Situações salvas."*, e a situação no
 
 🔘 **Aviso de menção**, no sino de notificações: quem é mencionado com **@** num comentário ou na descrição de um projeto recebe o aviso *📣 Você foi mencionado em um projeto*, com quem mencionou e o nome do projeto.
 
+🔘 **Minha agenda**: o menu do freelancer, com as sessões dos projetos em que ele está escalado e as tarefas dele.
+
 🔘 **Webhook de Projetos**, no menu **Configurações  ›  Opções  ›  Integrações e segurança**, seção **Webhooks e integrações**: avisa o seu sistema a cada mudança nos projetos.
 
 > **[DUVIDAS]**
@@ -103,6 +111,8 @@ Clique em **Salvar**. A tela confirma *"Situações salvas."*, e a situação no
 > #### Dúvidas Comuns
 >
 > **Onde vejo os projetos de um cliente específico?** No atendimento, no painel do contato, na seção **Projetos**: ela mostra os projetos daquele cliente e tem o botão **Novo projeto**.
+>
+> **Onde o cliente acompanha os projetos dele?** No portal do cliente: no menu **Projetos**, clique em **Portal do cliente**, ligue o portal e mande o link ao cliente.
 >
 > **Como o progresso do projeto é contado?** O progresso mostra quantas tarefas do projeto estão concluídas. A tarefa conclui quando chega a uma etapa marcada como **Fecha a tarefa**.
 >

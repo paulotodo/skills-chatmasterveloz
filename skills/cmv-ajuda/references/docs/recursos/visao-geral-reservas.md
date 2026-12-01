@@ -20,15 +20,15 @@
 
 ## O que tem no menu
 
-🔘 **Agenda de reservas:** as reservas do dia ou da semana, por recurso. No topo ficam **Nova reserva**, **Pacotes**, os botões de data, **Dia**, **Semana** e **Lista**, o filtro **Recurso** e a caixa **Mostrar canceladas**. Embaixo fica a **Lista de espera** dos dias na tela. Clicar numa reserva abre o detalhe dela, com os botões para confirmar, concluir, cancelar e registrar o pagamento.
+🔘 **Agenda de reservas:** as reservas do dia ou da semana, por recurso. No topo ficam **Nova reserva**, **Pacotes**, os botões de data, **Dia**, **Semana**, **Lista** e **Gestor**, o filtro **Recurso** e a caixa **Mostrar canceladas**. Embaixo fica a **Lista de espera** dos dias na tela. Clicar numa reserva abre o detalhe dela, com os botões para confirmar, concluir, cancelar e registrar o pagamento. O **Gestor** reúne as chegadas, os hospedados, as saídas e os pagamentos pendentes do dia, os pedidos de cancelamento e o mapa do mês, e registra a entrada e a saída do hóspede.
 
 🔘 **Reservas:** as abas que montam as Reservas — **Página**, **Recursos**, **Ofertas**, **Pacotes**, **Horários**, **Bloqueios**, **Avisos**, **Relatório** e **Webhook**.
 
 ## Fora do menu
 
-🔘 **Página de reservas:** o link público, sem login, em que o cliente escolhe a oferta, o dia e o horário e reserva sozinho. Ela só abre com a opção **Página no ar** ligada.
+🔘 **Página de reservas:** o link público, sem login, em que o cliente escolhe a oferta, o dia e o horário e reserva sozinho. Ela só abre com a opção **Página no ar** ligada. Além da página geral, a aba **Página** cria outras páginas, uma para cada profissional, local ou grupo, cada uma com o próprio link e só a agenda de quem está nela.
 
-🔘 **Minha reserva:** a página que o cliente abre pelo link que recebe ao reservar, com o código da reserva, para ver os dados e cancelar dentro do prazo.
+🔘 **Minha reserva:** a página que o cliente abre pelo link que recebe ao reservar, com o código da reserva, para ver os dados e cancelar dentro do prazo. Ela abre no endereço da página em que o cliente reservou.
 
 ## De onde vêm as reservas
 
@@ -46,7 +46,7 @@ O detalhe da reserva diz de onde ela veio: **Pela página**, **Pela conversa** o
 >
 > #### Dúvidas Comuns
 >
-> **Onde fica o link da página de reservas para mandar ao cliente?** No menu **Reservas**, aba **Página**. Com o endereço salvo, a ajuda do campo **Endereço da página** mostra o link, e o botão **Copiar o link** copia.
+> **Onde fica o link da página de reservas para mandar ao cliente?** No menu **Reservas**, aba **Página**. Com o endereço salvo, a ajuda do campo **Endereço da página** mostra o link, e o botão **Copiar o link** copia. O link só de um profissional ou local sai do botão **Copiar o link só deste (só a agenda dele)**, na aba **Recursos**, ou da lista **Outras páginas**, na aba **Página**.
 >
 > **Onde vejo as reservas canceladas?** Na **Agenda de reservas**, marque **Mostrar canceladas**. Elas voltam para a agenda com a situação **Cancelada**. Na visão **Lista**, escolha **Cancelada** em **Situação**.
 >

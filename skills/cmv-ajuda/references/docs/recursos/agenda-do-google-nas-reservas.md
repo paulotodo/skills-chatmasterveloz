@@ -28,12 +28,22 @@
 
 ## Antes de ligar
 
-A sincronização precisa da integração com o Google configurada e de uma conta do Google conectada. Sem a integração, o bloco do recurso diz quem configura e onde: *"A integração com o Google ainda não foi configurada. O administrador da empresa configura em Integrações, no Google Calendar (o Client ID e o Client Secret)."*
+A sincronização precisa da agenda do Google liberada na plataforma e de uma conta do Google conectada. Enquanto ela não é liberada, o bloco **Agenda do Google** do recurso avisa: *"A agenda do Google ainda não foi liberada nesta plataforma. Fale com o suporte para ativá-la."*
+
+Liberada, a conexão com o Google já vem pronta, sem credencial para criar no Google. No menu **Integrações**, no card **Google Calendar**, a empresa escolhe **De quem é a agenda** e conecta. Nas palavras da tela: *"A conexão com o Google já vem pronta: escolha abaixo de quem é a agenda e conecte."*
+
+🔘 **Cada operador conecta a própria:** a agenda do recurso é a conta do Google do usuário ligado a ele, no campo **Usuário do sistema** do recurso. Nas palavras da tela, *"Na agenda por operador, a conta do Google é a do usuário."*
+
+🔘 **Uma conta da empresa:** o administrador conecta uma conta só, no card **Google Calendar** das **Integrações**, e os recursos usam essa conta.
+
+A empresa que já usava um **Client ID** e um **Client Secret** próprios continua com eles, no mesmo card.
 
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
 >
-> **O recurso avisa que a integração com o Google ainda não foi configurada. Quem configura?** O administrador da empresa, no menu **Integrações**, no card **Google Calendar**, preenchendo o **Client ID** e o **Client Secret**. Até lá, a sincronização não pode ser ligada, e o recurso continua recebendo reservas normalmente, sem a agenda do Google.
+> **O recurso avisa que a agenda do Google ainda não foi liberada nesta plataforma. O que eu faço?** Fale com o suporte para ativá-la, como o próprio aviso diz: a empresa não precisa criar credencial no Google. Até lá, a sincronização não pode ser ligada, e o recurso continua recebendo reservas normalmente, sem a agenda do Google.
+>
+> **O recurso avisa que não tem usuário ligado. Por quê?** Com **Cada operador conecta a própria** em **De quem é a agenda**, a conta do Google é a do usuário ligado ao recurso. Escolha o usuário no campo **Usuário do sistema** do recurso.
 >
 > **Preciso ligar a agenda do Google em todos os recursos?** Não. A ligação é de cada recurso: ligue só nos que têm agenda no Google.

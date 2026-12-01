@@ -83,6 +83,8 @@ Acesse o menu **Conexões**, edite a conexão do Instagram e, na seção **Autom
 > **Posso responder diferente em cada publicação do Instagram?** Pode. Use a **Condição** com **Postagem** ou **Tipo de postagem** logo depois do **Responder Comentário**, com uma mensagem em cada caminho.
 >
 > **A pessoa mandou mensagem no Direct e recebeu a resposta do fluxo do comentário. Por quê?** O atendimento dela estava no Setor dos comentários, e o fluxo desse Setor roda a cada mensagem que chega. Na **Condição com Postagem**, a mensagem do Direct segue pelo caminho de outra publicação.
+>
+> **Existe outro jeito de começar um fluxo a partir de um comentário do Instagram?** Existe, quando o menu **Automações do Instagram** faz parte do seu plano: ali, a automação de **Comentário no post** tem a opção **Executar fluxo do FlowBuilder**, com as palavras-chave da própria automação. Nesse caminho, o fluxo começa quando a pessoa responde o Direct da automação, em até 7 dias.
 
 > **[ERROS]**
 >

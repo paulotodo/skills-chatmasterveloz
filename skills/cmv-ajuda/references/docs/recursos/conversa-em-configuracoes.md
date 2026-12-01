@@ -22,7 +22,7 @@ A seção **Conversa** se chamava **Configurações de Sistema** e reunia outras
 
 ## Os campos, na ordem da tela
 
-🔘 **Transcrever os áudios enviados pela equipe:** **Habilitado** ou **Desabilitado**. Nas palavras da tela: *"Os áudios que o atendente manda (pelo painel ou pelo celular da conexão) ganham a transcrição logo abaixo, do lado dele, como já acontece com os áudios do cliente. Usa a IA da empresa. Áudios de robôs, fluxos, campanhas e da API ficam de fora."* Com a opção ligada, a transcrição chega em poucos segundos, num balão **Transcrição do áudio** logo abaixo do áudio. A transcrição fica só no painel, para a equipe ler: o cliente não a recebe.
+🔘 **Transcrever os áudios enviados pela equipe:** **Habilitado** ou **Desabilitado**. Nas palavras da tela: *"Os áudios que o atendente manda (pelo painel ou pelo celular da conexão) ganham a transcrição logo abaixo, do lado dele, como já acontece com os áudios do cliente. Usa a IA da empresa. Áudios de robôs, fluxos, campanhas e da API ficam de fora."* Com a opção ligada, a transcrição chega em poucos segundos dentro do próprio balão do áudio, com o rótulo **Transcrição do áudio** e o texto abaixo do tocador, sem mensagem a mais na conversa. A transcrição fica só no painel, para a equipe ler: o cliente não a recebe.
 
 🔘 **Ações do topo do ticket:** como as ações do topo da conversa aparecem — **Resolver**, **Transferir Ticket**, **Devolver ao Setor** e as demais. Nas palavras da tela, *"Vale em Chats e no pop-up do Quadro de atendimentos, no computador e no celular."* A escolha vale para toda a equipe. São duas opções:
 
@@ -30,7 +30,7 @@ A seção **Conversa** se chamava **Configurações de Sistema** e reunia outras
 
 ➡️ **Agrupadas: Resolver e Transferir à mostra, o resto no Mais:** o topo mostra só **Resolver**, **Transferir Ticket** e o botão **Mais**, que reúne as outras ações em grupos, com uma linha de ajuda em cada uma e o campo **Buscar ação**.
 
-🔘 **Marcar Como Lida:** quando a mensagem do cliente é marcada como lida — **Ao Visualizar** ou **Ao Responder**. Com "Ao Responder", o cliente não vê o visto duplo azul até o atendente escrever.
+🔘 **Marcar Como Lida:** quando a mensagem do cliente é marcada como lida — **Ao Visualizar** ou **Ao Responder**. Do lado da equipe, o número de mensagens não lidas no item da lista de atendimentos acompanha a escolha: com **Ao Visualizar**, abrir a conversa já zera o número; com **Ao Responder**, o número fica até a conversa ser respondida. Com "Ao Responder", o cliente não vê o visto duplo azul até o atendente escrever.
 
 🔘 **Marcar Como Lida (Chat Interno):** a mesma escolha, **Ao Visualizar** ou **Ao Responder**, para as mensagens do **Chat Interno**, a conversa entre a equipe, se disponível no seu plano.
 
@@ -51,6 +51,8 @@ A seção **Conversa** se chamava **Configurações de Sistema** e reunia outras
 > **Quero menos ícones no topo da conversa. Como mudo as Ações do topo do ticket?** Em **Ações do topo do ticket**, o primeiro campo da seção **Conversa**, escolha **Agrupadas: Resolver e Transferir à mostra, o resto no Mais**: o topo fica com **Resolver**, **Transferir Ticket** e **Mais**, e as outras ações passam para dentro do **Mais**. A escolha vale para toda a equipe.
 >
 > **O cliente reclama que o visto azul demora.** É o **Marcar Como Lida** em **Ao Responder**. A leitura só é confirmada quando o atendente escreve.
+>
+> **Abri a conversa e o número de não lidas do atendimento não zerou. Por quê?** É o **Marcar Como Lida** em **Ao Responder**: o número só zera quando a conversa é respondida. Com **Ao Visualizar**, abrir a conversa já zera.
 >
 > **Como impeço os contatos de mandar áudio?** Em **Bloquear Áudio de Todos os Contatos?**, escolha **Sim**: o áudio recebido é recusado e o cliente recebe a **Mensagem de Recusa de Áudio**, que você escreve no campo logo abaixo, na seção **Conversa**.
 >

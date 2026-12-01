@@ -17,6 +17,8 @@
 > ➡️ Em **Aceitar Chamada**, escolha entre **Aceitar** e **Não Aceitar**, e escreva a **Mensagem de Recusa de Chamada**.
 >
 > ➡️ Se disponível no seu plano, escolha como as videochamadas com o cliente e as chamadas da equipe são gravadas.
+>
+> A engrenagem no topo da tela **Chamadas**, à direita, abre esta aba direto. Só o administrador tem a engrenagem.
 
 ## Chamadas do WhatsApp
 

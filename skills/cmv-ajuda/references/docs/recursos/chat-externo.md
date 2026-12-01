@@ -42,7 +42,7 @@ Acesse o menu **Conexões  ›  Ações  ›  Adicionar Chat Externo**. A janela
 
 🔘 **Mensagem de saudação:** enviada ao cliente quando a conversa começa.
 
-🔘 **Mensagem de conclusão:** enviada quando o atendimento é encerrado.
+🔘 **Mensagem de conclusão:** enviada quando o atendimento é encerrado com despedida.
 
 🔘 **Mensagem de fora do expediente:** enviada quando o cliente chama fora do horário de atendimento.
 
@@ -98,7 +98,9 @@ A página mostra no topo o nome da sua empresa — ou o **Nome no topo**, quando
 
 ## Como a conversa chega à equipe
 
-O atendimento entra em **Aguardando**, no Setor da conexão, e a equipe aceita e responde como em qualquer outro. O cliente visualiza, na página, o nome de quem respondeu junto da mensagem.
+O atendimento entra em **Aguardando**, no Setor da conexão, e a equipe aceita e responde como em qualquer outro.
+
+Quando a mensagem vai assinada, o cliente visualiza, na página, o nome de quem respondeu acima do texto. O atendente liga e desliga a assinatura no botão **Assinar mensagem**, dentro do **+** da caixa de mensagem, e a escolha fica guardada no navegador para as próximas mensagens. Com a opção **Operador Pode Escolher Enviar a Assinatura?** em **Não**, no menu **Configurações  ›  Opções  ›  Atendimento**, seção **Atendimento e operador**, o botão some e a mensagem vai sempre assinada.
 
 🔘 **Telefone de um contato que já existe:** a conversa entra **nesse mesmo contato**, com o nome que está no cadastro.
 
@@ -118,11 +120,11 @@ Todo atendimento que vem pela página traz três sinais:
 
 ## Bloquear, encerrar e reabrir
 
-🔘 **Bloquear conversa:** fica nas ações do atendimento. A plataforma pergunta *"Bloquear esta conversa?"* e explica que o cliente não consegue mais escrever nem reagir pela página, mas continua vendo a conversa. Para ele, a página mostra *"Esta conversa foi encerrada pelo atendimento."* e a caixa de mensagem fica travada.
+🔘 **Bloquear conversa:** fica nas ações do atendimento. A plataforma pergunta *"Bloquear esta conversa?"* e explica que o cliente não consegue mais escrever nem reagir pela página, mas continua vendo a conversa. Para ele, a página mostra *"O atendimento pausou esta conversa por enquanto. Quando ela for liberada, você poderá escrever de novo por aqui."*, e o campo de mensagem fica travado, com o texto *Conversa pausada*. O atendimento continua aberto para a equipe.
 
-🔘 **Desbloquear conversa:** o mesmo botão, depois do bloqueio. Libera na hora, sem pedir confirmação.
+🔘 **Desbloquear conversa:** o mesmo botão, depois do bloqueio. Libera na hora, sem pedir confirmação, e o campo da página do cliente destrava sozinho, sem ele precisar recarregar.
 
-🔘 **Encerrar:** pelo **Resolver**, com ou sem mensagem de encerramento. O cliente visualiza *"Atendimento encerrado. Envie uma mensagem para começar outro."* e, se escrever, o atendimento volta para **Aguardando** com um protocolo novo.
+🔘 **Encerrar:** pelo **Resolver**, que abre a janela com **Encerrar com despedida**, **Encerrar sem despedida** e, com as avaliações ligadas, **Encerrar com avaliação**. Na avaliação, as opções de resposta chegam ao cliente como botões na página. No fim, o cliente visualiza *"Atendimento encerrado. Envie uma mensagem para começar outro."* e, se escrever, o atendimento volta para **Aguardando** com um protocolo novo.
 
 🔘 **Reabrir:** quem abre a conversa encerrada encontra o botão **Reabrir** no topo. O atendimento volta na hora, sem pergunta, **no mesmo Setor em que estava** quando foi encerrado — mesmo que seja um Setor que não está na conexão — e fica em atendimento **com quem reabriu**. A reabertura fica registrada no menu **Registro de Atividades**, em **Logs de Auditoria**, com o nome de quem reabriu.
 
@@ -142,7 +144,9 @@ Todo atendimento que vem pela página traz três sinais:
 >
 > **Por que apareceu um atendimento novo se o cliente é o mesmo?** Cada entrada por um navegador novo abre um atendimento novo. No mesmo navegador, a página oferece continuar a conversa anterior.
 >
-> **Bloqueei a conversa. O cliente ainda visualiza as mensagens?** Sim. Ele continua vendo a conversa, mas não consegue escrever nem reagir até você desbloquear.
+> **Bloqueei a conversa. O cliente ainda visualiza as mensagens?** Sim. Ele continua vendo a conversa, com o aviso de que ela está pausada e o campo de mensagem travado até você desbloquear.
+>
+> **Dá para começar uma conversa pelo Chat Externo, pelo botão Novo da tela de Chats?** Não. Na janela **Criar Ticket**, que o **Novo** abre, a lista de **Conexão** não traz o Chat Externo: a conversa pelo Chat Externo começa sempre pelo cliente, na página.
 >
 > **O cliente pode voltar depois que o atendimento foi encerrado?** Pode. Ele escreve na mesma página e o atendimento volta para Aguardando, com protocolo novo.
 >

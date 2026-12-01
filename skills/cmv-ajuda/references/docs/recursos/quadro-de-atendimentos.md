@@ -34,7 +34,7 @@ O mesmo quadro pode ser visto de três jeitos: por **Colunas**, que você monta;
 >
 > **Mover um card muda alguma coisa para o cliente?** Para o cliente, não: ele não vê o quadro e não é notificado. Para o atendimento, depende da coluna de destino — arrastar entre as colunas de atendimento que você criou só classifica, mas aceitar, devolver à fila e transferir — de Setor ou para outra pessoa — são decisões reais, e a tela pergunta antes de cada uma.
 >
-> **O quadro consegue se organizar sozinho?** Consegue, pelas regras do quadro: cada regra move o card para uma coluna de atendimento quando as condições dela batem. Elas só organizam — não aceitam nem devolvem atendimento.
+> **O quadro consegue se organizar sozinho?** Consegue, pelas regras do quadro: cada regra move o card para uma coluna quando as condições dela batem — uma coluna de atendimento depois que o atendimento é aceito e, na regra da equipe, também uma coluna de fila enquanto ele espera no Aguardando. Elas só organizam — não aceitam nem devolvem atendimento.
 >
 > **Preciso criar um quadro para cada Setor?** Não precisa. O quadro tem filtro por Setor, então um único quadro atende vários times. Criar mais de um faz sentido quando as *colunas* de cada time são diferentes, não os Setores.
 >

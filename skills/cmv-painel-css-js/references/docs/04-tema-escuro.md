@@ -1,10 +1,10 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.293.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.325.0 -->
 
 # As cores do tema escuro
 
 O tema escuro pinta com as cores abaixo, e cada uma está numa variável no `:root`. Trocar a variável troca a cor em todos os lugares que a leem, sem `!important`: o CSS personalizado entra depois do da plataforma. As `--mui-*` existem só no tema escuro.
 
-Formato: um título `###` por **Variável** (15 itens), com os campos Hoje · O que pinta, no tema escuro abaixo.
+Formato: um título `###` por **Variável** (16 itens), com os campos Hoje · O que pinta, no tema escuro abaixo.
 
 ### `--mui-background`
 
@@ -35,6 +35,11 @@ Formato: um título `###` por **Variável** (15 itens), com os campos Hoje · O 
 
 - **Hoje:** `#1e293b`
 - **O que pinta, no tema escuro:** os cartões do Dashboard
+
+### `--mui-dashboard-bloco`
+
+- **Hoje:** `#0f172a`
+- **O que pinta, no tema escuro:** o bloco dentro do cartão do Dashboard: os quadrinhos de Estatísticas por Canal, o cabeçalho do Ranking de Agentes e a caixa dos filtros
 
 ### `--mui-primary`
 

@@ -6,4 +6,8 @@
 
 ---
 
-- [**Controlar o que o Atendente Enxerga** Ver conteúdo](../trilhas/controlar-o-que-o-atendente-enxerga.md)
+
+
+## Artigos desta seção
+
+1. [Controlar o que o Atendente Enxerga](../trilhas/controlar-o-que-o-atendente-enxerga.md)

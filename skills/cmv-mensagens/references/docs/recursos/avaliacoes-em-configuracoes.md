@@ -17,6 +17,8 @@
 > ➡️ Escolha **Sim** em **Enviar Avaliações** e ajuste os demais campos.
 >
 > ➡️ Os campos da **Avaliação pelo cliente** salvam ao serem alterados, sem botão **Salvar**.
+>
+> A engrenagem no topo da tela **Avaliações**, à direita, abre direto esta seção. Só o administrador tem a engrenagem.
 
 ## Os campos, na ordem da tela
 

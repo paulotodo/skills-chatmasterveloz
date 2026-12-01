@@ -1,6 +1,6 @@
-<!-- gerado por _gerar.py · fonte: bundle WS-30.293.0 -->
+<!-- gerado por _gerar.py · fonte: bundle WS-30.325.0 -->
 
-# Rotas (URLs) do frontend (164)
+# Rotas (URLs) do frontend (166)
 
 Lidas do roteador do bundle, na ordem em que são declaradas. Servem para o JS decidir pela `location.pathname`. O catálogo **não** publica qual `#custom-css-<página>` pertence a qual rota: confirme inspecionando a tela. `:param` é parâmetro; `?` no fim é opcional.
 
@@ -16,6 +16,7 @@ Lidas do roteador do bundle, na ordem em que são declaradas. Servem para o JS d
 | `/embed/ticket/:ticketId` | não |
 | `/sala/:codigo` | não |
 | `/proposta/:codigo` | não |
+| `/acompanhamento/:codigo` | não |
 | `/rastreio/:codigo` | não |
 | `/painel-consultorio/:codigo` | não |
 | `/documento/:codigo` | não |
@@ -146,6 +147,7 @@ Lidas do roteador do bundle, na ordem em que são declaradas. Servem para o JS d
 | `/mail-marketing` | sim |
 | `/meus-numeros` | sim |
 | `/meu-dia` | sim |
+| `/roteiros` | sim |
 | `/guia-do-mcp` | sim |
 | `/atividade-do-mcp` | sim |
 | `/cardapio-digital` | sim |

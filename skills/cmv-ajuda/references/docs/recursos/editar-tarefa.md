@@ -38,7 +38,7 @@ Abaixo da descrição, o **Tempo dedicado** mostra quanto tempo a equipe trabalh
 
 🔘 **Descrição:** opcional, útil para detalhar instruções, com a barra de formatação: negrito, itálico, sublinhado, tachado, listas, link, citação e bloco de código. **Tela cheia**, ao lado do rótulo, abre a janela **Descrição**, maior e com a mesma barra; **Concluir** volta à tarefa com o texto, e **Atualizar** grava. Só quem criou a tarefa muda a descrição: para as outras pessoas, a descrição aparece formatada e sem a barra, com o aviso *"Só quem criou a tarefa edita a descrição."* Na **Descrição**, digitar **@** abre a lista das pessoas da empresa para mencionar, como nos comentários.
 
-🔘 **Checklist:** os itens a cumprir dentro da tarefa. A tarefa mostra quantos itens já foram feitos, por exemplo *0/2*, e cada item mostra o seu **responsável**, ou **Ninguém**.
+🔘 **Checklist:** os itens a cumprir dentro da tarefa. A tarefa mostra quantos itens já foram feitos, por exemplo *0/2*, e cada item mostra o seu **responsável**, ou **Ninguém**. Para corrigir o texto de um item, clique nele: o campo abre com o texto, **Enter** troca e **Esc** desfaz, sem fechar a janela. Como o resto da janela, a checklist só grava no **Atualizar**.
 
 🔘 **Prioridade:** **Baixa**, **Média** ou **Alta**. É a etiqueta colorida do card.
 
@@ -105,6 +105,8 @@ A tarefa criada antes de o **Histórico** existir mostra *"Nenhum registro ainda
 > **Fechei a janela da tarefa sem salvar. Perdi o que mudei?** A janela avisa antes de fechar: *"Descartar as alterações?"*. Clique em **Cancelar** para voltar ao que você digitou e depois em **Atualizar**.
 >
 > **Criei a tarefa sem tipo. Consigo classificar depois?** Sim: abra **Editar**, escolha o **Tipo** e clique em **Atualizar**. O caminho inverso também vale — **Nenhum** tira o tipo.
+>
+> **Como corrijo o texto de um item da checklist da tarefa?** Clique no texto do item na **Checklist**: o campo abre com o texto, e **Enter** troca. Depois, clique em **Atualizar** para gravar; fechar a janela sem salvar volta ao texto antigo.
 >
 > **Como escrevo a descrição da tarefa em tela cheia?** Clique em **Tela cheia**, ao lado do rótulo **Descrição**: a janela **Descrição** abre com a mesma barra de formatação. **Concluir** volta à tarefa com o texto, e **Atualizar** grava.
 >

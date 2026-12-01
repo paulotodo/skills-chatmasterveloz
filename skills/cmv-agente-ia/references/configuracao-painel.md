@@ -40,7 +40,7 @@ Artigo: `references/docs/recursos/visao-geral-tags.md`.
 
 ## Etapa 4: criar o assistente
 
-Artigos: `references/docs/recursos/tipo-prompt.md`, `references/docs/recursos/base-de-conhecimento-do-gpt-assistant.md`.
+Artigos: `references/docs/recursos/tipo-prompt.md`, `references/docs/recursos/base-de-conhecimento-do-gpt-assistant.md`; a opção **Interpretar imagens e arquivos** só está na nota `references/docs/recursos/atualizacoes-2026-12-01.md`.
 
 Menu **Prompts OPEN.AI** › **Adicionar Prompt**. A coluna "valor para o caso comum" é recomendação desta skill, sempre dentro do que o artigo permite; diga isso à pessoa e ajuste depois dos testes.
 
@@ -50,6 +50,7 @@ Menu **Prompts OPEN.AI** › **Adicionar Prompt**. A coluna "valor para o caso c
 | **Nome** | Rótulo do assistente; assina as respostas da IA na conversa | Um nome que o cliente possa ler, como "Lia" ou "Assistente Virtual": a conversa mostra "Lia (IA)" |
 | **Gatilho para Acionar em Grupos** | Só para uso em grupo | Vazio, salvo uso em grupo (fim deste arquivo) |
 | **Prompt** | Recebe as instruções | O texto entregue, colado inteiro |
+| **Interpretar imagens e arquivos** | Só na nota de 01/12/2026, que a situa na janela **Editar** do prompt: opção logo abaixo do campo **Prompt**. Ligada, a IA lê as fotos, os PDFs, os documentos do Word, as planilhas e os arquivos de texto que o cliente envia e responde sobre eles; para as fotos, o modelo do prompt precisa aceitar imagens. O prompt novo já vem com ela ligada; o que já existia, desligada | Ligada, como vem no prompt novo, quando faz sentido o cliente mandar foto ou arquivo (o pedido, um comprovante); nesse caso o prompt diz o que a IA faz com eles. Em prompt que já existia, ligar à mão |
 | **Modelo da IA** (antes **GPT Model**) | A primeira opção, **Modelo do provedor**, mostra entre parênteses o modelo que vale para a empresa; com a OpenAI, a lista traz os modelos da conta dona da chave e sugere o "gpt-4o-mini": qualidade e agilidade com custo baixíssimo | "gpt-4o-mini", por ser a sugestão do artigo. Se ele não aparecer na lista, peça à pessoa que diga quais opções aparecem, em vez de indicar um nome que pode não existir na tela dela |
 | **Setor para Atendimento Humano (Transbordo)** | Setor para onde o GPT transfere quando solicitado um atendimento humano; obrigatório ("Informe o setor") | O Setor da equipe, sem prompt |
 | **Mensagem de Transbordo** | Mensagem enviada quando o GPT entende que deve transferir; vazia, vai "Aguarde enquanto transfiro para um atendente..." | Uma frase curta que diga quem continua a conversa e o horário da equipe |
@@ -134,9 +135,9 @@ Nenhum artigo diz as três juntas nem como se combinam: peça para conferir as t
 
 ## Opcional: a IA vende pelo catálogo do PDV
 
-Artigo: `references/docs/recursos/ia-que-vende-pelo-pdv-em-configuracoes.md`. O que a IA faz com a opção ligada, o que só está nas notas de 26 a 30/11/2026 e o que não está documentado: `references/comandos-e-capacidades.md`, seção 10.
+Artigo: `references/docs/recursos/ia-que-vende-pelo-pdv-em-configuracoes.md`. O que a IA faz com a opção ligada, o que só está na nota de 28/11/2026 e o que não está documentado: `references/comandos-e-capacidades.md`, seção 10.
 
-1. Menu **Configurações › Opções › Automação**, seção **IA que vende pelo PDV**, logo depois da seção **Bot e FlowBuilder Nativo**. Ela só aparece quando o **PDV** faz parte do plano. A nota de 29/11/2026 cita a IA que vende também na aba **Vendas**, abaixo do PDV, como atalho do administrador (`references/docs/recursos/atualizacoes-2026-11-29.md`): se não estiver numa aba, olhe na outra.
+1. Menu **Configurações › Opções › Vendas**, seção **IA que vende pelo PDV**, logo depois da seção **PDV**; o atalho **Opções do PDV**, no fim do menu do PDV, abre a mesma aba. Ela só aparece quando o **PDV** faz parte do plano. A nota de 26/11/2026 e o artigo Tipo Prompt ainda põem a seção na aba **Automação**: se não estiver numa aba, olhe na outra.
 2. **A IA do atendimento vende pelo catálogo do PDV:** **Sim**. Vem em **Não**.
 3. **A IA confirma o pedido sozinha:** em **Não**, o pedido fica em rascunho e a equipe recebe uma nota interna no atendimento para conferir e confirmar; em **Sim**, a IA confirma depois do sim do cliente e o estoque é baixado. Recomendação desta skill: começar em **Não**.
 4. Só com **Sim** no passo 3, **Link de pagamento depois de confirmar:** a conta que envia a cobrança ao cliente (aparecem só as configuradas no PDV) ou **Não enviar link**.
@@ -168,7 +169,7 @@ As opções ficam em **Configurações › Planos** (`configuracoes-planos.md`).
 | Copiloto de mensagens e menu **Sugestão de resposta IA** | **Sugestão de resposta IA** (o card **OPEN.AI**, para quem usa chave própria, vem com **AI**) | Saldo de créditos ou **Ilimitado**; a chave; a permissão **Pode usar sugestão de IA** do usuário | `como-habilitar-sugestao-de-resposta-ia.md`, `configuracoes-tokens-de-ia.md` |
 | Card **Provedor de IA** | **Provedores de IA** | O administrador da empresa escolhe o serviço no card | `como-habilitar-provedores-de-ia.md` |
 | Avaliação pela IA | **Avaliação pela IA** | O administrador da empresa liga **Avaliar os atendimentos pela IA** | `como-habilitar-avaliacao-pela-ia.md` |
-| IA que vende pelo PDV (seção **IA que vende pelo PDV**, na aba **Automação** das Opções) | **PDV** | O administrador da empresa põe **A IA do atendimento vende pelo catálogo do PDV** em **Sim**; o assistente ligado ao Setor (linha do GPT Assistant) | `configuracoes-planos.md`; a seção, em `references/docs/recursos/ia-que-vende-pelo-pdv-em-configuracoes.md` |
+| IA que vende pelo PDV (seção **IA que vende pelo PDV**, na aba **Vendas** das Opções) | **PDV** | O administrador da empresa põe **A IA do atendimento vende pelo catálogo do PDV** em **Sim**; o assistente ligado ao Setor (linha do GPT Assistant) | `configuracoes-planos.md`; a seção, em `references/docs/recursos/ia-que-vende-pelo-pdv-em-configuracoes.md` |
 | Sistemas da empresa consultados pela IA do atendimento (**Servidores MCP da empresa**) | **MCP (assistentes de IA)** | O administrador da empresa cadastra o servidor e escolhe os prompts e as ferramentas | `configuracoes-planos.md`; o cadastro, em `references/docs/recursos/servidores-mcp-da-empresa.md` |
 | Copilot da raia, no CRM | **Copilot CRM** | **Versão do CRM** em **v2 — múltiplos funis** | `como-habilitar-copiloto-do-crm.md`; uso em `copilot-da-raia.md` |
 
@@ -201,7 +202,7 @@ Diga "não documentado", sem palpite:
 
 - Se a chave da plataforma cobre a Avaliação pela IA e a transcrição automática do Setor. A lista do revendedor só traz "a transcrição de áudio pedida pelo atendente"; a Central fala em "a transcrição de áudio", sem separar as duas.
 - Como a chave, própria ou da plataforma, se combina com um Provedor de IA que não seja a OpenAI.
-- De que opção de plano ou crédito dependem quatro recursos, que no máximo dizem usar a IA da empresa: a transcrição dos áudios da equipe (**Transcrever os áudios enviados pela equipe**: "Usa a IA da empresa", `references/docs/recursos/conversa-em-configuracoes.md`), o **GERAR COM IA** da **Nova publicação** do Instagram (`references/docs/recursos/posts-do-instagram.md`), a **Resposta pela IA** no comentário do Instagram ("a IA da empresa", `references/docs/recursos/atualizacoes-2026-11-26.md`) e o resumo do atendimento no aviso do Setor ("Usa o provedor de IA da empresa", `references/docs/recursos/atualizacoes-2026-11-27.md`).
+- De que opção de plano ou crédito dependem quatro recursos, que no máximo dizem usar a IA da empresa: a transcrição dos áudios da equipe (**Transcrever os áudios enviados pela equipe**: "Usa a IA da empresa", `references/docs/recursos/conversa-em-configuracoes.md`), o **GERAR COM IA** da **Nova publicação** do Instagram (`references/docs/recursos/posts-do-instagram.md`), a **Resposta pela IA** no comentário do Instagram ("a IA da empresa", `references/docs/recursos/automacoes-do-instagram.md`) e o resumo do atendimento no aviso do Setor ("Usa o provedor de IA da empresa", `references/docs/recursos/mensagens-automaticas-em-configuracoes.md`).
 - O que querem dizer os selos "⭐ Módulo AI" e "⭐ Módulo CRM Nativo", no alto dos artigos Como Habilitar, e o que o revendedor precisa contratar por causa deles.
 - Qual opção do plano libera o modo **Com IA** do Concatenador de Mensagens. O modo se escolhe em **Conexões** › card da conexão › **Concatenador** e desconta do saldo (`references/docs/recursos/concatenador-de-mensagens.md`); quando aparece com o aviso "requer plano com IA", a Central manda falar com o suporte, e o artigo do revendedor (`references/docs/revendedor/recursos/como-habilitar-concatenador-de-mensagens.md`) não diz qual opção é essa.
 - Preço de plano, de crédito e de módulo.
@@ -219,6 +220,7 @@ Um descompasso entre os artigos, para não repetir: o Inteligência Artificial (
 | A lista do bloco GPT Assistant está vazia | Nenhum Setor tem assistente ligado | `references/docs/recursos/bloco-gpt-assistant-openai.md` |
 | O comando não executa | A instrução está no fim do campo **Prompt** e o prompt foi salvo depois do **INSERIR NO PROMPT**? O texto de **Quando a IA deve fazer isso** descreve bem o momento? Bloco editado à mão difere da forma do artigo (`references/comandos-e-capacidades.md`, seção 3)? | `references/docs/recursos/comandos-gpt-assistant.md` |
 | A IA não usa a Base de Conhecimento | A base está escolhida no campo **Base de conhecimento** e o prompt foi salvo? O **Título** dos itens usa as palavras do cliente? | `references/docs/recursos/base-de-conhecimento-do-gpt-assistant.md` |
+| A IA não lê a foto ou o arquivo que o cliente mandou | **Interpretar imagens e arquivos** está ligada naquele prompt? O prompt que já existia antes da opção fica com ela desligada. Para foto, o modelo escolhido em **Modelo da IA** aceita imagens? A opção chegou na versão WS-30.322.0; a versão instalada aparece no menu do ícone do perfil | `references/docs/recursos/atualizacoes-2026-12-01.md` |
 | A IA não responde o preço do produto do PDV, ou a seção **IA que vende pelo PDV** não aparece | **A IA do atendimento vende pelo catálogo do PDV** está em **Sim**? O atendimento está num Setor em que a IA responde pelo prompt? A seção só aparece com o **PDV** no plano (para o cliente, o suporte). A foto só vai quando o produto tem foto no cadastro ("Opcional: a IA vende pelo catálogo do PDV") | `references/docs/recursos/ia-que-vende-pelo-pdv-em-configuracoes.md` |
 | Transferiu e ninguém atende | Há atendentes no Setor de destino? (etapa 2, passo 4) | `references/docs/recursos/aguardando-x-atendendo.md` |
 | Transferiu e a IA continua respondendo | O Setor de destino (ou o de transbordo) tem prompt? Nesse caso, a IA desse Setor continua respondendo | `references/docs/recursos/tipo-prompt.md`, `references/docs/recursos/comandos-gpt-assistant.md` |

@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/aguardando-x-atendendo
 - **Categoria:** Recursos
-- **Menu:** Chats / Tickets › Aguardando x Atendendo
+- **Menu:** Chats › Aguardando x Atendendo
 
 ---
 
@@ -10,7 +10,7 @@
 
 🔴 **Encerrado** (`closed`), 🟡 **Aguardando** (`pending`), 🟢 **Atendendo** (`open`)**.**
 
-Cada estado te diz **quem é responsável pela conversa naquele momento** — ninguém, um bot, ou um atendente.
+Cada estado te diz **em que pé está a conversa naquele momento**: esperando alguém da equipe aceitar (às vezes com um bot conversando), já com um atendente, ou resolvida.
 
 ☑️ **Saiba onde está cada conversa:** o estado já mostra se o ticket precisa de gente, já tem alguém, ou foi resolvido.
 
@@ -26,9 +26,11 @@ Cada estado te diz **quem é responsável pela conversa naquele momento** — ni
 >
 > ➡️ “Ticket **aberto**” = está em **Aguardando ou Atendendo** (qualquer um que não seja Encerrado).
 >
-> ➡️ **Aguardando** = sem atendente humano (pode ter bot conversando).
+> ➡️ **Aguardando** = esperando alguém da equipe aceitar (pode ter bot conversando, e pode já ter dono esperando que ele aceite).
 >
 > ➡️ **Atendendo** = com atendente humano.
+>
+> ➡️ Quem leva o atendimento de **Aguardando** para **Atendendo** é o botão **ACEITAR**.
 >
 > ➡️ A lista **Aguardando** segue a ordem de chegada, e o botão **Ordenar tickets** escolhe quem fica no topo: os **mais recentes** ou os **mais antigos**.
 
@@ -38,17 +40,22 @@ Cada estado te diz **quem é responsável pela conversa naquele momento** — ni
 
 ### 🔴 **Encerrado**
 
-(`closed` no código) — ticket fechado. ▫️Aparece na aba **Encerrados/Resolvidos**.
+(`closed` no código) — ticket fechado. ▫️ Aparece na lista quando o botão **Mostrando: Abertos**, na barra da lista, é trocado para **Mostrando: Encerrados**.
 
-Nenhum atendimento ativo dentro dele.
+Nenhum atendimento ativo dentro dele. Para o atendente, o botão **Mostrando: Abertos** só aparece quando a empresa liga **Operador Visualiza Atendimentos Fechados?** no menu **Configurações**.
 
 ### 🟡 **Aguardando**
 
-(`pending` no código) — ticket aberto, **sem atendente humano** atribuído. ▫️ Aparece na aba **Aguardando**.
+(`pending` no código) — ticket aberto que **ninguém da equipe aceitou ainda**. ▫️ Aparece na aba **Aguardando**, ou na aba **Aguardando (MEUS)** de quem já é o dono dele.
 
 Pode estar:  
-- esperando alguém da equipe puxar; ou
-- sendo atendido por uma **automação** (chatbot, FlowBuilder Nativo, IA) — ele continua em Aguardando enquanto não tem atendente humano.
+- esperando alguém da equipe aceitar;
+- sendo atendido por uma **automação** (chatbot, FlowBuilder Nativo, IA) — ele continua em Aguardando enquanto ninguém da equipe aceita; ou
+- com dono, esperando que essa pessoa aceite — por exemplo, quando um colega transferiu o atendimento para ela.
+
+### 🟡 **Aguardando (MEUS)**
+
+A aba **Aguardando (MEUS)** guarda o atendimento aguardando que já tem dono: ele fica só com essa pessoa, que abre a conversa e clica em **ACEITAR** para passar a 🟢 **Atendendo**. A aba existe quando a empresa liga **Aguardando com dono: só ele vê?** no menu **Configurações**. Com a opção desligada, a aba **Aguardando (MEUS)** não aparece e o atendimento com dono fica na aba **Aguardando** do dono, junto com os outros.
 
 ### 🟢 **Atendendo**
 
@@ -56,7 +63,7 @@ Pode estar:
 
 ### **A palavra "aberto"**
 
-Quando alguém fala que o ticket está **aberto**, está se referindo aos dois estados ativos juntos — **Aguardando + Atendendo**. A aba "Tickets Abertos" do produto mostra os dois; a aba "Encerrados" mostra os fechados.
+Quando alguém fala que o ticket está **aberto**, está se referindo aos dois estados ativos juntos — **Aguardando + Atendendo**. Na lista, o botão **Mostrando: Abertos** mostra os dois; trocado para **Mostrando: Encerrados**, mostra os fechados.
 
 ## **Como é o fluxo de um ticket**
 
@@ -66,13 +73,13 @@ Ticket está **Encerrado**:
 - **Cliente manda mensagem nova:** o ticket é aberto com um novo protocolo em 🟡 **Aguardando**.
 
 Enquanto estiver no **Aguardando**, pode acontecer:  
-- **Atendente puxar/aceitar o ticket** (ou algum atendente ou bot transferir pra ele) → 🟢 **Atendendo**.
+- **Atendente aceitar o ticket** (botão **ACEITAR**) → 🟢 **Atendendo**.
 - **Atendente responder sem aceitar** (com a permissão **Pode responder sem aceitar** no cadastro dele): a mensagem chega ao cliente e o atendimento continua em 🟡 **Aguardando**, no mesmo setor e sem dono.
 - **Bot resolver sozinho:** automação encerra o ticket ainda em 🟡 Aguardando → 🔴 **Encerrado**, sem nunca passar por Atendendo.
 
 Enquanto estiver no **Atendendo**, pode acontecer:  
 - **Atendente devolver ao setor:** 🟢 Atendendo → 🟡 **Aguardando** de novo, mantendo o setor atual, e o atendimento volta à lista **Aguardando** como se tivesse acabado de chegar.
-- **Atendente transfere pra outra pessoa:** ticket continua 🟢 Atendendo, agora com outro dono.
+- **Atendente transfere pra outra pessoa:** o ticket ganha outro dono. Ele continua 🟢 **Atendendo**, ou volta a 🟡 **Aguardando**, na aba **Aguardando (MEUS)** de quem recebe, até essa pessoa aceitar. Vai para o **Aguardando (MEUS)** quando a empresa liga as duas opções, **Aguardando com dono: só ele vê?** e **Transferência para operador deixa no Aguardando (MEUS)?**; com uma delas desligada, chega em 🟢 **Atendendo** com o novo dono.
 - **Atendente encerra:** vai pra 🔴 **Encerrado**.
 
 Agora com o ticket **Encerrado** novamente:  
@@ -83,6 +90,20 @@ Em qualquer transição, o **número do ticket não muda**. O que muda é o **pr
 ### O que o atendente consegue visualizar
 
 Atendente só visualiza tickets em Aguardando dos **Setores** em que tem permissão. Atendente sem Setor configurado vê tela vazia — não é bug. O ticket existe, só não é dele.
+
+## Espiar e marcar como lida
+
+No item do atendimento na lista **Aguardando**, o olho (**Espiar Conversa**) abre a janela **Espiar**: a conversa só para leitura, com o botão **FECHAR**. Espiar é ler a conversa sem assumir o atendimento, que continua em 🟡 **Aguardando**.
+
+Quem vê o olho é decidido pela permissão **Pode espiar conversas**, no cadastro de cada pessoa, no menu **Equipe  ›  editar o usuário  ›  Permissões**:
+
+🔘 **Padrão do perfil:** administrador e supervisor espiam; o atendente, só quando a empresa liga **Operador Visualiza Prévias?** no menu **Configurações**. Com essa opção desligada, o atendente perde o olho junto com a prévia da última mensagem.
+
+🔘 **Sim:** a pessoa espia.
+
+🔘 **Não:** o olho some para a pessoa.
+
+Ao abrir a conversa de um atendimento com mensagens novas, o número de não lidas no avatar do item zera ou não conforme a opção **Marcar Como Lida** da empresa, no menu **Configurações**: com **Ao Visualizar**, abrir a conversa já zera; com **Ao Responder**, o número fica até a conversa ser respondida.
 
 ## A ordem da lista Aguardando
 
@@ -112,15 +133,15 @@ Quando alguém aceita o atendimento, ele sai da lista **Aguardando** e passa par
 >
 > #### Dúvidas Comuns
 >
-> **Como o ticket entra em Aguardando?** Quando o cliente manda mensagem em um ticket com status Encerrado.
+> **Como o ticket entra em Aguardando?** Quando o cliente manda mensagem em um ticket com status Encerrado, quando alguém usa **Devolver ao Setor** e quando uma transferência para outra pessoa deixa o atendimento na aba **Aguardando (MEUS)** dela, esperando que ela aceite.
 >
 > **Aguardando aparece pra todo mundo da empresa?** Não. Só aparece pra quem tem **permissão no setor** daquele ticket. Por isso atendente sem Setor configurado vê tela vazia.
 >
-> **Bot conversando com o cliente é Aguardando?** Sim. Enquanto não tem **atendente humano** atribuído, o ticket continua em Aguardando — mesmo que o bot esteja respondendo ativamente.
+> **Bot conversando com o cliente é Aguardando?** Sim. Enquanto ninguém da equipe aceita, o ticket continua em Aguardando — mesmo que o bot esteja respondendo ativamente.
 >
 > **O bot pode encerrar o ticket sem passar por Atendendo?** Pode. Depende da programação.
 >
-> **Posso pular Aguardando e atender direto?** Pode. Pelo botão **NOVO** você inicia uma conversa do zero — esse ticket nasce em 🟢 Atendendo, com você como dono. O botão **NOVO** só aparece para quem está com **Pode iniciar novos atendimentos** em **SIM**, na aba **Permissões** do cadastro. Ao digitar o nome do contato, cada opção mostra o nome, o identificador do contato e as tags dele, o que ajuda a escolher o certo quando dois contatos têm o mesmo nome.
+> **Posso pular Aguardando e atender direto?** Pode. Pelo botão **NOVO** você inicia uma conversa do zero — esse ticket nasce em 🟢 Atendendo, com você como dono. O botão **NOVO** só aparece para quem está com **Pode iniciar novos atendimentos** em **SIM**, na aba **Permissões** do cadastro, e não aparece para quem tem **Acesso Limitado**. Ao digitar o nome do contato, cada opção mostra o nome, o identificador do contato e as tags dele, o que ajuda a escolher o certo quando dois contatos têm o mesmo nome.
 >
 > **Devolver ao setor é o mesmo que encerrar e reabrir?** Não. **Devolver ao setor** mantém o ticket aberto, sem atendente e altera os status para 🟡 Aguardando de novo, mantendo o protocolo atual, e o atendimento volta à lista **Aguardando** como se tivesse acabado de chegar. **Encerrar** fecha o ticket e o protocolo.
 >
@@ -130,9 +151,11 @@ Quando alguém aceita o atendimento, ele sai da lista **Aguardando** e passa par
 >
 > **Dá para mostrar os mais recentes primeiro na lista Aguardando?** Dá. No botão **Ordenar tickets**, escolha **Mais recentes primeiro**: quem acabou de chegar fica no topo. Com **Mais antigos primeiro**, fica no topo quem espera há mais tempo.
 >
-> **Quando um ticket muda de setor?** Quando alguém usa **Transferir Ticket** e escolhe outro setor no momento da transferência. Devolver ao setor não troca setor — mantém o mesmo.
+> **Quando um ticket muda de Setor?** Quando alguém usa **Transferir Ticket** e escolhe outro Setor. A janela de **Transferir Ticket** sempre pede o Setor de destino; para o colega que está num Setor só, ele já vem escolhido. Devolver ao Setor não troca o Setor — mantém o mesmo.
 >
 > **Dá para responder quem está em Aguardando sem assumir o atendimento?** Dá, com a permissão **Pode responder sem aceitar** no cadastro da pessoa: a mensagem chega ao cliente e o atendimento continua em 🟡 Aguardando, sem dono, e o campo de mensagem avisa *Respondendo sem aceitar — o atendimento continua aguardando*. Sem a permissão, é preciso aceitar antes.
+>
+> **Por que o ACEITAR avisa *Você atingiu o seu limite de atendimentos abertos*?** A pessoa chegou ao **Limite de atendimentos simultâneos** do cadastro dela, e a empresa barra o aceitar acima do limite. Encerrar um dos atendimentos abertos libera o próximo.
 >
 > **Ticket pode ficar Aguardando pra sempre?** Pode, se ninguém puxar e nenhuma automação estiver configurada.
 
@@ -140,7 +163,7 @@ Quando alguém aceita o atendimento, ele sai da lista **Aguardando** e passa par
 >
 > #### Erros Comuns
 >
-> **Confundir devolver ao setor com transferir.** Devolver tira você do atendimento e manda o ticket pra Aguardando do mesmo Setor, como recém-chegado. Transferir manda pra outra pessoa (e pode trocar de setor também).
+> **Confundir devolver ao setor com transferir.** Devolver tira você do atendimento e manda o ticket pra Aguardando do mesmo Setor, como recém-chegado. Transferir manda pra outra pessoa ou para outro Setor, com o Setor de destino escolhido na janela.
 >
 > **Atendente sem permissão no setor ficando procurando ticket "que sumiu".** Aguardando é filtrado por setor. Se o atendente não tem acesso ao setor daquele ticket, ele não vê — não é bug.
 

@@ -28,7 +28,7 @@ A tela é do administrador. No mesmo grupo do menu lateral ficam **Categorias**,
 
 🔘 **Categoria:** mostra só os fluxos de uma categoria. Além das categorias da empresa, a lista tem **Todas as categorias** e **Sem categoria**.
 
-🔘 **Buscar fluxos:** filtra a lista pelo nome do fluxo.
+🔘 **Buscar fluxos:** filtra a lista pelo nome do fluxo e também pelo nome do Setor e da conexão em que ele está ligado, sem diferença entre maiúsculas e minúsculas.
 
 🔘 **Automações rápidas:** abre modelos prontos de automação. O modelo escolhido cria um fluxo e um Setor com o mesmo nome, já ligados um ao outro, para você revisar o texto no editor e depois apontar a conexão para esse Setor.
 
@@ -41,6 +41,10 @@ A tela é do administrador. No mesmo grupo do menu lateral ficam **Categorias**,
 ◽ **Nome do fluxo** e o selo de situação, como **Ativo**.
 
 ◽ A **categoria** do fluxo, quando ele tem uma, com a cor cadastrada para ela.
+
+◽ **Onde o fluxo está ligado:** abaixo do nome, o selo **Setor:**, com o nome do Setor que usa o fluxo, seguido do nome de cada conexão que tem esse Setor. Quando nenhuma conexão tem o Setor, o selo **setor sem conexão** aparece no lugar das conexões. Um fluxo usado em mais de um Setor mostra um selo **Setor:** para cada Setor, cada um seguido das conexões dele. O fluxo que não está em nenhum Setor mostra *"Não está ligado a nenhum setor"*.
+
+◽ **Boas-vindas da empresa** e **Quando nenhuma palavra-chave casa:** os selos do fluxo escolhido como **Fluxo de Boas-vindas** e como **Fluxo de Resposta Padrão** da empresa, na tela **Fluxo Padrão**. Nas palavras dessa tela, o de boas-vindas *"é disparado apenas para novos contatos, pessoas que não estão na sua lista de contatos e que enviaram uma mensagem"*.
 
 À direita do card ficam três ícones:
 
@@ -70,7 +74,7 @@ Acesse o menu **FlowBuilder Nativo  ›  Adicionar Fluxo**
 
 🔲 Clique em **Adicionar**. O fluxo aparece na lista e já pode ser aberto no editor.
 
-⚠️ Fluxo criado não roda sozinho. Ele começa a atender quando é ligado a um ponto de entrada: o Setor de uma conexão, uma tag, uma resposta rápida, uma campanha ou um sistema externo.
+⚠️ Fluxo criado não roda sozinho. Ele começa a atender quando é ligado a um ponto de entrada: o Setor de uma conexão, uma tag, uma resposta rápida, uma campanha ou um sistema externo. O card mostra em qual Setor ele está ligado e se ele é o fluxo de boas-vindas ou de resposta padrão da empresa.
 
 > **[DUVIDAS]**
 >
@@ -84,4 +88,10 @@ Acesse o menu **FlowBuilder Nativo  ›  Adicionar Fluxo**
 >
 > **Usei uma Automação rápida e apareceu um Setor novo.** O modelo cria o fluxo e um Setor com o mesmo nome, ligados entre si. Revise o texto do fluxo no editor e aponte a conexão para esse Setor quando quiser que a automação comece a valer.
 >
-> **Excluir um fluxo apaga o que estava ligado a ele?** A plataforma avisa que as integrações relacionadas serão perdidas. Antes de excluir, confira onde o fluxo é usado e, se tiver dúvida, exporte uma cópia.
+> **Excluir um fluxo apaga o que estava ligado a ele?** A plataforma avisa que as integrações relacionadas serão perdidas. Antes de excluir, confira no card em qual Setor o fluxo está ligado e, se tiver dúvida, exporte uma cópia.
+>
+> **O card do fluxo mostra setor sem conexão. O que quer dizer?** O fluxo está ligado a um Setor que nenhuma conexão tem. Para o fluxo atender quem chega por uma conexão, aponte a conexão para esse Setor no cadastro dela, no menu **Conexões**.
+>
+> **Como acho o fluxo que um Setor usa?** Digite o nome do Setor, ou o da conexão, em **Buscar fluxos**: a lista fica com os fluxos ligados a ele.
+>
+> **Um fluxo pode ficar ligado a dois Setores?** Pode. O card mostra um selo **Setor:** para cada Setor, cada um com as suas conexões, e **Buscar fluxos** acha o fluxo pelo nome de qualquer um dos Setores.

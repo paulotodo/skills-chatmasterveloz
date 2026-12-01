@@ -44,7 +44,11 @@ Acesse o menu **Projetos  ›  Novo projeto**
 
 🔘 **Ocultar o valor da venda para quem executa:** aparece na janela **Editar projeto** quando o projeto está ligado a uma oportunidade. A ajuda da tela explica: *O responsável e a equipe veem o que foi vendido, mas não por quanto. A gestão e o vendedor continuam vendo o valor.*
 
-⚠️ O **Nome do projeto** é obrigatório: sem ele, a tela avisa *"Dê um nome ao projeto."* e nada é salvo.
+🔘 **Informações do projeto:** aparece quando o modelo tem perguntas: uma entrada por pergunta, como a data, o local e o número de convidados do evento. A pergunta obrigatória vem marcada com *.
+
+🔘 **Link de entrega:** nas palavras da tela, *"Onde o cliente recebe o trabalho pronto (Google Drive, galeria online…)."* O link começa com http:// ou https://.
+
+⚠️ O **Nome do projeto** é obrigatório: sem ele, a tela avisa *"Dê um nome ao projeto."* e nada é salvo. Também não salva sem as respostas obrigatórias das **Informações do projeto** — a tela avisa *"Preencha: …"*, com as perguntas que faltam — nem com uma resposta fora do formato, como um link sem http.
 
 ## Criar o projeto pelo atendimento
 
@@ -52,7 +56,9 @@ No atendimento, o painel do contato tem a seção **Projetos**, com o botão **N
 
 ## O que acontece ao salvar o projeto
 
-➡️ Com modelo, o projeto nasce com as etapas e as tarefas do modelo, e o prazo de cada tarefa é contado a partir do dia da criação.
+➡️ Com modelo, o projeto nasce com as etapas e as tarefas do modelo, e o prazo de cada tarefa é contado a partir do dia da criação. O projeto leva também as perguntas do modelo, o padrão das sessões e a cor do modelo.
+
+➡️ No painel **Sobre o projeto**, **Informações do projeto** mostra as respostas: a data e a hora, o **Sim** ou **Não**, o local com o link para abrir no mapa e o link clicável. O **Link de entrega** aparece logo abaixo, também clicável.
 
 ➡️ O projeto entra na lista do menu **Projetos** e, quando tem cliente, aparece no painel daquele contato.
 
@@ -66,7 +72,7 @@ No atendimento, o painel do contato tem a seção **Projetos**, com o botão **N
 
 ➡️ Trocar o **Responsável** em **Editar** e salvar manda o mesmo aviso à pessoa nova. Quem era o responsável continua na **Equipe** do projeto.
 
-➡️ O **Histórico** do projeto, no painel **Sobre o projeto**, começa com *Criou o projeto*. Cada mudança feita depois em **Editar** — a situação, o responsável, o prazo, o nome, a equipe, a cor, a descrição — fica registrada ali, com quem fez e quando.
+➡️ O **Histórico** do projeto, no painel **Sobre o projeto**, começa com *Criou o projeto*. Cada mudança feita depois em **Editar** — a situação, o responsável, o prazo, o nome, a equipe, a cor, a descrição — fica registrada ali, com quem fez e quando. Salvar sem mudar nada não entra no **Histórico**. A troca só da situação entra como *Mudou a situação*, e a mudança nas respostas das **Informações do projeto** entra como *Editou: informações do projeto*.
 
 > **[DUVIDAS]**
 >
@@ -78,6 +84,8 @@ No atendimento, o painel do contato tem a seção **Projetos**, com o botão **N
 >
 > **O prazo das tarefas do projeto conta de quando?** Do dia em que o projeto é criado: uma tarefa de 7 dias num projeto criado em 31/10 vence em 07/11.
 >
+> **As perguntas do modelo aparecem onde no projeto?** Na janela do projeto, em **Informações do projeto**, ao criar e ao editar. Depois de salvas, as respostas aparecem no painel **Sobre o projeto**.
+>
 > **Quando os anexos do projeto são enviados?** Ao clicar em **Salvar**. Até lá, a janela do projeto só lista os arquivos escolhidos em **Anexos**.
 >
 > **Criei o projeto e não me coloquei na Equipe. Vou conseguir ver o projeto?** Sim. Quem cria o projeto e o **Responsável** entram na **Equipe** sozinhos.
@@ -87,3 +95,5 @@ No atendimento, o painel do contato tem a seção **Projetos**, com o botão **N
 > **Dá para chamar um colega na descrição do projeto?** Dá. Na **Descrição**, digite **@** e um pedaço do nome, clique no nome na lista e salve o projeto: a pessoa recebe no sino o aviso de que foi mencionada na descrição do projeto.
 >
 > **A situação que eu queria não aparece no campo Situação do projeto.** O campo mostra as situações dos projetos da empresa. A gestão cria uma situação nova no botão **Situações**, no menu **Projetos**, e ela passa a aparecer no campo.
+>
+> **Salvei o projeto sem mudar nada. O Histórico do projeto registra?** Não. O **Histórico** só registra o que mudou: a troca da situação entra como *Mudou a situação*, e a das respostas das **Informações do projeto**, como *Editou: informações do projeto*.

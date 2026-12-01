@@ -1,8 +1,37 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.293.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.325.0 -->
 
 # Histórico
 
 O que MUDOU em elemento que já tinha gancho, e se foi acréscimo ou troca. De fora não há como saber se um atributo novo substituiu algo — e a diferença é um realce que some sem ninguém entender por quê.
+
+### 30.325.0
+
+- Pesquisa de atendimentos: tags em massa. Uma caixa de marcar em cada linha (`.custom-css-atendimentos-selecionar`, também nos cartões do celular) e uma no cabeçalho do protocolo para a página inteira (`.custom-css-atendimentos-selecionar-pagina`, com `data-estado` `todos` · `alguns` · `nenhum`); a linha marcada leva `data-selecionado="true"`. Com algo marcado, a barra `.custom-css-atendimentos-selecao` abre a janela `.custom-css-modal-atendimentos-tags-em-massa`.
+
+### 30.324.0
+
+- Opções da plataforma (super admin): duas opções novas, Documentação da API e Documentação de CSS, cada uma com `data-documentacao`. Desligada, a documentação deixa de responder neste servidor, com ou sem login; aberta de outro jeito, a página mostra só o aviso, com `data-estado="indisponivel"` na raiz.
+
+### 30.323.0
+
+- Todas as janelas: a busca global e os "Convidados externos" ganham `.custom-css-modal` (e o papel da busca, `.custom-css-busca-global-papel`); as duas janelas da Gestão de atendimentos levam o `.custom-css-modal` na raiz, e não mais no papel, com o nome próprio (`.custom-css-modal-gestao-confirmar`, `.custom-css-modal-gestao-resultado`); e as janelas da Minha Evolução ganham o cabeçalho, o corpo e o rodapé escritos.
+- Encerrando o atendimento (`.custom-css-modal-rating-close`): sem avaliação nem NPS, o corpo não aparece mais (era uma faixa em branco entre o título e os botões); o título e o corpo ganham `.custom-css-rating-close-titulo` e `.custom-css-rating-close-corpo`.
+- Todas as telas: a cor de erro do Material-UI deixa de ser o `#f00` puro — `#d32f2f` no claro e `#f87171` no escuro, legíveis sobre o papel.
+- Todas as telas: os campos que pintavam o fundo e o arredondamento pela classe da própria tela passam a ler `--campo-fundo` e `--campo-arredondamento`, com a cor e o raio de antes como reserva; e os seletores das janelas do FlowBuilder (a versão nova do Material-UI) ganham as âncoras `.custom-css-select*`.
+- Todas as telas: o espaço entre as peças que ia como atributo `gap` no HTML (sem efeito) vai como estilo — os botões do topo do Dashboard e o nome nos comentários da tarefa ganham o espaço, e a linha do topo do Dashboard quebra no celular.
+- Chat: o balão (`.custom-css-msg-bubble`) ganha `data-chat-externo`, o mesmo valor do selo de dentro dele, também no "Espiar conversa".
+- Barra de ações do ticket (`.custom-css-ticket-actions`): a medição desconta o que o resto do cabeçalho ocupa de verdade (canal, foto, número, protocolo) e guarda 120px para o nome; e se remede quando um botão aparece depois (os do PDV).
+- Configurações: o `data-faixa` olha também a primeira cor do gradiente, onde o título fica — Rodízio, Transferências, Webhooks e IA no PDV passam a `clara`. Na aba Opções, a linha de cada opção ganha `.custom-css-settings-opcao` e o texto de explicação embaixo do campo, `.custom-css-settings-opcao-ajuda`.
+- Dashboard e telas com cor clara fixa: no escuro, os quadrinhos de Estatísticas por Canal, o cabeçalho do Ranking e a caixa dos filtros leem `--mui-dashboard-bloco`; os cartões de Alertas Ativos, `--dashboard-alerta-<tipo>`; o valor da economia e o número acima da média, `--dashboard-destaque-economia` e `--dashboard-destaque-acima-da-media`; a dica do Adicionar contato, as situações das contas de e-mail e os motivos dos Contatos duplicados, `--tom-*`; as molduras das prévias, `--superficie-previa`; e o editor de texto da tarefa ganha o modo escuro dos outros editores.
+
+### 30.299.0
+
+- Lista de atendimentos: a prévia da última mensagem (`.ticket-preview-text`) vem INTEIRA, numa linha só (até 300 letras), e quem corta, com reticências, é o CSS, no fim da linha. ⚠️ Antes vinham 20 letras com `...` dentro do próprio texto; agora a linha larga mostra mais. A largura máxima lê `--ticket-preview-largura`.
+- Conexões: o cartão da conexão oficial com o modo híbrido e o da não oficial que ela usa ganham `data-hibrido` (`oficial` · `nao-oficial`) e `data-hibrido-par` (o id do parceiro); a oficial, também `data-hibrido-fatia`.
+- Todas as telas: os campos do Material-UI leem `--campo-fundo`, `--campo-borda`, `--campo-borda-hover`, `--campo-borda-foco`, `--campo-texto` e `--campo-rotulo`, com as cores de sempre como reserva.
+- Dashboard: os números e os cartões das seções nas cores de destaque ganham `data-destaque` (`atencao` · `sucesso` · `info` · `neutro`), e a cor vem de `--dashboard-destaque-<nome>`. ⚠️ No `.custom-css-dashboard-kpi`, a `--kpi-cor` dessas quatro passa a ser a variável (com a cor de antes como reserva).
+- Configurações: as faixas das seções (`.custom-css-section-header`) ganham `data-faixa` (`clara` · `escura`), e o título e o ícone leem `--section-header-titulo` (sem ela, branco).
+- Editor de fluxo: nos blocos, o texto do título, do corpo e das linhas lê `--flow-node-texto`; o fundo do corpo (`.custom-css-flow-node-corpo`), `--flow-node-corpo-fundo`; e o das linhas com fundo (`.custom-css-flow-node-item`), `--flow-node-item-fundo` — com as cores de sempre como reserva.
 
 ### 30.53.0
 

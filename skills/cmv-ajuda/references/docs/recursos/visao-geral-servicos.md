@@ -6,7 +6,7 @@
 
 ---
 
-🧩 Os **Serviços** reúnem o trabalho da assistência — ou da gráfica — num menu só, dividido em abas: as ordens de serviço do dia a dia, a agenda dos técnicos, o catálogo de peças e serviços e a configuração do negócio. Conhecer o mapa evita procurar uma coisa na aba errada.
+🧩 Os **Serviços** reúnem o trabalho da assistência, da gráfica, do petshop ou da manutenção de balanças num menu só, dividido em abas: as ordens de serviço do dia a dia, a agenda dos técnicos, o catálogo de peças e serviços e a configuração do negócio. Conhecer o mapa evita procurar uma coisa na aba errada.
 
 > **[RESUMO]**
 >
@@ -55,6 +55,12 @@ Com o **Tipo de negócio** **Gráfica, comunicação visual e personalizados**, 
 🔘 **Busca:** procura *"por número, cliente, telefone, produto ou material"*.
 
 🔘 **Colunas:** **Pedido** no lugar de **Equipamento** e **Responsável** no lugar de **Técnico**; as outras seguem iguais.
+
+## No petshop e nas balanças
+
+Com o **Tipo de negócio** **Petshop, banho e tosa**, as abas, a lista e as etapas passam a falar do pet e do tutor.
+
+Com o **Tipo de negócio** **Balanças comerciais e industriais**, as abas e os botões seguem com os nomes da assistência, como **Ordens de serviço**, **Peças e serviços** e **Nova ordem de serviço**. Mudam os campos da balança e duas situações: **Em análise técnica**, no lugar de **Em análise**, e **Em manutenção ou calibração**, no lugar de **Em execução**.
 
 ## Fora do menu
 

@@ -32,7 +32,7 @@ Acesse o menu **Minha conta  ›  Perfil**
 
 A janela **Editar Usuário** tem o bloco **Avisos das minhas tarefas no WhatsApp**, que explica: *"Receba no seu WhatsApp um lembrete antes de cada tarefa e um resumo do dia. Vale para todas as tarefas em que você é responsável."*
 
-🔘 **WhatsApp que recebe:** o número que recebe os avisos. Vazio, os avisos vão para o número do seu cadastro, e a tela mostra qual é: *"Vazio: usa o número do cadastro (…)"*. Quando o cadastro não tem número, a tela pede: *"Informe o número com DDD (ex.: 11999999999)."*
+🔘 **WhatsApp que recebe:** o número que recebe os avisos. Vazio, os avisos vão para o número do seu cadastro, e a tela mostra qual é: *"Vazio: usa o número do cadastro (…)"*. Quando o cadastro não tem número, a tela pede: *"Informe o número com DDD (ex.: 11999999999)."* Com o campo vazio e o cadastro sem número, **Enviar teste** avisa *"Para ligar os avisos, informe um número de WhatsApp (aqui ou no cadastro)."*; com letras no lugar do número, **Salvar avisos** recusa com *"Este número de WhatsApp não é válido: use o DDD e o número."*
 
 🔘 **Conexão que envia:** a Conexão de WhatsApp da empresa por onde os avisos são enviados, explicada na seção abaixo.
 
@@ -44,7 +44,7 @@ A tela resume as duas regras: *"O lembrete vale para tarefas com dia e hora de i
 
 🔘 **Enviar teste:** envia na hora uma mensagem de teste para o **WhatsApp que recebe**, e a tela confirma *"Teste enviado para …"* com o número. No WhatsApp chega *"✅ Teste: os avisos das suas tarefas vão chegar neste número."*
 
-🔲 Para gravar, clique em **Salvar avisos**, no próprio bloco. A tela confirma *"Avisos das tarefas salvos."*
+🔲 Para gravar, clique em **Salvar avisos**, no próprio bloco. A tela confirma *"Avisos das tarefas salvos."* Os avisos ficam gravados mesmo que você feche a janela **Editar Usuário** em **CANCELAR** depois: o **CANCELAR** descarta só os outros campos do Perfil.
 
 ## A Conexão que envia os avisos das tarefas
 
@@ -87,5 +87,7 @@ O **Resumo do dia** é enviado no **Horário do resumo**. Quando o resumo é lig
 > #### Erros Comuns
 >
 > **O teste não chegou:** a tela mostra *"O teste não saiu:"* e o motivo. **Solução:** confira o número em **WhatsApp que recebe**, com o DDD, e a Conexão em **Conexão que envia**, e clique em **Enviar teste** de novo.
+>
+> **O número foi recusado:** ao clicar em **Salvar avisos**, aparece *"Este número de WhatsApp não é válido: use o DDD e o número."*. **Solução:** preencha o **WhatsApp que recebe** só com números, com o DDD, como *11999999999*, e clique em **Salvar avisos** de novo.
 >
 > **Um aviso não foi enviado:** o bloco mostra *"O último aviso (…) não saiu:"*, com quando foi e o motivo. **Solução:** confira o **WhatsApp que recebe** e a **Conexão que envia**, e clique em **Enviar teste** para ver se o aviso chega.

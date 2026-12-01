@@ -2,11 +2,11 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/gestao-de-atendimentos
 - **Categoria:** Recursos
-- **Menu:** Chats / Tickets › Gestão de atendimentos
+- **Menu:** Chats › Gestão de atendimentos
 
 ---
 
-🧩 Precisa tirar trinta atendimentos de um Setor que ficou sem ninguém, ou passar os atendimentos de quem saiu do turno para outro operador, sem abrir conversa por conversa? A **Gestão de atendimentos** lista os atendimentos em andamento com filtros e aplica a mesma ação em vários de uma vez: transferir de Setor, trocar o operador ou a Conexão, devolver para Aguardando, encerrar, pôr ou tirar Tag.
+🧩 Precisa tirar trinta atendimentos de um Setor que ficou sem ninguém, ou passar os atendimentos de quem saiu do turno para outro operador, sem abrir conversa por conversa? A **Gestão de atendimentos** lista os atendimentos com filtros — os em andamento e, quando você quiser, os encerrados — e aplica a mesma ação em vários de uma vez: transferir de Setor, trocar o operador ou a Conexão, devolver para Aguardando, encerrar, pôr ou tirar Tag e excluir.
 
 A mudança acontece só do lado da equipe: nenhuma mensagem é enviada aos clientes.
 
@@ -17,6 +17,8 @@ Ideal para:
 ☑️ **Atendimentos parados:** encerra de uma vez os que ficaram esquecidos, sem despedida e sem avaliação.
 
 ☑️ **Marcação em lote:** põe ou tira a mesma Tag de dezenas de atendimentos.
+
+☑️ **Limpeza do painel:** exclui de uma vez os atendimentos que não precisam mais ficar no painel, inclusive os encerrados, com todas as mensagens.
 
 > **[RESUMO]**
 >
@@ -38,7 +40,7 @@ O supervisor trabalha só com os atendimentos dos Setores dele: os de outros Set
 
 ## Os filtros
 
-🔘 **Aguardando** e **Atendendo:** a situação dos atendimentos que entram na lista. Atendimento encerrado não aparece na Gestão de atendimentos.
+🔘 **Aguardando**, **Atendendo** e **Encerrados:** a situação dos atendimentos que entram na lista. Ao abrir a tela, vêm marcadas **Aguardando** e **Atendendo**; marque **Encerrados** para trazer também os atendimentos encerrados, que aparecem na lista com a situação **Encerrado**.
 
 🔘 **Setores**, **Conexão**, **Operador** e **Tag:** limitam a lista. Em **Operador**, a opção **Sem operador** traz os atendimentos que ainda não têm ninguém.
 
@@ -78,7 +80,11 @@ Escolha a **Ação** e, quando ela pede, o destino.
 
 🔘 **Pôr a tag** e **Tirar a tag:** a **Tag** escolhida entra ou sai dos atendimentos selecionados.
 
-Ao clicar em **Aplicar**, a janela **Confirmar a ação em massa** diz o que vai acontecer, a quantos atendimentos, e lembra que nenhuma mensagem é enviada aos clientes.
+🔘 **Excluir:** os atendimentos são excluídos de vez, com todas as mensagens. Vale para atendimento em andamento e para encerrado, e os dois podem ir na mesma seleção.
+
+Nos atendimentos encerrados, as ações que mudam o atendimento não se aplicam: **Encerrar**, por exemplo, deixa os encerrados de fora, com o motivo *"estão encerrados (neles só dá para excluir ou mexer nas tags)"*.
+
+Ao clicar em **Aplicar**, a janela **Confirmar a ação em massa** diz o que vai acontecer, a quantos atendimentos, e lembra que nenhuma mensagem é enviada aos clientes. Na ação **Excluir**, a janela avisa que os atendimentos *"serão excluídos de vez, com todas as mensagens. Não dá para desfazer."*
 
 Depois de **Confirmar**, a janela **Resultado da ação** mostra quantos atendimentos foram feitos do total e, se algum ficou de fora, quantos e por quê.
 
@@ -86,11 +92,15 @@ Depois de **Confirmar**, a janela **Resultado da ação** mostra quantos atendim
 
 ⚠️ Uma ação alcança até 1000 atendimentos. Acima disso, a tela pede para refinar o filtro e fazer em partes.
 
+⚠️ **A exclusão não tem volta.** O atendimento e as mensagens somem do painel, e o cliente não é avisado. Antes de excluir, confira os atendimentos com **Abrir conversa**.
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
 >
 > **O cliente recebe alguma mensagem quando eu transfiro ou encerro pela Gestão de atendimentos?** Não. Nenhuma mensagem é enviada aos clientes, e o encerramento pela Gestão de atendimentos não envia despedida nem avaliação.
+>
+> **Dá para excluir atendimentos encerrados na Gestão de atendimentos?** Sim. Marque **Encerrados** nos filtros, clique em **Filtrar**, selecione os atendimentos e use a ação **Excluir**. A exclusão apaga o atendimento e todas as mensagens, não tem volta e não avisa o cliente.
 >
 > **Por que a Gestão de atendimentos não aparece no meu menu?** Ela é só para administradores e supervisores.
 >

@@ -68,6 +68,12 @@ Valem também as variáveis da conversa, como `{{ms}}`, que vira a saudação do
 
 O cliente recebe algo como *"Bom dia, Ana! O projeto Reforma do Escritório entrou em Em andamento, com prazo 30/11/2026."*
 
+## As respostas das informações do projeto no aviso
+
+Cada pergunta do modelo do projeto vira uma variável, como `{{campo_numero_de_convidados}}`, e a **Mensagem** troca a variável pela resposta daquele projeto. A variável de cada pergunta aparece embaixo dela, no modelo do projeto, e também na própria janela **Avisos ao cliente**, na linha **Das perguntas dos modelos**, logo depois das variáveis do projeto. Ali cada variável vem com o nome da pergunta entre parênteses, como `{{campo_local}}` (Local), e a linha junta as perguntas de todos os modelos de projeto da empresa.
+
+A variável precisa do `campo_` na frente, do jeito que o modelo mostra: escrita sem ele, ela sai vazia.
+
 ## Quando o aviso ao cliente é enviado
 
 ➡️ Quando o projeto entra numa situação com o aviso ligado — por exemplo, ao arrastar o card do projeto para a coluna da situação, no quadro por situação.
@@ -81,6 +87,14 @@ O cliente recebe algo como *"Bom dia, Ana! O projeto Reforma do Escritório entr
 ➡️ O aviso chega na conversa do cliente e não mexe no atendimento: o que estava em **Aguardando** continua em **Aguardando**.
 
 ➡️ Cliente sem telefone cadastrado não recebe o aviso, e nenhum atendimento novo é aberto: a conversa dele ganha uma nota interna dizendo que o aviso daquela situação não foi enviado e pedindo o cadastro do telefone do contato.
+
+## Os outros avisos ao cliente dos projetos
+
+Os avisos ao cliente por situação não são os únicos do projeto:
+
+➡️ **Parcelas:** o lembrete antes do vencimento e o aviso de atraso ficam em **Avisos ao cliente**, no bloco **Parcelas a receber** da página do projeto.
+
+➡️ **Sessões:** a confirmação da sessão marcada e o lembrete antes do horário são ligados em cada sessão, com os textos dos avisos ao cliente das Tarefas.
 
 ## Quem configura os avisos ao cliente
 
@@ -99,5 +113,7 @@ Os avisos ao cliente são da gestão: administrador e supervisor veem o botão *
 > **O Salvar dos Avisos ao cliente não libera. Por quê?** Alguma situação está ligada com a **Mensagem** em branco. Escreva o texto ou desligue a situação.
 >
 > **Posso usar o nome do cliente na mensagem do aviso do projeto?** Sim. `{{cliente}}` traz o nome do cliente do projeto, e `{{firstName}}`, o primeiro nome do contato.
+>
+> **Posso usar as respostas das perguntas do projeto no aviso ao cliente?** Pode. Cada pergunta do modelo tem a sua variável, como `{{campo_numero_de_convidados}}`, que aparece embaixo da pergunta, no modelo do projeto, e na linha **Das perguntas dos modelos** da janela **Avisos ao cliente**. Escreva a variável com o `campo_` na frente, do jeito que o modelo mostra.
 >
 > **O atendente não encontra o botão Avisos ao cliente nos Projetos.** É da gestão: só administrador e supervisor configuram os avisos ao cliente.

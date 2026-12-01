@@ -32,7 +32,7 @@
 
 🔘 **VER TODAS:** mostra todas as respostas rápidas da empresa, também as individuais de cada pessoa e as feitas para cada Setor. Ligado, o botão passa a **VENDO TODAS**.
 
-🔘 **ADICIONAR:** abre o cadastro, que começa perguntando *"Qual tipo de resposta rápida deseja criar?"*: **Texto**, para *"Mensagem de texto simples"*, ou **Arquivo**, para *"Imagem, vídeo, áudio ou documento"*.
+🔘 **ADICIONAR:** abre o cadastro, que começa perguntando *"Qual tipo de resposta rápida deseja criar?"*: **Texto**, para *"Mensagem de texto simples"*, ou **Arquivo**, para *"Imagem, vídeo, áudio ou documento"*. A resposta rápida que dispara um fluxo também nasce em **Texto**, com o fluxo escolhido em **Fluxos de Automação**, nas **Configurações Avançadas**, e sem **Mensagem**.
 
 ## Os cards
 
@@ -40,11 +40,13 @@ Cada resposta rápida da lista é um card com:
 
 ◽ **Atalho:** com a barra na frente, como `/promocao`.
 
-◽ **Mensagem:** o texto da resposta rápida.
+◽ **Mensagem:** o texto da resposta rápida. Na resposta rápida com fluxo, no lugar do texto aparece o atalho entre colchetes, como `[promocao]`.
 
 ◽ **Quem pode usar:** o selo **Global**, para toda a equipe, **Individual**, só para quem criou, ou o nome do Setor, quando a resposta rápida foi feita para um Setor.
 
 ◽ **Tipo do arquivo:** nas respostas rápidas de arquivo, um segundo selo mostra o tipo, como **Imagem**.
+
+◽ **Fluxo:** nas respostas rápidas com fluxo, um segundo selo, **FlowBuilder Nativo**, mostra que a resposta rápida dispara um fluxo.
 
 À direita do card ficam os ícones:
 
@@ -79,3 +81,5 @@ Na conversa, digitar **/** no campo de mensagem abre a lista das respostas rápi
 > **Não acho na lista do menu Respostas Rápidas uma resposta rápida feita para um Setor. Onde ela está?** Escolha o Setor no **Filtrar por Setor**. Com **Todos os setores**, a lista mostra as respostas rápidas globais e as individuais de quem está vendo; escolhido o Setor, entram as daquele Setor.
 >
 > **Como vejo as respostas rápidas que uma pessoa da equipe criou?** Clique em **VER TODAS** e escolha a pessoa no **Filtrar por Usuário**: a lista fica só com as respostas rápidas dela.
+>
+> **A resposta rápida com fluxo envia o texto da Mensagem?** Não. Com um fluxo escolhido em **Fluxos de Automação**, nas **Configurações Avançadas** do cadastro, a resposta rápida dispara o fluxo e não tem campo **Mensagem**. Nas palavras da tela: *"Com um fluxo escolhido, a resposta dispara o fluxo: o que o cliente recebe é o que o fluxo envia, e não há texto para escrever aqui."* Na conversa, escolhida na barra **/**, a resposta rápida com fluxo põe o atalho entre colchetes na caixa de mensagem, como `[promocao]`. Ao enviar, o cliente recebe só o que o fluxo envia, sem o atalho entre colchetes.

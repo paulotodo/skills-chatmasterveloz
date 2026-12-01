@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id XeJRGchlGFOF2eAN1BRnj4YI0l1DNwDJHGYqpTJ-BMw6FieUU, tipo v]  
+
 🧩 O bloco **Variável** é a memória do fluxo. Ele grava uma informação importante para a automação usar mais tarde, criando conversas personalizadas e inteligentes.
 
 **🏷️ Categoria: Dados, Mensagem**
@@ -25,10 +27,6 @@
 > ➡️ Clique no **+** e escolha **Variável**.
 >
 > ➡️ Escreva o nome da variável entre `%` e clique em **Adicionar**.
-
-## Vídeo Tutorial
-
-[Vídeo Voomly — id XeJRGchlGFOF2eAN1BRnj4YI0l1DNwDJHGYqpTJ-BMw6FieUU, tipo v]  
 
 ## Como configurar o bloco Variável
 
@@ -58,6 +56,8 @@ A resposta de um **HTTP Request** é guardada pelo próprio bloco **HTTP Request
 Para usar um campo só de uma resposta em JSON, escreva o nome do campo depois de um ponto: com a resposta em `%http_retorno%`, o campo `nome` entra como `%http_retorno.nome%`. O formato **Objeto** serve para dar a cada campo uma variável com nome próprio.
 
 Não é preciso um bloco **Variável** depois do **HTTP Request**. Nas palavras da aba **Resposta**, a **Variável** *"guarda a última mensagem do contato, não esta resposta"*.
+
+Os campos próprios do formulário inicial do **Web Chat** também chegam ao fluxo sem um bloco **Variável**: cada campo vira uma variável com o nome dele sem acento, em minúsculas e com `_` no lugar do espaço. O campo **ID do cliente** entra como `%id_do_cliente%`, e a linha do campo, na conexão, mostra a variável em *No fluxo: %id_do_cliente%*.
 
 ## Como usar o valor em outros blocos
 

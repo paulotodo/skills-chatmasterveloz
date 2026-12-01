@@ -6,7 +6,7 @@
 
 ---
 
-🧩 Sua equipe demora a ver que um cliente chegou porque não está olhando a tela? O **Avise-me** envia um aviso para o WhatsApp pessoal dos usuários de um Setor sempre que uma nova conversa chega a ele e fica em **Aguardando**.
+🧩 Sua equipe demora a ver que um cliente chegou porque não está olhando a tela? O **Avise-me** envia um aviso para o WhatsApp pessoal dos usuários de um Setor sempre que uma nova conversa chega a ele e fica em **Aguardando**, venha a conversa de qualquer canal.
 
 Ideal para:
 
@@ -44,11 +44,15 @@ Acesse o menu **Configurações  ›  Opções  ›  Automação**
 
 ![Campo Mensagem de Notificação Externa em Configurações](https://clihelper.chatmasterveloz.com/docs-imagem/24946-avise-me-mensagem.jpg)
 
+🔘 **Variáveis disponíveis:** logo abaixo do campo, as mesmas variáveis das Respostas Rápidas, como **Primeiro Nome**, **Protocolo**, **Setor** e **Conexão**. Clique na variável e ela entra no ponto do cursor.
+
+🔘 **Incluir um resumo do atendimento feito pela IA:** a opção logo abaixo das variáveis. Nas palavras da tela: *"Quem recebe já sabe quem é o cliente e o que ele quer antes de abrir o atendimento. Use a variável Resumo do atendimento para escolher onde ele entra; sem ela, vai no fim da mensagem. Usa o provedor de IA da empresa."* Sem a variável, o resumo chega no fim do aviso, depois de uma linha em branco, com o título *Resumo do atendimento (IA):*. Com a variável no texto, o resumo entra no lugar dela.
+
 ## Como ligar o Avise-me no Setor
 
 Acesse o menu **Setores & Chatbot  ›  editar o Setor**
 
-🔘 **Notificar Operador no WhatsApp:** ligado. A partir daí, cada conversa nova que chega ao Setor e fica em **Aguardando** gera o aviso para todos os usuários com acesso ao Setor que têm **Telefone** cadastrado.
+🔘 **Notificar Operador no WhatsApp:** ligado. A partir daí, cada conversa nova que chega ao Setor e fica em **Aguardando** gera o aviso para todos os usuários com acesso ao Setor que têm **Telefone** cadastrado. O aviso vale para os atendimentos de todos os canais: os do WhatsApp avisam pela própria Conexão; os dos outros canais, pela conexão de avisos do perfil do usuário, pela Conexão padrão do usuário ou pela Conexão padrão da empresa.
 
 ![Opção Notificar Operador no WhatsApp no cadastro do Setor](https://clihelper.chatmasterveloz.com/docs-imagem/24946-avise-me-notificar.jpg)
 
@@ -61,5 +65,11 @@ Acesse o menu **Setores & Chatbot  ›  editar o Setor**
 > **O Avise-me depende do rodízio de atendimento?** Não. O aviso é enviado quando a conversa chega ao Setor e fica em **Aguardando**. Ligado no Setor de destino de um rodízio, o **Notificar Operador no WhatsApp** também avisa quando a conversa chega ao atendente sorteado.
 >
 > **Onde mudo o texto do aviso do Avise-me?** Em **Mensagem de Notificação Externa**, no menu **Configurações  ›  Opções  ›  Automação**, seção **Mensagens automáticas**.
+>
+> **Dá para pôr o nome do cliente e o protocolo no aviso do Avise-me?** Dá. A **Mensagem de Notificação Externa** aceita as variáveis das Respostas Rápidas, como **Primeiro Nome**, **Protocolo** e **Setor**, que ficam logo abaixo do campo, no menu **Configurações  ›  Opções  ›  Automação**, seção **Mensagens automáticas**.
+>
+> **O aviso do Avise-me pode trazer um resumo do atendimento?** Pode, com a opção **Incluir um resumo do atendimento feito pela IA**, logo abaixo da **Mensagem de Notificação Externa**. Nas palavras da tela, o resumo usa o provedor de IA da empresa e, sem a variável **Resumo do atendimento (IA)** no texto, vai no fim da mensagem.
+>
+> **O Avise-me avisa os atendimentos que chegam por outros canais, além do WhatsApp?** Avisa. O aviso vale para os atendimentos de todos os canais: os do WhatsApp avisam pela própria Conexão, e os dos outros canais, pela conexão de avisos do perfil do usuário, pela Conexão padrão do usuário ou pela Conexão padrão da empresa.
 >
 > **O usuário não recebeu o aviso do Avise-me. O que conferir?** Se o **Notificar Operador no WhatsApp** está ligado no Setor, se o usuário tem acesso a esse Setor e se o **Telefone** dele está preenchido só com números, no padrão DDI + DDD + número.

@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/videochamada-com-o-cliente
 - **Categoria:** Recursos
-- **Menu:** Chats / Tickets › Videochamada com o Cliente
+- **Menu:** Chats › Videochamada com o Cliente
 
 ---
 
@@ -28,7 +28,7 @@ A videochamada fica ligada ao atendimento em que começou. Quando a empresa grav
 
 Acesse o menu **Chats** e abra a conversa com o cliente.
 
-🔘 **Videochamada com o cliente:** fica entre os botões do topo da conversa; o nome aparece ao passar o mouse. Com as **Ações do topo do ticket** em **Agrupadas** (no menu **Configurações  ›  Opções  ›  Atendimento**), a **Videochamada com o cliente** fica no botão **Mais**, no grupo **COMUNICAÇÃO**; com **Todas à mostra**, quando não cabe no topo, fica no ⋯ **Mais ações**. O botão aparece para o atendente do atendimento e para administradores e supervisores, e só com o atendimento aberto. Depende também do plano da sua empresa. Ao clicar, você já entra na chamada e a janela mostra *"1 na chamada"*.
+🔘 **Videochamada com o cliente:** fica entre os botões do topo da conversa; o nome aparece ao passar o mouse. Com as **Ações do topo do ticket** em **Agrupadas** (no menu **Configurações  ›  Opções  ›  Atendimento**), a **Videochamada com o cliente** fica no botão **Mais**, no grupo **COMUNICAÇÃO**; com **Todas à mostra**, quando não cabe no topo, fica no ⋯ **Mais ações**. O botão aparece para o atendente do atendimento e para administradores e supervisores, e só com o atendimento em **Atendendo**: no **Aguardando**, o topo da conversa não tem as ações do atendimento. Depende também do plano da sua empresa. Ao clicar, você já entra na chamada e a janela mostra *"1 na chamada"*.
 
 🔘 **Enviar o link ao cliente:** na janela da chamada, envia ao cliente, pela própria Conexão do atendimento, a mensagem *"Para entrar na videochamada com a nossa equipe, toque no link:"* com o link de entrada. A tela confirma com o aviso *"Link da videochamada enviado ao cliente"*.
 
@@ -168,7 +168,7 @@ Se a videochamada é gravada, quem decide é a empresa, na opção **Gravação 
 >
 > #### Dúvidas Comuns
 >
-> **O botão Videochamada com o cliente não aparece no atendimento.** Confira três coisas: o atendimento está aberto, porque encerrado não tem videochamada; você é o atendente dele, ou administrador ou supervisor; e a videochamada faz parte do plano da sua empresa. Com as **Ações do topo do ticket** em **Agrupadas**, o botão fica dentro do **Mais**, no grupo **COMUNICAÇÃO**. Para um contato com o atendimento encerrado, use o botão **Videochamada** na lista do menu **Contatos**, que abre o atendimento e envia o convite.
+> **O botão Videochamada com o cliente não aparece no atendimento.** Confira três coisas: o atendimento está em **Atendendo**, porque no **Aguardando** é preciso aceitar antes e encerrado não tem videochamada; você é o atendente dele, ou administrador ou supervisor; e a videochamada faz parte do plano da sua empresa. Com as **Ações do topo do ticket** em **Agrupadas**, o botão fica dentro do **Mais**, no grupo **COMUNICAÇÃO**. Para um contato com o atendimento encerrado, use o botão **Videochamada** na lista do menu **Contatos**, que abre o atendimento e envia o convite.
 >
 > **Dá para começar a videochamada sem abrir a conversa do cliente?** Sim. No menu **Contatos**, o botão **Videochamada** da linha do contato abre uma janela para você escolher a **Conexão** e o **Setor**; ao salvar, o atendimento é aberto, o cliente recebe o link e você entra na chamada.
 >

@@ -26,7 +26,7 @@
 
 🔘 **Status e sessão:** muda o status da pessoa e pode tirá-la do painel na hora. Detalhe abaixo.
 
-🔘 **Trocar Senha:** abre **Trocar Senha do Usuário**, que mostra *Alterando a senha de:* e o nome da pessoa — confira antes de salvar. Define a senha nova sem precisar da antiga. Use quando ela esqueceu, ou quando você precisa cortar o acesso de quem sabia a senha. Quando a plataforma exige senha forte (opção **Exigir senha forte**), a janela mostra o que falta e recusa senha com menos de 8 caracteres ou sem maiúscula, minúscula, número e caractere especial.
+🔘 **Trocar Senha:** abre **Trocar Senha do Usuário**, que mostra *Alterando a senha de:* e o nome da pessoa — confira antes de salvar. Define a senha nova sem precisar da antiga. Use quando ela esqueceu, ou quando você precisa cortar o acesso de quem sabia a senha. Quando a plataforma exige senha forte (opção **Exigir senha forte**), a janela mostra o que falta e recusa senha com menos de 8 caracteres ou sem maiúscula, minúscula, número e caractere especial. No seu próprio card, a chave abre **Trocar Minha Senha**, que pede a **Senha Atual**, como no menu **Minha conta  ›  Trocar Senha**.
 
 🔘 **Editar:** abre o cadastro, com as quatro abas.
 
@@ -96,7 +96,7 @@ Os atendimentos que estavam **abertos** com a pessoa voltam para o **Aguardando*
 >
 > **O botão Migrar e excluir não libera.** Falta escolher, em **Transferir para**, quem fica com o trabalho da pessoa.
 >
-> **Preciso da senha antiga para trocar?** Não. **Trocar Senha** define a nova direto.
+> **Preciso da senha antiga para trocar?** Para a senha de outra pessoa, não: **Trocar Senha** define a nova direto. Para a sua própria senha, sim: no seu card, a chave abre **Trocar Minha Senha**, que pede a **Senha Atual**.
 >
 > **Derrubei a sessão e a pessoa entrou de novo.** O **Derrubar sessão** tira do painel, mas não impede a entrada. Para isso, troque a senha em **Trocar Senha** ou inative o cadastro na aba **Permissões**.
 >

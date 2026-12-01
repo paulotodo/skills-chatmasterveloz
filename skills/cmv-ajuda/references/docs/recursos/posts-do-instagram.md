@@ -40,7 +40,11 @@ Acesse o menu **Posts Instagram**
 
 🔘 **AUTOMAÇÕES:** abre as respostas automáticas do Instagram, para comentários, Direct e stories.
 
-🔘 **Card da publicação:** a imagem, a legenda, as curtidas, o número de comentários e o tipo, como **IMAGE** ou **VIDEO**.
+🔘 **POSTS** e **MÉTRICAS:** as abas da tela, para quem vê as métricas. A aba **MÉTRICAS** mostra os números do perfil no período, o resultado de cada post, o público e os stories.
+
+🔘 **Card da publicação:** a imagem, a legenda, as curtidas, o número de comentários e o tipo, como **IMAGE** ou **VIDEO**. Para quem vê as métricas, o card também traz **Alcance**, **Visualizações**, **Salvos**, **Compartilhamentos** e **Interações**.
+
+🔘 **Ordenar por:** acima dos cards, para quem vê as métricas, põe em cima os posts que foram melhor: **Mais recentes**, **Alcance**, **Visualizações**, **Interações**, **Salvos**, **Compartilhamentos** ou **Engajamento**.
 
 🔘 **Copiar Media ID:** copia o código da publicação.
 
@@ -74,7 +78,7 @@ No topo da tela, a seção **Publicações da plataforma** mostra o que foi agen
 
 ⚠️ Confira a escolha em **Quando** antes de clicar no botão do rodapé: com **Publicar agora**, o **PUBLICAR** manda a publicação para o Instagram na hora.
 
-Na lista da seção, cada publicação mostra a miniatura, o tipo, a situação — **Rascunho**, **Agendada**, **Publicando…**, **Publicada** ou **Não publicou**, com o motivo —, a conta e a legenda, com os botões para publicar, editar e excluir. A publicada ganha **Abrir no Instagram**, e **Tirar da lista** a tira da lista sem apagar do Instagram.
+Na lista da seção, cada publicação mostra a miniatura, o tipo, a situação — **Rascunho**, **Agendada**, **Publicando…**, **Publicada** ou **Não publicou**, com o motivo —, a conta e a legenda, com os botões para publicar, editar e excluir. A publicada ganha **Abrir no Instagram**, e **Tirar da lista** a tira da lista sem apagar do Instagram. O post publicado pela plataforma mostra também **Alcance**, **Visualizações** e **Interações**.
 
 ## Como responder um comentário pela tela Posts do Instagram
 
@@ -102,4 +106,4 @@ Clique no número de comentários da publicação. O painel **Comentários** mos
 >
 > **Preciso ligar alguma automação para ver os comentários na tela Posts do Instagram?** Não. A tela lista as publicações e os comentários da conta conectada.
 >
-> **Quem usa a tela Posts do Instagram?** O administrador e o supervisor, que encontram **Posts Instagram** no menu e publicam pela seção **Publicações da plataforma**. O atendente não tem o item no menu nem a seção **Publicações da plataforma**.
+> **Quem usa a tela Posts do Instagram?** O administrador e o supervisor, que encontram **Posts Instagram** no menu e publicam pela seção **Publicações da plataforma**. O atendente não tem o item no menu nem a seção **Publicações da plataforma**. As abas **POSTS** e **MÉTRICAS** e os números dos cards aparecem para o administrador e para quem ele marcar em **Quem vê as métricas**, na aba **MÉTRICAS**.

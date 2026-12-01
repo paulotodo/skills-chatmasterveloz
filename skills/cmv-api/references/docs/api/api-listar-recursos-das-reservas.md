@@ -38,9 +38,11 @@ Bearer {seutokenaqui}
 
 ◽ Para só os recursos ativos, acrescente `?ativos=true` ao endereço.
 
-➡️ **A resposta traz os recursos**, cada um com `id`, `tipo`, `nome`, `descricao`, `fotoUrl`, `capacidade`, `userId` (o usuário da plataforma ligado ao recurso), `ativo` e `ordem`.
+➡️ **A resposta traz os recursos**, cada um com `id`, `tipo`, `nome`, `descricao`, `fotoUrl` (a foto principal), `fotos`, `capacidade`, `userId` (o usuário da plataforma ligado ao recurso), `ativo` e `ordem`.
 
 ◽ O recurso traz também a ligação com a agenda do Google: `agendaGoogle`, `agendaGoogleId`, `agendaGoogleBloqueia`, `agendaGoogleSincronizadaEm` e `agendaGoogleErro`.
+
+◽ O `fotos` é a **Galeria de fotos** do recurso: a lista com os links das fotos a mais, até 12, na ordem em que aparecem na página de reservas. Sem galeria, vem vazia (`[]`).
 
 ◽ O `id` do recurso é o `recursoId` das outras chamadas das Reservas.
 

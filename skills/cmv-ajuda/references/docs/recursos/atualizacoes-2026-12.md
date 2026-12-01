@@ -1,0 +1,9 @@
+# Atualizações 12/2026
+
+- **Fonte:** https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12
+- **Categoria:** Recursos
+- **Menu:** Atualizações › Atualizações 12/2026
+
+---
+
+- [**Atualizações 01/12/2026** Ver conteúdo](../recursos/atualizacoes-2026-12-01.md)

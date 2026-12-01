@@ -38,7 +38,9 @@ Bearer {seutokenaqui}
 
 ◽ O `quadroId` vai no próprio endereço: é o `id` do quadro.
 
-◽ Cada regra traz `id`, `nome`, `ativo`, `ordem`, `combinacao`, `condicoes`, a `coluna` de destino e o `usuarioIds` — `null` quando vale para todos que usam o quadro.
+◽ Cada regra traz `id`, `nome`, `ativo`, `ordem`, `combinacao`, `condicoes`, o `respeitaManual` e o `usuarioIds` — `null` quando vale para todos que usam o quadro.
+
+◽ Os destinos vêm um por fase: a `colunaAguardando` (com o `colunaAguardandoId`), para o atendimento em **Aguardando**, e a `coluna` (com o `colunaId`), para o atendimento que já tem atendente. A fase em que a regra não age vem com `null`.
 
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.
 

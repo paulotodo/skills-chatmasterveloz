@@ -2,7 +2,7 @@
 
 - **Fonte:** https://clihelper.chatmasterveloz.com/docs/ticket-x-protocolo
 - **Categoria:** Recursos
-- **Menu:** Chats / Tickets › Ticket x Protocolo
+- **Menu:** Chats › Ticket x Protocolo
 
 ---
 

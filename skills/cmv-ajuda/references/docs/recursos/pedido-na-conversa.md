@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id l9BZa1aFQxFnAQBOOj1FtvdyHUdaOETq1NoVPHIzuxww91VtH, tipo v]  
+
 🧩 O cliente pediu pela conversa? O pedido é montado ali mesmo, sem sair do atendimento: os produtos, o desconto, a entrega e o total. Ao **Confirmar e enviar**, o cliente recebe a nota do pedido na conversa e o estoque baixa na hora.
 
 > **[RESUMO]**
@@ -19,10 +21,6 @@
 > ➡️ Clique em **Confirmar e enviar**, ou em **Salvar rascunho** para terminar depois.
 >
 > ➡️ Para responder quanto custa ou se tem no estoque, e enviar o preço na conversa, use o ícone **Consultar preço e estoque**, ao lado do **Pedido**.
-
-## Vídeo Tutorial
-
-[Vídeo Voomly — id l9BZa1aFQxFnAQBOOj1FtvdyHUdaOETq1NoVPHIzuxww91VtH, tipo v]  
 
 ## Como montar o pedido
 
@@ -76,6 +74,10 @@ No item com variação, o texto do pedido traz a variação entre parênteses e,
 
 ⚠️ Com o **Desconto máximo do atendente** preenchido nas Opções, o atendente que passa do limite vê *"O desconto passa do seu limite de 10%. Salve o rascunho e peça a um supervisor ou administrador para confirmar."*
 
+## O pedido montado pela IA
+
+Quando a IA do atendimento vende pelo catálogo do PDV, opção do menu **Configurações  ›  Opções  ›  Automação**, seção **IA que vende pelo PDV**, o pedido que ela monta com o cliente chega pronto para a equipe conferir. Com **A IA confirma o pedido sozinha** em **Não**, o pedido fica em rascunho, com os produtos e as quantidades que o cliente escolheu na conversa e os preços do cadastro, e cada compra gera um pedido só. O atendimento recebe uma nota interna que começa com *"Pedido #24 montado pela IA com o cliente — confira e confirme."*, seguida dos itens e do total. Abra o rascunho no menu **PDV  ›  Pedidos**, no botão **Abrir pedido**, confira os produtos e confirme.
+
 ## Depois de confirmado
 
 🔘 **Registrar pagamento:** os pagamentos do pedido ficam na mesma janela, abaixo dos itens. Sem o seu caixa aberto, a janela mostra **Ir para o caixa**.
@@ -122,7 +124,7 @@ O cliente só quer saber quanto custa ou se tem? Ao lado do botão **Pedido**, n
 
 🔘 **Procurar produto pelo nome ou SKU:** a busca acha pelo nome e pelo SKU, com letra maiúscula ou minúscula. Antes da busca, a janela orienta: *"Digite o nome ou o SKU para ver o preço e o estoque, sem montar pedido."* Sem resultado, avisa *"Nenhum produto encontrado."*
 
-🔘 **Enviar com a foto do produto:** a caixa logo abaixo da busca. Marcada, o **Enviar na conversa** de um produto com foto envia a foto, com o nome e o preço na legenda, e o botão passa a dizer *"Enviar na conversa, com a foto"*. No produto sem foto, vai só o texto: com a caixa marcada, a linha dele avisa, logo abaixo do nome, *"Sem foto: vai só o valor."* A escolha fica guardada no navegador para a próxima consulta.
+🔘 **Enviar com a foto do produto:** a caixa logo abaixo da busca. Marcada, o **Enviar na conversa** de um produto com foto envia a foto, com o nome e o preço na legenda, e o botão passa a dizer *"Enviar na conversa, com a foto"*. No produto sem foto, vai só o texto: com a caixa marcada, a linha dele avisa, logo abaixo do nome, *"Sem foto: vai só o valor."* Quando a foto do produto não pode ser enviada, vai só o valor, e a janela diz o motivo, como *"A foto não foi enviada: o armazenamento não entregou a foto. Confira se ela abre no cadastro do produto. Foi enviado só o valor."* A escolha fica guardada no navegador para a próxima consulta.
 
 🔘 **Produto**, **Preço** e **Estoque:** cada linha traz o produto, com o SKU e a categoria embaixo do nome, o preço e o estoque. O produto com variações ganha uma linha por variação, como *"Cheese (Simples)"* e *"Cheese (Duplo)"*, cada uma com o preço e o estoque dela.
 
