@@ -23,7 +23,16 @@ Não é preciso chamar a skill pelo nome: basta fazer o pedido, e o Claude escol
 /plugin install chatmasterveloz --marketplace paulotodo/skills-chatmasterveloz
 ```
 
-Em versão anterior à 2.1.275, são dois passos: `/plugin marketplace add paulotodo/skills-chatmasterveloz` e depois `/plugin install chatmasterveloz@chatmasterveloz`. As skills passam a valer em qualquer projeto. A documentação copiada nas skills é atualizada todo dia no repositório; para receber, rode `/plugin marketplace update chatmasterveloz` ou ligue a atualização automática desse marketplace em `/plugin`.
+Em versão anterior à 2.1.275, são dois passos: `/plugin marketplace add paulotodo/skills-chatmasterveloz` e depois `/plugin install chatmasterveloz@chatmasterveloz`. As skills passam a valer em qualquer projeto.
+
+**Para receber as atualizações.** A documentação copiada nas skills é atualizada todo dia no repositório, mas o plugin instalado não acompanha sozinho. No terminal, rode os dois comandos, nesta ordem, e depois reinicie o Claude Code (ou rode `/reload-plugins` na sessão aberta):
+
+```bash
+claude plugin marketplace update chatmasterveloz
+claude plugin update chatmasterveloz@chatmasterveloz
+```
+
+O primeiro só renova a lista do marketplace; quem troca o plugin é o segundo. Para saber qual versão você tem, `claude plugin list` mostra em **Version** os 12 primeiros caracteres do commit instalado: compare com o último commit deste repositório. A atualização automática desse marketplace pode ser ligada em `/plugin`, mas vem desligada e só age em sessão interativa, então os dois comandos continuam sendo o jeito de ter certeza.
 
 **Claude Code, a partir de uma cópia da pasta (sem instalar):**
 
