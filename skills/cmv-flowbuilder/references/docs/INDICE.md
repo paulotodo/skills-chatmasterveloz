@@ -1,4 +1,4 @@
-# Artigos incluídos nesta skill (89)
+# Artigos incluídos nesta skill (92)
 
 - [API Criar Fluxo](api/api-criar-fluxo.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-fluxo>
 - [Aba Geral em Setores & Chatbot](recursos/aba-geral-em-setores-e-chatbot.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-geral-em-setores-e-chatbot>
@@ -13,6 +13,7 @@
 - [Atualizações 27/11/2026](recursos/atualizacoes-2026-11-27.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-27>
 - [Atualizações 28/11/2026](recursos/atualizacoes-2026-11-28.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-28>
 - [Atualizações 29/11/2026](recursos/atualizacoes-2026-11-29.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-29>
+- [Atualizações 02/12/2026](recursos/atualizacoes-2026-12-02.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-02>
 - [Automações do Instagram](recursos/automacoes-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/automacoes-do-instagram>
 - [Automações Rápidas](recursos/automacoes-rapidas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/automacoes-rapidas>
 - [Agente de IA](recursos/bloco-agente-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-agente-de-ia>
@@ -76,7 +77,9 @@
 - [Gatilho via Webhooks Trigger](recursos/gatilho-via-webhooks-trigger.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/gatilho-via-webhooks-trigger>
 - [Gerenciamento de Expediente em Configurações](recursos/gerenciamento-de-expediente-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/gerenciamento-de-expediente-em-configuracoes>
 - [n8n via FlowBuilder Nativo](recursos/n8n-via-flowbuilder.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/n8n-via-flowbuilder>
+- [- O que o Assistente Faz pelo MCP](recursos/o-que-o-assistente-faz-pelo-mcp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/o-que-o-assistente-faz-pelo-mcp>
 - [PDV (pedido no fluxo)](recursos/pdv-pedido-no-fluxo.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pdv-pedido-no-fluxo>
+- [- Permissões MCP (assistentes de IA)](recursos/permissoes-mcp-assistentes-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-mcp-assistentes-de-ia>
 - [Pontos de Entrada (Gatilho)](recursos/pontos-de-entrada.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pontos-de-entrada>
 - [Remarketing em Tags](recursos/remarketing-em-tags.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/remarketing-em-tags>
 - [Reservas (agendar no fluxo)](recursos/reservas-agendar-no-fluxo.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/reservas-agendar-no-fluxo>

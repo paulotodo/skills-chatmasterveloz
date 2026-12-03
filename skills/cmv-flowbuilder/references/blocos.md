@@ -1,6 +1,6 @@
 # Blocos do FlowBuilder: quando usar e onde tropeçam
 
-Guia rápido para escolher o bloco. Os campos, os limites e as mensagens de tela estão no artigo de cada bloco, em `references/docs/recursos/`: **abra o artigo antes de escrever o que preencher**. A coluna JSON diz o `type` do bloco no arquivo exportado, quando o formato foi observado (ver `references/formato-json.md`); "não" quer dizer que o bloco só entra pelo roteiro de montagem.
+Guia rápido para escolher o bloco. Os campos, os limites e as mensagens de tela estão no artigo de cada bloco, em `references/docs/recursos/`: **abra o artigo antes de escrever o que preencher**. A coluna JSON diz o `type` do bloco no arquivo exportado, quando o formato foi observado (ver `references/formato-json.md`); "não" quer dizer que o bloco não entra no arquivo: vai pelo roteiro de montagem ou, com as ferramentas do MCP na sessão, pelo rascunho (`references/mcp-fluxos.md`, que traz o `type` e as saídas de todos os blocos). Onde esta página diz **catálogo**, a origem é o `fluxo_catalogo_blocos` do servidor MCP, visto em 03/12/2026 (`atendimento-mcp` 1.0.0, acesso de operador com **Pode agir**): ele completa o que os artigos não dizem e pode mudar com a versão.
 
 ## Sumário
 
@@ -28,6 +28,7 @@ Guia rápido para escolher o bloco. Os campos, os limites e as mensagens de tela
 | passar para outro fluxo | Trocar Fluxo |
 | voltar a um ponto do mesmo fluxo | Pular para |
 | passar para a IA | GPT Assistant (OpenAI) |
+| a IA conversar só numa etapa (triagem por assunto, coleta de dados) e devolver a conversa ao fluxo | Agente de IA |
 | falar com quem não escreveu nas últimas 24 horas, no WhatsApp Oficial | Template |
 | consultar ou avisar outro sistema | HTTP Request (por campos) ou Execução de Código JS (por código) |
 | segunda via de cobrança | Asaas |
@@ -45,6 +46,7 @@ Lidas em Como o Fluxo Roda (`references/docs/recursos/como-o-fluxo-roda.md`) e B
 - **Saída sem ligação é conversa que para.** Todo bloco com duas ou mais saídas precisa de todas ligadas.
 - **Blocos que esperam o cliente:** o artigo lista Pergunta, Menu, Botões e Avaliação do Atendimento. Neles, e também no GPT Assistant e no Typebot, o campo **Sem resposta** cria a saída de quem não respondeu. Sem ele, o fluxo fica esperando.
 - **Blocos sem saída:** o artigo lista Setor, Operador, Trocar Fluxo, Encerrar e Encerrar Mensagem Rápida. Depois deles, o fluxo acabou.
+- **O catálogo completa as duas listas.** Também terminam o fluxo o Rodízio, o Retornar último atendimento (salvo a saída de quem não tem atendimento anterior), o GPT Assistant e o Typebot (salvo **Sem resposta**). Também esperam o cliente o PDV, as Reservas e a Execução de Código JS no tipo **MENU**; Botões só espera quando tem botão de resposta rápida. A saída **Sem resposta** aceita de 1 a 10080 minutos.
 - **Dois jeitos de escrever dados no texto:** `{{firstName}}` para dados do contato e do atendimento; `%nome%` para variáveis guardadas pelo fluxo. Trocar um pelo outro deixa o lugar em branco ou mostra o código escrito.
 - **Bloco que depende do plano.** Alguns blocos pedem uma opção marcada no plano da empresa; o nome literal dela está, em negrito, no **Cuidado** de cada um. A lista vem de FlowBuilder Nativo, da documentação do revendedor (`references/docs/revendedor/recursos/como-habilitar-flowbuilder.md`), que diz "dependem"; que o bloco some da lista sem a opção está escrito só para a Oportunidade. Quem marca a opção é quem fornece a plataforma, não o administrador da empresa: ao cliente, diga o nome da opção para ele pedir ao suporte; ao revendedor, aponte o menu **Configurações** › **Planos**.
 
@@ -53,10 +55,12 @@ Lidas em Como o Fluxo Roda (`references/docs/recursos/como-o-fluxo-roda.md`) e B
 **Conteúdo** · `references/docs/recursos/bloco-conteudo.md` · JSON: `singleBlock` (só Texto, Intervalo e Imagem observados)
 - Use para: mensagens e mídia, vários itens no mesmo bloco, enviados em ordem.
 - Cuidado: ponha um **Intervalo** entre textos, para não chegarem colados. Mídia acima de 5 MB pode falhar. Imagem não vai dentro do JSON: é incluída no editor.
+- A partir da WS-30.343.0, a **Legenda (Caption)** da **Imagem** e do **Arquivo** aceita os dados do contato e as variáveis do fluxo, como o **Texto** (a nota de 02/12/2026 cita também a legenda do vídeo; o artigo, não: `references/docs/recursos/atualizacoes-2026-12-02.md`).
 
 **Menu** · `references/docs/recursos/bloco-menu.md` · JSON: `menu` (só Menu em Lista observado)
 - Use para: a triagem. Uma saída por opção, mais **Resposta inválida** (com o **Caminho alternativo (ELSE)** marcado) e **Sem resposta** (com os minutos preenchidos).
 - Cuidado: o artigo não diz em quais canais a lista e os botões do Menu chegam como lista e como botões, salvo o **WebChat**, onde o **Menu em Lista** abre pelo botão da lista e só a última mensagem com opções aceita o toque (ver o quadro no fim desta página). No **Menu em Texto**, não numere as opções na mensagem, porque a plataforma já numera. Na lista e nos botões, opção com até 20 caracteres. **Menu em Botões** vai até 3 opções; com mais, o menu não chega ao cliente. Sem ELSE, a resposta fora das opções só reenvia o menu. Áudio em resposta a um Menu em Texto não conta como escolha. O rodapé da lista pode não aparecer, conforme o canal.
+- Catálogo: até 24 opções. Em dois pontos ele diverge do artigo, sem desempate: sem ELSE, diz que o motor responde "Opção inválida"; no Menu em Botões com mais de 3 opções, diz que o menu "vira lista". Fique com o que vale nos dois: ELSE marcado e até 3 botões.
 
 **Pergunta** · `references/docs/recursos/bloco-pergunta.md` · JSON: `question` (sem os campos de inatividade)
 - Use para: pedir um dado e esperar. Para guardar a resposta, **Variável logo depois**.
@@ -64,11 +68,11 @@ Lidas em Como o Fluxo Roda (`references/docs/recursos/como-o-fluxo-roda.md`) e B
 
 **Botões** · `references/docs/recursos/bloco-botoes.md` · JSON: não
 - Use para: link, ligação, copiar e colar (cupom, PIX) e resposta rápida. **Uma saída só**; para um caminho por botão, é Menu em Botões.
-- Cuidado: a quantidade e os tipos mudam por canal (quadro no artigo). No WhatsApp Oficial, o primeiro botão manda na mensagem inteira. Texto do botão com até 20 caracteres. No WhatsApp QRCode depende do recurso de botões liberado no plano (opção **Botões**).
+- Cuidado: a quantidade e os tipos mudam por canal (quadro no artigo). No WhatsApp Oficial, o primeiro botão manda na mensagem inteira. Texto do botão com até 20 caracteres. No WhatsApp QRCode depende do recurso de botões liberado no plano (opção **Botões**). Catálogo: o bloco só espera a resposta quando há botão de resposta rápida; sem ele, envia e segue na hora.
 
 **Template** · `references/docs/recursos/bloco-template.md` · JSON: não
 - Use para: mensagem aprovada pela Meta; é o único jeito de o fluxo falar com quem não escreveu nas últimas 24 horas.
-- Cuidado: só conexão do WhatsApp Oficial; só templates aprovados aparecem; todo envio é cobrado pela Meta. O texto do template é assunto da skill `cmv-mensagens`.
+- Cuidado: só conexão do WhatsApp Oficial; só templates aprovados aparecem; todo envio é cobrado pela Meta. O texto do template é assunto da skill `cmv-mensagens`. Catálogo: sem template escolhido, ou fora do WhatsApp da API oficial, o bloco dá erro e o fluxo para ali.
 
 **Avaliação do Atendimento** · `references/docs/recursos/bloco-avaliacao-do-atendimento.md` · JSON: não
 - Use para: pesquisa de satisfação no meio do fluxo, com uma pesquisa do menu **Avaliações**.
@@ -83,16 +87,18 @@ Lidas em Como o Fluxo Roda (`references/docs/recursos/como-o-fluxo-roda.md`) e B
 - Cuidado: o **0** desiste em qualquer passo e segue pela **Não reservou** sem outra mensagem ao cliente; ligue essa saída. O bloco só cria a reserva: remarcar e cancelar é com a equipe, na **Agenda de reservas**.
 
 **Contato**, **Enviar Localização**, **Enviar Figurinha** · Contato (`references/docs/recursos/bloco-contato.md`), Localização (`references/docs/recursos/bloco-enviar-localizacao.md`), Figurinha (`references/docs/recursos/bloco-enviar-figurinha.md`) · JSON: não
-- Use para: cartão de contato, ponto no mapa, figurinha da biblioteca da empresa. Contato e Enviar Localização têm uma saída cada; o artigo da Figurinha não descreve as saídas do bloco (diz só que, quando o bloco é pulado, o fluxo segue para o próximo passo).
+- Use para: cartão de contato, ponto no mapa, figurinha da biblioteca da empresa. Contato e Enviar Localização têm uma saída cada; o artigo da Figurinha não descreve as saídas do bloco (diz só que, quando o bloco é pulado, o fluxo segue para o próximo passo), e o catálogo dá uma.
 - Cuidado: a Figurinha só é enviada no WhatsApp QRCode e no Oficial; nos outros canais o bloco é pulado e o fluxo segue.
 
 **Webview** · `references/docs/recursos/bloco-webview.md` · JSON: não
 - Use para: abrir uma página dentro do WhatsApp.
 - Cuidado: só WhatsApp QRCode com botões liberados. Em outros canais, use Botões com Botão URL.
+- Catálogo: uma saída, e o bloco não espera resposta. Fora da conexão em que a webview funciona, a mensagem vai como texto com o link, com uma nota interna.
 
 **Carrossel de Produtos** · `references/docs/recursos/bloco-carrossel-de-produtos.md` · JSON: não
 - Use para: vitrine com produtos do catálogo da Meta.
 - Cuidado: só WhatsApp Oficial com catálogo vinculado; até 10 seções e 30 produtos.
+- Catálogo do servidor MCP: uma saída, sem esperar resposta. Fora dessa conexão, o bloco dá erro e o fluxo para ali.
 
 **Link do Chat Externo** · `references/docs/recursos/bloco-link-do-chat-externo.md` · JSON: não
 - Use para: levar a conversa à página do chat externo por link.
@@ -107,11 +113,11 @@ Lidas em Como o Fluxo Roda (`references/docs/recursos/como-o-fluxo-roda.md`) e B
 **Variável** · `references/docs/recursos/bloco-variavel.md` · JSON: `variable`
 - Use para: guardar a resposta de uma Pergunta, a opção de um Menu, a nota de uma Avaliação, o `return` de um código ou a última mensagem antes do Início.
 - Cuidado: a Variável vem **logo depois** da fonte do dado; a única peça que pode ficar no meio é um Intervalo. Depois do HTTP Request ela não é necessária (e guardaria outra coisa). Usar a variável antes de guardá-la mostra `%nome%` escrito para o cliente.
-- Variáveis que chegam ao fluxo sem Pergunta nem bloco Variável: as da automação do Instagram que iniciou o fluxo, como `%instagram_texto%` (armadilha 17 do `SKILL.md`), e, no **WebChat**, os campos extras do formulário inicial (até 8, criados em **ADICIONAR CAMPO**, na aba **Geral** da conexão, em **Campos do formulário inicial**). Cada linha mostra a variável, como *No fluxo: %cnpj%*: o nome do campo sem acento, em minúsculas e com `_` no lugar do espaço (*ID do cliente* vira `%id_do_cliente%`). Campo opcional em branco: a mensagem leva a variável escrita, sem o valor (a regra do nome está no artigo do bloco; o resto é da nota de 28/11/2026, WS-30.242.0: `references/docs/recursos/atualizacoes-2026-11-28.md`).
+- Variáveis que chegam ao fluxo sem Pergunta nem bloco Variável: as da automação do Instagram que iniciou o fluxo, como `%instagram_texto%` (armadilha 17 do `SKILL.md`), e, no **WebChat**, os campos extras do formulário inicial (até 8, criados em **ADICIONAR CAMPO**, na aba **Geral** da conexão, em **Campos do formulário inicial**). Cada linha mostra a variável, como *No fluxo: %cnpj%*: o nome do campo sem acento, em minúsculas e com `_` no lugar do espaço (*ID do cliente* vira `%id_do_cliente%`). Campo opcional em branco: a mensagem leva a variável escrita, sem o valor (a regra do nome está no artigo do bloco; o resto é da nota de 28/11/2026, WS-30.242.0: `references/docs/recursos/atualizacoes-2026-11-28.md`). Também as **Informações a coletar** do bloco **Agente de IA**, gravadas quando a etapa conclui (artigo do bloco Variável).
 
 **Tag** e **Remover Tag** · Tag (`references/docs/recursos/bloco-tags.md`), Remover Tag (`references/docs/recursos/bloco-remover-tag.md`) · JSON: `tag`; Remover Tag não
 - Use para: marcar interesse ou etapa, e limpar a marca anterior. É a tag que dispara o remarketing.
-- Cuidado: um bloco, uma tag. A tag precisa existir no menu **Tags**. Tag marca, não move: para mudar de Setor é o bloco Setor. **Remover Todas as Tags** tira também as que a equipe pôs à mão.
+- Cuidado: um bloco, uma tag. A tag precisa existir no menu **Tags**. Tag marca, não move: para mudar de Setor é o bloco Setor. **Remover Todas as Tags** tira também as que a equipe pôs à mão. O artigo do Remover Tag não diz quantas saídas o bloco tem; o catálogo dá uma.
 
 **Msg Interna** · `references/docs/recursos/bloco-msg-interna.md` · JSON: `internal`
 - Use para: nota que só a equipe vê, com o resumo antes da passagem para uma pessoa. Aceita `%variavel%`.
@@ -152,6 +158,10 @@ Lidas em Como o Fluxo Roda (`references/docs/recursos/como-o-fluxo-roda.md`) e B
 - Use para: "siga para receber" no Instagram. Saídas **Segue** e **Não segue**, sem janela de configuração.
 - Cuidado: depende da opção **Automação Instagram** do plano.
 
+**Agente de IA** · `references/docs/recursos/bloco-agente-de-ia.md` · JSON: não; fora do catálogo de 03/12/2026, só entra pelo editor
+- Use para: a IA conversar com o cliente numa etapa, seguindo o **Mini prompt da etapa**, e decidir a saída: **Concluído**, **Não concluído** (o cliente chegou ao **Limite de mensagens do cliente**, que começa em 10), uma por **Categoria** (até 8) e, com minutos preenchidos, **Sem resposta**. As **Informações a coletar** (até 10) viram variáveis `%nome%` quando a etapa conclui, sem bloco Variável. Chegou na WS-30.343.0 (`references/docs/recursos/atualizacoes-2026-12-02.md`).
+- Cuidado: ligue todas as saídas. Não dê ao mini prompt, como objetivo, o que uma categoria decide: se ele manda concluir num caso que é de uma categoria, a conversa sai por **Concluído**; em triagem, mini prompt neutro. A **Mensagem ao sair por uma categoria**, preenchida, substitui a resposta da IA. O nome da **Variável** aceita só letras, números e `_`. Quem conversa é a IA configurada no menu **Integrações** (configurá-la é da `cmv-agente-ia`); cada decisão fica no menu **Registro da IA**, com o motivo. Não é o GPT Assistant: aquele entrega a conversa à IA do Setor dali em diante; este devolve ao fluxo. Se o bloco depende de opção do plano, o artigo não diz.
+
 **Pular para** · `references/docs/recursos/bloco-pular-para.md` · JSON: não (no arquivo, voltar a um bloco é uma ligação comum)
 - Use para: voltar ao menu ou repetir uma etapa sem linha atravessando o desenho. O destino é um bloco do mesmo fluxo.
 - Cuidado: o caminho de volta precisa passar por um bloco que espera o cliente; senão é **ciclo sem espera** e o fluxo é interrompido. Na janela, sem destino escolhido o botão **Adicionar** fica desativado; e um **Pular para** que ficou sem destino válido (o bloco de destino foi apagado, por exemplo) impede de salvar o fluxo.
@@ -161,14 +171,16 @@ Lidas em Como o Fluxo Roda (`references/docs/recursos/como-o-fluxo-roda.md`) e B
 **HTTP Request** · `references/docs/recursos/bloco-http-request.md` · JSON: não
 - Use para: chamar uma API pelos campos da janela e guardar a resposta em variáveis, na aba **Resposta**.
 - Cuidado: a resposta se usa com `%nome%`, não com chaves. Não precisa de Variável depois. Teste com **Testar Requisição**. O desenho da chamada (endpoint, corpo, token) é assunto da `cmv-api`.
+- Saídas: o artigo não diz; o catálogo dá duas, que descreve como **Sucesso** (status 2xx ou 3xx) e **Erro** (4xx, 5xx ou falha de rede). Ligue as duas: sem a de erro, o status de erro segue pela de sucesso e a falha de rede termina o fluxo. Ainda do catálogo: a chamada espera até 30 segundos e grava sempre a variável `_httpStatus` (e `_httpError` no erro). O nome das saídas na tela não foi conferido.
 
 **Execução de Código JS** · `references/docs/recursos/bloco-execucao-de-codigo-js.md` · JSON: `wbh`
 - Use para: tratar um dado (limpar CPF, pegar o DDD) ou escrever a chamada à mão. O `return` é o resultado; **Variável logo depois** para guardar.
-- Cuidado: devolva texto ou número; objeto vira *[object Object]*. O campo **Tipo** tem **MENU** e **REQUISIÇÃO**; para chamar endereço externo, o artigo manda usar **REQUISIÇÃO**.
+- Cuidado: devolva texto ou número; objeto vira *[object Object]*. O campo **Tipo** tem **MENU** e **REQUISIÇÃO**; para chamar endereço externo, o artigo manda usar **REQUISIÇÃO**. Catálogo: **MENU** roda o código e para esperando o cliente; **REQUISIÇÃO** roda e segue na hora; o código tem no máximo 2 segundos, e erro nele vira nota interna, com o fluxo seguindo.
 
 **Asaas** · `references/docs/recursos/bloco-asaas.md` · JSON: não
 - Use para: segunda via. Peça CPF ou CNPJ numa Pergunta antes; saídas **Sucesso** e **Erro**.
 - Cuidado: só números no documento. O bloco envia o link da fatura mais recente, não de todas. Ligue a saída **Erro**.
+- Divergência sem desempate: o artigo descreve **Sucesso** e **Erro** como caminhos distintos; o catálogo diz que o editor desenha as duas, mas o motor não escolhe a saída e segue a primeira ligação que sai do bloco. Ligue as duas e mande testar o caminho do erro (um documento inválido) antes de confiar nele.
 
 **Enviar e-mail** · `references/docs/recursos/bloco-enviar-e-mail.md` · JSON: `email` (só o envio por conta de e-mail observado)
 - Use para: mandar um e-mail no meio do fluxo, por uma conta de e-mail da empresa ou por um provedor de envio por API. Com o **Para** vazio, vai para o e-mail do contato. **Assunto** e **Mensagem** aceitam as variáveis do contato e do fluxo; o **Para** aceita variáveis, como `{{email}}`. Saídas **Enviado** e **Não enviado**; ligue as duas.
@@ -186,7 +198,7 @@ O artigo n8n via FlowBuilder Nativo (`references/docs/recursos/n8n-via-flowbuild
 - Use para: entregar a uma pessoa específica. Chega em **Atendendo**, ou em **Aguardando (MEUS)** conforme as configurações da empresa.
 
 **Rodízio** · `references/docs/recursos/bloco-rodizio.md` · JSON: não
-- Use para: distribuir entre atendentes, por percentual ou por rodada sorteada.
+- Use para: distribuir entre atendentes, por percentual ou por rodada sorteada. O artigo não descreve as saídas do bloco; pelo catálogo, ele não tem saída e o fluxo termina nele.
 - Cuidado: no modo equilibrado, as porcentagens somam exatamente 100. Preencha sempre **Se não encontrar operador disponível**, com um Setor ou com a primeira opção da lista, **Aguardar na mesma fila e redistribuir assim que um desocupa**: o atendimento espera a vez em **Aguardando**, no Setor em que está, e o rodízio entrega na ordem de chegada assim que alguém fica disponível; a espera aparece nos **Logs (24h)** do menu **Rodízios**, com o tipo **Espera**. Com um Setor de transbordo escolhido, **Dividir o transbordo entre mais filas** reparte o transbordo entre vários Setores, cada um com o seu percentual; com a espera na mesma fila, essa opção não aparece.
 - Rodízio desativado: quem estava esperando fica na fila e volta a ser distribuído quando o rodízio é reativado (nota de 23/11/2026, WS-30.189.0: `references/docs/recursos/atualizacoes-2026-11-23.md`), e o registro do rodízio mostra todos os atendimentos que esperavam quando ele foi desativado (nota de 25/11/2026, WS-30.214.0: `references/docs/recursos/atualizacoes-2026-11-25.md`). A nota de 23/11 diz "nos Setores" e não nomeia a tela: se vale para o rodízio do menu **Rodízios**, para o configurado no bloco ou para o **Rodízio de Atendentes** do Setor, não documentado.
 
@@ -203,7 +215,7 @@ O artigo n8n via FlowBuilder Nativo (`references/docs/recursos/n8n-via-flowbuild
 
 **Trocar Fluxo** · `references/docs/recursos/bloco-trocar-fluxo.md` · JSON: não
 - Use para: dividir um fluxo grande em vários, ou levar a conversa ao **Aguardando** em fluxos disparados por resposta rápida, remarketing ou campanha.
-- Cuidado: pede um Setor **com fluxo ligado**. Não há volta automática. A manda para B e B manda para A sem condição de parada é laço infinito. Não confunda com o bloco Setor, que deixa a conversa esperando a equipe.
+- Cuidado: pede um Setor **com fluxo ligado** (pelo catálogo, com Setor sem fluxo o atendimento só muda de Setor). Não há volta automática. A manda para B e B manda para A sem condição de parada é laço infinito. Não confunda com o bloco Setor, que deixa a conversa esperando a equipe.
 
 **Encerrar** · `references/docs/recursos/bloco-encerrar.md` · JSON: `close`
 - Use para: terminar o fluxo e fechar o atendimento, com mensagem final opcional.

@@ -2,7 +2,7 @@
 
 Esqueletos para os pedidos mais comuns. Cada um diz o ponto de entrada, a sequência de blocos, o que perguntar a mais e onde costuma dar errado. São pontos de partida: adapte ao que a pessoa descreveu, e confira no artigo de cada bloco o que preencher (`references/blocos.md` aponta os artigos).
 
-Legenda: `→` é a saída única; `[opção]`, `[sim]`, `[não]` são saídas de blocos com mais de uma. **JSON** diz se o esqueleto cabe no arquivo importável, isto é, se o gerador tem todos os blocos (`references/descricao-compacta.md`).
+Legenda: `→` é a saída única; `[opção]`, `[sim]`, `[não]` são saídas de blocos com mais de uma. **JSON** diz se o esqueleto cabe no arquivo importável, isto é, se o gerador tem todos os blocos (`references/descricao-compacta.md`). Com as ferramentas do MCP na sessão, o que não cabe no arquivo pode ir como rascunho (`references/mcp-fluxos.md`).
 
 ## Boas práticas de conversa
 
@@ -46,7 +46,7 @@ Não são regras da plataforma; são o que faz um robô de atendimento ser toler
   ```
 - **Perguntar:** quais dados qualificam, o que é um lead bom, quem recebe, se há CRM para a Oportunidade (ela pede a opção **CRM** no plano).
 - **Cuidado:** a Variável vem logo depois da Pergunta ou do Menu. Oportunidade num trecho que roda uma vez; com **Rodízio** no campo **Responsável** dela, o próprio bloco já distribui o atendimento (`references/blocos.md`). Preencha **Sem resposta** nas Perguntas, no editor.
-- **JSON:** sim. Oportunidade entra como `marcador`. Rodízio não tem formato observado, e o artigo não descreve as saídas dele no desenho: ponha um Setor no arquivo e diga para trocar pelo Rodízio no editor.
+- **JSON:** sim. Oportunidade entra como `marcador`. Rodízio não tem formato observado; o artigo não descreve as saídas dele no desenho e, pelo catálogo do servidor MCP (03/12/2026), ele não tem saída e termina o fluxo, como o Setor: ponha um Setor no arquivo e diga para trocar pelo Rodízio no editor.
 
 ## 3. Horário de expediente
 
@@ -87,7 +87,7 @@ Com ofertas cadastradas no menu **Reservas**, o bloco **Reservas (agendar no flu
     [Erro]    → Conteúdo ("não consegui consultar") → Setor Financeiro
   ```
 - **Sem Asaas:** HTTP Request para o sistema de cobrança (`cmv-api`), ou passagem direta ao Setor.
-- **Cuidado:** o Asaas envia só a fatura mais recente; combine o que fazer com as antigas. Ligue a saída **Erro**. Dedução, não frase de artigo: em cobrança iniciada pela empresa no WhatsApp Oficial, a primeira mensagem tende a precisar ser um **Template**, porque o artigo do bloco diz que ele é o único jeito de o fluxo falar com quem não escreveu nas últimas 24 horas (`references/docs/recursos/bloco-template.md`). Avise e mande testar.
+- **Cuidado:** o Asaas envia só a fatura mais recente; combine o que fazer com as antigas. Ligue a saída **Erro**, e mande testar esse caminho: o catálogo do servidor MCP diverge do artigo sobre como o bloco escolhe a saída (`references/blocos.md`). Dedução, não frase de artigo: em cobrança iniciada pela empresa no WhatsApp Oficial, a primeira mensagem tende a precisar ser um **Template**, porque o artigo do bloco diz que ele é o único jeito de o fluxo falar com quem não escreveu nas últimas 24 horas (`references/docs/recursos/bloco-template.md`). Avise e mande testar.
 - **JSON:** não para o Asaas; roteiro.
 
 ## 6. Pós-venda e pesquisa
@@ -111,7 +111,7 @@ Com ofertas cadastradas no menu **Reservas**, o bloco **Reservas (agendar no flu
   ```
 - **Perguntar:** qual tag dispara, quem a coloca (atendente ou outro fluxo), o prazo, o canal.
 - **Cuidado:** o remarketing dispara mesmo com o cliente em conversa com um atendente e pode atropelar a conversa. Alguns blocos só funcionam no **Aguardando**; o artigo indica um Trocar Fluxo no começo, com o aviso de que a conversa sai das mãos da equipe. Dedução, não frase do artigo do gatilho: no WhatsApp Oficial, se o prazo passar de 24 horas desde a última mensagem do cliente, a primeira mensagem do fluxo tende a precisar ser um **Template**, porque o artigo do bloco diz que ele é o único jeito de o fluxo falar com quem não escreveu nas últimas 24 horas (`references/docs/recursos/bloco-template.md`). O artigo do remarketing não trata disso: avise e mande testar. Tirar a tag antes do prazo cancela o disparo. Remarketing que não saiu: nos **Logs de Remarketing**, o motivo de cada envio que não aconteceu aparece no registro e no filtro **Motivo** (nota de 27/11/2026, WS-30.236.0: `references/docs/recursos/atualizacoes-2026-11-27.md`).
-- **JSON:** sim, com o tipo `marcador` no lugar do Remover Tag (e do Template, se houver), ou roteiro. O artigo do Remover Tag não diz quantas saídas o bloco tem: mande conferir no editor.
+- **JSON:** sim, com o tipo `marcador` no lugar do Remover Tag (e do Template, se houver), ou roteiro. O artigo do Remover Tag não diz quantas saídas o bloco tem; pelo catálogo do servidor MCP (03/12/2026), uma.
 
 ## 8. Chamada a sistema externo
 
@@ -119,7 +119,7 @@ Com ofertas cadastradas no menu **Reservas**, o bloco **Reservas (agendar no flu
 - **Sistema externo que inicia o fluxo:** Gatilho via API (sem variáveis próprias) ou Webhooks | Triggers (com `{nome}`, `{email}`, `{extra1}`…).
 - **Cuidado:** trate a falha. Com código, o `return` do `catch` vira o valor da Variável; uma Condição logo depois separa erro de sucesso. Um Intervalo curto entre a chamada e o uso do resultado é o que o artigo do Intervalo sugere.
 - **Limite:** endpoint, corpo, autenticação e o lado do n8n são da `cmv-api`. Aqui fica o desenho: onde chamar, o que guardar, o que dizer ao cliente em cada resultado.
-- **JSON:** só a versão com Execução de Código JS; o HTTP Request não tem formato observado, e o artigo dele não descreve as saídas do bloco: no roteiro, mande ligar todas as saídas que aparecerem no desenho.
+- **JSON:** só a versão com Execução de Código JS; o HTTP Request não tem formato observado, e o artigo dele não descreve as saídas do bloco; pelo catálogo do servidor MCP (03/12/2026) são duas, Sucesso e Erro (`references/blocos.md`): no roteiro, mande ligar as duas, a de erro a um aviso ou a um Setor.
 
 ## 9. Comentário do Instagram
 

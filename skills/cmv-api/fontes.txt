@@ -18,6 +18,7 @@ plataforma:recursos/atualizacoes-2026-11-21.md  # Rodízio que aguarda na fila: 
 plataforma:recursos/atualizacoes-2026-11-25.md  # Pedido por m², transcrição do áudio enviado e marca Enviado externamente: nas notas, sem artigo de API
 plataforma:recursos/atualizacoes-2026-11-29.md  # Consulta dos produtos pelos assistentes do MCP: na nota, sem artigo
 plataforma:recursos/atualizacoes-2026-12-01.md  # Reenvio automático do template enviado pela API e estado do atendimento em Aguardando no webhook da conexão: na nota, sem artigo
+plataforma:recursos/atualizacoes-2026-12-02.md  # Opções de volta em abas, com a busca Pesquisar opção: a nota diverge do artigo do MCP, que fala em filtro
 # Documentação do revendedor: APIs e webhooks administrativos (token da empresa do Super Admin).
 # Vai para references/docs/revendedor/; api/pre-requisitos-apis.md existe nos dois sites, com textos diferentes.
 revendedor:INDICE-api.md

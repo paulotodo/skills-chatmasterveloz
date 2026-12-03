@@ -1,6 +1,6 @@
 # Formato do arquivo .json de fluxo (observado)
 
-> **Isto não é documentação oficial.** É o formato **observado em um arquivo exportado** pela plataforma (um fluxo real com 193 blocos e 269 ligações, 14 tipos de bloco), cruzado com os artigos de `references/docs/recursos/`. A documentação só diz que **Exportar Fluxo** baixa um `.json` e que **Importar** aceita "um arquivo exportado de um fluxo" (Visão Geral FlowBuilder Nativo (`references/docs/recursos/visao-geral-flowbuilder.md`)). O artigo da API Criar Fluxo (`references/docs/api/api-criar-fluxo.md`) confirma só a estrutura de cima: um objeto com as listas `nodes` (cada bloco com `id`, `type`, `data` e `position`) e `connections` (cada ligação com `source` e `target`). O conteúdo do `data` de cada tipo de bloco não está documentado. O formato pode mudar entre versões da plataforma.
+> **Isto não é documentação oficial.** É o formato **observado em um arquivo exportado** pela plataforma (um fluxo real com 193 blocos e 269 ligações, 14 tipos de bloco), cruzado com os artigos de `references/docs/recursos/`. A documentação só diz que **Exportar Fluxo** baixa um `.json` e que **Importar** aceita "um arquivo exportado de um fluxo" (Visão Geral FlowBuilder Nativo (`references/docs/recursos/visao-geral-flowbuilder.md`)). O artigo da API Criar Fluxo (`references/docs/api/api-criar-fluxo.md`) confirma só a estrutura de cima: um objeto com as listas `nodes` (cada bloco com `id`, `type`, `data` e `position`) e `connections` (cada ligação com `source` e `target`). O conteúdo do `data` de cada tipo de bloco não está documentado nos artigos. O servidor MCP da plataforma descreve, no `fluxo_catalogo_blocos`, o `data` do desenho que as ferramentas `fluxo_*` aceitam (`references/mcp-fluxos.md`); ele confirma boa parte do que está aqui (seção 11), mas é outro caminho de entrada: que o arquivo de **Importar** siga o catálogo campo a campo não foi testado. O formato pode mudar entre versões da plataforma.
 >
 > Duas consequências práticas:
 > 1. Só gere JSON com o que está nesta página. Campo, tipo ou valor que não aparece aqui não foi observado: não invente.
@@ -22,6 +22,7 @@
 8. [IDs de Setor e de tag](#8-ids-de-setor-e-de-tag-são-da-conta)
 9. [Blocos sem formato observado](#9-blocos-sem-formato-observado)
 10. [Como gerar e conferir](#10-como-gerar-e-conferir)
+11. [O que o catálogo do servidor MCP confirma e acrescenta](#11-o-que-o-catálogo-do-servidor-mcp-confirma-e-acrescenta)
 
 ## 1. Estrutura geral
 
@@ -108,7 +109,7 @@ A janela do bloco **Pular para** mostra um ID curto de seis caracteres, como *(#
 | Setor (`references/docs/recursos/bloco-setor.md`) | `queue` | **hipótese, pelo nome e pela estrutura:** um ID e um nome de Setor, sem saída; *queue* é fila, o nome antigo de Setor (Setores & Chatbot (`references/docs/recursos/setores-e-chatbot.md`)). Conferir no editor. |
 | Encerrar (`references/docs/recursos/bloco-encerrar.md`) | `close` | **hipótese, pelo nome e pela estrutura:** uma mensagem, sem saída. Conferir no editor. |
 
-`queue` e `close` são hipótese porque outros blocos têm a mesma forma: **Trocar Fluxo** também pede um Setor e não tem saída, e **Encerrar Mensagem Rápida** também tem uma mensagem e não tem saída; o `type` desses dois não foi observado. Depois de importar, confira no desenho se os blocos aparecem mesmo como **Setor** e **Encerrar**.
+`queue` e `close` são hipótese porque outros blocos têm a mesma forma: **Trocar Fluxo** também pede um Setor e não tem saída, e **Encerrar Mensagem Rápida** também tem uma mensagem e não tem saída; o `type` desses dois não foi observado. Depois de importar, confira no desenho se os blocos aparecem mesmo como **Setor** e **Encerrar**. O catálogo do servidor MCP (03/12/2026) dá `queue` como Setor e `close` como Encerrar, e outros tipos para os dois blocos parecidos (seção 11).
 
 ## 6. Tipo por tipo: `data` e saídas
 
@@ -288,7 +289,7 @@ Visto em 23/11/2026 no que o editor grava ao salvar um fluxo com o bloco, não n
 
 ## 7. Números e enums: o que foi confirmado
 
-"Confirmado" quer dizer: o valor do arquivo bate diretamente com um campo que o artigo do bloco descreve. O resto está como **observado, significado não confirmado**, com os valores vistos e, quando há, a hipótese e o indício. Hipótese não é fato: todo bloco gravado com valor de hipótese vai para a lista **Conferir no editor** da entrega.
+"Confirmado" quer dizer: o valor do arquivo bate diretamente com um campo que o artigo do bloco descreve. O resto está como **observado, significado não confirmado**, com os valores vistos e, quando há, a hipótese e o indício. Hipótese não é fato: todo bloco gravado com valor de hipótese vai para a lista **Conferir no editor** da entrega. A tabela abaixo é a da observação, de antes do catálogo do servidor MCP; o que ele confirmou destas hipóteses, para o desenho que ele aceita, está na seção 11.
 
 | Campo | Valor | Situação |
 |---|---|---|
@@ -323,7 +324,7 @@ Sem os IDs, use marcadores: `"sec": 0` e `"secName": "TROCAR: Setor Comercial"` 
 
 ## 9. Blocos sem formato observado
 
-Para estes, **não gere JSON**. Use o roteiro de montagem, ou importe o que dá e complete no editor.
+Para estes, **não gere JSON**. Use o roteiro de montagem, importe o que dá e complete no editor ou, com as ferramentas do MCP na sessão, crie o rascunho por elas (`references/mcp-fluxos.md`).
 
 Asaas, Avaliação do Atendimento, Botões, Carrossel de Produtos, Contato, É Seguidor?, Encerrar Mensagem Rápida, Enviar Figurinha, Enviar Localização, GPT Assistant (OpenAI), HTTP Request, Link do Chat Externo, Operador, Oportunidade, PDV (pedido no fluxo), Pixel META, Pular para, Randomizador, Remover Tag, Reservas (agendar no fluxo), Responder Comentário, Retornar último atendimento, Rodízio, Template, Trocar Fluxo, Typebot, Webview.
 
@@ -332,7 +333,7 @@ Também sem formato observado, dentro de blocos conhecidos: Menu em Texto e Menu
 ## 10. Como gerar e conferir
 
 1. **Use o gerador.** `scripts/gerar_fluxo.py` recebe uma descrição compacta (blocos com apelido e ligações por apelido) e escreve o arquivo neste formato, com IDs, posições e campos de topo, e já roda o validador. A descrição está explicada em `references/descricao-compacta.md`. Não escreva o JSON à mão nem refaça um script para isso: um fluxo de 20 blocos tem 20 IDs de 30 caracteres e dezenas de ligações cujo `id` repete os IDs dos blocos.
-2. **Onde o fluxo pede um bloco sem formato observado** e de uma saída só segundo o artigo (Botões, Template, Oportunidade, Contato, Enviar Localização, Link do Chat Externo), use o tipo `marcador` do gerador: ele grava um bloco `internal` com o texto `TROCAR NO EDITOR: …`. Se alguém esquecer de trocar, é uma nota interna que o cliente não vê, e a conversa segue. Para HTTP Request, Remover Tag, Webview e Carrossel de Produtos, o artigo não diz quantas saídas o bloco tem: o marcador guarda o lugar, com o aviso de conferir as saídas no editor. Para bloco com mais de uma saída (Condição de horário, Randomizador, Asaas…), não há substituto: use o roteiro de montagem para o fluxo todo, ou gere o trecho antes dele e descreva o resto.
+2. **Onde o fluxo pede um bloco sem formato observado** e de uma saída só segundo o artigo (Botões, Template, Oportunidade, Contato, Enviar Localização, Link do Chat Externo), use o tipo `marcador` do gerador: ele grava um bloco `internal` com o texto `TROCAR NO EDITOR: …`. Se alguém esquecer de trocar, é uma nota interna que o cliente não vê, e a conversa segue. Para Remover Tag, Webview e Carrossel de Produtos, o artigo não diz quantas saídas o bloco tem e o catálogo do servidor MCP (03/12/2026) dá uma: o marcador serve. Para bloco com mais de uma saída (Condição de horário, Randomizador, Asaas e, pelo mesmo catálogo, HTTP Request, com Sucesso e Erro), não há substituto: use o roteiro de montagem para o fluxo todo, ou gere o trecho antes dele e descreva o resto.
 3. **Confira um arquivo que não veio do gerador** (um fluxo exportado pela pessoa, por exemplo) com o validador:
 
    ```bash
@@ -345,3 +346,26 @@ Também sem formato observado, dentro de blocos conhecidos: Menu em Texto e Menu
 5. **Sem terminal**, não há como rodar gerador nem validador: prefira o roteiro de montagem. Se ainda assim entregar um JSON, confira à mão a lista do item 3 e diga na resposta que nenhum script foi executado.
 
 O validador confere a **estrutura**. Ele não sabe se o texto está bom, se o Setor é o certo ou se a plataforma aceita o arquivo: isso é a conferência no editor (**Verificar** e **Resumo do fluxo**) e o teste.
+
+## 11. O que o catálogo do servidor MCP confirma e acrescenta
+
+Do `fluxo_catalogo_blocos`, visto em 03/12/2026 (`atendimento-mcp` 1.0.0, acesso de operador com **Pode agir**). O catálogo descreve o desenho que as ferramentas `fluxo_*` aceitam e o que o motor lê em cada bloco; não descreve o arquivo exportado. Onde coincide com o observado, a hipótese ganha lastro. Onde acrescenta, é pista para ler um arquivo exportado, **não licença para gerar**: o gerador e o validador continuam no que foi observado, e nada do que está só na coluna da direita foi importado por arquivo. Há pontos em que o catálogo difere do observado; eles não mudaram esta página. O catálogo muda com a versão: a fonte viva é o do acesso da pessoa (`references/mcp-fluxos.md`).
+
+| Tipo | O catálogo confirma | O catálogo acrescenta |
+|---|---|---|
+| `start` | um por fluxo, com `id` `"1"`; saída `a` | |
+| `singleBlock` | `seq` e `elements`; `number` com o prefixo do tipo do item; `img` com `value`, `caption` e `original` | itens `audio` (com `record`, mensagem de voz), `video` e `doc` (com `caption`); um item de `seq` sem elemento correspondente derruba o bloco |
+| `menu` | os campos; saídas `a` + `number`, `else` e `semResposta` | `menuType` `""` ou `"text"` (texto numerado) e `"buttons"`; até 24 opções; `semResposta.minutos` de 1 a 10080; `botfiles` é o id do arquivo de capa |
+| `question` | `message`; saída `a` | `semResposta: { minutos }`, com a saída `semResposta`; `moverPorInatividade` (`false` dispensa a regra de inatividade da conexão) |
+| `variable`, `internal`, `close` | `message`; `arrayOption` é gravado pela janela e o motor não usa | |
+| `condition` | `key` 1 = texto digitado, 2 = tag (pelo nome), 12 = anúncio; `condition` 1 = igual, 3 = contém; com `key` 12, a `condition` é ignorada; `a` = Verdadeiro, `b` = Falso | as outras `key` (3 horário, 4 dia útil, 5 dia da semana, 6 id da conexão, 7 status, 8 postagem, 9 tipo de postagem, 10 feriado, 11 protocolo fechado) e as combinações válidas com `condition`: consulte o catálogo |
+| `switch` | saídas `regra-<id>` e `fallback`; `"possui"` | `"naoPossui"`, `"qualquer"` e `"todas"` |
+| `tag` | `sec` é o id da tag; `secName` só serve ao desenho | |
+| `interval` | `sec` é o total em segundos | `valor`, `unidade` (`segundos`, `minutos`, `horas`), `aoResponder` (`continuar`, `cancelar`); saída `janelaExpirada`; total de 1 a 86400 segundos |
+| `wbh` | `condition` 2 = **REQUISIÇÃO** | `condition` 1 = **MENU** |
+| `away` | `a` = dentro, `b` = fora do expediente | |
+| `queue` | é o bloco **Setor**; o motor encerra o fluxo nele | Trocar Fluxo é outro tipo, `newflow` |
+| `close` | é o bloco **Encerrar**; o motor encerra o fluxo nele | Encerrar Mensagem Rápida é outro tipo, `closeQuick` |
+| `email` | `origem` `"conta"` com `contaId`; `a` = enviado, `b` = não enviado | `origem` `"provedor"` com `provedorId` |
+
+O `type` e as saídas dos blocos da seção 9, segundo o mesmo catálogo, estão na tabela de `references/mcp-fluxos.md`.
