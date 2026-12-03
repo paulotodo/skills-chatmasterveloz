@@ -22,7 +22,7 @@
 >
 > ➡️ Ao adicionar ou editar uma tag, na seção “Configurações Avançadas”, defina o **Tipo de Tag**: Encerramento.
 >
-> ➡️ Para registrar vendas no encerramento, marque as opções da seção **Venda**.
+> ➡️ Para registrar vendas — ou vendas perdidas — no encerramento, marque as opções da seção **Venda**.
 >
 > ➡️ No menu **Setores & Chatbot**, ligue **Motivo de Encerramento Obrigatório** nos setores que devem pedir o motivo.
 
@@ -36,7 +36,7 @@ Acesse o menu **Tags** e adicione ou edite uma tag.
 
 ⚠️ Tags configuradas como "Encerramento" **não** aparecem no Kanban e nem no ticket.
 
-## Venda: pedir o valor ao encerrar
+## Venda: pedir o valor ou registrar a venda perdida
 
 Com o tipo **Encerramento**, o formulário mostra a seção **Venda**:
 
@@ -46,17 +46,25 @@ Com o tipo **Encerramento**, o formulário mostra a seção **Venda**:
 
 🔘 **Contar como venda no ranking:** soma o valor no Ranking de Vendas, na opção **Encerramento de atendimentos**, e no total da pesquisa de atendimentos.
 
-Na janela de encerramento, a tag que pede valor aparece com o selo **R$ obrigatório** ou **R$ opcional**.
+🔘 **Registrar como venda perdida:** nas palavras da tela, *"O encerramento com esta tag registra que a venda não aconteceu e pede o motivo da perda. Não soma no ranking de vendas."* Serve para a tag de quem não fechou negócio, como *Preço alto* ou *Comprou do concorrente*.
+
+🔘 **Motivo da perda obrigatório:** aparece com **Registrar como venda perdida** marcada. Não deixa encerrar sem o motivo.
+
+🔘 **Motivos sugeridos:** aparece com **Registrar como venda perdida** marcada. Um motivo por linha: *"Aparecem para o atendente escolher com um toque; ele também pode escrever outro."*
+
+⚠️ **Contar como venda no ranking** e **Registrar como venda perdida** não andam juntas: marcar uma desmarca a outra. **Solicitar valor de venda ao encerrar** pode ficar marcada com a venda perdida, para o atendente informar quanto valia a venda que não aconteceu.
+
+Na janela de encerramento, a tag que pede valor aparece com o selo **R$ obrigatório** ou **R$ opcional**, e a tag de venda perdida, com o selo **Venda perdida**.
 
 ## Como Habilitar uma Tag de Encerramento
 
 Acesse o menu **Setores & Chatbot**, edite o setor e ligue **Motivo de Encerramento Obrigatório**.
 
-Nesse setor, o **Resolver** abre a janela **Encerrar atendimento**, que pede a tag e, quando a tag pede, o valor. Em setor sem a opção — ou em atendimento sem setor — o encerramento é o simples, sem tag.
+Nesse setor, o **Resolver** abre a janela **Encerrar atendimento**, que pede a tag e, quando a tag pede, o valor ou o motivo da perda. Em setor sem a opção — ou em atendimento sem setor — o encerramento é o simples, sem tag.
 
 ## Como marcar uma Tag de Encerramento
 
-Ao encerrar um atendimento desse setor, escolha a tag em *"Como terminou este atendimento?"*. O passo a passo completo, com o valor e a confirmação, está no artigo **– Encerrar Ticket**.
+Ao encerrar um atendimento desse setor, escolha a tag em *"Como terminou este atendimento?"*. Em seguida, a janela pede o valor da venda ou, na tag de venda perdida, *"Por que a venda foi perdida?"*, com os motivos sugeridos para escolher com um toque, e mostra o resumo para conferir antes de encerrar.
 
 > **[DUVIDAS]**
 >
@@ -67,6 +75,10 @@ Ao encerrar um atendimento desse setor, escolha a tag em *"Como terminou este at
 > **Posso selecionar mais de uma tag ao encerrar?** Não, somente uma tag de encerramento por protocolo fechado.
 >
 > **Apaguei a tag. As vendas registradas com ela somem?** Não. As vendas já registradas continuam no Ranking e na pesquisa de atendimentos.
+>
+> **Onde vejo as vendas perdidas e os motivos?** Na pesquisa de atendimentos, no menu **Pesquisar**: o rodapé conta as vendas perdidas do resultado, o valor somado delas e os motivos mais citados, e a planilha de **Atendimentos** traz a coluna **Motivo da perda**.
+>
+> **A venda perdida conta no Ranking?** Não soma venda nem valor. Na opção **Encerramento de atendimentos**, o encerramento com a tag de venda perdida entra na conta dos encerramentos.
 >
 > **O valor da venda rende pontos?** Rende os da regra **Por encerramento com venda**, no botão **Pontuação e níveis** do menu **CRM  ›  Minha evolução**. No valor padrão, essa regra vale 0 ponto.
 

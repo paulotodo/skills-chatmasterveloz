@@ -10,7 +10,7 @@
 - [Páginas](07-paginas.md)
 - [Modais](08-modais.md)
 - [Âncoras específicas, por área](09-ancoras-por-area.md)
-- [Âncoras específicas, de A a Z (3517)](10-ancoras-indice-az.md)
+- [Âncoras específicas, de A a Z (3566)](10-ancoras-indice-az.md)
 - [Classes sem prefixo](11-classes-sem-prefixo.md)
 - [Chat Externo (página pública)](12-chat-externo.md)
 - [Histórico](13-historico.md)

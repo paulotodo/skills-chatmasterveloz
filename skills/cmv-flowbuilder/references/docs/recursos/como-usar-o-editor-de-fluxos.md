@@ -56,6 +56,8 @@ No alto, à direita, ficam as ferramentas do editor:
 
 🔘 **Resumo do fluxo:** mostra quantos blocos e ligações o fluxo tem, quantos blocos há de cada tipo e os avisos do que está faltando.
 
+🔘 **Estatística das saídas:** liga e desliga, no próprio desenho, a contagem de quantos contatos passaram por cada bloco e seguiram por cada saída.
+
 🔘 **Organizar automaticamente:** rearruma a posição dos blocos na tela.
 
 🔘 **Verificar:** confere se todos os blocos estão ligados ao caminho que começa no Início e aponta os que não estão.
@@ -67,6 +69,32 @@ No alto, à direita, ficam as ferramentas do editor:
 Ao lado do botão de salvar, o selo mostra o **tamanho do fluxo**.
 
 ⚠️ O editor salva mesmo com blocos que nenhum caminho alcança. Nesse caso ele avisa quantos são, como *2 bloco(s) não alcançável(is) a partir do início*, e o **Verificar** mostra quais.
+
+## Estatística das saídas
+
+O ícone **Estatística das saídas**, na barra do editor, mostra no próprio desenho por onde os contatos passaram e por qual saída de cada bloco seguiram. Ligar e desligar a estatística não mexe no fluxo: o topo continua em **Fluxo salvo**.
+
+Com a **Estatística das saídas** ligada, uma faixa abaixo da barra do editor mostra:
+
+🔘 **Hoje**, **7 dias**, **30 dias** e **90 dias:** o período da contagem. Ao abrir, vem marcado **Hoje**.
+
+🔘 **Entradas no fluxo:** quantas vezes o fluxo começou no período, como *12 entradas no fluxo*.
+
+🔘 **ATUALIZAR:** traz a contagem mais recente.
+
+🔘 **ZERAR:** apaga a contagem deste fluxo, que recomeça do zero.
+
+No desenho, cada saída e cada bloco ganham um selo:
+
+◽ **Em cada saída:** a porcentagem de quem seguiu por ela entre os que passaram pelo bloco, e quantos foram, como *33,3% · 4*. Ao passar o mouse, a dica diz *"4 seguiram por esta saída, de 12 que passaram pelo bloco."* Saída por onde ninguém seguiu mostra *0,0% · 0*.
+
+◽ **Em cada bloco:** as passagens pelo bloco no período, como *12 passagens*, e, quando alguém parou ali, a parte dos que pararam, como *12 passagens · 16,7% pararam*. Nas palavras da dica, parar é quando *"o fluxo terminou ali ou o contato não respondeu"*.
+
+No último bloco de um caminho, *100,0% pararam* é o esperado: o fluxo termina ali. Num bloco do meio do caminho, uma parte grande de quem parou aponta onde os contatos deixam de responder.
+
+A contagem de cada saída acompanha a ligação. Quando uma saída é ligada a outro bloco, o selo dela recomeça em *0,0% · 0*, e o que já tinha passado fica com a ligação antiga. Depois de mudar o caminho do fluxo, use o **ZERAR** para a contagem começar junto com o fluxo novo.
+
+⚠️ O **ZERAR** pede confirmação, *"Zerar a estatística deste fluxo? A contagem recomeça do zero."*, e apaga a contagem dos quatro períodos, não só a do período marcado. Ao terminar, a tela avisa *"Estatística zerada."*
 
 ## Versões do fluxo
 
@@ -141,6 +169,12 @@ O editor guarda uma cópia do desenho **no navegador**. Ao reabrir o fluxo, se e
 > **Como acho um bloco num fluxo grande?** Use **Buscar blocos (Ctrl+F)** na barra do editor. A busca procura pelo tipo do bloco, pelo conteúdo ou pelo ID.
 >
 > **Onde aparece o bloco que eu adiciono ou duplico no editor de fluxos?** No meio da parte do desenho que está na tela. Se você arrastou o quadro para outro ponto do fluxo, o bloco novo aparece ali, e não ao lado do **Início** nem do bloco original: arraste-o para o lugar e ligue as saídas.
+>
+> **Como vejo por qual saída de cada bloco os contatos seguiram?** Ligue o ícone **Estatística das saídas**, na barra do editor, e escolha o período. Cada saída ganha um selo com a porcentagem e o total de quem seguiu por ela, e cada bloco, as passagens e a parte dos que pararam ali.
+>
+> **O último bloco do fluxo mostra 100,0% pararam na Estatística das saídas. Está errado?** Não. No último bloco de um caminho o fluxo termina, então todos os que chegaram ali contam como parados. A parte dos que pararam chama atenção num bloco do meio do caminho, onde o contato deveria seguir.
+>
+> **Mudei uma ligação e a saída passou a mostrar 0,0% · 0 na Estatística das saídas. Perdi a contagem?** A contagem de cada saída acompanha a ligação: o que passou antes ficou com a ligação antiga, e a saída ligada a outro bloco recomeça do zero. Para a estatística inteira acompanhar o fluxo novo, use o **ZERAR**.
 
 > **[ERROS]**
 >

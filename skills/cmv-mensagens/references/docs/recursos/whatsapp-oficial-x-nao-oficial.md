@@ -22,7 +22,7 @@
 >
 > A Meta oferece uma franquia de **1.000 mensagens de serviço gratuitas por número, por mês**. A cobrança só começa depois dela, e o que sobra não passa para o mês seguinte.
 >
-> O que **você recebe** continua sem cobrança, e continua gratuita a janela de 72 horas aberta quando o cliente chega por um anúncio de clique para o WhatsApp.
+> O que **você recebe** continua sem cobrança, e continua gratuita a janela aberta quando o cliente chega por um anúncio de clique para o WhatsApp, que pode durar até 7 dias.
 
 > **[RESUMO]**
 >
@@ -84,7 +84,7 @@ Com a cobrança por mensagem enviada, o número de mensagens que o atendimento e
 
 🔘 **Resolver em menos idas e voltas.** Fluxo automático que faz cinco perguntas para chegar onde duas chegariam gasta o triplo.
 
-🔘 **Aproveitar a janela de 72 horas.** Quem chega por anúncio de clique para o WhatsApp abre uma janela gratuita mais longa — vale direcionar campanha para lá.
+🔘 **Aproveitar a janela grátis do anúncio.** Quem chega por anúncio de clique para o WhatsApp abre uma janela gratuita que pode durar até 7 dias — vale direcionar campanha para lá.
 
 > **[DUVIDAS]**
 >

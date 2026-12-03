@@ -106,7 +106,11 @@ Quando a IA do atendimento vende pelo catálogo do PDV, opção do menu **Config
 
 🔘 **Pedido de mesa ou comanda:** o motivo fica só no pedido, e a tela avisa *"Fica no pedido. Pedido de mesa ou comanda não manda mensagem ao cliente."*
 
-Ao cancelar, o estoque volta, e o pagamento registrado é estornado. A janela do pedido passa a mostrar quem cancelou e o motivo, como *"Cancelado por Ana — Cliente desistiu"*.
+🔘 **Quem não pode cancelar sozinho:** com **Pode cancelar pedidos do PDV** em **Não**, na aba **Permissões** do cadastro, o **Cancelar o pedido** abre a janela **Autorização do supervisor**, com o aviso *"Você não tem permissão para cancelar no PDV. Peça a um supervisor que informe o código dele."* Quem autoriza escolhe o nome em **Supervisor**, digita o **Código do supervisor** e clica em **Autorizar e cancelar**. **Voltar** fecha a janela sem cancelar, e código errado também não cancela: a janela avisa *"Código do supervisor incorreto."*
+
+Ao cancelar, o estoque volta, e o pagamento registrado é estornado. A janela do pedido passa a mostrar quem cancelou e o motivo, como *"Cancelado por Ana — Cliente desistiu"*; com a autorização, também quem autorizou: *"Cancelado por Ana · Autorizado por Carla — Cliente desistiu"*.
+
+⚠️ Depois de cinco códigos errados seguidos, o código de quem autoriza fica bloqueado por 15 minutos, com o aviso *"Código bloqueado por 15 minutos após várias tentativas erradas."* — nem o código certo passa. Outra pessoa que pode autorizar libera o cancelamento normalmente.
 
 ⚠️ O aviso **Pedido cancelado** ao cliente depende de estar ligado nos **Avisos do pedido ao cliente**, no menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**. Com o aviso desligado, cancelar o pedido não envia nada ao cliente.
 
@@ -149,6 +153,8 @@ Com o atendimento encerrado, o ícone **Consultar preço e estoque** continua no
 > **O cliente recebe alguma mensagem quando eu salvo o rascunho?** Não. Nada é enviado até o **Confirmar e enviar**.
 >
 > **Por que o Cancelar o pedido não cancela o pedido confirmado?** Falta o **Motivo do cancelamento**. No pedido confirmado, o motivo é obrigatório; só o rascunho cancela sem motivo.
+>
+> **Cliquei em Cancelar o pedido e abriu a janela Autorização do supervisor.** **Pode cancelar pedidos do PDV** está em **Não** no seu cadastro. Peça a quem tem o código para escolher o nome dele em **Supervisor** e digitar o código: o pedido é cancelado com o motivo que você escreveu.
 >
 > **O cliente fica sabendo que o pedido foi cancelado?** Depende do aviso **Pedido cancelado**, nos **Avisos do pedido ao cliente**, no menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**: com ele desligado, cancelar não envia nada ao cliente. O pedido de mesa ou comanda não manda mensagem ao cliente.
 >

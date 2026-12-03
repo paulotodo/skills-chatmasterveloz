@@ -24,18 +24,19 @@ Quando estão disponíveis no seu plano, **Entregador** e **Garçom** aparecem n
 
 ✔️ o perfil tem · ❌ o perfil não tem · **configurável**: depende de uma opção no cadastro da pessoa, no menu **Equipe  ›  editar o usuário**.
 
-A última coluna é a de quem está com **Acesso Limitado** em **SIM**: vale para qualquer perfil e deixa o menu só com **Chats**.
+A última coluna é a de quem está com **Acesso Limitado** em **SIM**: vale para qualquer perfil e deixa o menu só com **Meu dia** e **Chats**.
 
 O que o plano da empresa não libera não aparece para ninguém, nem para o administrador. Dentro do que o plano libera, o menu fica assim.
 
 ## O menu, bloco por bloco
 
-**Principal**                                                                                          
+**Principal**                                                                                                 
 
 | Item | Admin | Supervisor | User | Com Acesso Limitado |
 |---|---|---|---|---|
 | **Dashboard** | ✔️ | ✔️ | ❌ | ❌ |
 | **Meus números** | ❌ | ❌ | configurável | ❌ |
+| **Meu dia** | ✔️ | ✔️ | ✔️ | ✔️ |
 | **Chats** | ✔️ | ✔️ | ✔️ | ✔️ |
 | **Quadro de atendimentos** | ✔️ | ✔️ | ✔️ | ❌ |
 | **E-mails** | ✔️ | ✔️ | ✔️ | quando vinculado a uma conta |
@@ -113,10 +114,11 @@ Na tela **Posts Instagram**, as abas **POSTS** e **MÉTRICAS**, os números dos 
 
 ➡️ **Ranking:** para o atendente, depende de **Pode ver o Ranking (CRM)**, na aba **Permissões** do cadastro. Com **SIM**, ele ganha o item no menu e vê a tela inteira, sem **Configurar metas**. Com **NÃO**, o item some, e o endereço direto devolve para a lista de atendimentos.
 
-## Dentro das telas                                                                                                                                                                              
+## Dentro das telas                                                                                                                                                                                     
 
 | O que muda | Admin | Supervisor | User | Com Acesso Limitado |
 |---|---|---|---|---|
+| **Meu dia:** ver o dia de outra pessoa da equipe | ✔️ (toda a equipe) | ✔️ (quem ele gerencia, sem administradores) | ❌ | — |
 | **Chats:** botão **Novo** | configurável | configurável | configurável | ❌ |
 | **Chats:** filtro de **Setores** | ✔️ | ✔️ | ✔️ | ❌ |
 | **Chats:** ver todos os atendimentos e filtrar por **Usuários** | ✔️ | ✔️ | ❌ | ❌ |
@@ -154,7 +156,7 @@ Na tela **Posts Instagram**, as abas **POSTS** e **MÉTRICAS**, os números dos 
 | **Inativar Usuário** em **SIM** impede a entrada | ✔️ | ✔️ | ✔️ |
 | **Restrição por IP (CIDR)** barra quem entra de outro endereço | ✔️ | ✔️ | ✔️ |
 | **Horário de Trabalho** barra quem entra fora do horário do dia | ❌ | ❌ | ✔️ |
-| **Restringir acesso apenas aos setores específicos:** vê só os atendimentos dos Setores dele | — | configurável | — |
+| **Restringir acesso apenas aos setores específicos:** vê só os atendimentos dos Setores dele e, no Meu dia, só o dia das pessoas desses Setores | — | configurável | — |
 | Aviso de mensagem nova de conversa que ainda não tem Setor | ✔️ | ✔️ (sem o Restringir) | ❌ |
 
 ## O que fica fechado de verdade
@@ -191,7 +193,7 @@ Trocar o perfil vale na hora: o menu da pessoa muda em poucos segundos, sem ela 
 >
 > **Dois atendentes do mesmo perfil veem menus diferentes. Por quê?** Um deles está com **Acesso Limitado** em **SIM**, ou com **Acesso a Contatos** em **NÃO**, na aba **Permissões** do cadastro.
 >
-> **Acesso Limitado vale para supervisor e administrador?** Vale. Com **SIM**, qualquer perfil fica só com **Chats** no menu — inclusive o administrador, que perde Equipe e Configurações.
+> **Acesso Limitado vale para supervisor e administrador?** Vale. Com **SIM**, qualquer perfil fica só com **Meu dia** e **Chats** no menu — inclusive o administrador, que perde Equipe e Configurações.
 >
 > **O supervisor entrou fora do horário de trabalho.** É o esperado: o **Horário de Trabalho** só barra a entrada do perfil **User**.
 >

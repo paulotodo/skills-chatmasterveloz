@@ -1,8 +1,8 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.325.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.339.0 -->
 
 # Atributos de estado
 
-Formato: um título `###` por **Atributo** (712 itens), com os campos Onde · Valores abaixo.
+Formato: um título `###` por **Atributo** (724 itens), com os campos Onde · Valores abaixo.
 
 ### `data-a-cobrar`
 
@@ -103,6 +103,11 @@ Formato: um título `###` por **Atributo** (712 itens), com os campos Onde · Va
 
 - **Onde:** os botões da seleção e da janela "Adicionar tags" da Pesquisa de atendimentos
 - **Valores:** na barra: `adicionar-tags-em-massa` · `limpar-selecao` · `selecionar-todos-da-busca` (com a página inteira marcada e mais resultados nas outras); na janela: `cancelar` · `aplicar-tags-em-massa` · `parar-tags-em-massa` · `fechar`
+
+### `data-action`
+
+- **Onde:** o botão do código de quem autoriza, no cadastro do usuário
+- **Valores:** `apagar-codigo-de-autorizacao` (marca para apagar no Salvar) · `manter-codigo-de-autorizacao` (desfaz)
 
 ### `data-action-rotulo`
 
@@ -208,6 +213,11 @@ Formato: um título `###` por **Atributo** (712 itens), com os campos Onde · Va
 
 - **Onde:** balão de mensagem apagada
 - **Valores:** quem apagou (o nome), ou `desconhecido` quando o registro não diz
+
+### `data-apagar`
+
+- **Onde:** a linha do "Apagar código" no cadastro do usuário (`.custom-css-usuario-apagar-codigo`), que aparece quando a pessoa já tem um código de quem autoriza gravado
+- **Valores:** `sim` — o código será apagado ao salvar (o campo fica travado) · `nao` — o código continua
 
 ### `data-appbar`
 
@@ -353,6 +363,11 @@ Formato: um título `###` por **Atributo** (712 itens), com os campos Onde · Va
 
 - **Onde:** avatar no balão
 - **Valores:** `contact` · `user` · `ia` (a mensagem do assistente de IA, com o selo IA) · `none`
+
+### `data-aviso-de-seguranca`
+
+- **Onde:** o formulário da categoria Autenticação no Novo template da API Oficial (`.custom-css-waba-template-autenticacao`)
+- **Valores:** `sim` — o texto leva o aviso de segurança da Meta · `nao` — só o código
 
 ### `data-aviso-falta`
 
@@ -1664,6 +1679,26 @@ Formato: um título `###` por **Atributo** (712 itens), com os campos Onde · Va
 - **Onde:** raiz da página de documentação da API e da página das classes
 - **Valores:** o idioma da página: `pt` · `pt-PT` · `en` · `es` · `fr` · `de` — vem de `?lang=` na URL ou do idioma da plataforma. Na documentação da API, é o idioma em que a especificação foi pedida ao backend; na das classes, o do catálogo carregado
 
+### `data-ifood`
+
+- **Onde:** o bloco Entrega pelo iFood em Opções do PDV (`.custom-css-ifood-do-pdv`)
+- **Valores:** `sem-plataforma` — a plataforma ainda não tem o app do iFood · `desvinculado` — falta vincular a loja · `vinculando` — o código de vínculo na tela · `vinculado` — loja vinculada, frete pelo iFood desligado · `ligado` — a sacola cota pelo iFood
+
+### `data-ifood-alerta`
+
+- **Onde:** a linha da entrega pelo iFood no cartão do Painel de Pedidos (`.custom-css-painel-ifood`)
+- **Valores:** `sim` — pede a atenção da loja (sem entregador, voltando, devolvido ou cancelada; em vermelho) · `nao` — o resto
+
+### `data-ifood-plataforma`
+
+- **Onde:** o app do iFood na aba Plataforma (`.custom-css-ifood-plataforma`, só o super admin)
+- **Valores:** `ligado` — o Client ID e o Secret preenchidos · `desligado` — falta um dos dois
+
+### `data-ifood-situacao`
+
+- **Onde:** a entrega pelo iFood no cartão do Painel de Pedidos (`.custom-css-painel-ifood`) e na janela da entrega (`.custom-css-modal-entrega-do-ifood`, `.custom-css-entrega-do-ifood-situacao`)
+- **Valores:** `chamando` · `solicitado` · `procurando` · `a-caminho-da-loja` · `na-loja` · `coletado` · `a-caminho-do-cliente` · `no-cliente` · `entregue` · `cancelando` · `cancelado` · `falhou` · `voltando` · `devolvido` (vazio enquanto a janela carrega)
+
 ### `data-iframe-altura`
 
 - **Onde:** moldura das páginas embutidas (Central de Ajuda, TypeBot, ChamaAi e os links do menu)
@@ -1693,6 +1728,11 @@ Formato: um título `###` por **Atributo** (712 itens), com os campos Onde · Va
 
 - **Onde:** selo do card no Quadro de Atendimentos, dizendo o que já existe sobre aquele contato
 - **Valores:** `oportunidade` · `agendamento` · `anotacao`. O selo só é desenhado quando o número é maior que zero, e a linha inteira some quando não há nenhum
+
+### `data-indicador`
+
+- **Onde:** cada número do relatório das entregas pelo iFood em Opções do PDV (`.custom-css-ifood-relatorio-numero`)
+- **Valores:** `chamadas` · `entregues` · `devolvidos` · `cancelados` · `semEntregador` · `emAndamento`
 
 ### `data-indicador-total`
 
@@ -2058,6 +2098,11 @@ Formato: um título `###` por **Atributo** (712 itens), com os campos Onde · Va
 
 - **Onde:** a janela do motivo do Painel de Pedidos (`.custom-css-modal-cancelar-pedido-do-painel`)
 - **Valores:** `cancelar` (o Cancelar pedido) · `recusar` (o Recusar, do pedido em Novo)
+
+### `data-modo`
+
+- **Onde:** a janela da entrega pelo iFood no Painel de Pedidos (`.custom-css-modal-entrega-do-ifood`)
+- **Valores:** `chamar` — o endereço e o preparo, antes de chamar · `acompanhar` — a entrega chamada
 
 ### `data-modo-tv`
 
@@ -2453,6 +2498,11 @@ Formato: um título `###` por **Atributo** (712 itens), com os campos Onde · Va
 
 - **Onde:** card do quadro de atendimentos
 - **Valores:** `true` quando quem olha pode abrir a conversa com duplo clique · `false` quando "Operador Visualiza Prévias?" está desligada para ele
+
+### `data-pode-trocar`
+
+- **Onde:** a ajuda do campo Contato no Editar Oportunidade (`.custom-css-oportunidade-contato-ajuda`)
+- **Valores:** `sim` — aponta para o "Alterar contato" no alto da janela · `nao` — o vínculo ainda não carregou
 
 ### `data-porcentagem`
 
@@ -2884,6 +2934,11 @@ Formato: um título `###` por **Atributo** (712 itens), com os campos Onde · Va
 - **Onde:** cartão do ticket; e o cartão de categoria do Criar Template (WABA)
 - **Valores:** no ticket: `true` no ticket aberto. No cartão de categoria: `true` no escolhido · `false` nos outros. Ali não vai `aria-checked`: o cartão já tem um rádio de verdade dentro, e o leitor de tela anunciaria duas escolhas
 
+### `data-selo`
+
+- **Onde:** o selo de entrega segura do iFood na janela da entrega (`.custom-css-entrega-do-ifood-segura`)
+- **Valores:** `LOW` · `MODERATE` · `HIGH` · `VERY_HIGH` (como o iFood manda)
+
 ### `data-sem-foto`
 
 - **Onde:** o aviso "Sem foto: vai só o valor" na linha da consulta de preço e estoque (`.custom-css-consulta-de-produtos-sem-foto`), com "Enviar com a foto do produto" marcado
@@ -2987,7 +3042,7 @@ Formato: um título `###` por **Atributo** (712 itens), com os campos Onde · Va
 ### `data-settings-secao`
 
 - **Onde:** cada seção de Configurações (`.custom-css-settings-secao`) e a faixa dela (`.custom-css-section-header`)
-- **Valores:** `empresa` · `expediente` · `permissoes` · `rodizio` · `transferencias` · `bot` · `ia-pdv` · `avaliacoes` · `chamadas` · `grupos` · `contatos-campos` · `mensagens` · `sons-notificacoes` · `carteiras` · `pdv` (só com o PDV) · `webhooks` · `pixel-meta` · `google-analytics-paginas` · `mcp` · `crm` · `armazenamento` · `seguranca` · `logs` · `sistema` (desde a WS-29.936.0; `aniversario` virou parte de `mensagens` e `2fa`, de `seguranca`); e, só para o super: `senha` · `global` · `smtp` · `google-calendar` · `pix-efi` · `mercado-pago` · `stripe` · `asaas` · `paypal` · `patibill` · `pwa` · `baileys` · `ajuda` · `nome-app` · `layout-v2` · `apps-externos` · `waba` · `google-analytics` · `infra` · `desempenho`
+- **Valores:** `empresa` · `expediente` · `permissoes` · `rodizio` · `transferencias` · `bot` · `ia-pdv` · `avaliacoes` · `chamadas` · `grupos` · `contatos-campos` · `mensagens` · `sons-notificacoes` · `carteiras` · `pdv` (só com o PDV) · `webhooks` · `pixel-meta` · `google-analytics-paginas` · `mcp` · `crm` · `armazenamento` · `seguranca` · `logs` · `sistema` (desde a WS-29.936.0; `aniversario` virou parte de `mensagens` e `2fa`, de `seguranca`); e, só para o super: `senha` · `global` · `smtp` · `google-calendar` · `ifood-plataforma` · `pix-efi` · `mercado-pago` · `stripe` · `asaas` · `paypal` · `patibill` · `pwa` · `baileys` · `ajuda` · `nome-app` · `layout-v2` · `apps-externos` · `waba` · `google-analytics` · `infra` · `desempenho`
 
 ### `data-settings-secao`
 
@@ -3493,6 +3548,11 @@ Formato: um título `###` por **Atributo** (712 itens), com os campos Onde · Va
 
 - **Onde:** o cartão de cada tag na primeira etapa do Encerrar atendimento (`.custom-css-encerramento-tag`) e a célula Valor da pesquisa de atendimentos (`.custom-css-atendimentos-valor`)
 - **Valores:** `sim` — a tag (ou o encerramento) é de venda perdida e pede o motivo da perda · `nao` — no cartão, a tag não é de venda perdida. Na célula, ausente quando não foi venda perdida
+
+### `data-venda-perdida`
+
+- **Onde:** a tela final do encerramento com tag (`.custom-css-encerramento-sucesso`)
+- **Valores:** `sim` — a tag era de venda perdida ("Venda perdida registrada", com o valor e o motivo) · `nao` — as outras
 
 ### `data-versao`
 

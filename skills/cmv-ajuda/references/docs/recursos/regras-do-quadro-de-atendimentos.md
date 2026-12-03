@@ -92,7 +92,7 @@ Em cada linha, **Não mover nesta fase** deixa a regra parada naquela fase. É p
 
 A regra pessoal, em **Minhas regras** ou **Suas regras**, tem uma lista só, com as **colunas de atendimento** de cada quadro que a pessoa enxerga, agrupadas pelo nome do quadro. A regra pessoal não organiza o Aguardando: isso é só da regra da equipe.
 
-Na lista de regras, cada uma mostra para onde move, com o quadro entre parênteses; a fase do Aguardando aparece como *No Aguardando: mover para* a coluna.
+Na lista de regras, cada uma mostra para onde move, com o quadro entre parênteses, na mesma ordem do editor: primeiro *No Aguardando: mover para* a coluna de fila e depois *Em atendimento: mover para* a coluna de atendimento. A regra que age numa fase só mostra a linha dela.
 
 ⚠️ **A regra organiza o card; ela não aceita nem devolve o atendimento.** Por isso não move para Pendentes, nem para a coluna de quem está em atendimento, nem para uma coluna automática por fila. No Aguardando, o atendimento continua esperando que alguém o aceite.
 
@@ -126,9 +126,13 @@ O resultado aparece na hora, como *16 atendimento(s) avaliado(s), 0 movido(s).* 
 
 O card que uma regra moveu ganha um raio ao lado do nome. Passando o mouse, ele mostra **Organizado pela regra** com o nome dela e a hora em que ela agiu, como *Organizado pela regra "Boletos" em 14:32*. Se alguém arrasta o card depois, o raio sai.
 
+O raio fica só no card que a regra organizou naquela fase. Quando o atendimento é aceito e a regra não tem coluna para a fase de atendimento, o card vai para a coluna de quem atende sem o raio; quando a regra também tem coluna para essa fase, o card vai para ela e o raio volta, com a hora nova.
+
 Na conversa, cada movimento feito por uma regra deixa um **Registro do atendimento**, como *Regra "Boletos" moveu o card de "Pendentes" para "Cobrança" (gatilho: mensagem do cliente)*. O registro diz de onde e para onde o card foi e o que fez a regra agir — uma tag adicionada ou removida, a mensagem do cliente, o atendimento aceito ou o **Executar regras agora**. O cliente não vê esse registro.
 
 Assim ninguém fica sem entender por que o atendimento mudou de coluna.
+
+Para o sistema da empresa, a janela **Regras do quadro** avisa: *"Cada mudança de coluna (pela regra, pelo arrasto ou pela API) é avisada no webhook da conexão do atendimento, com a ação coluna-do-quadro."*
 
 ## Excluir uma regra
 

@@ -80,7 +80,7 @@ Depois do sinal, o mesmo botão lança o restante. O valor vai até o que falta 
 
 ## Cancelar com o estorno registrado
 
-Na reserva aberta, **Cancelar** pede o **Motivo do cancelamento** e mostra o bloco **Estorno**, com o que já foi pago:
+Na reserva aberta, **Cancelar** mostra o campo **Motivo do cancelamento (opcional)** e o bloco **Estorno**, com o que já foi pago:
 
 🔘 **Sem estorno**, **Estorno total** ou **Estorno parcial:** sem nada pago, só **Sem estorno** fica disponível.
 
@@ -90,7 +90,11 @@ Na reserva aberta, **Cancelar** pede o **Motivo do cancelamento** e mostra o blo
 
 🔘 **Observação do cancelamento:** o que a equipe precisa lembrar do cancelamento.
 
-Clique em **Cancelar a reserva**. O **Pagamento** passa a **Estornada**, **Estorno parcial** ou **Valor retido**, e a reserva mostra o estorno, como *"Estorno de R$ 35,50 por Pix"*.
+Clique em **Cancelar a reserva**. O **Pagamento** passa a **Estornada**, **Estorno parcial** ou **Valor retido**, e a reserva mostra o estorno, como *"Estorno de R$ 35,50 por Pix"*. A reserva aberta mostra também quem cancelou, como *"Cancelada por Ana"*, logo antes do motivo.
+
+Com **Pode cancelar reservas** em **Não**, na aba **Permissões** do cadastro, o **Cancelar a reserva** abre a janela de autorização: em **Quem autoriza**, escolha quem vai liberar o cancelamento — qualquer pessoa da equipe com o **Código de quem autoriza** gravado no cadastro e **Pode cancelar reservas** em **Sim** —, e essa pessoa digita o código dela. Sem motivo no cancelamento, a janela pede também o **Motivo do cancelamento**, e o botão só libera com o código e o motivo; o motivo escrito ali fica na reserva. Cancelada assim, a reserva mostra quem cancelou e quem autorizou, como *"Cancelada por Ana · Autorizado por Carla"*.
+
+⚠️ Depois de cinco códigos errados seguidos, o código de quem autoriza fica bloqueado por 15 minutos, com o aviso *"Código bloqueado por 15 minutos após várias tentativas erradas."* — nem o código certo passa. Outra pessoa que pode autorizar libera o cancelamento normalmente.
 
 ## Os pedidos de cancelamento
 
@@ -112,7 +116,7 @@ Na **Nova reserva** e no **Editar**, os campos **Adultos** e **Crianças** conta
 
 ## Quem usa o Gestor
 
-O administrador e o supervisor usam o **Gestor**: veem as abas e o mapa, registram a entrada e a saída e desfazem a entrada.
+O administrador e o supervisor usam o **Gestor**: veem as abas e o mapa, registram a entrada e a saída e desfazem a entrada. O atendente também abre o **Gestor** e cancela reservas por ele.
 
 > **[DUVIDAS]**
 >
@@ -125,6 +129,10 @@ O administrador e o supervisor usam o **Gestor**: veem as abas e o mapa, registr
 > **Como lanço o restante depois do sinal da reserva?** Na reserva aberta, no bloco **Sinal da reserva**, clique em **Registrar pagamento**. O valor vai até o que falta da estadia, e com tudo pago o **Pagamento** fica **Quitado**.
 >
 > **Como registro que devolvi parte do valor ao cancelar a reserva?** Em **Cancelar**, escolha **Estorno parcial**, informe o **Valor devolvido**, menor que o que foi pago, e o **Devolvido por**.
+>
+> **Fui cancelar uma reserva no Gestor e abriu uma janela pedindo um código.** **Pode cancelar reservas** está em **Não** no seu cadastro. Em **Quem autoriza**, escolha quem vai liberar, e essa pessoa digita o código dela; sem motivo no cancelamento, a janela pede o motivo também.
+>
+> **Como sei quem autorizou o cancelamento de uma reserva?** Abra a reserva no **Gestor**: logo antes do motivo, ela mostra *"Cancelada por … · Autorizado por …"*. Sem o *Autorizado por*, quem cancelou não precisou de autorização.
 >
 > **Onde vejo os pedidos de cancelamento das reservas?** No **Gestor**, na aba **Pedidos de cancelamento**. O administrador e o supervisor também recebem o aviso no sino de notificações.
 >

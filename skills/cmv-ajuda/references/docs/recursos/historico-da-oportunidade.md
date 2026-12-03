@@ -34,6 +34,8 @@ Cada linha do **Histórico** mostra a mudança, a data e a hora e o nome de quem
 
 🔘 **Mudou de conexão:** a conexão de WhatsApp por onde a oportunidade seguia e a nova, quando alguém troca o número pelo **Alterar conexão** da oportunidade — por exemplo, *"Mudou de conexão: Comercial → Suporte"*. Na oportunidade que não tinha conversa ligada, a linha começa com *—*.
 
+🔘 **Mudou de contato:** o contato de antes e o novo, quando alguém troca o contato da oportunidade pelo **Alterar contato** — por exemplo, *"Mudou de contato: Maria Souza → Ana Lima"*.
+
 🔘 **Responsável alterado:** de quem para quem a oportunidade foi passada. A própria ajuda do campo **Responsável** avisa: *"A troca fica registrada no histórico."*
 
 🔘 **Valor alterado:** o valor antes e depois, como *"Valor alterado: R$ 100,00 → R$ 150,00"*.
@@ -57,6 +59,8 @@ Cada linha do **Histórico** mostra a mudança, a data e a hora e o nome de quem
 > **Como sei quem trocou o responsável de uma oportunidade?** Abra a oportunidade e vá à aba **Histórico**: a linha **Responsável alterado** mostra o responsável anterior, o novo, quem fez a troca e quando.
 >
 > **Como sei se a oportunidade mudou de número de WhatsApp?** Na aba **Histórico**, a linha **Mudou de conexão** mostra a conexão anterior, a nova, quem trocou e quando.
+>
+> **Como sei quem trocou o contato de uma oportunidade?** Na aba **Histórico**, a linha **Mudou de contato** mostra o contato anterior, o novo, quem trocou e quando.
 >
 > **Como sei se quem indicou a venda abriu o link de acompanhamento?** Na aba **Histórico**, a linha **Quem indicou abriu o acompanhamento**, em nome de **Sistema**, mostra quando o link foi aberto pela primeira vez. O bloco **Acompanhamento para quem indicou**, na aba **Dados Gerais**, também mostra *Aberto pela primeira vez em*, com a data e a hora.
 >

@@ -32,6 +32,8 @@ Sem resultado, a lista diz *"Nenhum contato encontrado."*
 
 A mesma busca pelos dados do cadastro vale também no campo de busca da lista de atendimentos, no **Filtro por Contato** do menu **Pesquisar** e no campo **Contato** do **Novo Agendamento**, no menu **Agendamentos**.
 
+A **Busca Global**, aberta com **Ctrl+K** (no Mac, **⌘K**) ou pela caixa *"Buscar telas, contatos, tarefas…"* na barra de cima, também encontra contatos pelo nome ou pelo número, de qualquer tela. O clique no contato abre a tela **Contatos** já com a busca por ele. Os contatos aparecem na **Busca Global** só para quem pode abrir a tela Contatos.
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
@@ -39,3 +41,5 @@ A mesma busca pelos dados do cadastro vale também no campo de busca da lista de
 > **Posso pesquisar um contato pelo CPF ou pelo e-mail na tela Contatos?** Sim. O campo **Pesquisar** aceita o CPF ou o CNPJ com ou sem pontuação e o e-mail inteiro ou por uma parte.
 >
 > **A pesquisa de Contatos acha uma frase que o cliente escreveu?** Não. O campo **Pesquisar** procura nos dados do cadastro do contato, e não nas conversas. Para achar um atendimento por uma frase, use o filtro **Texto na mensagem** no menu **Pesquisar**.
+>
+> **Dá para achar um contato sem abrir a tela Contatos?** Sim. Aperte **Ctrl+K** (no Mac, **⌘K**) em qualquer tela e digite o nome ou o número do contato: a **Busca Global** mostra o contato com o número e o e-mail, e o clique abre a tela **Contatos** já com a busca por ele.

@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id x0cdGaKeSFiLVqwjksG4K2MWfQAqnIwiS0JxIBIwcJbianHJd, tipo v]  
+
 🧩 O bloco **Conteúdo** envia ao cliente mensagens de texto, imagens, áudios, vídeos e arquivos.
 
 Um mesmo bloco pode ter vários itens, enviados um depois do outro, com pausas entre eles se você quiser.
@@ -28,10 +30,6 @@ Ideal para:
 >
 > ➡️ Adicione os itens, na ordem em que devem chegar, e clique em **Adicionar**.
 
-## Vídeo Tutorial
-
-[Vídeo Voomly — id x0cdGaKeSFiLVqwjksG4K2MWfQAqnIwiS0JxIBIwcJbianHJd, tipo v]  
-
 ## Como configurar o bloco Conteúdo
 
 Acesse o menu **FlowBuilder Nativo  ›  editar fluxo  ›  +  ›  Conteúdo**
@@ -40,7 +38,7 @@ Acesse o menu **FlowBuilder Nativo  ›  editar fluxo  ›  +  ›  Conteúdo**
 
 A janela **Adicionar bloco: Conteúdo** tem um botão para cada tipo de item. Cada clique acrescenta um item ao bloco, e eles são enviados na ordem em que aparecem.
 
-🔘 **Texto:** uma mensagem escrita. Aceita formatação do WhatsApp, como `*negrito*`, `_itálico_` e `~tachado~`, e os dados do contato, como em `olá {{firstName}}, tudo bem?`.
+🔘 **Texto:** uma mensagem escrita. Aceita formatação do WhatsApp, como `*negrito*`, `_itálico_` e `~tachado~`, os dados do contato, como em `olá {{firstName}}, tudo bem?`, e as variáveis do fluxo, como `%produto%`.
 
 🔘 **Intervalo:** uma pausa de 1 a 120 segundos antes do item seguinte. Serve para a mensagem seguinte não chegar colada na anterior. Fora desse limite, a janela avisa *"Aqui a pausa entre as mensagens vai de 1 a 120 segundos. Para esperar mais (até 24 horas), use o bloco Intervalo."* e não fecha.
 
@@ -51,6 +49,8 @@ A janela **Adicionar bloco: Conteúdo** tem um botão para cada tipo de item. Ca
 🔘 **Vídeo:** um vídeo em MP4, com **Legenda (Caption)** opcional.
 
 🔘 **Arquivo:** um documento, com **Legenda (Caption)** opcional. Aceita PDF, Word, Excel, PowerPoint, TXT e CSV.
+
+A **Legenda (Caption)** da **Imagem** e do **Arquivo** aceita os mesmos dados que o **Texto**: os do contato e do atendimento, como `{{firstName}}` e `{{protocol}}`, e as variáveis do fluxo, como `%produto%`. Na mensagem que chega ao cliente, cada um aparece trocado pelo valor.
 
 🔲 Para finalizar, clique em **Adicionar**.
 
@@ -65,6 +65,8 @@ No desenho, o bloco mostra o começo do conteúdo e tem uma saída para o próxi
 > **Posso enviar um link no bloco Conteúdo?** Pode. Basta colar o endereço, começando com *https://*, no **Texto**.
 >
 > **Que tipos de arquivo o item Arquivo aceita?** PDF, Word, Excel, PowerPoint, TXT e CSV.
+>
+> **Posso usar o nome do cliente na Legenda (Caption) da imagem do bloco Conteúdo?** Pode. A **Legenda (Caption)** da **Imagem** e do **Arquivo** aceita os dados do contato, como `{{firstName}}`, e as variáveis do fluxo, como `%produto%`, do mesmo jeito que o **Texto**.
 
 > **[ERROS]**
 >

@@ -8,7 +8,7 @@
 
 🧩 O CRM não mostra a mesma coisa para todo mundo, nem deixa todo mundo fazer o mesmo. O que cada pessoa vê, cria, edita e exclui depende de três coisas: o **perfil** dela, os **funis liberados** para ela e as opções de cada funil. Entender essa combinação resolve a dúvida mais comum: *"meu vendedor abriu o Board e não vê nada"*.
 
-## O que cada perfil faz                                                                                                                                                                  
+## O que cada perfil faz                                                                                                                                                                        
 
 | No CRM | Administrador | Supervisor | Atendente |
 |---|---|---|---|
@@ -20,6 +20,7 @@
 | **Produtos** | sim | sim | não |
 | Criar e editar oportunidades | sim | sim | sim |
 | Trocar o responsável da oportunidade | sim | sim | não |
+| Trocar o contato da oportunidade (**Alterar contato**) | sim | sim | nas oportunidades dele |
 | Excluir oportunidade | sim | sim | não |
 | Devolver venda ganha ou perdida ao funil | sim | não | não |
 | **Acompanhamento para quem indicou**: gerar e revogar o link da oportunidade | sim | sim | sim |
@@ -99,6 +100,8 @@ Sem nenhum funil liberado, a pessoa continua vendo o menu **CRM**, mas o Board a
 > **O vendedor não consegue mudar o valor de uma venda ganha.** Depois de ganha, a oportunidade trava Produto, Valor e Origem da venda para ele. Peça a alteração a um administrador.
 >
 > **Por que o supervisor não vê o Checklist da empresa na Auditoria?** O checklist é montado só pelo administrador, mesmo quando o supervisor tem a permissão **Pode Auditar Vendas (CRM)**.
+>
+> **O atendente pode trocar o contato de uma oportunidade?** Pode, nas oportunidades dele, pelo **Alterar contato**, no topo da aba **Dados Gerais**. A oportunidade de outro atendente num funil **Individual** ele nem enxerga.
 >
 > **O atendente pode excluir uma oportunidade?** Não. O botão **Excluir** não aparece para ele — peça a um supervisor ou ao administrador.
 >

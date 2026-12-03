@@ -7,3 +7,4 @@
 ---
 
 - [**Atualizações 01/12/2026** Ver conteúdo](../recursos/atualizacoes-2026-12-01.md)
+- [**Atualizações 02/12/2026** Ver conteúdo](../recursos/atualizacoes-2026-12-02.md)

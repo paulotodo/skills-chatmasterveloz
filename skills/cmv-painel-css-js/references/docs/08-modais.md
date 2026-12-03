@@ -1,8 +1,8 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.325.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.339.0 -->
 
 # Modais
 
-418 modais. Todos carregam também `custom-css-modal`, então `.custom-css-modal { border-radius: 12px; }` pega os 418 de uma vez.
+419 modais. Todos carregam também `custom-css-modal`, então `.custom-css-modal { border-radius: 12px; }` pega os 419 de uma vez.
 
 - `.custom-css-modal-accept-ticket`
 - `.custom-css-modal-acessos-do-usuario`
@@ -175,6 +175,7 @@
 - `.custom-css-modal-encerramento`
 - `.custom-css-modal-encerrar-com-filtro`
 - `.custom-css-modal-enderecos-do-cliente`
+- `.custom-css-modal-entrega-do-ifood`
 - `.custom-css-modal-enviar-convites`
 - `.custom-css-modal-erro-meta`
 - `.custom-css-modal-espiar-conversa`

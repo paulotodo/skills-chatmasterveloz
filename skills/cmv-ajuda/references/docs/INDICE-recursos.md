@@ -1,4 +1,4 @@
-# Índice — Recursos (570 artigos)
+# Índice — Recursos (575 artigos)
 
 Na ordem e na hierarquia do menu do site.
 
@@ -173,6 +173,7 @@ Na ordem e na hierarquia do menu do site.
     - [Limitador de Mensagens](recursos/limitador-de-mensagens.md)
     - [Modo Híbrido (Coex + QR CODE)](recursos/whatsapp-modo-hibrido-oficial-e-qrcode.md)
     - [Modo Alternativo (chat externo por link)](recursos/modo-alternativo-chat-externo-por-link.md)
+    - [Calculadora da API Oficial](recursos/calculadora-meta.md)
   - [WhatsApp QR Code](recursos/whatsapp-qr-code.md)
     - [Adicionar WhatsApp QRCode](recursos/adicionar-whatsapp-qrcode.md)
     - [Adicionar WhatsApp sem aparelho celular](recursos/adicionar-whatsapp-sem-aparelho-celular.md)
@@ -262,6 +263,7 @@ Na ordem e na hierarquia do menu do site.
     - [Operador](recursos/bloco-operador.md)
     - [Rodízio](recursos/bloco-rodizio.md)
     - [GPT Assistant (OpenAI)](recursos/bloco-gpt-assistant-openai.md)
+    - [Agente de IA](recursos/bloco-agente-de-ia.md)
     - [Retornar último atendimento](recursos/bloco-retornar-ultimo-atendimento.md)
     - [Encerrar](recursos/bloco-encerrar.md)
     - [Encerrar Mensagem Rápida](recursos/bloco-encerrar-mensagem-rapida.md)
@@ -363,6 +365,7 @@ Na ordem e na hierarquia do menu do site.
     - [Comandos GPT Assistant](recursos/comandos-gpt-assistant.md)
   - [Sugestão de resposta IA](recursos/sugestao-de-resposta-ia.md)
   - [Copiloto de mensagens](recursos/copiloto-de-mensagens.md)
+  - [Registro da IA](recursos/registro-da-ia.md)
 - [Assistente de IA](recursos/assistente-de-ia.md)
   - [CRM no Assistente de IA](recursos/crm-no-assistente-de-ia.md)
   - [Reservas no Assistente de IA](recursos/reservas-no-assistente-de-ia.md)
@@ -420,6 +423,7 @@ Na ordem e na hierarquia do menu do site.
   - [Excluir Link](recursos/excluir-link.md)
   - [Relatório do Link](recursos/relatorio-do-link.md)
 - [Link na Bio](recursos/link-na-bio.md)
+  - [Métricas do Link na Bio](recursos/metricas-do-link-na-bio.md)
 - [Gerenciador de Arquivos](recursos/gerenciador-de-arquivos.md)
 - [PDV](recursos/pdv.md)
   - [Visão Geral PDV](recursos/visao-geral-pdv.md)
@@ -525,6 +529,7 @@ Na ordem e na hierarquia do menu do site.
 - [Atualizações](recursos/atualizacoes.md)
   - [Atualizações 12/2026](recursos/atualizacoes-2026-12.md)
     - [Atualizações 01/12/2026](recursos/atualizacoes-2026-12-01.md)
+    - [Atualizações 02/12/2026](recursos/atualizacoes-2026-12-02.md)
   - [Atualizações 11/2026](recursos/atualizacoes-2026-11.md)
     - [Atualizações 30/11/2026](recursos/atualizacoes-2026-11-30.md)
     - [Atualizações 29/11/2026](recursos/atualizacoes-2026-11-29.md)

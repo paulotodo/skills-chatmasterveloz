@@ -16,7 +16,7 @@ Pense num assistente que passa o dia inteiro no balcão: responde o que já sabe
 
 ➡️ **Ajudando o atendente na conversa.** A IA sugere a próxima resposta, melhora o texto que o atendente digitou, analisa o atendimento, resume a conversa de um período e transcreve o áudio do cliente. A sugestão vai para o campo de mensagem, para o atendente revisar e enviar; a análise e o resumo ficam como **mensagem interna**, só para a equipe.
 
-➡️ **Acompanhando o atendimento.** A IA pode dar nota aos atendimentos encerrados e escrever aulas curtas para cada atendente, e responder perguntas sobre os atendimentos com relatórios em tabela.
+➡️ **Acompanhando o atendimento.** A IA pode dar nota aos atendimentos encerrados e escrever aulas curtas para cada atendente, e responder perguntas sobre os atendimentos com relatórios em tabela. Cada resposta e cada sugestão da IA ficam registradas, com o que ela leu, as instruções que seguiu e as consultas que fez, para o administrador da empresa conferir no menu **Registro da IA**.
 
 ## O que a IA gasta
 

@@ -27,6 +27,8 @@ Ideal para:
 > ➡️ Clique em **Usar os padrões do petshop**, confira a aba e clique em **Salvar**.
 >
 > ➡️ Na aba **Atendimentos**, clique em **Novo atendimento**, preencha o tutor e o pet e clique em **Receber pet**.
+>
+> ➡️ Para marcar um horário, abra a aba **Agenda** e clique em **Novo agendamento**.
 
 ## A configuração sugerida para o petshop
 
@@ -48,6 +50,22 @@ O termo de entrada do pet sugerido: *"Declaro que o pet está com as vacinas em 
 O termo de garantia fica em branco. O nome e o **Próximo número** ficam como estavam.
 
 ⚠️ O **Usar os padrões do petshop** escreve por cima do que a aba já tinha, inclusive os termos que a empresa escreveu, e só preenche: a configuração vale depois de clicar em **Salvar**. Confira a aba antes de salvar.
+
+## As ajudas da aba Configuração no petshop
+
+Com o petshop salvo, as ajudas abaixo dos campos da aba **Configuração** também falam do pet e do tutor:
+
+🔘 **Nome do petshop:** *"Aparece para o tutor nos avisos e nos comprovantes."*
+
+🔘 **Baixa dos produtos no estoque:** com a baixa na conclusão do serviço, *"O produto sai do estoque quando o atendimento fica pronto."*
+
+🔘 **Exigir a aprovação do orçamento:** ligada, *"O banho e tosa só começa depois que o tutor aprova o orçamento."*
+
+🔘 **Exigir o pagamento para entregar:** *"O pet só pode ser marcado como entregue com o atendimento pago."*
+
+🔘 **Tutor aprova pelo link:** *"Com o orçamento enviado, o tutor aprova ou recusa na página do atendimento, sem precisar responder no WhatsApp."*, com o botão **PÁGINA DO ATENDIMENTO**.
+
+🔘 **Termo de entrada do pet:** *"Sai no comprovante que o tutor recebe ao deixar o pet."*
 
 ## O que muda de nome
 
@@ -96,7 +114,7 @@ Ao clicar em **Receber pet**, a tela avisa o código, como *"Atendimento PET-000
 
 ## A página do atendimento
 
-No topo ficam o código, a situação e os botões **Imprimir**, **Avisar o tutor** e **Editar**. **Avisar o tutor** envia de novo ao tutor o aviso da etapa em que o atendimento está.
+No topo ficam o código, a situação e os botões **Imprimir**, **Avisar o tutor** e **Editar**. **Avisar o tutor** envia de novo ao tutor o aviso da etapa em que o atendimento está. O link da página que o tutor abre aparece em *Página do atendimento:*.
 
 Abaixo, o atendimento traz o tutor, o pet, a **Avaliação do pet** e os **Produtos e serviços**. Sem nenhum item, o bloco diz *"Nenhum produto ou serviço ainda. Busque no catálogo ou lance um item avulso."*
 
@@ -118,6 +136,22 @@ O atendimento começa em **Pet recebido**, com os botões **Avaliar o pet**, **E
 
 A página do atendimento, que o tutor abre pelo link sem login, mostra no topo o **Nome do petshop** da aba **Configuração** e cumprimenta pelo nome: *"Olá, Maria! Acompanhe aqui o atendimento do seu pet."* Logo abaixo, o bloco **Pet** mostra a espécie, a raça e o nome, como *Cão · SRD · Thor*, e a situação do atendimento.
 
+## A agenda do petshop
+
+Com o petshop salvo, a aba **Agenda** também fala do pet e do tutor. A janela **Novo agendamento** traz:
+
+🔘 **Serviço:** um dos serviços do catálogo, ou *Sem serviço*.
+
+🔘 **Banhista ou tosador:** quem vai cuidar do pet, ou *Sem responsável*.
+
+🔘 **Data** e **Hora:** o horário marcado.
+
+🔘 **Tutor** e **Telefone:** quem vai trazer o pet.
+
+🔘 **Pet:** o pet que vai ser atendido.
+
+🔘 **Observação:** o recado sobre o agendamento.
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
@@ -131,3 +165,5 @@ A página do atendimento, que o tutor abre pelo link sem login, mostra no topo o
 > **O Receber pet não libera no Novo atendimento.** Falta o tutor. Escolha um **Contato** ou preencha o **Nome do tutor**, e o botão libera.
 >
 > **Posso começar o banho e tosa sem o tutor aprovar o orçamento?** Pode, com **Exigir a aprovação do orçamento** desligada, como deixa a configuração sugerida.
+>
+> **Como marco um horário de banho e tosa na Agenda do petshop?** Na aba **Agenda** do menu **Serviços**, clique em **Novo agendamento**, escolha o serviço e o **Banhista ou tosador**, preencha a data, a hora, o **Tutor**, o telefone e o **Pet** e clique em **Salvar**.

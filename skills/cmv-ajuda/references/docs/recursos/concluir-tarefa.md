@@ -34,6 +34,12 @@ Acesse o menu **Tarefas** e clique no ícone **Concluir** da tarefa.
 
 Imediatamente o título da tarefa aparecerá riscado e o painel será atualizado!
 
+## Concluir pelo Meu dia
+
+No menu **Meu dia**, cada tarefa das abas **Atrasadas**, **Hoje** e **Próximos 7 dias** tem o botão de concluir na própria linha. A tela confirma *"Tarefa concluída."*, a tarefa sai da lista do Meu dia e fica concluída também na tela de **Tarefas**.
+
+O botão de concluir só aparece no seu próprio dia. No dia de outra pessoa, que o administrador e o supervisor consultam no Meu dia, a tarefa não se conclui.
+
 ## Concluir várias tarefas de uma vez
 
 Na lista de **Tarefas**, marque a caixa **Marcar tarefa** de cada tarefa, ou **Selecionar esta página** para marcar as tarefas da página. Com a página marcada, **Selecionar todas as N tarefas do filtro** marca todas as que o filtro mostra, também nas outras páginas.

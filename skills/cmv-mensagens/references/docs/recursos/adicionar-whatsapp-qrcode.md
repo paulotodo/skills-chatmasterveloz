@@ -84,6 +84,8 @@ São os textos automáticos enviados por esta conexão e a regra da despedida. O
 
 🔘 **Setor padrão para grupos:** fica logo abaixo de **Setores**. É o Setor em que os atendimentos de grupo desta conexão entram, em **Aguardando**. Nas palavras da tela: *"Os atendimentos em grupo desta conexão entram em Aguardando neste setor — os novos, os que voltam a falar e os que estão sem setor. Vazio: os grupos seguem como hoje."* Com **Nenhum (como hoje)**, a conexão não define um Setor para os grupos.
 
+⚠️ Ligar o campo não muda na hora os grupos que já esperam sem Setor: cada um entra no Setor escolhido quando o grupo volta a falar, no mesmo atendimento.
+
 🔘 **Após** e **Mover:** transferem para outro Setor o cliente que ficou esperando tempo demais. O **Após** vai até quarenta minutos.
 
 🔘 **Inatividade** e **Inatividade Sem Setor:** encerram sozinhos o atendimento em que o cliente parou de responder. Contam de cinco em cinco minutos até seiscentos, e depois passam a dias, até dez.

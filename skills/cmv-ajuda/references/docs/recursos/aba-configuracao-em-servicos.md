@@ -96,6 +96,24 @@ No tipo **Gráfica, comunicação visual e personalizados**, os campos desta aba
 
 As regras passam a falar da produção: **Exigir a aprovação do orçamento** diz *"A produção só começa depois que o cliente aprova o orçamento."*, e **Exigir o pagamento para entregar**, *"O pedido só pode ser marcado como entregue depois de pago."* A ajuda de **Cliente aprova pelo link** fala do pedido: *"Com o orçamento enviado, o cliente aprova ou recusa na página do pedido, sem precisar responder no WhatsApp."* Os outros campos seguem com o mesmo nome.
 
+## Os nomes no tipo Petshop
+
+No tipo **Petshop, banho e tosa**, os campos desta aba levam os nomes do petshop:
+
+🔘 **Nome do petshop:** no lugar de **Nome da assistência**.
+
+🔘 **Prefixo do atendimento:** no lugar de **Prefixo da OS**.
+
+🔘 **Baixa dos produtos no estoque:** no lugar de **Baixa das peças no estoque**.
+
+🔘 **Tutor aprova pelo link:** no lugar de **Cliente aprova pelo link**.
+
+🔘 **Espécies atendidas:** no lugar de **Tipos de equipamento**, uma por linha, como *Cão* e *Gato*. Nas palavras da tela, elas *"Aparecem como sugestão ao receber o pet."*
+
+🔘 **Termo de entrada do pet:** no lugar de **Termo de entrada**: o texto do comprovante que o tutor recebe ao deixar o pet.
+
+Os outros campos seguem com o mesmo nome.
+
 ## Quando o Salvar é recusado
 
 ➡️ *"O prefixo da OS aceita até 10 letras, números ou hífen."*
@@ -114,7 +132,7 @@ As regras passam a falar da produção: **Exigir a aprovação do orçamento** d
 >
 > **Onde o cliente vê o Nome da assistência?** Nos avisos, nos comprovantes impressos e no topo da página da ordem de serviço que ele abre pelo link.
 >
-> **Escolhi Gráfica no Tipo de negócio e a tela continua falando de ordem de serviço.** Os nomes só mudam depois de salvar: clique em **Salvar** na aba **Configuração**, e as abas, os campos e os botões passam a falar de pedido.
+> **Escolhi Gráfica ou Petshop no Tipo de negócio e a tela continua falando de ordem de serviço.** Os nomes só mudam depois de salvar: clique em **Salvar** na aba **Configuração**, e as abas, os campos e os botões passam a falar de pedido, na gráfica, ou do atendimento do pet, no petshop.
 >
 > **Trocar o Tipo de negócio apaga a configuração ou as ordens de serviço?** Não. O nome, o prefixo, a numeração e as regras continuam como estavam, e as ordens já abertas seguem na lista, com os nomes do tipo escolhido. O pedido da gráfica visto no tipo da assistência mostra as especificações dentro do bloco **Equipamento**. O que troca a configuração é o botão dos padrões, no petshop e nas balanças: ele escreve o prefixo, as regras e os termos da configuração sugerida por cima dos que estavam na aba.
 >

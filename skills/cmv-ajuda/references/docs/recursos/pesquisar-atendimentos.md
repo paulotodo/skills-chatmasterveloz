@@ -6,13 +6,17 @@
 
 ---
 
-🧩 A tela **Atendimentos**, aberta pelo menu **Pesquisar**, encontra qualquer atendimento já feito — por atendente, conexão, setor, tag, contato, protocolo, período ou por um texto da conversa — e mostra, para cada um, os tempos, as transferências, a avaliação, o motivo de encerramento e o valor da venda.
+🧩 A tela **Atendimentos**, aberta pelo menu **Pesquisar**, encontra qualquer atendimento já feito — por atendente, conexão, setor, tag, contato, protocolo, período ou por um texto da conversa — e mostra, para cada um, os tempos, as transferências, a avaliação, o motivo de encerramento, o valor da venda e a venda perdida, com o motivo. Quem atende vê os atendimentos em que atendeu.
 
 Ideal para:
 
 ☑️ **Achar uma conversa antiga** pelo protocolo ou por uma frase que o cliente escreveu.
 
 ☑️ **Conferir as vendas do encerramento:** quanto cada atendimento vendeu e o total do período.
+
+☑️ **Motivos de venda perdida:** quantas vendas se perderam no período, quanto valiam e os motivos mais citados.
+
+☑️ **Marcação em lote:** aplica as mesmas tags em todos os atendimentos que a busca encontrou.
 
 > **[RESUMO]**
 >
@@ -27,6 +31,8 @@ Ideal para:
 > ➡️ Para levar o resultado para uma planilha, use **Download dos Resultados**.
 >
 > ➡️ Para o PDF de toda a conversa com um contato, clique em **Ver relatório** na linha do atendimento.
+>
+> ➡️ Para colocar as mesmas tags em vários atendimentos, marque as caixas das linhas e clique em **ADICIONAR TAGS**.
 
 ## Os filtros
 
@@ -50,7 +56,7 @@ Ideal para:
 
 🔘 **Encerramento:** o motivo de encerramento.
 
-🔘 **Texto na mensagem:** procura um texto dentro das conversas.
+🔘 **Texto na mensagem:** procura um texto dentro das conversas. Preencha antes a **Data Inicial** e a **Data Final**: sem o período, a busca por texto não traz resultado.
 
 Os filtros em uso aparecem acima do resultado, e **Limpar filtros** tira todos de uma vez.
 
@@ -60,13 +66,39 @@ Os filtros em uso aparecem acima do resultado, e **Limpar filtros** tira todos d
 
 🔘 **A tabela:** o protocolo (com Receptivo ou Ativo), o número do atendimento, o contato, a conexão, o atendente, as datas de criação, início e fim, os tempos de espera e de atendimento, o setor inicial, as transferências, as tags, a avaliação, o motivo de encerramento e o valor.
 
-🔘 **Ações:** **Ver relatório**, que abre o relatório do atendimento com os botões de PDF, e **Ver atendimento**.
+🔘 **Ações:** **Ver relatório**, que abre o relatório do atendimento com os botões de PDF, e **Ver atendimento**, que abre a conversa numa nova aba do navegador, com o botão **REABRIR** quando o atendimento está encerrado.
 
 🔘 **Rodapé de vendas:** a quantidade de atendimentos e de vendas encontrados e o *Total no filtro*, a soma dos valores registrados ao encerrar.
+
+🔘 **Vendas perdidas no rodapé:** quando o resultado tem venda perdida, uma segunda linha conta as vendas perdidas, o valor somado delas e os motivos, com quantas vezes cada um apareceu — como *"3 vendas perdidas (R$ 150,00) · Motivos: Preço alto (2), Sem motivo (1)"*. O valor das vendas perdidas não entra no *Total no filtro*.
+
+🔘 **Venda perdida na coluna Valor:** o atendimento encerrado com uma tag de venda perdida mostra, abaixo do valor, *Venda perdida* e o motivo, como *"Venda perdida · Preço alto"*; registrada sem motivo, só *Venda perdida*.
+
+⚠️ Para o atendente, a pesquisa mostra os atendimentos sem as colunas **Avaliação**, **Motivo de encerramento** e **Valor**, sem o rodapé de vendas e sem o **Download dos Resultados**.
 
 ⚠️ A coluna **Atendente** mostra quem atendeu o protocolo. A venda registrada no encerramento fica com quem estava com o atendimento na hora de encerrar — depois de uma transferência, podem ser pessoas diferentes.
 
 ⚠️ Setor apagado aparece como *SETOR EXCLUÍDO*. Com a tag de encerramento apagada, a coluna do motivo fica vazia, mas o valor da venda continua.
+
+## Tags em vários atendimentos de uma vez
+
+O resultado da pesquisa aplica as mesmas tags em vários atendimentos numa ação só: depois da busca, marque os atendimentos e escolha as tags. Vale para atendimentos encerrados e para os que estão aguardando.
+
+🔘 **Caixas de seleção:** cada linha da tabela tem uma caixa para marcar o atendimento, e a caixa **Selecionar todos desta página**, no cabeçalho da tabela, marca a página inteira.
+
+🔘 **SELECIONAR TODOS OS RESULTADOS DA BUSCA:** aparece quando a página inteira está marcada e a busca tem mais resultados do que a página. Marca todos os resultados da busca, e não só os da página.
+
+🔘 **Barra de seleção:** aparece com o primeiro atendimento marcado e mostra quantos estão selecionados, com **LIMPAR SELEÇÃO**, que desmarca todos, e **ADICIONAR TAGS**, que abre a janela das tags. A seleção continua marcada depois de fechar a janela.
+
+🔘 **Janela Adicionar tags:** no campo **Tags**, escolha uma ou mais tags e clique em **ADICIONAR**. As tags escolhidas entram em todos os atendimentos selecionados; as que cada atendimento já tem continuam, e nenhuma é retirada.
+
+🔘 **Andamento:** enquanto aplica, a janela mostra *"Adicionando…"* com a contagem e uma barra de progresso, e pede *"Mantenha esta janela aberta até terminar."* A contagem soma cada tag em cada atendimento: 5 atendimentos com 2 tags dão 10.
+
+🔘 **PARAR:** interrompe a aplicação no meio. O que já estava sendo aplicado termina, e a janela diz quantas tags entraram, como *"Interrompido: 8 de 10 adicionadas antes de parar."*
+
+🔘 **Resultado:** ao terminar, a janela mostra quantas tags entraram, como *"Pronto: 10 de 10 adicionadas."* Quando um atendimento não recebe a tag — por exemplo, porque foi apagado depois da busca —, a janela lista em vermelho *"Não foi possível adicionar em:"*, com o número do atendimento de cada um.
+
+⚠️ As caixas de seleção aparecem para o administrador, para o supervisor e para o atendente com a permissão **Pode Atribuir Tag no Atendimento** ligada no usuário dele. Sem a permissão, a pesquisa funciona igual, sem as caixas.
 
 ## PDF de toda a conversa com o contato
 
@@ -86,7 +118,7 @@ Os filtros em uso aparecem acima do resultado, e **Limpar filtros** tira todos d
 
 ## Download dos Resultados
 
-🔘 **Atendimentos:** baixa uma planilha com uma linha por atendimento encontrado — protocolo, origem, contato, número, conexão, atendente, datas, tempos, setores, transferências, avaliação, motivo de encerramento, tags, interações e valor.
+🔘 **Atendimentos:** baixa uma planilha com uma linha por atendimento encontrado — protocolo, origem, contato, número, conexão, atendente, datas, tempos, setores, transferências, avaliação, motivo de encerramento, tags, interações, valor e o **Motivo da perda** da venda perdida, que vem como *-* quando ela foi registrada sem motivo.
 
 🔘 **Avaliações:** baixa uma planilha com o número de cada atendimento e a nota da avaliação.
 
@@ -97,6 +129,10 @@ A planilha de **Atendimentos** é sempre do período que está na tabela. Mudou 
 > #### Dúvidas Comuns
 >
 > **Como acho uma conversa sem saber o protocolo?** Use **Texto na mensagem** com uma frase que o cliente escreveu, junto com o período.
+>
+> **Preciso achar um atendimento agora, sem montar filtro. Tem um jeito mais rápido?** A busca rápida, aberta de qualquer tela pelo atalho **Ctrl+K** (no Mac, **Command K**), acha o atendimento pelo nome ou pelo número do contato, pelo protocolo ou pelo número do atendimento. A pesquisa de atendimentos serve para filtrar por período, atendente, Setor, tag ou texto da conversa. Para quem atende, a busca rápida mostra os atendimentos que a pessoa pode ver na lista — os que estão com ela e os que aguardam nos Setores dela — e os contatos; o atendimento já encerrado se acha nesta tela.
+>
+> **Onde vejo por que as vendas se perderam?** No rodapé de vendas da pesquisa: com venda perdida no resultado, ele conta as vendas perdidas, o valor somado e os motivos mais citados. A planilha de **Atendimentos** traz a coluna **Motivo da perda**. A venda perdida vem do encerramento com uma tag marcada como **Registrar como venda perdida**.
 >
 > **Por que o total de vendas da pesquisa é diferente do Relatório de vendas?** A pesquisa soma os valores registrados ao **encerrar atendimentos**; o Relatório de vendas soma as **oportunidades ganhas** do CRM.
 >
@@ -117,3 +153,9 @@ A planilha de **Atendimentos** é sempre do período que está na tabela. Mudou 
 > **No PDF de toda a conversa com o contato, o mesmo atendimento aparece mais de uma vez. Por quê?** O PDF segue a ordem de tempo das mensagens. Quando a conversa voltou a um atendimento antigo depois de outros, o cabeçalho dele, com a data e o número do protocolo, aparece de novo nesse ponto.
 >
 > **O número no cabeçalho de cada atendimento do PDF é o protocolo?** Sim. O **EXPORTAR PDF** e o **PDF DE TODA A CONVERSA COM O CONTATO** mostram o mesmo número para o mesmo atendimento: o do protocolo.
+>
+> **Como coloco a mesma tag em vários atendimentos de uma vez?** No menu **Pesquisar**, faça a busca, marque os atendimentos pelas caixas de cada linha (ou **Selecionar todos desta página**), clique em **ADICIONAR TAGS** na barra de seleção, escolha as tags e clique em **ADICIONAR**.
+>
+> **Adicionar tags em vários atendimentos tira as tags que eles já têm?** Não. As tags escolhidas entram em todos os atendimentos selecionados, e as que cada um já tinha continuam.
+>
+> **Por que não aparecem as caixas para marcar os atendimentos na pesquisa?** As caixas só aparecem para quem pode atribuir tag. O atendente precisa da permissão **Pode Atribuir Tag no Atendimento** ligada no usuário dele, no menu **Equipe  ›  editar o usuário  ›  aba Permissões** — peça ao administrador.

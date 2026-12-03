@@ -1,4 +1,4 @@
-# Índice — Trilhas (19 artigos)
+# Índice — Trilhas (28 artigos)
 
 Na ordem e na hierarquia do menu do site.
 
@@ -12,6 +12,15 @@ Na ordem e na hierarquia do menu do site.
   - [Ajustes do Primeiro Dia](trilhas/ajustes-do-primeiro-dia.md)
   - [Teste o Atendimento como Cliente](trilhas/teste-o-atendimento-como-cliente.md)
   - [Seu Primeiro Atendimento do Começo ao Fim](trilhas/seu-primeiro-atendimento-do-comeco-ao-fim.md)
+- [O Dia a Dia de Quem Atende](trilhas/o-dia-a-dia-de-quem-atende.md)
+  - [Responda em Segundos o que Todo Cliente Pergunta](trilhas/responda-em-segundos-o-que-todo-cliente-pergunta.md)
+  - [Mande Arquivo, Áudio e Responda no Ponto Certo](trilhas/mande-arquivo-audio-e-responda-no-ponto-certo.md)
+  - [Combine com a Equipe sem o Cliente Ver](trilhas/combine-com-a-equipe-sem-o-cliente-ver.md)
+  - [Guarde o que Precisa Lembrar do Cliente](trilhas/guarde-o-que-precisa-lembrar-do-cliente.md)
+  - [Etiquete a Conversa para Achar Depois](trilhas/etiquete-a-conversa-para-achar-depois.md)
+  - [Deixe uma Mensagem Pronta para Enviar Depois](trilhas/deixe-uma-mensagem-pronta-para-enviar-depois.md)
+  - [Encerre e Encontre de Novo quando Precisar](trilhas/encerre-e-encontre-de-novo-quando-precisar.md)
+  - [Teste o Seu Dia de Atendimento](trilhas/teste-o-seu-dia-de-atendimento.md)
 - [A cobrança do WhatsApp Oficial mudou](trilhas/a-cobranca-do-whatsapp-oficial-mudou.md)
   - [Medir quanto você já enviou no mês](trilhas/medir-quanto-voce-ja-enviou-no-mes.md)
   - [Juntar as mensagens do atendente em uma só](trilhas/juntar-as-mensagens-do-atendente-em-uma-so.md)

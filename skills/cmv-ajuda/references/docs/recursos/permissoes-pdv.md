@@ -66,6 +66,16 @@ O **Custo** do produto aparece só para administrador e supervisor, no cadastro 
 
 ➡️ O supervisor ou o administrador abre o rascunho no menu **PDV  ›  Pedidos** e confirma.
 
+## Cancelar com o código de quem autoriza
+
+➡️ Na aba **Permissões** do cadastro de cada pessoa, no menu **Equipe**, a opção **Pode cancelar pedidos do PDV** decide se ela cancela um pedido sozinha. Vale para o próprio pedido, o **Painel de pedidos** — inclusive o **Recusar** de um pedido novo — e o item tirado da conta da mesa.
+
+➡️ Com **Não**, ao cancelar ou recusar um pedido, abre a janela de autorização: em **Quem autoriza**, escolha quem vai liberar o cancelamento; essa pessoa digita o código dela e clica em **Autorizar e cancelar**, e o pedido é cancelado ali mesmo. **Voltar** fecha a janela sem cancelar.
+
+➡️ Quem autoriza pode ser qualquer pessoa da equipe — administrador, supervisor ou atendente — que tenha o **Código de quem autoriza** gravado na aba **Geral** do cadastro e **Pode cancelar pedidos do PDV** em **Sim**. Sem ninguém assim, a janela avisa *"Ninguém pode autorizar ainda: o administrador precisa dar a permissão de cancelar a alguém que tenha um código de autorização gravado no cadastro."*
+
+➡️ O pedido cancelado com a autorização mostra quem cancelou e quem autorizou, como *"Cancelado por Ana · Autorizado por Carla — Cliente desistiu"*.
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
@@ -73,6 +83,10 @@ O **Custo** do produto aparece só para administrador e supervisor, no cadastro 
 > **O atendente não vê os pedidos dos colegas na lista Pedidos.** É o esperado: o atendente vê só os pedidos que ele vendeu. Administrador e supervisor veem todos.
 >
 > **O atendente não encontra o botão Estornar.** Estornar um pagamento é do administrador e do supervisor. O atendente cancela um pedido só enquanto ele não tem pagamento.
+>
+> **O atendente vai cancelar ou recusar um pedido e a plataforma pede um código.** **Pode cancelar pedidos do PDV** está em **Não** no cadastro dele, na aba **Permissões**. Quem autoriza digita o código ali mesmo, na janela de autorização; com **Sim**, o atendente volta a cancelar sozinho.
+>
+> **Só o supervisor pode autorizar o cancelamento de um pedido?** Não. Autoriza qualquer pessoa da equipe — administrador, supervisor ou atendente — com o **Código de quem autoriza** gravado na aba **Geral** e **Pode cancelar pedidos do PDV** em **Sim**. São essas pessoas que aparecem em **Quem autoriza**.
 >
 > **O atendente não consegue ligar o Aceitar pedidos automaticamente, nem o Mandar direto para a produção os pedidos das mesas, no Painel de pedidos.** É o esperado: para o atendente as opções do aceite automático ficam desativadas, com o aviso *"Só a gestão (administrador ou supervisor) muda esta opção."* Ele continua aceitando e recusando cada pedido novo pelo card.
 >

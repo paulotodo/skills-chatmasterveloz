@@ -16,7 +16,7 @@ Ideal para:
 
 ☑️ **Páginas por campanha ou unidade:** Separa cada divulgação numa página própria, com o próprio endereço e os próprios botões.
 
-☑️ **Medição da divulgação:** Mostra os toques de cada botão e quantos viraram conversa.
+☑️ **Medição da divulgação:** Mostra quem abriu a página, de onde veio, os toques de cada botão e quantos viraram conversa.
 
 ☑️ **Integração com outros sistemas:** Avisa por webhook cada toque num botão e cada vez que a página é salva.
 
@@ -95,32 +95,6 @@ Cada tipo de botão leva a um destino:
 ➡️ **WebChat:** abre o chat do site ali mesmo, na página, pela **Conexão de WebChat** escolhida. O contato chega com a origem do botão.
 
 ➡️ **Página:** leva a outra página ou subpágina do **Link na Bio**, escolhida em **Leva para a página**, na mesma aba. O botão só aparece com a página de destino no ar. Sem outra página criada, a tela pede *"Crie outra página para usar este botão."*
-
-## Como saber que a conversa veio do Link na Bio
-
-Quando a conversa começa por um botão do **Link na Bio**, o painel do contato mostra o card **Veio do Link na Bio**, com o botão tocado, a data do toque e as marcações de campanha, quando houver.
-
-Na conversa aberta pelo botão **WebChat**, a **nota interna** do atendimento também registra a origem e a página de onde o contato veio.
-
-## Os toques do Link na Bio
-
-No fim da tela, **Toques nos últimos 30 dias** mostra o total e uma tabela por botão:
-
-🔘 **Texto do botão:** o nome do botão.
-
-🔘 **Página:** a página onde o botão está.
-
-🔘 **Toques:** quantas vezes o botão foi tocado.
-
-🔘 **Viraram conversa:** quantos toques daquele botão viraram conversa.
-
-Enquanto ninguém tocar em nada, a tela mostra *"Nenhum toque ainda."*
-
-## O Link na Bio no Pixel da Meta e no Google Analytics
-
-O Link na Bio pode ser medido no Pixel da Meta e no Google Analytics 4. Os dois ficam no menu **Configurações  ›  Opções  ›  Integrações e segurança**, nas seções **Pixel da Meta** e **Google Analytics nas páginas externas**, cada uma com a sua lista de páginas: **Páginas que rastreiam**, no Pixel, e **Páginas que medem**, no Google Analytics. Com o **Link na Bio** desmarcado numa lista, o Link na Bio fica fora daquela medição.
-
-Cada visita à página do Link na Bio conta no Pixel como *PageView* e no Google Analytics como *page_view*. Cada toque num botão conta como contato: no Pixel, *Lead*, e no Google Analytics, *generate_lead*, com o texto do botão.
 
 ## Cores, fonte e botões
 
@@ -214,6 +188,10 @@ O evento `link-na-bio-atualizado` é enviado a cada **Salvar**:
 
 Os dois eventos trazem também `companyId`, o número da empresa, `enviadoEm`, a data e a hora do envio, e `backendURL`, o endereço do servidor da plataforma.
 
+## Próximo Passo
+
+🧭 Acompanhe quem abriu a página, de onde veio, em que botão tocou e quantos viraram conversa no painel **Métricas da página**, no menu **Link na Bio**.
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
@@ -229,8 +207,6 @@ Os dois eventos trazem também `companyId`, o número da empresa, `enviadoEm`, a
 > **Troquei o Endereço da página do Link na Bio. O endereço antigo continua abrindo?** Não. O endereço antigo sai do ar na hora, e os toques continuam nos botões.
 >
 > **Tirar o Link na Bio do ar apaga os toques?** Não. Quando **Página no ar** é ligada de novo, a página volta com os mesmos toques.
->
-> **Os toques nos botões do Link na Bio aparecem no Pixel da Meta?** Aparecem, com o **Link na Bio** marcado em **Páginas que rastreiam**: cada toque conta como *Lead*, com o texto do botão. No Google Analytics, com o **Link na Bio** marcado em **Páginas que medem**, o mesmo toque conta como *generate_lead*.
 >
 > **Como mudo as cores e a fonte da página do Link na Bio sem escrever código?** Na seção **Cores, fonte e botões**, escolha um **Tema** e ajuste as cores, a fonte e a forma dos botões; a prévia mostra o resultado, e o **Salvar** publica.
 >

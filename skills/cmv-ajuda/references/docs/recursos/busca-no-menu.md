@@ -32,9 +32,9 @@ Ideal para:
 
 🔘 **Itens de submenu:** a busca traz também os itens que ficam dentro de um grupo do menu, mesmo com o grupo fechado.
 
-🔘 **Registros do sistema:** abaixo dos itens do menu, a busca mostra os registros que combinam com o que foi digitado, como atendimentos, contatos e tarefas, e o botão **Ver todos os resultados**, que abre a janela da busca.
+🔘 **Registros do sistema:** abaixo dos itens do menu, a busca mostra os registros que combinam com o que foi digitado, como atendimentos, contatos e tarefas, e o botão **Ver todos os resultados**, que abre a janela da **Busca Global** (**Ctrl+K**). Os registros seguem o que cada pessoa pode ver nas telas: o atendente, por exemplo, encontra os atendimentos que aguardam nos Setores dele, e quem não pode abrir a tela Contatos não vê contatos.
 
-🔘 **Enter:** abre o primeiro item encontrado. Digitar *respostas* e apertar **Enter**, por exemplo, abre as **Respostas Rápidas**. Quando nenhum item do menu combina com o que foi digitado, o **Enter** abre a janela da busca já com o termo, para procurar nos registros do sistema.
+🔘 **Enter:** abre o primeiro item encontrado. Digitar *respostas* e apertar **Enter**, por exemplo, abre as **Respostas Rápidas**. Quando nenhum item do menu combina com o que foi digitado, o **Enter** abre a janela da **Busca Global** já com o termo, para procurar nos registros do sistema.
 
 🔘 **Limpar a busca:** com texto no campo, aparece um **X** (*Limpar a busca*) que apaga o que foi digitado e volta o menu inteiro. A tecla **Esc** faz o mesmo.
 
@@ -54,4 +54,6 @@ Ideal para:
 >
 > **A Busca no Menu encontra uma tela por uma palavra que não está no nome dela?** Pode encontrar. A busca procura também na descrição de cada item do menu, e não só no nome.
 >
-> **Apertei Enter na Busca no Menu e abriu uma janela de busca. Por quê?** Nenhum item do menu combinava com o que foi digitado, e o **Enter** abriu a janela da busca já com o termo, para procurar nos registros do sistema.
+> **Apertei Enter na Busca no Menu e abriu uma janela de busca. Por quê?** Nenhum item do menu combinava com o que foi digitado, e o **Enter** abriu a janela da **Busca Global** já com o termo, para procurar nos registros do sistema.
+>
+> **A Busca no Menu mostra os mesmos registros para todo mundo?** Não. Abaixo dos itens do menu, os registros seguem o que cada pessoa pode ver nas telas: o atendente encontra os atendimentos que aguardam nos Setores dele, e quem não pode abrir a tela Contatos não vê contatos.

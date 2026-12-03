@@ -1,4 +1,4 @@
-<!-- gerado por _gerar.py · fonte: bundle WS-30.325.0 -->
+<!-- gerado por _gerar.py · fonte: bundle WS-30.339.0 -->
 
 # Rotas (URLs) do frontend (166)
 

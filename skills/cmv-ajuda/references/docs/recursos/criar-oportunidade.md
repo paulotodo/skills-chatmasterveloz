@@ -26,7 +26,7 @@ O botão **Nova oportunidade** abre a janela **Adicionar Oportunidade**, no Boar
 
 🔘 **Nome da oportunidade (opcional):** o primeiro campo. Nas palavras da tela: *"Ajuda a diferenciar várias oportunidades do mesmo contato. Sem nome, aparece o nome do contato."* O nome aparece no card do Board, na busca do Board, no Relatório de vendas e no PDF da proposta, na linha **Oportunidade:**.
 
-🔘 **Contato:** o cliente da negociação, buscado pelo nome. Se ele ainda não está cadastrado, digite o nome ou o telefone e escolha *Cadastrar "…" como novo contato*: abre o cadastro do contato já com o que você digitou, e ele volta escolhido na oportunidade. Depois de salvar a oportunidade, o contato não muda mais.
+🔘 **Contato:** o cliente da negociação, buscado pelo nome. Se ele ainda não está cadastrado, digite o nome ou o telefone e escolha *Cadastrar "…" como novo contato*: abre o cadastro do contato já com o que você digitou, e ele volta escolhido na oportunidade. Na oportunidade já salva, o campo **Contato** fica travado, com a ajuda *"Para trocar, use Alterar contato no alto da janela."* — o contato se troca pelo **Alterar contato**, no alto da oportunidade.
 
 🔘 **Tags CRM:** etiquetas do tipo CRM para classificar a oportunidade. O campo fica logo abaixo do Contato, sem título, com o texto *Tags CRM*.
 
@@ -60,11 +60,21 @@ O botão **Nova oportunidade** abre a janela **Adicionar Oportunidade**, no Boar
 
 A janela continua aberta, já na aba **Atividades**, para agendar o próximo passo com o cliente.
 
-Aberta a partir do Board, a oportunidade mostra no topo o **contato** com o telefone e a **conexão** da conversa ligada a ela — ou *Sem conversa vinculada*. Ao lado da conexão fica o **Alterar conexão**.
+Aberta a partir do Board, a oportunidade mostra no topo o **contato** com o telefone e a **conexão** da conversa ligada a ela — ou *Sem conversa vinculada*. Ao lado do contato fica o **Alterar contato**, e ao lado da conexão, o **Alterar conexão**.
 
 Para alterar uma oportunidade, abra o card, mude o que precisar e clique em **Salvar**. Na oportunidade que já existe, a tela confirma *"Oportunidade salva com sucesso."* e a janela se fecha. A janela também fecha pelo **X**, no alto, ou pela tecla **Esc**.
 
 Com alguma mudança ainda não salva, o **X** e o **Esc** perguntam antes de fechar: *"Descartar as alterações?"* — *"O que você mudou nesta oportunidade ainda não foi salvo. Fechar mesmo assim?"*. **Cancelar** volta para a oportunidade com o que você digitou; **OK** fecha a janela e descarta a mudança. Sem mudança, a janela fecha direto.
+
+### Trocar o contato da oportunidade
+
+A negociação passou para outra pessoa da empresa do cliente? A oportunidade troca de contato sem perder nada. Abra a oportunidade e clique em **Alterar contato**, no quadro do topo da aba **Dados Gerais**.
+
+🔘 **Novo contato:** busca os contatos da empresa pelo nome. A lista não traz o contato atual; sem resultado, aparece *"Nenhum contato encontrado"*. Escolha o novo e clique em **Trocar**, que só fica disponível depois da escolha; **Cancelar** volta sem mudar nada.
+
+A tela confirma *"Contato alterado: a oportunidade segue com o novo contato, com tudo o que tinha."* A etapa, o valor, o responsável, os produtos, as informações adicionais, os campos livres, os comentários e as atividades continuam na oportunidade, e o topo passa a mostrar o contato novo com o telefone. O histórico da oportunidade registra **Mudou de contato**, com o contato de antes e o novo.
+
+Quando a oportunidade está ligada a uma conversa de WhatsApp, ela passa para a conversa do contato novo na mesma conexão: a que ele já tem ali ou, se ele ainda não tem nenhuma, um atendimento novo, já encerrado e sem nenhuma mensagem. Nada é enviado ao cliente na troca, e a conversa do contato antigo continua como estava.
 
 ### Trocar a conexão da oportunidade
 
@@ -90,7 +100,7 @@ Na troca de funil, a oportunidade mantém o nome, o valor, o contato, o respons�
 >
 > **Posso trocar o WhatsApp de uma oportunidade já criada?** Pode. Abra a oportunidade, clique em **Alterar conexão**, escolha a **Nova conexão** e clique em **Trocar**: a oportunidade segue pelo novo número, com tudo o que tinha, e o histórico registra **Mudou de conexão**.
 >
-> **Posso trocar o contato de uma oportunidade?** Não. O contato fica fixo depois de salvar; nas palavras da tela, *"O contato é definido na criação e não muda depois."* Para mudar, crie outra oportunidade e exclua a antiga.
+> **Posso trocar o contato de uma oportunidade já criada?** Pode. Abra a oportunidade, clique em **Alterar contato**, escolha o **Novo contato** e clique em **Trocar**: a oportunidade segue com a etapa, o valor, os produtos, os comentários e as atividades, e o histórico registra **Mudou de contato**.
 >
 > **Deixei o Responsável em branco. Com quem fica a oportunidade?** Com quem a criou.
 >

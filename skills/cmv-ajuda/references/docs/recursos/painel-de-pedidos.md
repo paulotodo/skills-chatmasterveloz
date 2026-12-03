@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id vJOH3dJO1gdH0jqTjFxT7h2BW0Dcaju1jlDJHY8pcasagEFAS, tipo v]  
+
 🧩 A cozinha precisa saber o que entrou, o que está no fogo e o que já pode sair. O **Painel de pedidos** mostra os pedidos em andamento numa coluna por etapa: cada pedido novo é aceito ou recusado, e depois avança com um toque, até o entregue.
 
 > **[RESUMO]**
@@ -21,10 +23,6 @@
 > ➡️ Para cancelar um pedido já aceito, clique em **Cancelar pedido**, no card, e escolha o motivo.
 >
 > ➡️ Para deixar o painel numa TV ou num tablet da cozinha, clique em **Modo TV**.
-
-## Vídeo Tutorial
-
-[Vídeo Voomly — id vJOH3dJO1gdH0jqTjFxT7h2BW0Dcaju1jlDJHY8pcasagEFAS, tipo v]  
 
 ## As colunas
 
@@ -46,7 +44,7 @@ Todo pedido que chega entra em **Novo** com dois botões.
 
 🔘 **Aceitar:** leva o pedido para **Em preparo**.
 
-🔘 **Recusar:** abre a janela *"Recusar o pedido #38?"*, que avisa: *"O pedido será cancelado e sairá do painel. O que foi baixado do estoque volta, e o link de pagamento em aberto deixa de valer."* Escolha o **Motivo (obrigatório)**, o mesmo do **Cancelar pedido**, e clique em **Recusar**; com **Voltar**, nada muda.
+🔘 **Recusar:** abre a janela *"Recusar o pedido #38?"*, que avisa: *"O pedido será cancelado e sairá do painel. O que foi baixado do estoque volta, e o link de pagamento em aberto deixa de valer."* Escolha o **Motivo (obrigatório)**, o mesmo do **Cancelar pedido**, e clique em **Recusar**; com **Voltar**, nada muda. Quem tem **Pode cancelar pedidos do PDV** em **Não** passa pela mesma autorização do **Cancelar pedido**: o **Recusar** só cancela depois do código de quem autoriza.
 
 🔘 **Aceitar pedidos automaticamente:** a opção fica no topo do painel. Ligada, todo pedido que chega vai direto para **Em preparo**, sem esperar o **Aceitar**; os agendados, quando chegam perto da hora. A tela confirma com *"Aceite automático ligado."* e *"Aceite automático desligado."*
 
@@ -78,7 +76,13 @@ Depois de aceito, o pedido em **Em preparo**, **Pronto** ou **Saiu** é cancelad
 
 🔘 **Pedido pago:** a janela avisa *"Este pedido tem R$ 80,00 pago. Estorne o pagamento antes de cancelar (em Pedidos, no pedido) — vale também para o que foi pago pelo link."*, e o motivo e o **Confirmar** ficam desativados. Feito o estorno, o pedido pode ser cancelado.
 
-O pedido cancelado ou recusado sai do **Painel de pedidos** e guarda o motivo e quem cancelou, que aparecem na janela do pedido, nos pedidos do contato na conversa e no Relatório do PDV.
+🔘 **Quem não pode cancelar sozinho:** com **Pode cancelar pedidos do PDV** em **Não**, na aba **Permissões** do cadastro, o **Confirmar** do **Cancelar pedido** e o **Recusar** do pedido em **Novo** abrem a janela **Autorização do supervisor**, que pede o código de outra pessoa da equipe. Quem autoriza escolhe o nome em **Quem autoriza** — com uma pessoa só, ela já vem escolhida — e digita o código dela; o motivo é o que já foi escolhido no painel. **Autorizar e cancelar** cancela o pedido. **Voltar** fecha a janela, e o pedido continua onde estava; código errado também não cancela, e a janela avisa que o código está incorreto.
+
+◽ Em **Quem autoriza** aparece qualquer pessoa da equipe com o **Código de quem autoriza** gravado na aba **Geral** do cadastro e **Pode cancelar pedidos do PDV** em **Sim** — administrador, supervisor ou atendente.
+
+⚠️ Depois de cinco códigos errados seguidos, o código de quem autoriza fica bloqueado por 15 minutos, com o aviso *"Código bloqueado por 15 minutos após várias tentativas erradas."* — nem o código certo passa. Outra pessoa que pode autorizar libera o cancelamento normalmente.
+
+O pedido cancelado ou recusado sai do **Painel de pedidos** e guarda o motivo e quem cancelou, que aparecem na janela do pedido, nos pedidos do contato na conversa e no Relatório do PDV. No cancelamento autorizado, a janela do pedido mostra também quem autorizou, como *"Cancelado por Ana · Autorizado por Carla — Cliente desistiu"*.
 
 ## Ver e imprimir o pedido
 
@@ -119,6 +123,10 @@ A largura da bobina e quantas vias da cozinha e do cliente são impressas ficam 
 > **O que a confirmação do Recusar avisa sobre o estoque e o pagamento?** Que o que foi baixado do estoque volta e que o link de pagamento em aberto deixa de valer. O pedido recusado é cancelado e sai do **Painel de pedidos**.
 >
 > **Por que o Confirmar do Cancelar pedido fica desativado no Painel de pedidos?** Falta o motivo: escolha um na lista ou, em **Outro**, escreva o motivo. No pedido pago, o cancelamento espera o estorno, feito no próprio pedido, no menu **PDV  ›  Pedidos**.
+>
+> **Cancelei ou recusei um pedido no Painel de pedidos e abriu a janela Autorização do supervisor.** **Pode cancelar pedidos do PDV** está em **Não** no seu cadastro. A pessoa que autoriza escolhe o nome dela em **Quem autoriza** e digita o código: o pedido é cancelado com o motivo que você escolheu.
+>
+> **Só o supervisor pode autorizar o cancelamento no Painel de pedidos?** Não. Em **Quem autoriza** aparece qualquer pessoa da equipe com o **Código de quem autoriza** gravado no cadastro e **Pode cancelar pedidos do PDV** em **Sim**, seja administrador, supervisor ou atendente.
 >
 > **O cliente fica sabendo que o pedido foi cancelado ou recusado no Painel de pedidos?** Fica, quando o aviso **Pedido cancelado** está ligado nas Opções do PDV: a mensagem leva o motivo escolhido. Com o aviso desligado, nada é enviado.
 >

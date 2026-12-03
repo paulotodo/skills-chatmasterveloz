@@ -56,9 +56,19 @@ Com o **Tipo de negócio** **Gráfica, comunicação visual e personalizados**, 
 
 🔘 **Colunas:** **Pedido** no lugar de **Equipamento** e **Responsável** no lugar de **Técnico**; as outras seguem iguais.
 
-## No petshop e nas balanças
+## No tipo Petshop
 
-Com o **Tipo de negócio** **Petshop, banho e tosa**, as abas, a lista e as etapas passam a falar do pet e do tutor.
+Com o **Tipo de negócio** **Petshop, banho e tosa**, as abas, a lista e as etapas falam do atendimento do pet:
+
+🔘 **Abas:** **Atendimentos**, **Agenda**, **Produtos e serviços**, **Configuração**, **Avisos** e **Webhook**.
+
+🔘 **Novo atendimento:** o botão da aba **Atendimentos**, no lugar de **Nova ordem de serviço**.
+
+🔘 **Colunas:** **Número**, **Tutor**, **Pet**, **Situação**, **Banhista ou tosador**, **Previsão de entrega** e **Total**.
+
+🔘 **Situações:** o atendimento começa em **Pet recebido** e segue por **Em avaliação**, **No banho e tosa** e **Pronto para buscar** até **Entregue ao tutor**.
+
+## No tipo Balanças
 
 Com o **Tipo de negócio** **Balanças comerciais e industriais**, as abas e os botões seguem com os nomes da assistência, como **Ordens de serviço**, **Peças e serviços** e **Nova ordem de serviço**. Mudam os campos da balança e duas situações: **Em análise técnica**, no lugar de **Em análise**, e **Em manutenção ou calibração**, no lugar de **Em execução**.
 
@@ -86,4 +96,4 @@ Com o **Tipo de negócio** **Balanças comerciais e industriais**, as abas e os 
 >
 > **Como acho uma ordem de serviço pelo IMEI do aparelho?** Digite o número na busca da aba **Ordens de serviço**: a busca procura também pelo nº de série.
 >
-> **A aba Ordens de serviço virou Pedidos. O que aconteceu?** O **Tipo de negócio** da empresa, na aba **Configuração**, está em **Gráfica, comunicação visual e personalizados**: com ele, as abas e a lista usam os nomes do pedido. Para voltar aos nomes da assistência, escolha **Assistência técnica e oficinas** e clique em **Salvar**.
+> **A aba Ordens de serviço virou Pedidos ou Atendimentos. O que aconteceu?** O **Tipo de negócio** da empresa, na aba **Configuração**, mudou: em **Gráfica, comunicação visual e personalizados**, as abas e a lista usam os nomes do pedido; em **Petshop, banho e tosa**, os do atendimento do pet. Para voltar aos nomes da assistência, escolha **Assistência técnica e oficinas** e clique em **Salvar**.

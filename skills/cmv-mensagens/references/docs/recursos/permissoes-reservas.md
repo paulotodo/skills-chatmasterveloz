@@ -18,13 +18,19 @@
 | Botões **Nova reserva** e **Pacotes** na **Agenda de reservas** | sim | sim | sim |
 | **Vender pacote** e **Cancelar** na janela **Pacotes dos clientes** | sim | aparecem | aparecem |
 
-O **Gestor** da **Agenda de reservas** — as abas do dia, o mapa do mês, a entrada e a saída do hóspede — é usado pelo administrador e pelo supervisor. O aviso de pedido de cancelamento do cliente chega no sino de notificações do administrador e do supervisor.
+O **Gestor** da **Agenda de reservas** — as abas do dia, o mapa do mês, a entrada e a saída do hóspede — é usado pelo administrador e pelo supervisor. O atendente também abre o **Gestor** e cancela reservas por ele. O aviso de pedido de cancelamento do cliente chega no sino de notificações do administrador e do supervisor.
 
 Com **Acesso Limitado** ligado no cadastro da pessoa, a **Agenda de reservas** não aparece no menu dela.
 
 ## O recurso ligado a um usuário
 
 No menu **Reservas**, na aba **Recursos**, o campo **Usuário do sistema** liga um recurso a uma pessoa da equipe, como o profissional que atende. A **Agenda de reservas** continua abrindo igual para essa pessoa: com **Todos os recursos** no filtro e uma coluna para cada recurso ativo.
+
+## Cancelar com o código de quem autoriza
+
+Na aba **Permissões** do cadastro de cada pessoa, no menu **Equipe**, a opção **Pode cancelar reservas** decide se ela cancela uma reserva sozinha. Com **Não**, cancelar abre a janela de autorização: em **Quem autoriza**, escolha quem vai liberar o cancelamento, e essa pessoa digita o código dela. A reserva cancelada assim mostra quem cancelou e quem autorizou.
+
+Quem autoriza pode ser qualquer pessoa da equipe — administrador, supervisor ou atendente — que tenha o **Código de quem autoriza** gravado na aba **Geral** do cadastro e **Pode cancelar reservas** em **Sim**.
 
 > **[DUVIDAS]**
 >
@@ -35,3 +41,7 @@ No menu **Reservas**, na aba **Recursos**, o campo **Usuário do sistema** liga 
 > **A Agenda de reservas sumiu do menu de um atendente.** Confira o cadastro dele no menu **Equipe**: com **Acesso Limitado** ligado, a **Agenda de reservas** não aparece no menu.
 >
 > **O atendente ligado a um recurso vê só a coluna dele na Agenda de reservas?** Não. A agenda abre com **Todos os recursos** para ele também; para ver só um recurso, escolha no filtro **Recurso**.
+>
+> **O atendente vai cancelar uma reserva e a plataforma pede um código.** **Pode cancelar reservas** está em **Não** no cadastro dele. Quem autoriza digita o código ali mesmo, na janela de autorização; com **Sim**, o atendente volta a cancelar sozinho.
+>
+> **Só o supervisor pode autorizar o cancelamento de uma reserva?** Não. Autoriza qualquer pessoa da equipe — administrador, supervisor ou atendente — com o **Código de quem autoriza** gravado na aba **Geral** e **Pode cancelar reservas** em **Sim**.

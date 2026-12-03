@@ -6,7 +6,7 @@
 
 ---
 
-🧩 A seção **Mensagens automáticas** guarda os textos que a plataforma envia sozinha em situações específicas: quando o atendimento é encerrado pelo sistema, quando a conversa é encaminhada a um atendente, no aviso que o atendente recebe no WhatsApp pessoal e no aniversário do contato.
+🧩 A seção **Mensagens automáticas** guarda os textos que a plataforma envia sozinha em situações específicas: quando o atendimento é encerrado pelo sistema, quando a conversa é encaminhada a um atendente, no aviso que o atendente recebe no WhatsApp pessoal e no aniversário do contato. Para as conexões da API Oficial, a seção também decide se a plataforma envia de novo, sozinha, as mensagens que a Meta recusa ou não entrega.
 
 > **[RESUMO]**
 >
@@ -14,9 +14,15 @@
 >
 > ➡️ Acesse o menu **Configurações  ›  Opções  ›  Automação**, seção **Mensagens automáticas**.
 >
+> ➡️ Escolha **Habilitado** ou **Desabilitado** nos reenvios automáticos, se a empresa usa a API Oficial.
+>
 > ➡️ Escreva em cada campo o texto da mensagem correspondente.
 
 ## Os campos, na ordem da tela
+
+🔘 **Reenvio automático da despedida e da avaliação recusadas:** vale para as conexões da API Oficial. Nas palavras da tela: *"Na API Oficial, quando a Meta recusa a mensagem de despedida ou a avaliação de um atendimento já encerrado, ela é enviada de novo sozinha (até 2 vezes, em 2 e 15 minutos). Desabilitado: a recusa fica registrada no atendimento e nada é reenviado."*
+
+🔘 **Reenvio automático do template enviado pela API:** também das conexões da API Oficial, para o template que um sistema da empresa envia pela API de mensagens. Nas palavras da tela: *"Na API Oficial, quando a Meta não entrega um template enviado pela API de mensagens, o mesmo template é enviado de novo sozinho (até 2 vezes, em 30 segundos e em 3 minutos). Desabilitado: a falha fica registrada no atendimento e nada é reenviado."* As opções são **Habilitado** e **Desabilitado**, e a escolha grava na hora.
 
 🔘 **Mensagem Saída Forçada:** enviada quando o atendimento é encerrado pelo sistema, não pelo atendente.
 
@@ -47,3 +53,5 @@
 > **Onde mudo o texto do aviso que o atendente recebe no WhatsApp?** Em **Mensagem de Notificação Externa**, nesta seção. O aviso só é enviado quando o Setor tem **Notificar Operador no WhatsApp** ligado e o usuário tem telefone cadastrado no menu **Equipe**, no padrão DDI + DDD + número. O texto aceita as variáveis das Respostas Rápidas, como o nome do cliente e o protocolo.
 >
 > **Como ponho um resumo do atendimento na Mensagem de Notificação Externa?** Ligue **Incluir um resumo do atendimento feito pela IA**, logo abaixo das variáveis. Para escolher onde o resumo entra, use a variável **Resumo do atendimento (IA)** no texto; sem ela, o resumo chega no fim do aviso, depois de uma linha em branco, com o título *Resumo do atendimento (IA):*.
+>
+> **O template que o nosso sistema envia pela API não chegou ao cliente. A plataforma tenta de novo?** Na API Oficial, com **Reenvio automático do template enviado pela API** em **Habilitado**, o template que a Meta não entrega é enviado de novo sozinho, até 2 vezes, em 30 segundos e em 3 minutos. Em **Desabilitado**, a falha fica registrada no atendimento e nada é reenviado.

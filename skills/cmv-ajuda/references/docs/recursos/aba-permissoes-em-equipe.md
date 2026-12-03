@@ -49,7 +49,7 @@ Não confunda com a seção **Atendimento e operador** do menu **Configurações
 
 ## Acesso
 
-🔘 **Acesso Limitado:** com **SIM**, o menu da pessoa fica só com **Chats** — os outros itens que o perfil dela teria somem. É a opção para quem só atende. Com **NÃO**, o menu é o do perfil.
+🔘 **Acesso Limitado:** com **SIM**, o menu da pessoa fica só com **Meu dia** e **Chats** — os outros itens que o perfil dela teria somem. É a opção para quem só atende. Com **NÃO**, o menu é o do perfil.
 
 🔘 **Inativar Usuário:** com **SIM**, a pessoa não entra mais. É o jeito de desligar alguém sem excluir o cadastro e o histórico. Quem tenta entrar lê *Sua conta está inativa. Procure o administrador para reativá-la.*, e o card da pessoa mostra **Inativo**.
 
@@ -90,6 +90,12 @@ Não confunda com a seção **Atendimento e operador** do menu **Configurações
 🔘 **Freelancer:** para quem só trabalha nas sessões dos Projetos em que é escalado, como o fotógrafo de um evento. Com **Sim — só a agenda e as tarefas dele**, o menu da pessoa fica só com **Minha agenda** e **Tarefas**, e ela entra direto na Minha agenda: as sessões em que está escalada, com o horário, o papel dela, o local e só as respostas marcadas para o freelancer — sem o cliente e sem valores. O endereço de outra tela leva de volta à Minha agenda. Nas palavras da tela, ao salvar, *o perfil vira Usuário e Projetos, Contatos, Campanhas, Ranking e Espiar ficam desligados* — mesmo que você tenha escolhido outro perfil. Com **Não (acesso de sempre)**, valem o perfil e as outras opções.
 
 🔘 **Pode iniciar novos atendimentos:** decide se a pessoa abre atendimento novo por conta própria. Com **NÃO**, o botão **Novo** some da lista de atendimentos dela, e, no menu **Contatos**, cada linha perde **Iniciar conversa** e os outros atalhos que abrem conversa com o contato; a plataforma também recusa abrir um atendimento em nome dela. Aceitar, responder, devolver ao Setor e transferir continuam iguais. Com **SIM**, tudo volta.
+
+🔘 **Pode cancelar pedidos do PDV:** vale quando o seu plano tem o PDV. Decide se a pessoa cancela um pedido sozinha — no próprio pedido, no **Painel de pedidos** e no item tirado da conta da mesa. Com **Não**, o cancelamento pede o código de quem autoriza e o motivo: na janela de autorização, quem vai liberar o cancelamento é escolhido em **Quem autoriza** e digita o código dele, e o pedido passa a mostrar quem cancelou e quem autorizou.
+
+🔘 **Pode cancelar reservas:** vale quando o seu plano tem as Reservas. Com **Não**, cancelar uma reserva pede o código de quem autoriza e o motivo, na mesma janela de autorização, e a reserva passa a mostrar quem cancelou e quem autorizou.
+
+➡️ Quem autoriza pode ser qualquer pessoa da equipe — administrador, supervisor ou atendente — que tenha o **Código de quem autoriza** gravado na aba **Geral** do cadastro e a permissão de cancelar daquele tipo em **Sim**: **Pode cancelar pedidos do PDV** para os pedidos, **Pode cancelar reservas** para as reservas. São essas pessoas que aparecem na lista **Quem autoriza** da janela.
 
 ## Agenda da equipe
 
@@ -154,6 +160,12 @@ O aviso de mensagem é a notificação do navegador — *Mensagem de* e o nome d
 > **Marquei Freelancer num supervisor e o perfil dele virou User.** É o esperado: freelancer é sempre **User**, e ao salvar ficam desligados **Acesso a Contatos**, **Pode acessar os Projetos**, **Pode ver o Ranking (CRM)** e **Pode espiar conversas**.
 >
 > **O atendente não tem o botão Novo para iniciar um atendimento.** **Pode iniciar novos atendimentos** está em **NÃO** no cadastro dele. Quem tenta abrir mesmo assim lê *Você não tem permissão para iniciar novos atendimentos. Peça a um administrador para liberar no seu cadastro.* Com **SIM**, ele volta a iniciar atendimentos.
+>
+> **O atendente vai cancelar um pedido e a plataforma pede um código.** **Pode cancelar pedidos do PDV** está em **Não** no cadastro dele. Na janela de autorização, ele escolhe em **Quem autoriza** quem vai liberar, e essa pessoa digita o código dela; com **Sim**, o atendente volta a cancelar sozinho. Para as reservas, a opção é **Pode cancelar reservas**.
+>
+> **A janela de autorização do cancelamento diz que ninguém pode autorizar ainda.** Ninguém tem, ao mesmo tempo, o **Código de quem autoriza** gravado na aba **Geral** e a permissão de cancelar daquele tipo em **Sim**. Grave o código de quem vai autorizar e confira a permissão dele na aba **Permissões**.
+>
+> **Só o supervisor pode autorizar um cancelamento?** Não. Autoriza qualquer pessoa da equipe — administrador, supervisor ou atendente — que tenha o **Código de quem autoriza** gravado na aba **Geral** e a permissão de cancelar daquele tipo em **Sim** na aba **Permissões**.
 >
 > **O atendente não tem o ícone de olho para espiar as conversas dos colegas.** **Pode espiar conversas** está em **Não** no cadastro dele, ou está em **Padrão do perfil** com a opção **Operador Visualiza Prévias?** da empresa desligada. Para liberar só para ele, escolha **Sim** em **Pode espiar conversas**.
 >

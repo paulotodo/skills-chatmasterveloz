@@ -12,7 +12,7 @@
 >
 > #### Resumo Prático
 >
-> ➡️ Use o menu da lateral para ir de uma tela a outra — ou a busca **Buscar no menu…**, no topo dele.
+> ➡️ Use o menu da lateral para ir de uma tela a outra — ou a busca **Buscar no menu e no sistema…**, no topo dele.
 >
 > ➡️ Use os ícones da barra de cima para status, avisos, idioma, tema e tamanho da letra.
 >
@@ -22,7 +22,9 @@
 
 O menu é dividido em blocos com títulos — o atendimento do dia a dia, as ferramentas e, para quem administra, as telas de configuração. Alguns itens abrem uma lista menor quando você clica neles.
 
-A busca **Buscar no menu…** acha qualquer tela pelo nome: mais rápido do que procurar com os olhos.
+A busca **Buscar no menu e no sistema…** acha qualquer tela pelo nome — mais rápido do que procurar com os olhos — e, logo abaixo das telas, os registros que combinam com o que foi digitado, como atendimentos e contatos.
+
+O **Meu dia** reúne as suas tarefas, as menções que você ainda não viu, as suas oportunidades e os números do seu dia. Para o atendente, ele é o primeiro item do menu; para o supervisor e o administrador, fica logo antes de **Chats**.
 
 ⚠️ O menu muda de pessoa para pessoa. Ele mostra o que o seu perfil pode usar e o que o plano da sua empresa inclui. Se um colega vê uma tela que você não vê, é o perfil ou o plano — não um erro.                      
 
@@ -64,7 +66,7 @@ Embaixo, a **Versão** mostra a versão da plataforma — útil quando o suporte
 
 ## Pronto quando
 
-✅ Você sabe achar uma tela pelo **Buscar no menu…**.
+✅ Você sabe achar uma tela pelo **Buscar no menu e no sistema…**.
 
 ✅ Você sabe trocar o seu status pela barra de cima.
 

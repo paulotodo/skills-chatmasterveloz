@@ -10,6 +10,8 @@
 
 No card da conexão oficial, o botão **Erros de template** lista os templates que a Meta recusou no envio, com o código e a mensagem da Meta. Este artigo traduz os códigos mais comuns.
 
+⚠️ Quando a Meta não entrega um template enviado pela API de mensagens, a plataforma pode enviar o mesmo template de novo, sozinha. É a opção **Reenvio automático do template enviado pela API**, no menu **Configurações  ›  Opções  ›  Automação**, que vem **Habilitada**. Nas palavras da tela: *"…até 2 vezes, em 30 segundos e em 3 minutos. Desabilitado: a falha fica registrada no atendimento e nada é reenviado."*
+
 Ideal para:
 
 ☑️ **Mensagem que não chegou:** descobrir pelo código se é para corrigir, esperar ou falar com o cliente por outro canal.

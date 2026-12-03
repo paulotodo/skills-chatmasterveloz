@@ -60,7 +60,7 @@ Nem todo card tem os três ícones: **Editar resposta rápida** e **Excluir resp
 
 ## A barra / na conversa
 
-Na conversa, digitar **/** no campo de mensagem abre a lista das respostas rápidas, cada uma com o atalho, a **Categoria** entre parênteses, quando ela tem uma, e o começo da mensagem. Escolha a resposta rápida na lista.
+Na conversa, digitar **/** e a primeira letra do atalho no campo de mensagem abre a lista das respostas rápidas, cada uma com o atalho, a **Categoria** entre parênteses, quando ela tem uma, e o começo da mensagem. Escolha sempre a resposta rápida na lista: escrever o atalho inteiro e teclar Enter sem clicar na lista envia o próprio atalho ao cliente, como texto.
 
 🔘 **Busca na barra /:** continuar digitando depois da **/** filtra a lista por qualquer pedaço do atalho, por uma palavra do texto da mensagem ou pelo nome da **Categoria**, sem diferença entre maiúsculas e minúsculas. Uma palavra digitada sem acento também acha a mesma palavra escrita com acento, como `/acai` para *açaí*. A busca é a mesma no computador e no celular.
 

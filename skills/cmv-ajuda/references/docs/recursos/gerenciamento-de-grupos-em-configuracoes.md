@@ -30,6 +30,8 @@
 
 🔘 **Setor padrão para grupos:** fica em cada Conexão, no menu **Conexões  ›  editar a Conexão  ›  aba Setores & Tempos**, logo abaixo de **Setores**. Nas palavras da tela: *"Os atendimentos em grupo desta conexão entram em Aguardando neste setor — os novos, os que voltam a falar e os que estão sem setor. Vazio: os grupos seguem como hoje."* Com **Nenhum (como hoje)**, a Conexão não define um Setor para os grupos.
 
+⚠️ Ligar o campo não muda na hora os grupos que já esperam sem Setor: cada um entra no Setor escolhido quando o grupo volta a falar, no mesmo atendimento.
+
 🔘 **Conexões que pode atender:** os grupos seguem as Conexões liberadas no cadastro de cada pessoa, no menu **Equipe  ›  editar a pessoa  ›  aba Setores e Conexões**. Com alguma Conexão marcada ali, a pessoa só vê os grupos dessas Conexões: os grupos das outras não aparecem na lista dela e não abrem nem pelo endereço. Sem nenhuma marcada, ela vê os grupos de todas as Conexões.
 
 > **[DUVIDAS]**

@@ -92,6 +92,8 @@ O filtro **Funil** tem também a opção **Encerramento de atendimentos**: as ve
 
 ⚠️ Só contam os encerramentos feitos pela janela de três passos, a dos setores com **Motivo de Encerramento Obrigatório**. Atendimento encerrado pela janela simples não entra na conta.
 
+🔘 O encerramento com uma tag marcada como **Registrar como venda perdida** não soma venda nem valor, mas entra na conta dos **Encerramentos**, e por isso baixa a conversão.
+
 ## As metas
 
 O botão **Configurar metas** abre um campo de meta, em reais, para cada pessoa, com a foto do perfil, ou as iniciais quando a pessoa não tem foto, e o perfil dela ao lado do nome. Ele aparece para administrador e supervisor, com o período em **Mês**.

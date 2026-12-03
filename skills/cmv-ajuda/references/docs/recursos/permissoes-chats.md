@@ -93,7 +93,7 @@ Ficam no menu **Equipe  ›  editar o usuário**, quase todas na aba **Permissõ
 
 🔘 **Vê Resumo do Contato:** com **SIM**, o atendente ganha **Ver Resumo do Contato** no **Mais ações** do atendimento dele. Administrador e supervisor têm o botão sempre.
 
-🔘 **Pode Criar Tags no Chat**, **Pode Atribuir Tag no Atendimento** e **Pode Remover Tag do Atendimento:** decidem o que a pessoa faz na barra de tags do atendimento — criar tag nova, pôr uma tag que já existe e tirar uma tag. Sem a permissão de criar, a barra mostra *Selecione tags (criar desabilitado)*; sem a de remover, as tags da conversa ficam sem o **X**.
+🔘 **Pode Criar Tags no Chat**, **Pode Atribuir Tag no Atendimento** e **Pode Remover Tag do Atendimento:** decidem o que a pessoa faz na barra de tags do atendimento — criar tag nova, pôr uma tag que já existe e tirar uma tag. Sem a permissão de criar, a barra mostra *Selecione tags (criar desabilitado)*; sem a de remover, as tags da conversa ficam sem o **X**. Sem a permissão de atribuir, a tag escolhida no campo não fica na conversa.
 
 🔘 **Pode Usar o Bloco de Notas do Contato:** libera o **Bloco de notas do contato**, no **+** da caixa de mensagem.
 

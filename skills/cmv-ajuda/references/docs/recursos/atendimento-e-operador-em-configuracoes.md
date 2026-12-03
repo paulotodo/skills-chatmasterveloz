@@ -38,7 +38,7 @@ Vale um aviso sobre alcance: todas as opções desta seção valem para **todos 
 
 🔘 **Operador Acessa Todos os Atendimentos do Setor?** — em **Sim**, o atendente enxerga todos os atendimentos do **Setor** a que pertence, e não apenas os que estão em nome dele. Para isso, a lista dele ganha o botão que alterna entre os atendimentos dele e os de todo o Setor (*Mostrando apenas meus atendimentos*). Em **Não**, esse botão some e a lista fica só com os seus.
 
-🔘 **Quem vê o Custo Meta no atendimento** — escolhe quem vê, no topo da conversa de cada atendimento, o custo estimado das mensagens da API Oficial: **Só administradores**, **Administradores e supervisores** ou **Toda a equipe**. Nas palavras da tela: *"O custo estimado das mensagens da API Oficial aparece no topo do chat de cada atendimento."* Quem fica fora da escolha não vê o custo.
+🔘 **Quem vê o Custo Meta no atendimento** — escolhe quem vê, no topo da conversa de cada atendimento, o custo estimado das mensagens da API Oficial: **Só administradores**, **Administradores e supervisores** ou **Toda a equipe**. Nas palavras da tela: *"O custo estimado das mensagens da API Oficial aparece no topo do chat de cada atendimento."* O valor fica na linha abaixo do nome do atendente, ou logo abaixo do nome do contato quando o atendimento não tem atendente. Clicando nele, abre o quadro **Custo Meta deste atendimento**, com as mensagens enviadas, tarifadas e não tarifadas, o valor de cada categoria (**Marketing**, **Utilidade**, **Autenticação** e **Atendimento**) e o **Total acumulado**. O próprio quadro avisa que é uma estimativa, sem impostos, câmbio nem taxas de intermediários. Quem fica fora da escolha não vê o custo.
 
 🔘 **Tags de atendimento visíveis só para quem criou?** Ligado, cada atendente vê apenas as tags de atendimento que ele mesmo criou. Tags antigas, sem autor registrado, continuam visíveis para todos. Não afeta tags de CRM nem de Encerramento, e administrador e supervisor continuam vendo tudo. Ao lado do campo há o botão **VER IMPACTO**: ele mede, no banco da empresa, quantas tags e atendimentos mudariam de visibilidade **antes** de você ligar — e diz quantas tags somem ao ligar agora.
 
@@ -98,7 +98,7 @@ Esta opção é o último nível da regra da despedida. Antes dela vale o campo 
 >
 > **Como libero para o atendente a página Meus números?** Em **Atendente vê os próprios números**, escolha **Sim**: cada atendente ganha o item **Meus números** no menu, com os números só dele. O Dashboard continua fechado para o perfil de atendente.
 >
-> **Quem vê o custo das mensagens da API Oficial no atendimento?** Quem a opção **Quem vê o Custo Meta no atendimento** escolhe: só os administradores, os administradores e os supervisores, ou toda a equipe. O custo estimado aparece no topo da conversa de cada atendimento.
+> **Quem vê o custo das mensagens da API Oficial no atendimento?** Quem a opção **Quem vê o Custo Meta no atendimento** escolhe: só os administradores, os administradores e os supervisores, ou toda a equipe. O custo estimado aparece no topo da conversa de cada atendimento, abaixo do nome do atendente.
 >
 > **Os operadores que eu convidei para um atendimento continuam na conversa depois que ele é finalizado?** Depende de **Remover convidados ao finalizar o atendimento?**: em **Sim**, eles saem da conversa ao finalizar; em **Não**, continuam nela.
 

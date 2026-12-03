@@ -34,6 +34,8 @@ Ideal para:
 
 Na janela da oportunidade, aberta pelo card do Board, a aba **Dados Gerais** mostra o bloco **Acompanhamento para quem indicou** entre **Anexos** e **Propostas desta oportunidade**.
 
+O bloco explica o que a pessoa vai ver: *"Envie o link para quem indicou a venda: a pessoa vê a etapa atual, o histórico e só o primeiro nome do cliente e do responsável, sem login. Telefone, e-mail, produtos e observações não aparecem; o valor, só se você ligar abaixo."*
+
 Quem consegue abrir a oportunidade vê o bloco e pode gerar e revogar o link — o administrador, o responsável pela oportunidade e o supervisor que tem acesso a ela. O botão **Página do acompanhamento**, que muda a aparência da página, é só do administrador.
 
 ## Gerar e mandar o link
@@ -56,11 +58,11 @@ A página abre direto, sem tela de entrada, e mostra de cima para baixo:
 
 ➡️ Uma barra com as etapas em andamento do funil e a etapa atual, como *"Contato Inicial · Etapa 2 de 4"*. Na venda concluída ou perdida, aparece só o nome da etapa final.
 
-➡️ Os dados da negociação: **Cliente**, **Responsável**, o **Valor**, quando a opção está ligada, e as datas **Indicação recebida em** e **Última atualização**. Na venda concluída, entra também **Concluída em**.
+➡️ Os dados da negociação: **Cliente** e **Responsável**, só com o primeiro nome, o **Valor**, quando a opção está ligada, e as datas **Indicação recebida em** e **Última atualização**. Na venda concluída, entra também **Concluída em**; na que não avançou, **Encerrada em**.
 
 ➡️ O **Histórico**, da mudança mais recente para a mais antiga, só com a data: *Indicação recebida*, *Passou para* e a etapa, *Venda concluída*, *Negociação retomada* e *Negociação encerrada sem venda*.
 
-No rodapé, a página convida a voltar: *"Volte a este link quando quiser para ver como está a venda."* Telefone e e-mail do cliente não aparecem na página.
+No rodapé, a página convida a voltar: *"Volte a este link quando quiser para ver como está a venda."* Telefone, e-mail, produtos e observações não aparecem na página.
 
 ## Revogar o link de acompanhamento
 
@@ -93,6 +95,12 @@ A aba **Histórico** da oportunidade registra *Link de acompanhamento gerado* e 
 > **Revoguei o link de acompanhamento por engano. E agora?** Clique em **Gerar link** e mande o link novo, que tem outro endereço. A página mostra o histórico inteiro da oportunidade, desde a indicação.
 >
 > **A oportunidade foi ganha. O que quem indicou vê no acompanhamento?** A situação **Venda concluída**, a etapa final e a data **Concluída em**. No histórico da página, entra *Venda concluída*.
+>
+> **A negociação não avançou. O que quem indicou vê no acompanhamento?** A situação **Não avançou**, a etapa final e a data **Encerrada em**. No histórico da página, entra *Negociação encerrada sem venda*.
+>
+> **Quem indicou vê o nome completo do cliente no acompanhamento?** Não. A página mostra só o primeiro nome do cliente e do responsável, sem telefone, e-mail, produtos nem observações.
+>
+> **Troquei o contato da oportunidade. O link de acompanhamento muda?** Não. O mesmo link continua abrindo e passa a mostrar em **Cliente** o primeiro nome do contato novo. A troca não aparece no histórico da página.
 >
 > **O atendente pode gerar o link de acompanhamento?** Pode, quando consegue abrir a oportunidade, como o responsável por ela. A **Página do acompanhamento**, que muda a aparência da página, é só do administrador.
 

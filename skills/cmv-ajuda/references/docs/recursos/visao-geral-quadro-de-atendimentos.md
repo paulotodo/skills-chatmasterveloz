@@ -56,7 +56,7 @@ Cada card traz o contato, a última mensagem, o Setor, a conexão e a data — e
 
 🔘 **A estrela** fixa o card no topo da coluna. Clique de novo para soltar. **O que você fixa é só seu** — ninguém mais vê a sua ordem, então dá para priorizar sem bagunçar a tela de quem atende junto. Quando o atendimento é encerrado e o cliente volta, o atendimento novo **chega sem a estrela**.
 
-🔘 **Organizado pela regra:** um raio ao lado do nome mostra que foi uma regra do quadro que levou o card para a coluna. Passando o mouse, aparecem o nome da regra e a hora em que ela agiu; se alguém arrasta o card depois, o raio sai.
+🔘 **Organizado pela regra:** um raio ao lado do nome mostra que foi uma regra do quadro que levou o card para a coluna. Passando o mouse, aparecem o nome da regra e a hora em que ela agiu; se alguém arrasta o card depois, o raio sai. Quando o atendimento é aceito, o raio só continua se a regra também levou o card na fase de atendimento.
 
 🔘 **Dois cliques** no card abrem a conversa numa janela por cima do quadro. Num card pendente, a janela traz o botão **Aceitar**. O topo da janela tem as mesmas ações do topo da conversa em **Chats**, do jeito escolhido no campo **Ações do topo do ticket**, no menu **Configurações  ›  Opções  ›  Atendimento**: com **Agrupadas**, **Resolver**, **Transferir Ticket** e **Mais** aparecem com o nome, e a lista do **Mais** abre por cima da janela.
 
@@ -86,7 +86,7 @@ Arraste e solte na coluna desejada. **O que acontece depois depende do tipo da c
 
 Na visão por **Tags**, as colunas são as tags: arrastar o card põe ou troca a tag do atendimento. Na visão por **Atendentes**, as colunas são as pessoas da equipe: arrastar o card até a coluna de alguém transfere o atendimento para essa pessoa.
 
-⚠️ **O cliente não é avisado de nada disso.** Ele não enxerga o quadro, e mudar um card de coluna não dispara mensagem para ele.
+⚠️ **O cliente não é avisado de nada disso.** Ele não enxerga o quadro, e mudar um card de coluna não dispara mensagem para ele. Para o sistema da empresa é diferente: nas palavras da janela **Regras do quadro**, *"Cada mudança de coluna (pela regra, pelo arrasto ou pela API) é avisada no webhook da conexão do atendimento, com a ação coluna-do-quadro."*
 
 ⚠️ **Mover à mão e as regras do quadro.** Se uma regra levou o card para uma coluna e você o arrasta para outra, ele fica onde você pôs: a regra age uma vez em cada fase do atendimento. Antes de a regra agir, o card arrastado só fica onde foi posto quando a regra tem a caixa **Não mover cards que alguém posicionou à mão** marcada. E, quando o atendimento é aceito, as regras conferem o card de novo e podem levá-lo para a coluna delas.
 

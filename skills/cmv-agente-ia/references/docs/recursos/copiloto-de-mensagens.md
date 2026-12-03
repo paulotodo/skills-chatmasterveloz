@@ -60,6 +60,8 @@ Quando o saldo não cobre o custo de um uso, ainda que não esteja zerado, o ped
 >
 > **A sugestão foi enviada sozinha?** Não. **Usar sugestão** só preenche a caixa; enviar continua sendo uma ação sua.
 >
+> **O administrador consegue ver as sugestões que o Copiloto de mensagens deu?** Consegue, no menu **Registro da IA**: cada **Sugerir resposta com IA** aparece como *Sugestão ao atendente* e cada **Melhorar texto** como *Melhoria de texto*, com o nome de quem pediu, a conversa que a IA leu e o texto que ela escreveu.
+>
 > **Descartar apaga o que eu já tinha escrito na caixa?** Não. **Descartar** fecha o balão e deixa a caixa de mensagem como estava.
 >
 > **Melhorar texto está apagado e mostra "Digite algo para poder melhorar".** Ele precisa de texto na caixa para revisar. Escreva primeiro.

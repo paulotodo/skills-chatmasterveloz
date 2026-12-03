@@ -110,6 +110,8 @@ Durante a ação, a tela mostra o andamento, como *"Concluindo tarefas… 0 de 5
 
 ## Fora do menu
 
+🔘 **Meu dia**, outro item do menu: as suas tarefas atrasadas, as de hoje e as dos próximos 7 dias, numa tela com as menções que você ainda não viu e os números do seu dia. A tarefa se conclui ali mesmo, na própria linha.
+
 🔘 **Tarefas**, no painel do contato: no atendimento, as tarefas daquele contato que ainda não foram concluídas, com o prazo, o responsável e a situação, o botão **Nova tarefa** e, nas reuniões, **Entrar na reunião**. **Ver concluídas** mostra também as já concluídas.
 
 🔘 **Tarefas em execução**, no topo da tela: o ícone de cronômetro mostra quantas tarefas estão rodando agora e abre o painel com cada uma, quem está com ela e o tempo. No painel, o **Somando agora** soma o tempo das tarefas em execução e cresce ao vivo, para quem está com a tarefa rodando e para quem só acompanha.

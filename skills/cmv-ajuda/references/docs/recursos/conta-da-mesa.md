@@ -88,6 +88,8 @@ Na rodada, o botão **Tirar** abre a janela *"Tirar X-Burguer da conta"*:
 
 🔘 **Quanto tirar:** quantas unidades saem. Vazio, saem todas daquela linha, como avisa o campo: *"Vazio: os 2 inteiros"*.
 
+🔘 **Quem não pode cancelar sozinho:** a opção **Pode cancelar pedidos do PDV**, na aba **Permissões** do cadastro da pessoa, vale também aqui. Pela ajuda da opção, ela vale para o pedido, o **Painel de pedidos** e o item da comanda, e, com **Não**, o cancelamento pede o código de um supervisor e o motivo.
+
 Em **Tirar da conta**, a tela confirma *"X-Burguer saiu da conta."* e a conta da mesa é refeita. O bloco **Itens tirados** guarda o que saiu, com a quantidade, o valor e o motivo, como *"1x X-Burguer · R$ 28,90 — cliente desistiu de um"*.
 
 ## Transferir, mover e juntar contas

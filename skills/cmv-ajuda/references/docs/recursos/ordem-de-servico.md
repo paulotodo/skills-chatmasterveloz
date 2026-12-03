@@ -10,7 +10,7 @@
 
 No **Tipo de negócio** *Gráfica, comunicação visual e personalizados*, escolhido na aba **Configuração**, a ordem de serviço vira **pedido**: a aba se chama **Pedidos**, e no lugar do equipamento o pedido leva o produto, a tiragem, as medidas, o material, as cores e o acabamento.
 
-No **Tipo de negócio** *Balanças comerciais e industriais*, a ordem de serviço guarda os dados da balança, e a aba e os botões seguem os da assistência. No tipo *Petshop, banho e tosa*, a ordem fala do pet e do tutor.
+No **Tipo de negócio** *Balanças comerciais e industriais*, a ordem de serviço guarda os dados da balança, e a aba e os botões seguem os da assistência. No tipo *Petshop, banho e tosa*, a ordem de serviço vira o **atendimento** do pet: a aba se chama **Atendimentos**, o botão **Novo atendimento** abre a janela com o tutor e o pet, e o atendimento segue do **Pet recebido** até o **Entregue ao tutor**.
 
 Ideal para:
 

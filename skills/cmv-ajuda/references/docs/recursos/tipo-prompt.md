@@ -39,6 +39,16 @@ Nesse campo, você define as **instruções, regras e direções** para o seu as
 
 O botão abre a janela que escreve, com os dados da sua empresa, a instrução de uma ação que a IA executa no atendimento, como transferir ou encerrar, e a acrescenta no fim do campo **Prompt**. A IA só executa a ação que o prompt manda.
 
+#### Interpretar imagens e arquivos
+
+A caixa **Interpretar imagens e arquivos**, logo abaixo do campo **Prompt**, deixa a IA ler o que o cliente envia além do texto. Nas palavras da tela: *"A IA lê as fotos, PDFs, documentos do Word, planilhas e textos que o cliente envia e responde sobre eles. Para as fotos, o modelo escolhido precisa aceitar imagens."*
+
+Com a caixa **Interpretar imagens e arquivos** marcada, a IA responde ao que está na foto ou no arquivo, como o código de um pedido numa foto ou o valor de um orçamento em PDF, e lembra do arquivo nas respostas seguintes da conversa. Com a caixa desmarcada, a IA não lê o arquivo e responde que não tem acesso a ele.
+
+Quando o cliente manda a foto ou o arquivo e a pergunta sobre ele, uma logo depois da outra, a IA responde uma vez só, às duas juntas, já com o arquivo lido.
+
+Na janela **Adicionar Prompt**, a caixa já abre marcada. Nos prompts que você já tinha, confira a caixa ao editar: ela pode estar desmarcada.
+
 #### Modelo da IA
 
 Escolha o modelo de IA para o seu assistente, considerando desempenho e custo. A primeira opção, **Modelo do provedor**, mostra entre parênteses o modelo que vale para a empresa e segue esse modelo. Com a OpenAI, a lista traz também os modelos da conta dona da chave que a sua empresa usa, e uma ótima opção é o **“gpt-4o-mini”**, que oferece qualidade e agilidade com um custo baixíssimo.
@@ -121,6 +131,8 @@ A resposta da IA chega em poucos segundos. Na conversa, a mensagem aparece assin
 
 Quando o cliente escreve aos pedaços, em várias mensagens curtas seguidas, a IA espera o cliente terminar e responde uma vez só, ao pedido inteiro. Se o cliente manda uma pergunta nova depois da resposta, a IA responde à pergunta nova.
 
+Para conferir uma resposta do prompt, o administrador da empresa abre o menu **Registro da IA**: cada resposta aparece ali como *IA que atende*, com o nome do prompt, as mensagens que a IA leu, as instruções que seguiu, as consultas que fez e o texto da resposta. Na mesma tela, **EXPLICAR O MOTIVO** pede à IA que explique por que respondeu daquele jeito.
+
 ## Transbordo: quando a IA passa para uma pessoa
 
 Quando o cliente pede para falar com uma pessoa, a IA envia a **Mensagem de Transbordo** e passa o atendimento para o Setor escolhido em **Setor para Atendimento Humano (Transbordo)**.
@@ -142,5 +154,9 @@ Se disponível no seu plano, o prompt pode consultar um sistema da empresa — u
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
+>
+> **A IA do prompt entende a foto ou o PDF que o cliente manda?** Entende, com a caixa **Interpretar imagens e arquivos** marcada no prompt: ela lê fotos, PDFs, documentos do Word, planilhas e textos, e responde sobre o conteúdo. Para as fotos, o modelo escolhido em **Modelo da IA** precisa aceitar imagens. Se o cliente manda a foto e a pergunta uma logo depois da outra, a IA responde uma vez só, já com o arquivo lido.
+>
+> **Como sei por que a IA do prompt respondeu aquilo ao cliente?** No menu **Registro da IA**, que o administrador da empresa abre: clique na linha da resposta para ver as mensagens que a IA leu, as instruções que seguiu e as consultas que fez, e em **EXPLICAR O MOTIVO** para a IA explicar a resposta.
 >
 > **O que acontece com o Setor quando eu excluo um prompt em uso?** Ao clicar para excluir, a janela avisa em quais Setores o prompt está em uso: *"Este prompt está em uso no(s) setor(es):"*, seguido dos nomes, e *"Eles ficarão sem IA."* Com **OK**, o prompt é excluído e esses Setores ficam sem IA, sem responder os clientes que aguardam neles, até você escolher outro prompt no cadastro do Setor.

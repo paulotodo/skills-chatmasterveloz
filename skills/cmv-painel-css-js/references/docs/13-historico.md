@@ -1,8 +1,28 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.325.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.339.0 -->
 
 # Histórico
 
 O que MUDOU em elemento que já tinha gancho, e se foi acréscimo ou troca. De fora não há como saber se um atributo novo substituiu algo — e a diferença é um realce que some sem ninguém entender por quê.
+
+### 30.334.0
+
+- Entregador do iFood: no Painel de Pedidos, a linha da entrega `.custom-css-painel-ifood` (com `data-ifood-situacao` e `data-ifood-alerta`), o botão `.custom-css-painel-chamar-ifood` e a janela `.custom-css-modal-entrega-do-ifood` (com `data-modo`: o endereço em `.custom-css-entrega-do-ifood-endereco`, o preparo, o entregador, a previsão, o link, o selo `.custom-css-entrega-do-ifood-segura` e o cancelamento `.custom-css-entrega-do-ifood-cancelar`); em Opções do PDV, o despacho `.custom-css-ifood-despacho`, o preparo `.custom-css-ifood-preparo` e o relatório `.custom-css-ifood-relatorio`.
+
+### 30.333.0
+
+- Entrega pelo iFood: o bloco `.custom-css-ifood-do-pdv` em Opções do PDV (com `data-ifood`), o vínculo da loja (`.custom-css-ifood-vinculo`, o código em `.custom-css-ifood-codigo`), a loja vinculada (`.custom-css-ifood-vinculada`), a simulação do frete (`.custom-css-ifood-teste`, `.custom-css-ifood-resultado`) e o app da plataforma `.custom-css-ifood-plataforma` (com `data-ifood-plataforma`).
+
+### 30.330.0
+
+- Template de Autenticação: o formulário próprio `.custom-css-waba-template-autenticacao` (com `data-aviso-de-seguranca`), o aviso da regra da Meta em `.custom-css-waba-template-autenticacao-regra` e o corpo padrão em `.custom-css-waba-template-autenticacao-corpo`.
+
+### 30.327.0
+
+- Textos da oportunidade, do encerramento e das métricas do Link na Bio: a ajuda do Contato ganhou `.custom-css-oportunidade-contato-ajuda` (com `data-pode-trocar`); a tela final do encerramento ganhou `data-venda-perdida` em `.custom-css-encerramento-sucesso`; nas métricas, as porcentagens das barras saem com vírgula e a tabela por botão diz "Cliques".
+
+### 30.326.0
+
+- Cancelamento com autorização: a reserva cancelada mostra quem cancelou e quem autorizou (`.custom-css-reservas-reserva-cancelada-por`, com `.custom-css-reservas-reserva-cancelamento-autorizado-por`); o pedido cancelado pela API mostra "Cancelado pela API" no mesmo lugar do "Cancelado por"; no cadastro do usuário, a linha `.custom-css-usuario-apagar-codigo` (com `data-apagar`) apaga o código de quem autoriza.
 
 ### 30.325.0
 

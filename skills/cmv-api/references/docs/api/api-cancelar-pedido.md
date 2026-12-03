@@ -50,6 +50,10 @@ Bearer {seutokenaqui}
 
 ◽ Pedido já cancelado é recusado.
 
+◽ Pela API, o cancelamento é feito direto, sem pedir o código de quem autoriza, que vale para quem cancela na tela sem a permissão de cancelar.
+
+◽ O pedido fica registrado como cancelado pela API, com a Conexão usada na chamada: na tela, ele mostra *Cancelado pela API*, o nome da Conexão e o motivo.
+
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.
 
 ```php

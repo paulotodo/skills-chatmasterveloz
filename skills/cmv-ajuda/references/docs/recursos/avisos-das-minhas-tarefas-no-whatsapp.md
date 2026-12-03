@@ -40,7 +40,7 @@ A janela **Editar Usuário** tem o bloco **Avisos das minhas tarefas no WhatsApp
 
 🔘 **Resumo do dia:** ligado, envia o resumo no **Horário do resumo** escolhido.
 
-A tela resume as duas regras: *"O lembrete vale para tarefas com dia e hora de início. O resumo traz as tarefas de hoje e as atrasadas, e não sai nos dias sem nenhuma."*
+A tela resume as duas regras: *"O lembrete vale para tarefas com dia e hora de início. O resumo traz as tarefas de hoje e as atrasadas, e não sai nos dias sem nenhuma."* Com o **Resumo do dia** marcado, a tela acrescenta a janela do resumo: ele é enviado até 3 horas depois do horário escolhido; ligado ou mudado depois disso, ele começa no dia seguinte.
 
 🔘 **Enviar teste:** envia na hora uma mensagem de teste para o **WhatsApp que recebe**, e a tela confirma *"Teste enviado para …"* com o número. No WhatsApp chega *"✅ Teste: os avisos das suas tarefas vão chegar neste número."*
 
@@ -58,11 +58,13 @@ Sem nenhuma Conexão de WhatsApp na empresa, a tela avisa *"Nenhuma conexão de 
 
 ## O que chega no WhatsApp
 
-➡️ **Lembrete:** *"⏰ Lembrete de tarefa"* com o primeiro nome da pessoa, o nome da tarefa e quando ela começa, como *"Começa em 20/11 às 10:03 (em 5 minutos)."*
+➡️ **Lembrete:** *"⏰ Lembrete de tarefa"* com o primeiro nome da pessoa, o nome da tarefa, o contato da tarefa, quando ela tem um, e quando ela começa, como *"Começa em 20/11 às 10:03 (em 5 minutos)."*
 
 ➡️ **Resumo do dia:** *"📋 Suas tarefas de hoje (20/11)"* com o primeiro nome da pessoa, uma linha por tarefa do dia e, quando há, quantas estão atrasadas, como *"⚠️ 9 tarefas atrasadas."*
 
-O **Resumo do dia** é enviado no **Horário do resumo**. Quando o resumo é ligado depois do horário daquele dia, o resumo de hoje é enviado no minuto seguinte.
+Cada linha do **Resumo do dia** traz a hora, o título e, entre parênteses, com quem é a tarefa: o contato e, quando a tarefa é de uma oportunidade ou de um projeto, o nome dele, como *"• 16:00 — Visita técnica (Maria Souza · Oportunidade: Reforma da loja)"*. Tarefa sem hora e sem contato, oportunidade ou projeto vem só com o título.
+
+O **Resumo do dia** é enviado no **Horário do resumo**. Ligado (ou com o horário mudado) depois do horário daquele dia, o resumo de hoje ainda é enviado se não tiverem passado 3 horas do horário escolhido. Passado isso, o resumo começa no dia seguinte.
 
 > **[DUVIDAS]**
 >
@@ -70,7 +72,7 @@ O **Resumo do dia** é enviado no **Horário do resumo**. Quando o resumo é lig
 >
 > **Os avisos das minhas tarefas no WhatsApp vão para o cliente?** Não. Eles vão só para o seu WhatsApp, no número do **WhatsApp que recebe** ou no do seu cadastro. O aviso ao cliente é outro: ele se liga em cada tarefa, no bloco **Avisar o cliente pelo WhatsApp**.
 >
-> **Liguei o Resumo do dia depois do horário escolhido. Recebo o resumo hoje?** Recebe. Com o **Horário do resumo** daquele dia já passado, o resumo de hoje é enviado no minuto seguinte a **Salvar avisos**.
+> **Liguei o Resumo do dia depois do horário escolhido. Recebo o resumo hoje?** Recebe, se ligar até 3 horas depois do **Horário do resumo**. Depois disso, o resumo começa no dia seguinte. A mesma regra vale quando você muda o **Horário do resumo** para um horário que já passou.
 >
 > **Meu cadastro não tem número. Recebo os avisos das minhas tarefas?** Recebe, se preencher o **WhatsApp que recebe** com o número e o DDD, como *11999999999*. Clique em **Enviar teste** para conferir.
 >

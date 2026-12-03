@@ -59,6 +59,8 @@ Não é preciso um bloco **Variável** depois do **HTTP Request**. Nas palavras 
 
 Os campos próprios do formulário inicial do **Web Chat** também chegam ao fluxo sem um bloco **Variável**: cada campo vira uma variável com o nome dele sem acento, em minúsculas e com `_` no lugar do espaço. O campo **ID do cliente** entra como `%id_do_cliente%`, e a linha do campo, na conexão, mostra a variável em *No fluxo: %id_do_cliente%*.
 
+As **Informações a coletar** do bloco **Agente de IA** também chegam ao fluxo sem um bloco **Variável**: quando a etapa conclui, o fluxo segue pela saída **Concluído** com cada informação gravada com o nome escrito no campo **Variável** do bloco, e os blocos seguintes a usam entre `%`, como `%produto%`.
+
 ## Como usar o valor em outros blocos
 
 Num bloco **Conteúdo**, **Msg Interna** ou **Execução de Código JS** (dentro do próprio código), escreva o mesmo `%nome_variavel%` que você usou para guardar. No exemplo acima, `%nome%`.
@@ -88,6 +90,8 @@ Um bloco **Condição** logo depois da **Variável**, no tipo **Resposta da Perg
 > **Meu retorno é um JSON, com nome e sobrenome. Como uso só o nome?** Escreva o campo depois de um ponto, direto na mensagem. Com o JSON guardado em `%dados%`, o nome entra como `%dados.nome%`; na resposta de um **HTTP Request** guardada em `%http_retorno%`, como `%http_retorno.nome%`. O formato **Objeto (mapear para N variáveis)** do **HTTP Request** também funciona, se você preferir dar ao campo uma variável própria, como `%nome_cliente%`.
 >
 > **Como guardo um JSON inteiro numa variável pela Execução de Código JS?** Devolva o JSON como texto, com `return JSON.stringify(dados);`, e ponha uma **Variável** logo depois. Um objeto devolvido sem o `JSON.stringify` aparece como *[object Object]* no texto. A resposta de um **HTTP Request** em **Variável Única** já fica guardada como texto e pode ser lida da mesma forma, com `JSON.parse('%http_retorno%')`.
+>
+> **Preciso de um bloco Variável depois do Agente de IA para guardar o que ele coletou?** Não. O próprio bloco **Agente de IA** grava as **Informações a coletar** como variáveis quando a etapa conclui, e o fluxo segue pela saída **Concluído** com elas prontas para usar, como `%produto%`.
 
 > **[ERROS]**
 >

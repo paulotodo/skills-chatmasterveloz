@@ -36,6 +36,8 @@ Ideal para:
 
 ➡️ **Quem ganha coluna:** quem está online ou tem atendimento aberto. Quem está fora do ar e sem nenhum atendimento não aparece até ficar online ou receber um atendimento.
 
+➡️ **Com o filtro de Setores:** o painel **Filtrar por Setores**, no ícone de funil da barra, lista os Setores de quem está olhando. Com um Setor marcado, a visão por **Atendentes** mostra **Pendentes** e só quem tem atendimento naquele Setor, cada coluna com os cards do Setor. Ganha coluna também quem não faz parte do Setor, quando está com um atendimento dele; quem é do Setor e não tem atendimento nele fica sem coluna. Desmarcado o Setor, as colunas voltam.
+
 ➡️ **Online agora**, **Ausente** ou **Fora do ar:** o ponto no avatar, ao lado do nome, mostra o status da pessoa, e o texto de ajuda, ao passar o mouse sobre o avatar, diz qual é. Quem está ausente aparece com um estado próprio, que a tela explica assim: *"Ausente: não recebe pelo rodízio"*.
 
 As colunas que aparecem dependem do perfil de quem olha: administrador e supervisor veem as colunas da equipe; o atendente vê **Pendentes** e só a própria coluna.
@@ -87,6 +89,8 @@ Na hora marcada, a mensagem entra no próprio atendimento que o cliente já tem 
 > **O cliente fica sabendo quando eu transfiro o atendimento pelo Quadro de atendimentos?** Não. Transferir ou devolver pelo arrasto não envia nada ao cliente.
 >
 > **Por que uma pessoa da equipe não tem coluna na visão por Atendentes?** A coluna aparece para quem está online ou tem atendimento aberto. Quem está fora do ar e sem nenhum atendimento ganha a coluna quando fica online ou recebe um atendimento.
+>
+> **Marquei um Setor no filtro da visão por Atendentes e sumiram pessoas da equipe. Por quê?** Com o filtro de Setores, a visão por **Atendentes** mostra só quem tem atendimento naquele Setor — inclusive quem é de outro Setor e está com um atendimento dele. Quem é do Setor e não tem atendimento nele fica sem coluna enquanto o filtro estiver marcado.
 >
 > **Como vejo no Quadro de atendimentos quem da equipe está ausente?** Na visão por **Atendentes**, passe o mouse sobre o avatar da pessoa, no cabeçalho da coluna dela: o texto de ajuda diz *"Online agora"*, *"Ausente: não recebe pelo rodízio"* ou *"Fora do ar"*.
 >

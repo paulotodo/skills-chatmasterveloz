@@ -1,6 +1,6 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.325.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.339.0 -->
 
-# Âncoras específicas, de A a Z (3517)
+# Âncoras específicas, de A a Z (3566)
 
 Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada área contém está em `09-ancoras-por-area.md`.
 
@@ -1184,6 +1184,20 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-entrar-na-empresa-entrar` — áreas: `EntrarNaEmpresa`
 - `.custom-css-entrar-na-empresa-usuario` — áreas: `EntrarNaEmpresa`
 - `.custom-css-entrar-na-empresa` — áreas: `EntrarNaEmpresa`
+- `.custom-css-entrega-do-ifood-acompanhar` — áreas: `EntregaDoIfood`
+- `.custom-css-entrega-do-ifood-cancelar` — áreas: `EntregaDoIfood`
+- `.custom-css-entrega-do-ifood-chamar` — áreas: `EntregaDoIfood`
+- `.custom-css-entrega-do-ifood-cobranca` — áreas: `EntregaDoIfood`
+- `.custom-css-entrega-do-ifood-codigo-devolucao` — áreas: `EntregaDoIfood`
+- `.custom-css-entrega-do-ifood-endereco` — áreas: `EntregaDoIfood`
+- `.custom-css-entrega-do-ifood-entregador` — áreas: `EntregaDoIfood`
+- `.custom-css-entrega-do-ifood-eventos` — áreas: `EntregaDoIfood`
+- `.custom-css-entrega-do-ifood-faltas` — áreas: `EntregaDoIfood`
+- `.custom-css-entrega-do-ifood-link` — áreas: `EntregaDoIfood`
+- `.custom-css-entrega-do-ifood-preparo` — áreas: `EntregaDoIfood`
+- `.custom-css-entrega-do-ifood-previsao` — áreas: `EntregaDoIfood`
+- `.custom-css-entrega-do-ifood-segura` — áreas: `EntregaDoIfood`
+- `.custom-css-entrega-do-ifood-situacao` — áreas: `EntregaDoIfood`
 - `.custom-css-escolha-do-item-sem-opcao` — áreas: `EscolhaDoItemModal`
 - `.custom-css-faixa-envio` — áreas: `FaixaDeEnvio`
 - `.custom-css-faixas-de-cep-acrescentar` — áreas: `Settings`
@@ -1465,6 +1479,32 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-identidade-da-pagina-previa` — áreas: `IdentidadeDaPagina`
 - `.custom-css-identidade-da-pagina-salvar` — áreas: `IdentidadeDaPagina`
 - `.custom-css-identidade-da-pagina` — áreas: `IdentidadeDaPagina`
+- `.custom-css-ifood-abrir-portal` — áreas: `Settings`
+- `.custom-css-ifood-ativo` — áreas: `Settings`
+- `.custom-css-ifood-codigo` — áreas: `Settings`
+- `.custom-css-ifood-concluir` — áreas: `Settings`
+- `.custom-css-ifood-despacho` — áreas: `Settings`
+- `.custom-css-ifood-desvincular` — áreas: `Settings`
+- `.custom-css-ifood-do-pdv` — áreas: `Settings`
+- `.custom-css-ifood-novo-codigo` — áreas: `Settings`
+- `.custom-css-ifood-origem` — áreas: `Settings`
+- `.custom-css-ifood-plano-b` — áreas: `Settings`
+- `.custom-css-ifood-plataforma-campo` — áreas: `Settings`
+- `.custom-css-ifood-plataforma-situacao` — áreas: `Settings`
+- `.custom-css-ifood-plataforma` — áreas: `Settings`
+- `.custom-css-ifood-preparo` — áreas: `Settings`
+- `.custom-css-ifood-relatorio-filtros` — áreas: `Settings`
+- `.custom-css-ifood-relatorio-numero` — áreas: `Settings`
+- `.custom-css-ifood-relatorio-ver` — áreas: `Settings`
+- `.custom-css-ifood-relatorio` — áreas: `Settings`
+- `.custom-css-ifood-resultado` — áreas: `Settings`
+- `.custom-css-ifood-salvar` — áreas: `Settings`
+- `.custom-css-ifood-sem-plataforma` — áreas: `Settings`
+- `.custom-css-ifood-testar` — áreas: `Settings`
+- `.custom-css-ifood-teste` — áreas: `Settings`
+- `.custom-css-ifood-vinculada` — áreas: `Settings`
+- `.custom-css-ifood-vincular` — áreas: `Settings`
+- `.custom-css-ifood-vinculo` — áreas: `Settings`
 - `.custom-css-ig-automacao-aviso` — áreas: `InstagramAutomacoes`
 - `.custom-css-ig-automacao-botao-como-link` — áreas: `InstagramAutomacoes`
 - `.custom-css-ig-automacao-botao-de-link` — áreas: `InstagramAutomacoes`
@@ -2031,6 +2071,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-oportunidade-comentarios` — áreas: `ComentariosDaOportunidade`
 - `.custom-css-oportunidade-confirmar-conexao` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-confirmar-contato` — áreas: `OportunidadesModal`
+- `.custom-css-oportunidade-contato-ajuda` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-data-alterar` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-data-do-fechamento` — áreas: `OportunidadesModal`
 - `.custom-css-oportunidade-data-resumo` — áreas: `OportunidadesModal`
@@ -2142,6 +2183,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-pagina-em-iframe-quadro` — áreas: `PaginaEmIframe`
 - `.custom-css-pagina-em-iframe` — áreas: `PaginaEmIframe`
 - `.custom-css-painel-cancelar` — áreas: `PainelDePedidos`
+- `.custom-css-painel-chamar-ifood` — áreas: `PainelDePedidos`
 - `.custom-css-painel-consultorio-anterior` — áreas: `PainelConsultorio`
 - `.custom-css-painel-consultorio-ativar-som` — áreas: `PainelConsultorio`
 - `.custom-css-painel-consultorio-atual` — áreas: `PainelConsultorio`
@@ -2154,6 +2196,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-painel-controles` — áreas: `PainelDePedidos`
 - `.custom-css-painel-de-pedidos-aceite` — áreas: `PainelDePedidos`
 - `.custom-css-painel-de-pedidos-setor` — áreas: `PainelDePedidos`
+- `.custom-css-painel-ifood` — áreas: `PainelDePedidos`
 - `.custom-css-painel-item-setor` — áreas: `PainelDePedidos`
 - `.custom-css-painel-menu-impressao` — áreas: `PainelDePedidos`
 - `.custom-css-painel-outros-setores` — áreas: `PainelDePedidos`
@@ -2881,6 +2924,8 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-reservas-reserva-adultos` — áreas: `ReservasReservaModal`
 - `.custom-css-reservas-reserva-aviso` — áreas: `ReservasReservaDetalhe`
 - `.custom-css-reservas-reserva-avisos` — áreas: `ReservasReservaDetalhe`
+- `.custom-css-reservas-reserva-cancelada-por` — áreas: `ReservasReservaDetalhe`
+- `.custom-css-reservas-reserva-cancelamento-autorizado-por` — áreas: `ReservasReservaDetalhe`
 - `.custom-css-reservas-reserva-chegada` — áreas: `ReservasReservaDetalhe`
 - `.custom-css-reservas-reserva-confirmar-cancelamento` — áreas: `ReservasReservaDetalhe`
 - `.custom-css-reservas-reserva-criancas` — áreas: `ReservasReservaModal`
@@ -3440,6 +3485,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-users-card-super` — áreas: `Users`
 - `.custom-css-users-card` — áreas: `Users`
 - `.custom-css-usuario-acesso-projetos` — áreas: `UserModal`
+- `.custom-css-usuario-apagar-codigo` — áreas: `UserModal`
 - `.custom-css-usuario-campo-extra-1-rotulo` — áreas: `CamposExtras`
 - `.custom-css-usuario-campo-extra-1` — áreas: `CamposExtras`
 - `.custom-css-usuario-campo-extra-2-rotulo` — áreas: `CamposExtras`
@@ -3459,6 +3505,9 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-ver-pedido-cidade` — áreas: `VerPedidoDoPainel`
 - `.custom-css-view-toggle` — áreas: `Connections`, `Oportunidades`, `Projetos`, `Prompts`, `Schedules`, `ToDoList`, `Users`, `Webhook`
 - `.custom-css-waba-template-acoes` — áreas: `WABATemplates`
+- `.custom-css-waba-template-autenticacao-corpo` — áreas: `WABATemplates`
+- `.custom-css-waba-template-autenticacao-regra` — áreas: `WABATemplates`
+- `.custom-css-waba-template-autenticacao` — áreas: `WABATemplates`
 - `.custom-css-waba-template-autoria` — áreas: `WABATemplates`
 - `.custom-css-waba-template-botao-nativo` — áreas: `WABATemplates`
 - `.custom-css-waba-template-caracteres` — áreas: `WABATemplates`

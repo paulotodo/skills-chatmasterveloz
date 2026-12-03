@@ -22,7 +22,7 @@ Ideal para:
 >
 > ➡️ Clique em **NOVO TEMPLATE**, escolha a categoria e o tipo, e clique em **PRÓXIMO**.
 >
-> ➡️ Apague o exemplo que vem nos campos, escreva o seu template e clique em **PRÓXIMO**.
+> ➡️ Escreva o seu template nos campos, que começam vazios, e clique em **PRÓXIMO**.
 >
 > ➡️ Confira o resumo e clique em **ENVIAR PARA APROVAÇÃO**.
 
@@ -38,7 +38,9 @@ Acesse o menu **Conexões**, clique em **Gestão de Templates** no card da conex
 
 ## Passo 2: Editar modelo
 
-⚠️ Os campos deste passo abrem com um exemplo de promoção já escrito: cabeçalho, corpo, rodapé e dois botões. Apague o que não for usar e escreva o seu texto, conferindo na **Prévia do modelo** antes de clicar em **PRÓXIMO**.
+Os campos deste passo começam vazios. O exemplo da categoria escolhida aparece só como dica dentro de **Cabeçalho**, **Corpo da mensagem** e **Rodapé**, e nenhum botão vem pronto. Enquanto os campos estão vazios, a **Prévia do modelo** mostra esse exemplo, com o aviso *"Exemplo desta categoria. Os campos começam vazios: preencha com a sua mensagem."*
+
+A **Prévia do modelo** e o quadro **Este modelo é ideal para** acompanham a categoria escolhida no passo 1: em **Marketing**, *"Mensagens de boas-vindas, promoções, ofertas, cupons, boletins informativos, anúncios"*; em **Utilidade**, *"Notificações, lembretes, confirmações, atualizações de status"*; em **Autenticação**, *"Códigos de verificação, confirmações de login, alertas de segurança"*.
 
 🔘 **Nome do template:** a identificação do template na lista e na hora de enviar. A tela converte o nome enquanto você digita: letra maiúscula vira minúscula e espaço vira sublinhado, então `Pedido Pronto` vira `pedido_pronto`. O **PRÓXIMO** só libera com o nome preenchido.
 
@@ -54,7 +56,7 @@ Acesse o menu **Conexões**, clique em **Gestão de Templates** no card da conex
 
 🔘 **Rodapé:** uma linha discreta no fim da mensagem, com até 60 caracteres.
 
-🔘 **Botões:** cada botão tem um **Tipo** (**Resposta rápida**, **URL** ou **Telefone**) e o **Texto do botão**. O tipo **URL** pede também o endereço, e o **Texto do botão** aceita até 25 caracteres. **ADICIONAR BOTÃO** inclui outro.
+🔘 **Botões:** nenhum botão vem pronto, e **ADICIONAR BOTÃO** inclui cada um. Cada botão tem um **Tipo** (**Resposta rápida**, **URL** ou **Telefone**) e o **Texto do botão**. O tipo **URL** pede também o endereço. O **Texto do botão** aceita até 25 caracteres, e o contador logo abaixo do campo mostra quantos já foram usados, como *"0/25 caracteres"*.
 
 ## Passo 3: Enviar para análise
 
@@ -62,13 +64,23 @@ A tela resume **Nome**, **Categoria** e **Idioma** e avisa que o template será 
 
 A situação de cada template aparece no card dele, na lista da **Gestão de Templates**, e o filtro **Status** mostra só os templates numa situação, como aprovado ou rejeitado.
 
+## Editar um template
+
+No card do template, na lista da **Gestão de Templates**, clique no ícone **Editar**. Abre o mesmo assistente, com o título **Editar Template** e os campos já preenchidos com o que o template tem hoje. Corrija o que precisar e avance com **PRÓXIMO**.
+
+No último passo, o botão é **ATUALIZAR**, no lugar de **ENVIAR PARA APROVAÇÃO**, e a tela avisa que o template será enviado para aprovação da Meta, num processo que pode levar até 24 horas. Para sair sem mudar nada, clique em **CANCELAR**.
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
 >
 > **Quanto tempo a Meta leva para aprovar um template criado na plataforma?** O passo **Enviar para análise** avisa que a aprovação pode levar até 24 horas.
 >
+> **Editar um template aprovado manda ele de novo para a Meta?** A tela avisa que sim: no último passo da edição, o botão é **ATUALIZAR** e o resumo diz que o template será enviado para aprovação da Meta.
+>
 > **Por que o Nome do template muda enquanto eu digito?** A tela converte o nome para letras minúsculas, com sublinhado no lugar dos espaços. É com esse nome que o template aparece na lista da **Gestão de Templates**.
+>
+> **Por que a Prévia do modelo mostra uma mensagem que eu não escrevi?** Enquanto os campos do passo **Editar modelo** estão vazios, a **Prévia do modelo** mostra o exemplo da categoria escolhida, com o aviso *"Exemplo desta categoria. Os campos começam vazios: preencha com a sua mensagem."* O exemplo é só uma dica: o template leva o que você escrever nos campos.
 >
 > **Qual categoria escolher no NOVO TEMPLATE, Marketing ou Utilidade?** Pergunte se o cliente está esperando aquela mensagem porque fez alguma coisa antes. Se sim, é **Utilidade**. Se é a empresa querendo mostrar algo, é **Marketing**. Uma única frase de oferta dentro de um template de Utilidade faz a Meta tratar o template inteiro como Marketing.
 >
@@ -79,7 +91,5 @@ A situação de cada template aparece no card dele, na lista da **Gestão de Tem
 > **[ERROS]**
 >
 > #### Erros Comuns
->
-> **Enviar o exemplo da tela no lugar do seu texto:** o passo **Editar modelo** abre com um texto de promoção, botões e um endereço de exemplo já preenchidos, e quem só troca o nome deixa esse conteúdo no template. **Solução:** apague cada campo que não for usar e confira a **Prévia do modelo** antes de clicar em **PRÓXIMO**.
 >
 > **Escolher Utilidade para uma mensagem com oferta:** o texto vendedor faz a Meta tratar o template como Marketing. **Solução:** no template de Utilidade, informe e pare; a oferta vai num template de Marketing.

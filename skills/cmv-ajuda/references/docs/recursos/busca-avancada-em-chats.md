@@ -74,10 +74,12 @@ O **Período**, o botão **Buscar** e o cartão do resultado são iguais para to
 >
 > #### Dúvidas Comuns
 >
+> **Qual a diferença entre a Busca Avançada e a Busca Global (Ctrl+K)?** A **Busca Global**, aberta com **Ctrl+K** (no Mac, **⌘K**) ou pela caixa da barra de cima, acha telas, atendimentos, contatos e tarefas pelo nome, pelo número, pelo protocolo ou pelo número do atendimento, de qualquer tela. A **Busca Avançada** procura atendimentos pelo contato ou por um texto escrito na conversa, dentro de um período que você escolhe. Para quem atende, a Busca Global mostra só os atendimentos que a pessoa vê na lista; o encerrado se acha no menu **Pesquisar**.
+>
 > **O campo de busca da lista de atendimentos acha uma frase que o cliente escreveu?** Não. Esse campo procura nos dados do contato e do atendimento. Para achar um texto da conversa, use a **Busca Avançada** com **Buscar por: Mensagem**.
 >
 > **Não aparece a opção Mensagem na Busca Avançada. Por quê?** A opção **Mensagem** aparece para administradores e supervisores. Com o perfil de atendente, a **Busca Avançada** procura só pelo contato, em **Contato (Nome/Número)**.
 >
-> **A Busca Avançada não achou nada. O que conferir?** Primeiro o **Período**: a janela abre em **Últimos 30 dias**, e uma conversa mais antiga pede um período maior, como **Último ano** ou **Todo o período**. Depois, a opção de **Buscar por:**: o nome ou o número do cliente vão em **Contato (Nome/Número)**, e uma frase da conversa vai em **Mensagem**.
+> **A Busca Avançada não achou nada. O que conferir?** Primeiro o **Período**: a janela abre em **Últimos 30 dias**, e uma conversa mais antiga pede um período maior, como **Último ano** ou **Todo o período**. Depois, a opção de **Buscar por:**: o nome ou o número do cliente vão em **Contato (Nome/Número)**, e uma frase da conversa vai em **Mensagem**. Se você atende e procura um atendimento que já encerrou, use o menu **Pesquisar**: ali **Ver atendimento** abre a conversa numa nova aba do navegador.
 >
 > **O número com # no cartão da Busca Avançada é o protocolo?** Não. É o número do atendimento, o mesmo que o campo de busca da lista de atendimentos aceita. O protocolo é outro número.

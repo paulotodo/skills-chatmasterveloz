@@ -28,9 +28,13 @@ Para criar alguém, basta esta aba, com **Nome**, **E-Mail** e **Senha**. As out
 
 🔘 **Senha:** a senha inicial, obrigatória para criar a pessoa. Para trocar depois, use **Trocar Senha** no card. Quando a plataforma exige senha forte (opção **Exigir senha forte**), a senha precisa ter no mínimo 8 caracteres, com maiúscula, minúscula, número e caractere especial.
 
+🔘 **Código de quem autoriza:** com ele, a pessoa autoriza o cancelamento de quem não pode cancelar sozinho, quando o seu plano tem o PDV ou as Reservas. São de 4 a 8 números: com menos, ou com letras, a tela avisa *O código de autorização deve ter de 4 a 8 números.* e não salva. Vale para qualquer perfil: para autorizar, a pessoa precisa também da permissão de cancelar daquele tipo em **Sim**, na aba **Permissões**. Depois de gravado, o código não aparece mais: o campo volta vazio, com o aviso *Já existe um código gravado. Digite outro para trocar ou deixe em branco para manter.*, e salvar com o campo em branco mantém o código.
+
+🔘 **APAGAR CÓDIGO:** aparece quando a pessoa já tem um **Código de quem autoriza** gravado. Clicado, o campo trava, a tela avisa *"O código será apagado quando você salvar."* e o botão vira **MANTER CÓDIGO**, que desfaz a escolha. Ao clicar em **SALVAR**, o código é apagado e a pessoa deixa de autorizar cancelamentos; reaberto o cadastro, o campo volta como o de quem nunca teve código, sem o botão.
+
 🔘 **Perfil:** **Admin**, **User** ou **Supervisor** e, quando estão disponíveis no seu plano, **Entregador** e **Garçom**. Define o menu inteiro. **Entregador** e **Garçom** são os perfis de quem só faz entregas ou só atende as mesas: a pessoa entra direto numa tela só, sem o menu. No cadastro novo o campo já vem como **User**: quem cria um administrador sem mudar o campo cria um atendente.
 
-🔘 **Restringir acesso apenas aos setores específicos:** aparece só quando o perfil é **Supervisor**, logo abaixo do campo **Perfil**. Com **SIM**, o supervisor vê só os atendimentos dos Setores marcados para ele na aba **Setores e Conexões** — os atendimentos sem Setor, por exemplo, deixam de aparecer para ele. Com **NÃO**, ele vê também esses.
+🔘 **Restringir acesso apenas aos setores específicos:** aparece só quando o perfil é **Supervisor**, logo abaixo do campo **Perfil**. Com **SIM**, o supervisor vê só os atendimentos dos Setores marcados para ele na aba **Setores e Conexões** — os atendimentos sem Setor, por exemplo, deixam de aparecer para ele. Com **NÃO**, ele vê também esses. A opção vale também no Meu dia: com **SIM**, o supervisor escolhe ver o dia só das pessoas dos Setores dele; com **NÃO**, o de toda a equipe. Administradores não entram na lista do supervisor.
 
 🔘 **Ocultar números (mostrar só os 4 últimos):** com **SIM**, a pessoa vê os telefones dos contatos mascarados, só com os quatro últimos dígitos — por exemplo, `********7154`. Na janela **Editar contato**, o **Número** aparece assim também, só para leitura.
 
@@ -107,5 +111,11 @@ Para criar alguém, basta esta aba, com **Nome**, **E-Mail** e **Senha**. As out
 > **Para que servem o Campo extra 1 e o Campo extra 2 do usuário?** Guardam uma informação da pessoa que o cadastro não tem, como a matrícula ou a unidade, para usar nas mensagens e no fluxo com as variáveis `{{user_extra1}}` e `{{user_extra2}}`.
 >
 > **A empresa ligou o horário padrão. O Horário de Trabalho do cadastro da pessoa ainda vale?** Sim. O **Horário de Trabalho** do cadastro vence o **Horário padrão para todos os usuários** da empresa: quem tem horário próprio continua com o seu.
+>
+> **Esqueci o Código de quem autoriza. Como vejo qual é?** Não dá para ver: depois de gravado, o campo **Código de quem autoriza** volta vazio. Digite um código novo e salve para trocar.
+>
+> **Como apago o Código de quem autoriza de uma pessoa?** No cadastro dela, clique em **APAGAR CÓDIGO** e depois em **SALVAR**. Antes de salvar, **MANTER CÓDIGO** desfaz. Sem o código, a pessoa deixa de autorizar cancelamentos.
+>
+> **Errei o código de autorização e apareceu Código bloqueado por 15 minutos.** Depois de cinco códigos errados seguidos, o código daquela pessoa fica bloqueado por 15 minutos, e nem o certo passa. Espere os 15 minutos, ou peça a outra pessoa que pode autorizar.
 >
 > **Como faço um atendente sempre enviar a despedida ao encerrar?** Em **Despedida ao encerrar**, escolha **Sempre enviar a despedida (obrigatória)**: nos atendimentos dele, o **Encerrar sem despedida** some, mesmo que o Setor ou a Conexão estejam em **Nunca enviar despedida**.

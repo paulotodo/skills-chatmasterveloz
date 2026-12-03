@@ -42,6 +42,8 @@ Acesse o menu **Configurações  ›  Opções  ›  Vendas**. A seção **IA qu
 
 Com **A IA do atendimento vende pelo catálogo do PDV** em **Sim**, a IA responde a pergunta de preço e de estoque com o que está no cadastro do produto. Quando o produto tem foto, a IA envia a imagem na conversa, com o nome e o preço na legenda — por exemplo, *"Caneca Azul — R$ 42,50"*.
 
+Quando o cliente pede a foto numa mensagem seguinte, depois de a IA responder sobre o produto, a IA envia a foto do produto que acabou de oferecer, também com o nome e o preço na legenda, e a resposta dela vem logo depois. Sem foto nenhuma no cadastro do produto, a IA avisa o cliente que não tem foto daquele produto.
+
 Quando o produto não tem a foto principal, a IA envia uma das fotos da galeria do produto, também com o nome e o preço. Se uma foto não abrir, a IA envia a próxima da galeria. E, quando o cliente pede para ver todas as fotos do produto, ou pede mais fotos ou outras fotos dele, a IA envia também as fotos da galeria do mesmo produto.
 
 Quando o produto tem variações, como tamanhos, a IA responde o preço e o estoque de cada variação. Perguntada pelas opções do produto, a IA também lista os adicionais, com o preço de cada um.
@@ -77,5 +79,9 @@ Com **A IA confirma o pedido sozinha** em **Sim**, depois do sim do cliente a IA
 > **O total que a IA que vende pelo catálogo diz ao cliente inclui os adicionais?** Inclui. Antes de montar o pedido, a IA diz o total já com os adicionais escolhidos, o mesmo valor que o pedido traz.
 >
 > **A IA que vende pelo catálogo envia as fotos da galeria do produto?** Envia. Sem a foto principal, a IA envia uma foto da galeria; quando o cliente pede para ver todas as fotos do produto, ou pede mais fotos ou outras fotos dele, a IA envia também as da galeria.
+>
+> **A IA que vende pelo catálogo envia a foto se o cliente pedir depois?** Envia. Quando o cliente pede a foto numa mensagem seguinte, a IA envia a foto do produto que acabou de oferecer, com o nome e o preço na legenda.
+>
+> **Como vejo o que a IA que vende pelo catálogo pesquisou nos produtos?** No menu **Registro da IA**, que o administrador da empresa abre: clique na linha da resposta, e o passo **3. Fez consultas aos sistemas** mostra cada pesquisa nos produtos, com o que a IA pediu e o que recebeu de volta.
 >
 > **Quem pode ligar a IA que vende pelo catálogo?** O administrador. A seção **IA que vende pelo PDV** fica no menu **Configurações**, que o supervisor e o atendente não abrem.

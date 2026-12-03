@@ -78,6 +78,12 @@ O Mercado Pago, o PagSeguro e a PaggPix têm cada um o seu **Desconectar**. Sem 
 
 ◽ **Testar cotação:** fica ativo com o frete ligado e pede o **CEP para testar** e o **Peso (g)**.
 
+🔘 **Entrega pelo iFood:** fica logo depois do frete pelos Correios. Chama entregadores parceiros do iFood para os pedidos feitos fora do iFood: os do Cardápio digital, da Loja digital, do balcão e da conversa. O frete é calculado pelo endereço do cliente, na sacola e no pedido. Como as outras opções do PDV, o bloco **Entrega pelo iFood** só aparece para o administrador.
+
+◽ A **Entrega pelo iFood** precisa estar liberada na plataforma. Enquanto não está, o bloco mostra só o aviso *"A entrega pelo iFood ainda não está disponível. Fale com o suporte."*, sem nenhum campo para preencher.
+
+◽ Para usar a **Entrega pelo iFood**, a loja precisa ter o serviço **Sob Demanda** contratado no Portal do Parceiro do iFood.
+
 🔘 **Painel de pedidos:** **Atenção (minutos)** e **Atraso (minutos)** mudam a cor do card do pedido no painel, contando desde a confirmação: amarelo na atenção, vermelho no atraso. **Antecedência do agendado (minutos)** diz quanto tempo antes do horário combinado o pedido agendado entra em **Novo**. O atraso tem de ser maior que a atenção.
 
 🔘 **Segmento do negócio:** escolhe os termos de partida do PDV. Em **Alimentação (restaurante, lanchonete, pizzaria)**, valem os nomes de sempre, como **Em preparo** e **Adicionais**. Em **Varejo (loja)** e **Farmácia**, a etapa vira **Separando**, os adicionais viram **Opcionais**, e a impressão e o botão da venda de balcão passam a falar em separação, como *Via da separação* e *Mandar para a separação*. Em **Outro negócio**, a etapa vira **Em andamento**, os adicionais viram **Opcionais**, e a impressão e o botão passam a falar em painel. O **Segmento do negócio** é salvo junto com o **Painel de pedidos**, e o que você escrever em **Nomes das etapas** vale por cima dele.
@@ -145,6 +151,8 @@ Os textos aceitam as variáveis `{{numero}}` (o número do pedido), `{{total}}`,
 > **Deixei a Comissão do garçom em branco. O garçom ganha comissão?** Com a **Parte da taxa de serviço (%)** em branco, 100% da taxa de serviço de cada rodada vai para quem lançou. Com a **Comissão sobre o consumo (%)** em branco, não há comissão sobre o consumo.
 >
 > **O Testar cotação dos Correios está desativado. Por quê?** O **Testar cotação** fica desativado com **Calcular o frete pelos Correios na loja** desligado. Ligue o frete, preencha o contrato dos Correios e clique em **Salvar**.
+>
+> **A Entrega pelo iFood diz que ainda não está disponível. O que falta?** A **Entrega pelo iFood** precisa ser liberada na plataforma: fale com o suporte. A loja também precisa do serviço **Sob Demanda** contratado no Portal do Parceiro do iFood.
 >
 > **Quem pode mudar as Opções do PDV?** O administrador da empresa.
 

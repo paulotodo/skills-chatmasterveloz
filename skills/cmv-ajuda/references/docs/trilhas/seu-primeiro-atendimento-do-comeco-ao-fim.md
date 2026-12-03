@@ -32,7 +32,7 @@ A lista do **Chats** tem até três abas:
 
 ➡️ **AGUARDANDO (MEUS):** as conversas que já são suas, mas esperam você aceitar — por exemplo, as que um colega transferiu para você, quando a empresa configura a transferência para esperar o aceite. Essa aba só aparece quando a empresa usa o aguardando com dono; sem ele, essas conversas ficam na aba **AGUARDANDO**.
 
-A lista abre na aba **ATENDENDO**. O botão do topo com o texto **Mostrando…** muda o que a lista inclui — só os seus atendimentos, os abertos, os encerrados ou todos.
+A lista abre na aba **ATENDENDO**. O botão do topo com o texto **Mostrando…** muda o que a lista inclui — só os seus atendimentos, os abertos, os encerrados ou todos. Algumas dessas escolhas só aparecem quando a empresa libera.
 
 ⚠️ Não aparece nenhuma conversa? Você vê só as conversas dos Setores em que está (o administrador vê as de todos). Sem nenhum Setor no seu cadastro, a lista fica vazia — peça ao administrador para incluir você nos Setores certos.
 

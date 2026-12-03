@@ -80,7 +80,7 @@ Os quatro tipos do **Extrato de tokens**:
 >
 > **Mudei as instruções e nada mudou.** Faltou **SALVAR**. A mudança vale para as próximas sugestões, não para a que já está na tela.
 >
-> **Quem está gastando os créditos?** Veja o **Extrato de tokens**: cada linha traz a hora e o tipo do uso.
+> **Quem está gastando os créditos?** Veja o **Extrato de tokens**: cada linha traz a hora e o tipo do uso. O nome de quem pediu cada sugestão e cada melhoria de texto fica no menu **Registro da IA**, que o administrador da empresa abre, nos tipos *Sugestão ao atendente* e *Melhoria de texto*.
 >
 > **A sugestão foi recusada por falta de créditos, mas o saldo não está zerado.** O saldo não cobre o custo de um uso, que aparece junto dele como **Custo sugestão** e **Custo melhoria**. Para recarregar, fale com o suporte.
 >

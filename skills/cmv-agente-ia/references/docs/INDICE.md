@@ -1,4 +1,4 @@
-# Artigos incluídos nesta skill (92)
+# Artigos incluídos nesta skill (93)
 
 - [API Listar Setores da Empresa](api/api-listar-setores-da-empresa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-setores-da-empresa>
 - [Aba Evolução da Avaliação pela IA](recursos/aba-evolucao-da-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-evolucao-da-avaliacao-pela-ia>
@@ -61,6 +61,7 @@
 - [* Pré-Requisitos IA](recursos/pre-requisitos-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pre-requisitos-ia>
 - [Processos de Atendimento da Avaliação pela IA](recursos/processos-de-atendimento-da-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/processos-de-atendimento-da-avaliacao-pela-ia>
 - [Provedor de IA](recursos/provedor-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/provedor-de-ia>
+- [Registro da IA](recursos/registro-da-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/registro-da-ia>
 - [Relatório da Avaliação pela IA](recursos/relatorio-da-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/relatorio-da-avaliacao-pela-ia>
 - [Reservas no Assistente de IA](recursos/reservas-no-assistente-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/reservas-no-assistente-de-ia>
 - [- Servidores MCP da Empresa](recursos/servidores-mcp-da-empresa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/servidores-mcp-da-empresa>
