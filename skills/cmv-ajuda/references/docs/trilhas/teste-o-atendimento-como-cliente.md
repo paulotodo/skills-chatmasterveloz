@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id lsxXXx-ZARzA1RQErPSqrn8bSRETNKiqvwIVRV84UL7HRkEsN, tipo v]  
+
 🧩 Tudo montado? Antes de avisar os clientes, faça o caminho que eles vão fazer: mande uma mensagem, veja a conversa chegar, responda e encerre. Em poucos minutos você descobre se cada peça está no lugar.
 
 > **[RESUMO]**
@@ -16,7 +18,7 @@
 >
 > ➡️ Acesse o menu **Chats** e abra a aba **AGUARDANDO**.
 >
-> ➡️ Abra a conversa e clique em **ACEITAR**.
+> ➡️ Clique em **ACEITAR** no card da conversa.
 >
 > ➡️ Responda e, no fim, clique em **Resolver** para encerrar.
 
@@ -34,9 +36,9 @@ Não apareceu? Recarregue a página. Se você não é o administrador, confira t
 
 ## 3. Aceite e responda
 
-Abra a conversa. Enquanto ninguém aceita, a caixa de mensagem fica bloqueada e mostra *"Reabra ou aceite esse ticket para enviar uma mensagem."*
+Na aba **AGUARDANDO**, o botão **ACEITAR** fica no próprio card da conversa — clicar no card não abre a conversa. Clique em **ACEITAR**: a conversa abre, passa para a aba **ATENDENDO**, no seu nome, e a caixa de mensagem fica livre. Escreva a resposta e tecle Enter.
 
-Clique em **ACEITAR**: a conversa passa para a aba **ATENDENDO**, no seu nome, e a caixa de mensagem fica livre. Escreva a resposta e tecle Enter.
+Enquanto ninguém aceita, a caixa de mensagem fica bloqueada: se a conversa estiver aberta na tela, ela mostra *"Reabra ou aceite esse ticket para enviar uma mensagem."*
 
 ## 4. Encerre
 

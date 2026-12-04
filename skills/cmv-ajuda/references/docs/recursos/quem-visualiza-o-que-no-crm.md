@@ -51,19 +51,19 @@ Na oportunidade, quem não pode trocar o responsável nem excluir não vê o cam
 
 ➡️ **Supervisor:** dentro dos funis liberados para ele, vê tudo — as oportunidades de todos, os ganhos e as perdas. Cria e edita funis, transfere e exclui oportunidades e altera cadastros, produtos, metas e as regras de pontuação. Cadastra prêmios, decide os pedidos de resgate e, no **Painel de metas**, acompanha as equipes que lidera. Não libera funis para a equipe nem monta unidades, equipes e metas da campanha.
 
-➡️ **Atendente:** trabalha nas oportunidades dos funis liberados para ele. No menu **CRM** ele tem **Board**, **Propostas**, **Relatório de vendas** e **Minha evolução**, e o **Ranking** só com a permissão **Pode ver o Ranking (CRM)**. Não transfere nem exclui oportunidade e não altera os cadastros. No **Relatório de vendas** e em **Propostas**, vê só o que é dele.
+➡️ **Atendente:** trabalha nas oportunidades dos funis liberados para ele. No menu **CRM** ele tem **Board**, **Propostas**, **Relatório de vendas** e **Minha evolução**, e o **Ranking** só com a permissão **Pode ver o Ranking (CRM)**. Não transfere nem exclui oportunidade e não altera os cadastros. Em **Propostas**, vê só as dele. No **Relatório de vendas**, vê as vendas dos funis em que trabalha: no funil **Compartilhado**, as do time; no **Individual**, só as dele.
 
 ## Os funis liberados
 
 O acesso a um funil é dado no menu **CRM  ›  Funis**, pelo botão **Quem acessa** daquele funil. O cadastro da pessoa também permite escolher os funis dela, no campo **Funis do CRM que esta pessoa acessa**, aba **Setores e Conexões**, no menu **Equipe  ›  editar o usuário**.
 
-Sem nenhum funil liberado, a pessoa continua vendo o menu **CRM**, mas o Board abre sem funil — o atendente lê *"Você ainda não tem acesso a nenhum funil. Peça ao administrador."*
+Sem nenhum funil liberado, a pessoa continua vendo o menu **CRM**, mas o Board abre sem funil — o atendente lê *"Você ainda não tem acesso a nenhum funil. Peça ao administrador."* — e a oportunidade que ele abre pela conversa não salva: *"Escolha um funil antes de continuar."*
 
 ⚠️ A liberação vale também para o supervisor: ele só enxerga os funis liberados para ele — o funil que ele mesmo cria já fica liberado. Quem vê todos os funis sem liberação é só o administrador.
 
 ## As opções de cada funil
 
-🔘 **Visibilidade Compartilhado:** quem acessa o funil vê as **oportunidades** de toda a equipe nele.
+🔘 **Visibilidade Compartilhado:** quem acessa o funil vê as **oportunidades** de toda a equipe nele — e, no Relatório de vendas, as vendas do time.
 
 🔘 **Visibilidade Individual:** cada atendente vê só as **próprias oportunidades**, e o Board avisa *"Funil individual — você vê só as suas"*. Administrador e supervisor continuam vendo tudo.
 

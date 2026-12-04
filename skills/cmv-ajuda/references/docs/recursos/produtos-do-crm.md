@@ -148,6 +148,8 @@ A tela de Produtos é de administrador e supervisor.
 >
 > **Nome muito curto (mínimo de 2 caracteres):** o nome tem uma letra só. **Solução:** use um nome de 2 a 50 caracteres.
 >
+> **Preço em branco:** a linha não tem preço e fica de fora, com o motivo *"Preço em branco"*. **Solução:** preencha a coluna **Preço** e importe de novo — as outras linhas, que já entraram, são só atualizadas.
+>
 > **Preço inválido:** o valor não é um número, como *abc*. **Solução:** escreva como *49,90* ou *1.299,00*.
 >
 > **Cobrança inválida:** a coluna tem outra palavra, como *Semanal*, e o motivo avisa *"use Única, Mensal ou Anual"*. **Solução:** use **Única**, **Mensal** ou **Anual**, ou deixe em branco.

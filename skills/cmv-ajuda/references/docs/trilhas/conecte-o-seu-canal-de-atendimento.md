@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id RqLcRmhwbiFiJx4sKS5R3p5aZwFoNxSalIM9TnkaXjr0jXR1b, tipo v]  
+
 🧩 Por onde os seus clientes falam com você hoje? É esse canal que entra na plataforma como uma **Conexão**: a porta por onde as mensagens chegam e por onde as suas respostas são enviadas.
 
 Uma vez conectado, o canal passa a ser atendido por toda a equipe, cada pessoa na sua área, sem ninguém precisar dividir o mesmo celular.
@@ -26,13 +28,13 @@ Uma vez conectado, o canal passa a ser atendido por toda a equipe, cada pessoa n
 
 Acesse o menu **Conexões  ›  Ações**
 
-A lista do botão **Ações** mostra os canais que o seu plano oferece. Cada canal tem a sua janela de cadastro, mas o começo é sempre o mesmo:
+A lista do botão **Ações** mostra os canais que o seu plano oferece. Cada canal tem a sua janela de cadastro, e para começar importam estas opções:
 
-🔘 **Nome:** como a Conexão aparece na lista e nos atendimentos. Use um nome que diga o que ela é — *Vendas*, *Loja Centro*, *Suporte*. Sem o Nome, a janela não salva.
-
-🔘 **Setores:** quais Setores recebem as conversas desta Conexão. Se você ainda não criou nenhum Setor, pode deixar em branco agora: o próximo passo volta aqui para fazer essa ligação.
+🔘 **Nome:** como a Conexão aparece na lista e nos atendimentos. Use um nome que identifique o canal, como o da loja ou da unidade — *Loja Centro*, *Filial Norte*. O nome das áreas da empresa, como *Vendas*, fica para os Setores. Sem o Nome, a janela não salva.
 
 🔘 **Padrão:** aparece no cadastro de canais como o WhatsApp. A Conexão marcada como Padrão é a que a plataforma usa para as mensagens que ela mesma envia — como o código de recuperação de senha pelo WhatsApp e outros avisos automáticos. Mantenha sempre uma Conexão marcada como Padrão.
+
+🔘 **Setores:** quais Setores recebem as conversas desta Conexão. Dependendo do canal, o campo fica na aba **Setores & Tempos** ou logo na primeira aba da janela. Se você ainda não criou nenhum Setor, pode deixar em branco agora: o próximo passo volta aqui para fazer essa ligação.
 
 As outras opções da janela — mensagens automáticas, tempos, integrações — podem ficar para depois. Cada uma está explicada no artigo do canal, na seção **Recursos**.
 

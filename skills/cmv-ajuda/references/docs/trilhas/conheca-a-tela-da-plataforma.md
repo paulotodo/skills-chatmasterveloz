@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id iwTc0dzDUGBSWQFC70A9ohdgNVT6W3r3uFBVLPsUBbKXG0lAU, tipo v]  
+
 🧩 Muitos ícones e um menu comprido na primeira vez? Calma: a tela tem só duas áreas para guardar — o **menu na lateral**, com as telas da plataforma, e a **barra no topo**, com os atalhos do seu dia a dia.
 
 > **[RESUMO]**

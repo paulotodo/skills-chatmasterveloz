@@ -32,7 +32,7 @@
 
 🔘 **Produtos:** o catálogo usado nas oportunidades e nas propostas.
 
-🔘 **Oportunidades:** a lista das oportunidades, em cards ou numa tabela, com busca e filtros por período, vendedor, produto, cliente e situação.
+🔘 **Oportunidades:** a lista das oportunidades, em cards ou numa tabela, com busca e filtros por período, vendedor, produto, cliente, motivo de perda, origem e situação.
 
 🔘 **Board:** o quadro de um funil, com uma coluna por etapa e um card por oportunidade.
 

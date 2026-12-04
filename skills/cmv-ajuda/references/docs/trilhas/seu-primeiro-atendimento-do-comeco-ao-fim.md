@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id jVLpUZRqF1jDBRYzRQFvoPMTVVNgVF1kO2tJJG97pp2zAgFYQ, tipo v]  
+
 🧩 Chegou a sua vez de atender? Um atendimento tem sempre o mesmo caminho: a conversa chega, alguém aceita, responde, passa adiante se precisar e encerra. Saber esse caminho evita o cliente esperando sem resposta e a conversa esquecida aberta.
 
 > **[RESUMO]**
@@ -14,7 +16,7 @@
 >
 > ➡️ Acesse o menu **Chats** e abra a aba **AGUARDANDO**.
 >
-> ➡️ Abra a conversa e clique em **ACEITAR**.
+> ➡️ Clique em **ACEITAR** no card da conversa.
 >
 > ➡️ Responda pela caixa de mensagem.
 >
@@ -38,11 +40,13 @@ A lista abre na aba **ATENDENDO**. O botão do topo com o texto **Mostrando…**
 
 ## Aceitar e responder
 
-Abra a conversa. Enquanto ninguém aceita, a caixa de mensagem fica bloqueada e mostra *"Reabra ou aceite esse ticket para enviar uma mensagem."*
+Na aba **AGUARDANDO**, o botão **ACEITAR** fica no próprio card da conversa — clicar no card não abre a conversa. Clique em **ACEITAR**: a conversa abre, passa para a sua aba **ATENDENDO** e a caixa **Digite uma mensagem** fica livre. Escreva e tecle Enter para enviar.
 
-Clique em **ACEITAR**: a conversa passa para a sua aba **ATENDENDO** e a caixa **Digite uma mensagem** fica livre. Escreva e tecle Enter para enviar.
+Enquanto ninguém aceita, a caixa de mensagem fica bloqueada: se a conversa estiver aberta na tela, ela mostra *"Reabra ou aceite esse ticket para enviar uma mensagem."*
 
-Depois de aceitar, o topo da conversa ganha os botões de ação — como **Resolver**, **Devolver ao Setor** e **Transferir Ticket**. Outros botões podem aparecer conforme o plano da sua empresa.
+Depois de aceitar, o topo da conversa ganha os botões de ação — como **Resolver**, **Devolver ao Setor** e **Transferir Ticket**. São ícones: pare o mouse em cima de cada um para ver o nome. Outros botões podem aparecer conforme o plano da sua empresa.
+
+⚠️ Com o painel **Informações** aberto ao lado da conversa, parte dos botões do topo — como **Devolver ao Setor** e **Transferir Ticket** — passa para o menu do botão **Mais ações**, o último do topo. Fechando o painel no **X** ao lado do título **Informações**, eles voltam para o topo.
 
 ## Transferir para um colega ou outro Setor
 

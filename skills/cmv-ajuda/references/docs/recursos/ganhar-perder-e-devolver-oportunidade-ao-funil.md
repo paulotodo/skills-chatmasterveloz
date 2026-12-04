@@ -26,6 +26,8 @@ Ao arrastar para uma etapa de perda, a plataforma pergunta **Por que perdemos?**
 
 Venda é oportunidade ganha, contada na **data do ganho** — o dia em que foi ganha. É assim que ela entra no relatório de vendas, no ranking e nas metas.
 
+Arrastada para a etapa de ganho, a venda não pede a **Origem da venda**: escolha a origem na oportunidade antes, para a venda contar no relatório por origem.
+
 Quando o funil exige auditoria, a venda ganha aparece no card como **🔍 Aguardando auditoria** e só conta depois de aprovada. Reprovada, ela volta para a etapa em que estava antes, com **⚠️ Reprovada na auditoria** e o motivo escrito no card.
 
 ## Corrigir a data do fechamento
@@ -34,7 +36,7 @@ Lançou a venda no dia errado? Na aba **Dados Gerais** da oportunidade, o admini
 
 No Board, a venda passa para o mês da data nova, e o histórico da oportunidade registra *Data do fechamento alterada*, com a data antiga e a nova.
 
-Só o administrador corrige a **Data do ganho** e a **Data da perda**: para o supervisor, o campo aparece travado, com o aviso *"Só o administrador corrige a data do fechamento."*
+Só o administrador corrige a **Data do ganho** e a **Data da perda**: para o supervisor e o atendente, o campo aparece travado, com o aviso *"Só o administrador corrige a data do fechamento."*
 
 ## O que trava depois
 

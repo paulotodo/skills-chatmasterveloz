@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id zwcDt1uMtGHO1A5O3tA4Sc3bVOcf07TQZ0txBSgRVZK_G3NZP, tipo v]  
+
 🧩 Com a porta aberta, a conversa precisa ter para onde ir. Os **Setores** são as áreas da sua empresa: cada conversa entra num Setor, e cada pessoa da equipe atende os Setores em que está.
 
 Uma loja pode ter **Vendas**, **Trocas e Devoluções** e **Cobrança**; uma clínica, **Marcação de Consultas** e **Convênios**; um restaurante, **Delivery** e **Eventos**. Comece com poucos — dá para criar outros quando a operação pedir.

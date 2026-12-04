@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id BAhr0kZBhrrAPFELiECEu92OBzaJhAXrxUU7ENzCTq8BChlXI, tipo v]  
+
 🧩 Já imaginou um cliente mandar mensagem e ninguém da equipe ver? Isso acontece quando as peças do atendimento não estão encaixadas. Antes de configurar, vale entender o caminho que a mensagem faz até a pessoa certa.
 
 Pense num prédio comercial: existe a **portaria**, por onde o cliente entra; as **salas**, onde cada assunto é tratado; e as **pessoas** que atendem em cada sala. A plataforma funciona do mesmo jeito.
@@ -47,6 +49,12 @@ Cada pessoa vê as conversas dos Setores em que está, menos o administrador, qu
 ## A ordem da montagem
 
 Por causa dessa regra, a montagem segue uma ordem: primeiro a **Conexão**, depois os **Setores** ligados a ela e, por fim, as pessoas da Equipe dentro dos Setores. Com as três peças no lugar, um teste como se você fosse o cliente mostra se a mensagem chega a quem deve.
+
+## Pronto quando
+
+✅ Você sabe o caminho da mensagem: da Conexão ao Setor e à pessoa que atende.
+
+✅ Você sabe que a conversa sem Setor não chega ao atendente.
 
 ## Próximo Passo
 

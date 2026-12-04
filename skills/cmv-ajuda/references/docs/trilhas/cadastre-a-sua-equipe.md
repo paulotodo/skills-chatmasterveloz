@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id rS3UUwvDIQaDG0OaVP6Q1sV9QwTKoxnLFJXVyFYYeLUZYlhbJ, tipo v]  
+
 🧩 Quem vai responder os clientes com você? Na plataforma, várias pessoas atendem pelo mesmo canal ao mesmo tempo, cada uma na sua área — e cada uma entra com o próprio e-mail e a própria senha.
 
 Nesta etapa você cadastra a equipe, escolhe o perfil de cada pessoa e diz em quais Setores ela atende. São os Setores que decidem quais conversas cada pessoa enxerga.

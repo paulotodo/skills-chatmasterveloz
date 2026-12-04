@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id zJQIhhl5QSaCFk5VHyxh_oMkDRcKdBC_6hgZaCc0eK7TXkEED, tipo v]  
+
 🧩 Canal conectado, Setores criados, equipe cadastrada — e agora, precisa mexer nas configurações? Quase nada. Das muitas opções da empresa, poucas mudam o primeiro dia. Este passo mostra quais são e como achar o resto quando precisar.
 
 > **[RESUMO]**
@@ -14,7 +16,7 @@
 >
 > ➡️ Acesse o menu **Configurações**.
 >
-> ➡️ Na aba **Opções**, use a busca **Pesquisar opção** ou os filtros do topo.
+> ➡️ Em **Opções**, use a busca **Pesquisar opção** ou os filtros do topo.
 >
 > ➡️ Confira o fuso horário, o expediente, a recuperação de senha e as mensagens ao cliente.
 
@@ -28,7 +30,7 @@ As opções ficam agrupadas por assunto, nos filtros do topo — **Geral**, **At
 
 🔘 **Fuso horário da empresa** (filtro **Geral**): vale para agendamentos, campanhas e horário de expediente. Escolha o fuso de onde a operação acontece.
 
-🔘 **Gerenciamento de Expediente** (filtro **Geral**): liga o horário de funcionamento da empresa. Junto dele ficam **Abrir Atendimentos Fora do Expediente?**, o **Horário padrão para todos os usuários** e o **Status automático pelo expediente**, que deixa a pessoa offline fora do horário e Online de novo no começo do expediente.
+🔘 **Gerenciamento de Expediente** (filtro **Geral**): **Desabilitado** ou **Gerenciamento Por Setor**. Com **Gerenciamento Por Setor**, cada Setor passa a ter o próprio horário de funcionamento, preenchido no menu **Setores & Chatbot  ›  editar o Setor  ›  aba Horários**. Na mesma seção ficam **Abrir Atendimentos Fora do Expediente?**, o **Horário padrão para todos os usuários** e o **Status automático pelo expediente**, que deixa a pessoa offline fora do horário e Online de novo no começo do expediente.
 
 🔘 **Modo de Recuperação de Senha** (filtro **Integrações e segurança**): como chega o código de quem esqueceu a senha — **Somente E-Mail**, **Somente WhatsApp** ou **E-Mail & WhatsApp**. Para o WhatsApp, cada pessoa precisa ter o **Telefone** no cadastro, e o código é enviado pela Conexão marcada como **Padrão**.
 

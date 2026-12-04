@@ -32,7 +32,7 @@ Na oportunidade, a seção **Propostas desta oportunidade** mostra cada proposta
 
 🔘 **Ver PDF:** abre o PDF da proposta.
 
-🔘 **Copiar o link da proposta:** copia o link que o cliente abre. A tela confirma *"Link da proposta copiado. Envie ao cliente."* Copiar de novo traz o mesmo link, e copiar não muda a situação da proposta.
+🔘 **Copiar o link da proposta:** copia o link que o cliente abre. A tela confirma *"Link da proposta copiado. Envie ao cliente."* Copiar de novo traz o mesmo link. Copiar, sozinho, não muda a situação da proposta: ela passa a **Enviada** quando o cliente abre o link.
 
 🔘 **Abrir a página da proposta:** abre, em outra aba, a página que o cliente vê.
 
@@ -42,7 +42,9 @@ Na oportunidade, a seção **Propostas desta oportunidade** mostra cada proposta
 
 ➡️ **Pelo Enviar ao cliente:** na tela Propostas, o **Enviar ao cliente** pede confirmação com a caixa *"Enviar também o link da proposta (o cliente aceita ou recusa pela página, e você recebe o aviso)"*, que já vem marcada. Com ela, o PDF chega ao cliente no atendimento de origem com o link da proposta na legenda, e a proposta passa a **Enviada**.
 
-➡️ **Copiando o link:** na oportunidade, clique em **Copiar o link da proposta** e cole na conversa com o cliente. Copiar o link não muda a situação da proposta.
+➡️ **Copiando o link:** na oportunidade, clique em **Copiar o link da proposta** e cole na conversa com o cliente. A proposta passa a **Enviada** quando o cliente abre a página.
+
+⚠️ A oportunidade que não está ligada a uma conversa não tem para onde enviar: o **Enviar ao cliente** responde *"Esta proposta não está ligada a um atendimento, então não há para onde enviá-la."*. Nesse caso, copie o link da proposta e mande ao cliente.
 
 ## O que o cliente vê no link
 
@@ -88,6 +90,6 @@ Na tela Propostas, o botão **Página da proposta** troca a aparência da págin
 >
 > **O Enviar ao cliente manda o link da proposta?** Manda, com a caixa **Enviar também o link da proposta** marcada na confirmação — ela já vem marcada. O PDF chega com o link na legenda, e a proposta passa a **Enviada**.
 >
-> **Copiei o link da proposta. Ela passa a Enviada?** Não. Copiar o link não muda a situação da proposta: ela passa a **Enviada** pelo **Enviar ao cliente** da tela Propostas.
+> **Copiei o link da proposta. Ela passa a Enviada?** Quando o cliente abre o link. Copiar, sozinho, não muda a situação: a proposta passa a **Enviada** pelo **Enviar ao cliente** da tela Propostas ou quando o cliente abre a página da proposta.
 >
 > **Posso mandar junto uma apresentação da empresa?** Pode. Em **Anexar o PDF de apresentação**, junte um PDF à proposta: o cliente o abre em **Ver a apresentação**, na página da proposta.

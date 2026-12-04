@@ -22,7 +22,7 @@
 
 ## Os campos da oportunidade
 
-O botão **Nova oportunidade** abre a janela **Adicionar Oportunidade**, no Board e também no alto da lista do menu **CRM  ›  Oportunidades**. Os campos são os mesmos nos dois lugares.
+O botão **Nova oportunidade** abre a janela **Adicionar Oportunidade**, no Board e também no alto da lista do menu **CRM  ›  Oportunidades**. Os campos são os mesmos nos dois lugares. Na conversa, o ícone **Nova Oportunidade**, no topo, abre a mesma janela já com o **Contato** da conversa, e a oportunidade fica ligada a ela.
 
 🔘 **Nome da oportunidade (opcional):** o primeiro campo. Nas palavras da tela: *"Ajuda a diferenciar várias oportunidades do mesmo contato. Sem nome, aparece o nome do contato."* O nome aparece no card do Board, na busca do Board, no Relatório de vendas e no PDF da proposta, na linha **Oportunidade:**.
 
@@ -30,9 +30,9 @@ O botão **Nova oportunidade** abre a janela **Adicionar Oportunidade**, no Boar
 
 🔘 **Tags CRM:** etiquetas do tipo CRM para classificar a oportunidade. O campo fica logo abaixo do Contato, sem título, com o texto *Tags CRM*.
 
-🔘 **Funil:** em qual funil a oportunidade entra. O campo já vem preenchido. Se a oportunidade foi criada no funil errado, o funil pode ser trocado depois, na edição da oportunidade.
+🔘 **Funil:** em qual funil a oportunidade entra. O campo já vem preenchido com um dos funis que você acessa: confira se é o certo. Quem não tem acesso a nenhum funil encontra o campo vazio, e a tela não salva: *"Escolha um funil antes de continuar."* Se a oportunidade foi criada no funil errado, o funil pode ser trocado depois, na edição da oportunidade.
 
-🔘 **Etapa do Funil:** onde a negociação começa.
+🔘 **Etapa do Funil:** onde a negociação começa. Em branco, a oportunidade entra na primeira etapa do funil.
 
 🔘 **Responsável:** quem cuida da oportunidade. Em branco, fica com quem criou. Trocar o responsável muda de quem a venda é no ranking e nas metas. O campo aparece para administrador e supervisor.
 
@@ -48,7 +48,7 @@ O botão **Nova oportunidade** abre a janela **Adicionar Oportunidade**, no Boar
 
 🔘 **Valor da Oportunidade:** quanto a negociação vale.
 
-🔘 **Informações adicionais sobre esta oportunidade:** obrigatório. Sem ele, a oportunidade não é salva. Para escrever um texto longo, o botão **Tela cheia**, logo acima do campo, abre o mesmo campo numa janela maior, e **Concluir** devolve o texto à oportunidade. É texto simples, sem negrito nem listas, e o texto longo é gravado inteiro, com os parágrafos. Digitar **@** no campo abre a lista das pessoas da empresa para mencionar um colega: ao salvar a oportunidade, a pessoa mencionada recebe no sino o aviso *📣 Você foi mencionado em uma oportunidade*, com quem mencionou e o nome da oportunidade.
+🔘 **Informações adicionais sobre esta oportunidade:** o que o cliente pediu e o que foi combinado. Para escrever um texto longo, o botão **Tela cheia**, logo acima do campo, abre o mesmo campo numa janela maior, e **Concluir** devolve o texto à oportunidade. É texto simples, sem negrito nem listas, e o texto longo é gravado inteiro, com os parágrafos. Digitar **@** no campo abre a lista das pessoas da empresa para mencionar um colega: ao salvar a oportunidade, a pessoa mencionada recebe no sino o aviso *📣 Você foi mencionado em uma oportunidade*, com quem mencionou e o nome da oportunidade.
 
 🔘 **Campo Livre 1 a 4:** quatro campos de texto para o que a sua operação precisar registrar.
 
@@ -110,7 +110,7 @@ Na troca de funil, a oportunidade mantém o nome, o valor, o contato, o respons�
 >
 > **O mesmo cliente tem duas negociações. Como diferencio no Board?** Dê um nome a cada oportunidade, no campo **Nome da oportunidade (opcional)**: o card mostra o nome, com o contato embaixo.
 >
-> **A oportunidade não salva.** Confira o campo **Informações adicionais sobre esta oportunidade**: ele é obrigatório e fica marcado como *Campo obrigatório* quando está vazio.
+> **A oportunidade não salva e aparece *"Escolha um funil antes de continuar."*. O que falta?** O acesso a um funil. Peça ao administrador para liberar o funil em **Quem acessa**, no menu **CRM  ›  Funis**.
 >
 > **Tenho um texto longo para Informações adicionais sobre esta oportunidade. Dá para escrever numa tela maior?** Dá. Clique em **Tela cheia**, logo acima do campo: a janela abre maior, com o mesmo campo, e **Concluir** devolve o texto à oportunidade. Depois, clique em **Salvar**.
 >

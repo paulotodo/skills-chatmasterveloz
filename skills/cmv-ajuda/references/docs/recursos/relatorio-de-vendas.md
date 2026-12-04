@@ -70,7 +70,7 @@ O **Exportar CSV** baixa as vendas que a tela mostra, com os mesmos filtros: uma
 
 ➡️ O valor é o cheio da oportunidade: desconto dado nos itens vai só para a proposta.
 
-O atendente vê no relatório só as vendas dele, e a tela não mostra para ele o filtro de Vendedor.
+O atendente vê no relatório as vendas dos funis em que trabalha: no funil **Compartilhado**, as do time inteiro; no **Individual**, só as dele. A tela não mostra para ele o filtro de Vendedor.
 
 > **[DUVIDAS]**
 >
@@ -79,6 +79,8 @@ O atendente vê no relatório só as vendas dele, e a tela não mostra para ele 
 > **Ganhei uma venda e ela não aparece no relatório.** Confira se a oportunidade está numa etapa de ganho, se a data do ganho está dentro do período e, em funil com auditoria, se a venda já foi aprovada.
 >
 > **Por que a venda aparece com o nome de outra pessoa?** O relatório usa o responsável pela oportunidade como vendedor.
+>
+> **Sou atendente. Por que vejo as vendas dos colegas?** O funil em que vocês trabalham é **Compartilhado**: nele, quem acessa vê as oportunidades e as vendas do time. No funil **Individual**, cada um vê só as suas.
 >
 > **Como corrijo uma venda pelo relatório?** Na aba **Vendas**, clique no lápis **Editar oportunidade** da linha, mude o que precisar e clique em **Salvar** — ou em **Excluir**.
 >

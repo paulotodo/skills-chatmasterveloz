@@ -66,13 +66,13 @@ No menu **CRM  ›  Propostas**, o ícone **Enviar ao cliente** pede confirmaç�
 
 Na mesma confirmação, a caixa *"Enviar também o link da proposta (o cliente aceita ou recusa pela página, e você recebe o aviso)"* já vem marcada. Com ela, o PDF chega com a legenda *Segue a proposta*, o número e o link da proposta, para o cliente aceitar ou recusar pela página. Depois do envio, a tela confirma *"Proposta enviada ao cliente!"* e a proposta passa a **Enviada**.
 
-⚠️ A proposta precisa estar ligada a uma conversa. Isso acontece quando a oportunidade é criada pelo botão **Nova Oportunidade**, dentro do atendimento. Oportunidade criada direto no Board fica sem conversa, e o envio é recusado com *"Esta proposta não está ligada a um atendimento, então não há para onde enviá-la."*
+⚠️ A proposta precisa estar ligada a uma conversa. Isso acontece quando a oportunidade é criada pelo botão **Nova Oportunidade**, dentro do atendimento. Oportunidade criada direto no Board fica sem conversa, e o envio é recusado com *"Esta proposta não está ligada a um atendimento, então não há para onde enviá-la."* Nesse caso, copie o link da proposta e mande na conversa com o cliente.
 
 ⚠️ Proposta de atendimento do **Chat Externo** não é enviada. A plataforma recusa com *"Propostas não podem ser enviadas pelo canal Chat Externo: o documento traz os dados do cadastro do cliente, e o telefone informado na página não é verificado."*
 
 ## Enviar o link da proposta
 
-O link deixa o cliente ver a proposta pelo celular e responder — aceitar ou recusar, com o motivo. Ele vai junto com o PDF no **Enviar ao cliente**, com a caixa **Enviar também o link da proposta** marcada, e também se copia na oportunidade: em **Propostas desta oportunidade**, clique em **Copiar o link da proposta** e cole na conversa. Copiar o link não muda o status da proposta, que passa a **Enviada** pelo **Enviar ao cliente**. A resposta do cliente chega no sininho de notificações e no histórico da oportunidade.
+O link deixa o cliente ver a proposta pelo celular e responder — aceitar ou recusar, com o motivo. Ele vai junto com o PDF no **Enviar ao cliente**, com a caixa **Enviar também o link da proposta** marcada, e também se copia na oportunidade: em **Propostas desta oportunidade**, clique em **Copiar o link da proposta** e cole na conversa. Copiar o link, sozinho, não muda o status: a proposta passa a **Enviada** pelo **Enviar ao cliente** ou quando o cliente abre a página da proposta. A resposta do cliente chega no sininho de notificações e no histórico da oportunidade.
 
 > **[DUVIDAS]**
 >
@@ -80,7 +80,7 @@ O link deixa o cliente ver a proposta pelo celular e responder — aceitar ou re
 >
 > **Como deixo a oportunidade ligada a uma conversa?** Crie a oportunidade pelo botão **Nova Oportunidade**, dentro do atendimento com o cliente. Aberta no Board, ela mostra a conexão da conversa no topo — ou *Sem conversa vinculada*.
 >
-> **O que quer dizer Rascunho?** É o status com que toda proposta nasce. Ela passa a **Enviada** pelo **Enviar ao cliente**; copiar o link não muda o status.
+> **O que quer dizer Rascunho?** É o status com que toda proposta nasce. Ela passa a **Enviada** pelo **Enviar ao cliente** ou quando o cliente abre o link da proposta; copiar o link, sozinho, não muda o status.
 >
 > **O Enviar ao cliente manda o link da proposta?** Manda, com a caixa **Enviar também o link da proposta** marcada na confirmação — ela já vem marcada. O PDF chega com o link na legenda, e o cliente aceita ou recusa pela página.
 >

@@ -48,7 +48,9 @@ Ao lado de cada atividade ficam três ícones:
 
 Para alterar uma atividade, clique no assunto dela: os campos voltam para o formulário, com os botões **Salvar alterações** e **Cancelar edição**.
 
-A próxima atividade da oportunidade aparece também no card do Board, para a equipe ver o próximo passo sem abrir a negociação.
+A próxima atividade da oportunidade aparece também no card do Board, com o assunto e o prazo — como *Amanhã* ou *Atrasada 1d* —, para a equipe ver o próximo passo sem abrir a negociação.
+
+No menu **Meu dia**, as atividades das suas oportunidades aparecem em **Minhas tarefas**, separadas em **ATRASADAS**, **HOJE** e **PRÓXIMOS 7 DIAS**, com o nome da oportunidade, e o bloco **Minhas oportunidades** soma as abertas e as ganhas no mês.
 
 Cada atividade aparece também no menu **Tarefas**, como tarefa. Aberta por lá, a reunião traz os mesmos **Entrar na reunião** e **Copiar link**, sem precisar abrir a oportunidade.
 
@@ -72,7 +74,7 @@ Quando a empresa integra o **Google Calendar** no menu **Integrações**, as ati
 >
 > **Quando o link da reunião da oportunidade é gerado?** Ao salvar a atividade, em **Criar Atividade**. Depois disso, o **Histórico de Atividades** mostra **Entrar na reunião** e **Copiar link**.
 >
-> **Onde vejo a próxima atividade sem abrir a oportunidade?** No card do Board.
+> **Onde vejo a próxima atividade sem abrir a oportunidade?** No card do Board, com o prazo, e no menu **Meu dia**, em **Minhas tarefas**.
 >
 > **A atividade da oportunidade aparece na conversa com o cliente?** Aparece. No atendimento, o bloco **Tarefas** do painel do contato lista a atividade com o nome da oportunidade, e o clique abre a tarefa com **Oportunidade** e o nome da oportunidade no alto.
 >

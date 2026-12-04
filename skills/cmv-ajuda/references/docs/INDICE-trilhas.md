@@ -1,4 +1,4 @@
-# Índice — Trilhas (28 artigos)
+# Índice — Trilhas (37 artigos)
 
 Na ordem e na hierarquia do menu do site.
 
@@ -21,6 +21,17 @@ Na ordem e na hierarquia do menu do site.
   - [Deixe uma Mensagem Pronta para Enviar Depois](trilhas/deixe-uma-mensagem-pronta-para-enviar-depois.md)
   - [Encerre e Encontre de Novo quando Precisar](trilhas/encerre-e-encontre-de-novo-quando-precisar.md)
   - [Teste o Seu Dia de Atendimento](trilhas/teste-o-seu-dia-de-atendimento.md)
+- [Organizando quem atende](trilhas/organizando-quem-atende.md)
+  - [Controlar o que o Atendente Enxerga](trilhas/controlar-o-que-o-atendente-enxerga.md)
+- [Conversa que Vira Venda com o CRM](trilhas/conversa-que-vira-venda-com-o-crm.md)
+  - [Monte o Funil do Jeito que Você Vende](trilhas/monte-o-funil-do-jeito-que-voce-vende.md)
+  - [Deixe Pronto o que Você Vende](trilhas/deixe-pronto-o-que-voce-vende.md)
+  - [Transforme o Pedido de Orçamento em Oportunidade](trilhas/transforme-o-pedido-de-orcamento-em-oportunidade.md)
+  - [Não Deixe Nenhuma Negociação Parada](trilhas/nao-deixe-nenhuma-negociacao-parada.md)
+  - [Envie a Proposta e Receba o Aceite pelo Link](trilhas/envie-a-proposta-e-receba-o-aceite-pelo-link.md)
+  - [Feche a Venda ou Registre Por que Perdeu](trilhas/feche-a-venda-ou-registre-por-que-perdeu.md)
+  - [Descubra o que Está Dando Resultado](trilhas/descubra-o-que-esta-dando-resultado.md)
+  - [Teste a Sua Primeira Venda de Ponta a Ponta](trilhas/teste-a-sua-primeira-venda-de-ponta-a-ponta.md)
 - [A cobrança do WhatsApp Oficial mudou](trilhas/a-cobranca-do-whatsapp-oficial-mudou.md)
   - [Medir quanto você já enviou no mês](trilhas/medir-quanto-voce-ja-enviou-no-mes.md)
   - [Juntar as mensagens do atendente em uma só](trilhas/juntar-as-mensagens-do-atendente-em-uma-so.md)
@@ -28,5 +39,3 @@ Na ordem e na hierarquia do menu do site.
   - [Modo Alternativo (chat externo dentro do WhatsApp)](trilhas/modo-alternativo-chat-externo-dentro-do-whatsapp.md)
   - [Atender pelo Web Chat do seu site](trilhas/atender-pelo-web-chat-do-seu-site.md)
   - [Baixe o guia da cobrança da meta (PDF)](trilhas/baixe-o-guia-da-cobranca-da-meta-pdf.md)
-- [Organizando quem atende](trilhas/organizando-quem-atende.md)
-  - [Controlar o que o Atendente Enxerga](trilhas/controlar-o-que-o-atendente-enxerga.md)

@@ -26,7 +26,7 @@ Cada linha mostra **Número**, **Cliente**, **Vendedor**, **Status**, o total e 
 
 🔘 **Vendedor:** quem gerou a proposta — não necessariamente o responsável pela oportunidade.
 
-🔘 **Status:** a proposta nasce como **Rascunho** e passa a **Enviada** quando é enviada pelo **Enviar ao cliente**; copiar o link da proposta não muda o status. Quando o cliente responde pelo link da proposta, ela passa a **Aceita** ou **Recusada**.
+🔘 **Status:** a proposta nasce como **Rascunho** e passa a **Enviada** quando é enviada pelo **Enviar ao cliente** ou quando o cliente abre o link da proposta. Copiar o link, sozinho, não muda o status. Quando o cliente responde pelo link da proposta, ela passa a **Aceita** ou **Recusada**.
 
 🔘 **Total:** quando nenhuma proposta da lista tem cobrança mensal ou anual, o valor fica numa coluna só, **Total**. Quando alguma tem, ele se divide em **Total único** e, conforme as propostas da lista, **Mensalidade** e **Anuidade**. O valor anual aparece com */ano*, como *R$ 1.200,00/ano*.
 
@@ -36,7 +36,7 @@ Cada linha mostra **Número**, **Cliente**, **Vendedor**, **Status**, o total e 
 
 ## As ações
 
-🔘 **Enviar ao cliente:** manda o PDF no atendimento de origem da oportunidade. Na confirmação, a caixa **Enviar também o link da proposta** já vem marcada: com ela, o PDF chega com o link da proposta na legenda, para o cliente aceitar ou recusar pela página.
+🔘 **Enviar ao cliente:** manda o PDF no atendimento de origem da oportunidade. Na confirmação, a caixa **Enviar também o link da proposta** já vem marcada: com ela, o PDF chega com o link da proposta na legenda, para o cliente aceitar ou recusar pela página. A oportunidade que não está ligada a uma conversa não tem para onde enviar: a tela responde *"Esta proposta não está ligada a um atendimento, então não há para onde enviá-la."* — nesse caso, copie o link da proposta na oportunidade e mande ao cliente.
 
 🔘 **Ver PDF:** abre o PDF em outra aba.
 
@@ -62,6 +62,8 @@ Administrador e supervisor veem todas as propostas da empresa. O atendente vê s
 >
 > **O cliente pode aceitar a proposta sem a equipe?** Pode, pelo link da proposta. O link vai junto com o PDF no **Enviar ao cliente**, com a caixa **Enviar também o link da proposta** marcada, e também se copia na oportunidade, em **Propostas desta oportunidade**, no **Copiar o link da proposta**.
 >
-> **Copiei o link da proposta. Ela passa a Enviada?** Não. Copiar o link não muda o status: a proposta passa a **Enviada** pelo **Enviar ao cliente**.
+> **Copiei o link da proposta. Ela passa a Enviada?** Quando o cliente abre o link. Copiar, sozinho, não muda o status: a proposta passa a **Enviada** pelo **Enviar ao cliente** ou quando o cliente abre a página da proposta.
+>
+> **O Enviar ao cliente diz que a proposta não está ligada a um atendimento. Como mando?** A oportunidade foi criada sem conversa. Abra a oportunidade e, em **Propostas desta oportunidade**, clique em **Copiar o link da proposta** e cole o link na conversa com o cliente.
 >
 > **Por que a lista de propostas não tem a coluna Mensalidade ou Anuidade?** Essas colunas só aparecem quando alguma proposta da lista tem item de cobrança mensal ou anual. Sem nenhuma, a lista mostra uma coluna só, **Total**.

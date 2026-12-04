@@ -40,7 +40,7 @@ O botão de atualizar, ao lado de **Excluídas**, recarrega o quadro.
 
 Os filtros ficam no painel que abre em **Filtrar Oportunidades**.
 
-🔘 **Operador:** mostra as oportunidades de uma pessoa, ou as que estão **Sem operador**.
+🔘 **Operador:** mostra as oportunidades de uma pessoa, ou as que estão **Sem operador**. O atendente não tem este filtro.
 
 🔘 **Tags:** filtra pelas tags do tipo CRM.
 
@@ -70,9 +70,13 @@ No cabeçalho de cada coluna fica o botão **Copilot da raia**, para criar regra
 
 Na coluna que tem cards, o cabeçalho também tem o botão **Ação em massa na etapa**, para mandar uma mensagem ou aplicar uma tag em todos os cards daquela etapa de uma vez.
 
+O atendente não tem os botões **Copilot da raia** e **Ação em massa na etapa**.
+
 ## O card
 
 O card mostra o nome da oportunidade, com o contato embaixo — ou só o contato, quando a oportunidade não tem nome —, o produto, o responsável e o valor. Quando a oportunidade não tem responsável, esse espaço fica vazio. Com vários itens, o card mostra a quantidade de itens e a lista deles — por exemplo, *2 itens* com *2x* de um produto mensal e *1x* de outro.
+
+Com atividade marcada na oportunidade, o card mostra a próxima, com o assunto e o prazo — como *Amanhã* ou *Atrasada 1d* —, para achar de longe a negociação que ficou para trás.
 
 🔘 **Abrir conversa:** aparece só quando a oportunidade está ligada a uma conversa, e abre essa conversa por cima do Board — também quando o atendimento já foi encerrado. Nesse caso a janela traz as mensagens e o botão **Reabrir**, e o campo de digitar avisa *"Reabra ou aceite esse ticket para enviar uma mensagem."*
 
