@@ -8,9 +8,7 @@
 
 [Vídeo Voomly — id 2t1SbFY8C5PB3NtBjBoEMvVHUwRfeFj3ou9WmG4kOPkhWgsUQ, tipo v]  
 
-🧩 Acabou de receber o acesso e não sabe por onde começar? O painel parece cheio de botões, a equipe pergunta onde responder e a primeira mensagem de cliente já pode estar a caminho.
-
-**Bem-vindo ao Chat Master Veloz.** Esta trilha leva você do primeiro acesso ao primeiro atendimento, um passo de cada vez. Ela não ensina tudo o que a plataforma faz: ensina o essencial para começar com o pé direito, seja numa loja, numa clínica, num restaurante ou numa empresa de serviços.
+🧩 **Bem-vindo ao Chat Master Veloz.** Esta trilha leva você do primeiro acesso ao primeiro atendimento, um passo de cada vez. Ela não ensina tudo o que a plataforma faz: ensina o essencial para começar com o pé direito, seja numa loja, numa clínica, num restaurante ou numa empresa de serviços.
 
 ## Como a trilha funciona
 

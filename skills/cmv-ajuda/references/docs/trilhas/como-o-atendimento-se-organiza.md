@@ -48,7 +48,15 @@ Cada pessoa vê as conversas dos Setores em que está, menos o administrador, qu
 
 ## A ordem da montagem
 
-Por causa dessa regra, a montagem segue uma ordem: primeiro a **Conexão**, depois os **Setores** ligados a ela e, por fim, as pessoas da Equipe dentro dos Setores. Com as três peças no lugar, um teste como se você fosse o cliente mostra se a mensagem chega a quem deve.
+Por causa dessa regra, a montagem segue uma ordem:
+
+1 primeiro a **Conexão**,
+
+2 depois os **Setores** ligados a ela
+
+3 e, por fim, as **pessoas** da Equipe dentro dos Setores.
+
+Com as três peças no lugar, um teste como se você fosse o cliente mostra se a mensagem chega a quem deve.
 
 ## Pronto quando
 

@@ -8,13 +8,13 @@
 
 [Vídeo Voomly — id iwTc0dzDUGBSWQFC70A9ohdgNVT6W3r3uFBVLPsUBbKXG0lAU, tipo v]  
 
-🧩 Muitos ícones e um menu comprido na primeira vez? Calma: a tela tem só duas áreas para guardar — o **menu na lateral**, com as telas da plataforma, e a **barra no topo**, com os atalhos do seu dia a dia.
+🧩 A tela tem duas áreas importantes — o **menu na lateral** e a **barra no topo**, com os atalhos do seu dia a dia.
 
 > **[RESUMO]**
 >
 > #### Resumo Prático
 >
-> ➡️ Use o menu da lateral para ir de uma tela a outra — ou a busca **Buscar no menu e no sistema…**, no topo dele.
+> ➡️ Use o menu da lateral para ir de uma tela a outra — ou a busca.
 >
 > ➡️ Use os ícones da barra de cima para status, avisos, idioma, tema e tamanho da letra.
 >
@@ -24,11 +24,11 @@
 
 O menu é dividido em blocos com títulos — o atendimento do dia a dia, as ferramentas e, para quem administra, as telas de configuração. Alguns itens abrem uma lista menor quando você clica neles.
 
-A busca **Buscar no menu e no sistema…** acha qualquer tela pelo nome — mais rápido do que procurar com os olhos — e, logo abaixo das telas, os registros que combinam com o que foi digitado, como atendimentos e contatos.
+A busca **Buscar no menu e no sistema…** acha qualquer tela pelo nome.
 
-O **Meu dia** reúne as suas tarefas, as menções que você ainda não viu, as suas oportunidades e os números do seu dia. Para o atendente, ele é o primeiro item do menu; para o supervisor e o administrador, fica logo antes de **Chats**.
+O **Meu dia** reúne as suas tarefas, as menções que você ainda não viu, as suas oportunidades e os números do seu dia.
 
-⚠️ O menu muda de pessoa para pessoa. Ele mostra o que o seu perfil pode usar e o que o plano da sua empresa inclui. Se um colega vê uma tela que você não vê, é o perfil ou o plano — não um erro.                      
+⚠️ O menu muda de pessoa para pessoa. Ele mostra o que o seu perfil pode usar.                      
 
 | Perfil | O que costuma ver |
 |---|---|

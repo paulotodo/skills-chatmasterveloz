@@ -8,7 +8,7 @@
 
 [Vídeo Voomly — id C8BcC0DbEhoyVhVZEiMcxs9Y4VaYVGgq-hj1IFuiVbIrfhQET, tipo v]  
 
-🧩 Recebeu o endereço, o e-mail e a senha? Vamos conhecer a tela de entrada.
+🧩 Recebeu o endereço, o e-mail e a senha? Vamos conhecer a **tela de entrada**.
 
 > **[RESUMO]**
 >
