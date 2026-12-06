@@ -1,4 +1,4 @@
-# Artigos incluídos nesta skill (97)
+# Artigos incluídos nesta skill (98)
 
 - [API Listar Setores da Empresa](api/api-listar-setores-da-empresa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-setores-da-empresa>
 - [Aba Evolução da Avaliação pela IA](recursos/aba-evolucao-da-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-evolucao-da-avaliacao-pela-ia>
@@ -97,3 +97,4 @@
 - [Editar Empresa em Configurações](revendedor/recursos/configuracoes-editar-empresa.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/configuracoes-editar-empresa>
 - [Planos em Configurações](revendedor/recursos/configuracoes-planos.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/configuracoes-planos>
 - [Tokens de IA em Configurações](revendedor/recursos/configuracoes-tokens-de-ia.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/configuracoes-tokens-de-ia>
+- [Seu Primeiro Atendimento do Começo ao Fim](trilhas/seu-primeiro-atendimento-do-comeco-ao-fim.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/seu-primeiro-atendimento-do-comeco-ao-fim>

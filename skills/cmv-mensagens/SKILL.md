@@ -119,7 +119,7 @@ Regras de honestidade, e o motivo de cada uma:
 | Campanha oficial e a planilha com extras | `references/docs/recursos/nova-campanha-api-oficial.md` |
 | Listas de contatos | `references/docs/recursos/fontes-de-contatos-para-campanhas.md` |
 | Agendamentos | `references/docs/recursos/adicionar-agendamento.md`; pela conversa: `references/docs/trilhas/deixe-uma-mensagem-pronta-para-enviar-depois.md` |
-| Mensagem a todos os atendimentos de um atendente | `references/docs/recursos/atualizacoes-2026-11-21.md` |
+| Mensagem a todos os atendimentos de um atendente | `references/docs/recursos/quadro-de-atendimentos-por-atendente.md`, `references/docs/recursos/atualizacoes-2026-11-21.md` |
 | Aniversário | `references/docs/recursos/mensagem-de-aniversario.md`, `references/docs/recursos/mensagens-automaticas-em-configuracoes.md` |
 | Mensagens automáticas da empresa (Saída Forçada, Encaminhamento, Aniversário) e o aviso ao atendente (Notificação Externa) | `references/regras-por-tipo-de-mensagem.md`, seção 8; `references/docs/recursos/mensagens-automaticas-em-configuracoes.md`, `references/docs/trilhas/leve-ao-setor-quem-parou-no-menu.md`, `references/docs/trilhas/saiba-na-hora-que-chegou-cliente.md` |
 | Respostas automáticas das Automações do Instagram (comentário, Direct, story) | `references/regras-por-tipo-de-mensagem.md`, seção 8; `references/docs/recursos/automacoes-do-instagram.md` |
@@ -198,7 +198,7 @@ Use sempre esta estrutura, porque ela separa o que colar, onde colar e o que pod
 
 | Nome / atalho | Tipo | Texto | Variáveis usadas | Onde cadastrar |
 |---|---|---|---|---|
-| `/confirmar` | Resposta rápida de texto | `{{firstName}}, seu horário de [serviço] está confirmado para [data], às [hora]. Até lá!` | `{{firstName}}` = primeiro nome do contato | **Respostas Rápidas** › **Adicionar** |
+| `/confirmar` | Resposta rápida de texto | `{{firstName}}, seu horário de SERVIÇO está confirmado para DATA, às HORA. Até lá!` | `{{firstName}}` = primeiro nome do contato | **Respostas Rápidas** › **ADICIONAR** |
 
 - Uma linha por mensagem. Em **Variáveis usadas**, diga o que cada uma vira; escreva "nenhuma" quando não houver.
 - Liste à parte o que está entre colchetes, para o usuário preencher antes de salvar, e o que o atendente troca a cada envio (armadilha 15).
@@ -220,7 +220,7 @@ Caminho de arquivo desta skill (o que começa por `references/` ou `assets/`) n�
 
 **Pedido:** "cria umas respostas rápidas pra minha clínica de estética, atendo pelo WhatsApp normal com QR code"
 
-**Entrega:** contexto em uma linha (conexão por QR Code, tom próximo); tabela com oito a dez respostas rápidas (`/saudacao`, `/horario`, `/valores`, `/confirmar`, `/lembrete`, `/localizacao`, `/pix`, `/posvenda`, `/obrigado`), cada uma com tipo, texto e variáveis; a de localização no formato `<endereco> … </endereco> <mapa> … </mapa>`; passo a passo em **Respostas Rápidas** › **Adicionar**, com a dica de começar o atalho com `/` e o campo **Tipo de Visibilidade**, em **CONFIGURAÇÕES AVANÇADAS** (**Global (todos os usuários)** para a equipe toda, opção que só o administrador tem); aviso de trocar os colchetes; citação do artigo Resposta Rápida Envio de Texto.
+**Entrega:** contexto em uma linha (conexão por QR Code, tom próximo); tabela com oito a dez respostas rápidas (`/saudacao`, `/horario`, `/valores`, `/confirmar`, `/lembrete`, `/localizacao`, `/pix`, `/posvenda`, `/obrigado`), cada uma com tipo, texto e variáveis; a de localização no formato `<endereco> … </endereco> <mapa> … </mapa>`; passo a passo em **Respostas Rápidas** › **ADICIONAR**, com a dica de começar o atalho com `/` e o campo **Tipo de Visibilidade**, em **Configurações Avançadas** (**Global (todos os usuários)** para a equipe toda, opção que só o administrador tem); aviso de trocar os colchetes; citação do artigo Resposta Rápida Envio de Texto.
 
 **Pedido:** "migrei pra API oficial e preciso de um template de cobrança de mensalidade que não seja reprovado. tem como mandar automático todo dia 5? e isso vai me custar?"
 

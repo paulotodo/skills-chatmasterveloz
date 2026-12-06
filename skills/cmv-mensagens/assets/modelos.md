@@ -19,13 +19,13 @@ Modelos prontos por objetivo, para adaptar ao negócio do usuário. Não entregu
 
 ## Convenções
 
-- `[texto entre colchetes]` é para o usuário trocar à mão **antes de cadastrar**. Não é variável. Não deixe colchete sobrando numa resposta rápida de texto: no campo **Mensagem**, o atalho entre colchetes é o código das respostas rápidas de mídia e de fluxo.
+- `[texto entre colchetes]` é para o usuário trocar à mão **antes de cadastrar**. Não é variável. Não deixe colchete sobrando numa resposta rápida de texto: no campo **Mensagem**, o atalho entre colchetes é o código das respostas rápidas de mídia e de fluxo. O que muda a cada cliente (valor, data, hora, link) não dá para trocar antes de cadastrar: ao adaptar uma resposta rápida, escreva em MAIÚSCULAS (VALOR, DATA) e diga que o atendente troca na hora de enviar (armadilha 15 do `SKILL.md`).
 - **Resposta rápida:** as variáveis usadas são da lista oficial do artigo Mustaches (`references/docs/recursos/mustaches.md`): `{{firstName}}` primeiro nome do contato, `{{ms}}` saudação conforme a hora, `{{user}}` nome do atendente do ticket, `{{protocol}}` protocolo. O artigo da resposta rápida de texto confirma que há variáveis e dá o primeiro nome como exemplo, sem listar os códigos: recomende testar cada resposta uma vez com o próprio número.
 - **Mensagem de saudação do Setor:** `{{name}}`, confirmada no artigo do campo.
-- **Template da API Oficial:** `{{1}}`, `{{2}}`… em sequência. Cada modelo traz o que cada número significa e em qual campo extra da lista de campanha ele vai (o **extra2** é a `{{1}}`). Para campanha, no máximo cinco variáveis no corpo.
+- **Template da API Oficial:** `{{1}}`, `{{2}}`… em sequência. Cada modelo traz o que cada número significa e em qual campo extra da lista de campanha ele vai (o **extra2** é a `{{1}}`). Para campanha, no máximo cinco variáveis no corpo. Pelo artigo Template Recusado, Pausado ou Desabilitado, a Meta recusa variável no começo ou no fim do texto, fora de ordem, "com caracteres especiais, como #, $ ou %" ou "em número demais para o tamanho do texto"; o artigo não diz se o sinal conta quando está colado à variável (`#{{2}}`) ou no valor de exemplo (`R$ 189,90`), nem a proporção entre texto e variáveis.
 - **Aviso automático de agenda** (Links de agendamento, Consultório, Reservas): cada módulo tem a sua lista de variáveis, na seção 12 de `references/regras-por-tipo-de-mensagem.md`. As de um módulo não valem no outro, nem em resposta rápida, campanha ou template.
 - **Campos sem variável documentada** (mensagem simples de campanha, agendamento, mensagem de aniversário, conclusão): os modelos vêm sem variável. Os de fora de expediente do Setor e de ausência também vêm sem variável, mas as trilhas confirmam `{{name}}` nesses dois campos e na despedida por inatividade da Conexão (seções 7 e 8 de `references/regras-por-tipo-de-mensagem.md`): use se o usuário quiser o nome do cliente.
-- **Nome do template:** os nomes são sugestões. As regras de formato do nome não estão documentadas; ajuste ao que a tela aceitar.
+- **Nome do template:** os nomes são sugestões, já no formato que os artigos descrevem: só letras minúsculas, números e sublinhado (a tela converte enquanto se digita: maiúscula vira minúscula e espaço vira sublinhado; artigo Criar Template pela Plataforma). O tamanho máximo do nome não está documentado.
 - **Categoria do template:** é indicada a categoria coerente com o artigo Mensagem Template. Quem decide é a Meta, na análise.
 - **Sem emojis** nos modelos. Se a marca usa, acrescente no máximo um, e nunca em cobrança.
 - Em template de Marketing e em campanha, o modelo já traz a opção de saída ("responda PARAR"). Combine com o usuário o que a equipe faz quando alguém responde PARAR: o tratamento automático dessa resposta não está documentado. O recurso descrito para parar os envios a um número é a **Blacklist**, que também impede o número de abrir atendimento; o artigo cita pelo nome o envio pela API e o agendamento, não a campanha (seção 9 de `references/regras-por-tipo-de-mensagem.md`).
@@ -60,7 +60,7 @@ Duas ou três linhas, com o horário real. Se a Conexão também tem saudação 
 
 ### Mensagem de saudação da Conexão, quando ela abre o menu de Setores
 
-Onde: **Conexões** › editar a Conexão › aba **Mensagens**. O sistema acrescenta sozinho as opções numeradas (uma linha por Setor), então o texto termina chamando a escolha.
+Onde: **Conexões** › editar a Conexão › aba **Mensagens**. O sistema acrescenta sozinho as opções numeradas (uma linha por Setor), então o texto termina chamando a escolha. As opções chegam numeradas com o **Tipo Chatbot** em **Texto**; dependendo do canal, podem chegar como botões (artigo Chatbot e Menu de Setores na Conexão): nesse caso, troque "responda com o número" por "escolha o assunto".
 
 ```
 Olá! Você está falando com a [Nome da Empresa]. Para agilizar, responda com o número do assunto:
@@ -146,7 +146,7 @@ Atalho: `/cobranca acordo`
 Olá, {{1}}. Sua fatura de {{2}}, no valor de {{3}}, vence em {{4}}. Link para pagamento: {{5}}. Em caso de dúvida, responda a esta mensagem.
 ```
 
-O texto não termina na variável: pelo artigo Template Recusado, Pausado ou Desabilitado, variável no começo ou no fim do texto faz a Meta recusar o template.
+O texto não termina na variável: pelo artigo Template Recusado, Pausado ou Desabilitado, variável no começo ou no fim do texto faz a Meta recusar o template. São cinco variáveis num texto curto, e o mesmo artigo cita variáveis "em número demais para o tamanho do texto" como causa de recusa, sem dar a proporção: se o template voltar recusado, tire a `{{2}}` ou alongue o texto fixo.
 
 | Variável | Significado | Exemplo | Campo na lista de campanha |
 |---|---|---|---|
@@ -206,7 +206,12 @@ Posso confirmar? Responda SIM ou me diga outro horário.
 Atalho: `/localizacao`. Troque o texto, a latitude e a longitude pelos do endereço (a latitude e a longitude saem da URL do local no Google Maps).
 
 ```
-<endereco> [Nome da Empresa] - [endereço] </endereco> <mapa> degreesLatitude: [latitude], degreesLongitude: [longitude],18z </mapa>
+<endereco>
+[Nome da Empresa] - [endereço]
+</endereco>
+<mapa>
+degreesLatitude: [latitude], degreesLongitude: [longitude],18z
+</mapa>
 ```
 
 ### Template (API Oficial)
@@ -312,7 +317,7 @@ Atalho: `/posvenda`
 Olá {{1}}, seu pedido #{{2}} foi confirmado e já está sendo separado. Avisaremos quando sair para entrega.
 ```
 
-`{{1}}` nome (extra2), `{{2}}` número do pedido (extra3).
+`{{1}}` nome (extra2), `{{2}}` número do pedido (extra3). O `#` colado à `{{2}}` é do artigo; como o artigo Template Recusado, Pausado ou Desabilitado lista variáveis "com caracteres especiais, como #, $ ou %" entre as causas de recusa, sem dizer se o sinal fora das chaves conta, na dúvida escreva "pedido {{2}}".
 
 ### Template (API Oficial) — acompanhamento depois da entrega
 
@@ -362,7 +367,7 @@ Regular
 Ruim
 ```
 
-Campo **Mensagem de Avaliação** da Conexão (o artigo Avaliações a descreve como a mensagem enviada depois da escolha). Afirmação, sem pergunta:
+Campo **Mensagem de Avaliação** da Conexão (o artigo Avaliações a descreve como a mensagem enviada depois da escolha, quando a nota não começa um fluxo; o artigo da Conexão a chama de convite para avaliar: seção 8 de `references/regras-por-tipo-de-mensagem.md`). Afirmação, sem pergunta:
 
 ```
 Obrigado pela sua avaliação! Ela ajuda a gente a atender cada vez melhor.

@@ -98,6 +98,7 @@ plataforma:api/api-listar-setores-da-empresa.md
 # Única outra via documentada de "atendente de IA" marcar horário: a chave de API do Consultório
 # (comandos-e-capacidades.md, seção 4, para dizer que não é o comando de agenda do GPT Assistant).
 plataforma:recursos/aba-integracoes-em-cadastros-do-consultorio.md
+plataforma:trilhas/seu-primeiro-atendimento-do-comeco-ao-fim.md   # transferência só com o Setor: volta a Aguardando, sem dono (plano de testes)
 # Documentação do revendedor (Super Admin): o que libera cada recurso de IA no plano, de quem é a chave
 # da OpenAI e os créditos do Copiloto. Vai para references/docs/revendedor/.
 revendedor:recursos/como-habilitar-inteligencia-rtificial.md

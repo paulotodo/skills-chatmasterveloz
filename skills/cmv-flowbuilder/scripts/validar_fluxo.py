@@ -9,7 +9,9 @@ Uso:
 Código de saída: 0 sem erros, 1 com erros, 2 quando o arquivo não pôde ser lido.
 
 O formato conferido é o observado em um arquivo exportado (references/formato-json.md), não um
-formato oficial. Por isso, tipo de bloco que não foi observado vira aviso, e não erro.
+formato oficial. Por isso, tipo de bloco que não foi observado vira aviso, e não erro. A Condição
+por variável (key 13) e o campo variavelDaOpcao do Menu são conferidos pelo catálogo do servidor
+MCP de 06/12/2026: não foram observados em arquivo exportado.
 """
 import json
 import re
@@ -30,6 +32,9 @@ FONTES_DE_VARIAVEL = {"question", "menu", "wbh", "start"}
 ITENS_CONTEUDO = {"message", "interval", "img"}
 CONDICOES_VISTAS = {(1, 1), (2, 3), (12, 11)}  # pares (key, condition) do arquivo observado
 LIMITES_LISTA = {"listButtonText": 20, "listHeaderText": 60, "listFooterText": 60, "message": 1024}
+OPERADORES_DE_VARIAVEL = {"igual", "diferente", "contem", "naoContem"}  # Condição com key 13, do catálogo do servidor MCP de 06/12/2026
+# Nome que o campo de variável do Menu aceita (atualizacoes-2026-12-04.md). A nota não diz se letra com acento entra: aqui não entra.
+NOME_DE_VARIAVEL = re.compile(r"[A-Za-z0-9_.-]{1,60}")
 
 
 def minutos_sem_resposta(dados):
@@ -131,7 +136,13 @@ def conferir_dados(no, erros, avisos, trocar):
             erros.append(f"{nome}: o nome da variável precisa vir entre porcentagens e sem espaços, como %nome%.")
     elif tipo == "condition":
         par = (dados.get("key"), dados.get("condition"))
-        if par not in CONDICOES_VISTAS:
+        if str(par[0]) == "13":  # variável do fluxo; pelo catálogo, a condition é ignorada e key em texto é aceita
+            variavel = dados.get("variavel")
+            if not isinstance(variavel, dict) or not str(variavel.get("nome") or "").strip("% "):
+                erros.append(f"{nome}: Condição por variável (key 13) sem o objeto variavel com o nome da variável.")
+            elif variavel.get("operador") not in OPERADORES_DE_VARIAVEL:
+                erros.append(f"{nome}: operador “{variavel.get('operador')}” não existe na Condição por variável (aceitos: igual, diferente, contem, naoContem).")
+        elif par not in CONDICOES_VISTAS:
             avisos.append(f"{nome}: combinação key={par[0]}, condition={par[1]} não foi observada; abra o bloco no editor e confira Tipo, Condição e Valor.")
     elif tipo == "menu":
         opcoes = dados.get("arrayOption") or []
@@ -153,6 +164,9 @@ def conferir_dados(no, erros, avisos, trocar):
                     erros.append(f"{nome}: campo {campo} passa de {limite} caracteres.")
         else:
             avisos.append(f"{nome}: menuType “{dados.get('menuType')}” não foi observado (só “list”); confira o Tipo de Menu no editor.")
+        guarda = dados.get("variavelDaOpcao")
+        if guarda and not NOME_DE_VARIAVEL.fullmatch(str(guarda).strip("%")):
+            erros.append(f"{nome}: variavelDaOpcao “{guarda}” não serve de nome de variável: o campo aceita letras, números, _, - e ., sem espaços, até 60 caracteres.")
         if not minutos_sem_resposta(dados):
             avisos.append(f"{nome}: menu sem “Sem resposta”; quem não responder deixa o fluxo esperando.")
     elif tipo == "switch":
@@ -273,7 +287,7 @@ def conferir(fluxo, final=False):
                 if tipo == "interval":
                     fila.extend(entradas[anterior])
                 elif tipo in NOMES and tipo not in FONTES_DE_VARIAVEL:
-                    avisos.append(f"{rotulo(no)}: vem depois de {NOMES[tipo]}; a Variável precisa vir logo depois da fonte do dado (Pergunta, Menu, Execução de Código JS ou Início), só com Intervalo no meio.")
+                    avisos.append(f"{rotulo(no)}: vem depois de {NOMES[tipo]}; a Variável precisa vir logo depois da fonte do dado (Pergunta, Menu, Avaliação do Atendimento, Execução de Código JS ou Início), só com Intervalo no meio.")
 
     if len(inicios) == 1:
         alcancados, fila = {inicios[0]}, [inicios[0]]
@@ -385,11 +399,25 @@ def autoteste():
     erros, avisos, _, _ = conferir(fluxo)
     assert not erros and any("Janela expirada" in a for a in avisos), (erros, avisos)
 
+    def por_variavel(key=13, **variavel):
+        fluxo = base()
+        fluxo["nodes"][2]["data"]["variavelDaOpcao"] = "%var_plano%"
+        fluxo["nodes"].append(no("cond", "condition", key=key, condition=1, value="", variavel=variavel))
+        fluxo["connections"][3] = lig("menu", "a2", "cond")
+        fluxo["connections"] += [lig("cond", "a", "setor"), lig("cond", "b", "fim")]
+        return conferir(fluxo)
+    for key in (13, "13"):
+        erros, avisos, _, _ = por_variavel(key, nome="var_plano", operador="naoContem", valor="1")
+        assert not erros and not avisos, (erros, avisos)
+    assert any("sem o objeto variavel" in e for e in por_variavel(operador="igual", valor="1")[0])
+    assert any("operador “maior”" in e for e in por_variavel(nome="%var_plano%", operador="maior", valor="1")[0])
+    espera("variável da opção com espaço", lambda f: f["nodes"][2]["data"].update(variavelDaOpcao="meu plano"), "variavelDaOpcao “meu plano”")
+
     exemplo = Path(__file__).resolve().parent.parent / "assets" / "exemplo-minimo.json"
     if exemplo.exists():
         erros = conferir(json.loads(exemplo.read_text(encoding="utf-8")))[0]
         assert not erros, f"assets/exemplo-minimo.json com erros: {erros}"
-    print("Autoteste: tudo certo (14 verificações" + (", mais o exemplo de assets" if exemplo.exists() else "") + ").")
+    print("Autoteste: tudo certo (19 verificações" + (", mais o exemplo de assets" if exemplo.exists() else "") + ").")
     return 0
 
 

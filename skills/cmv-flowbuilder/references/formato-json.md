@@ -171,6 +171,7 @@ Saída: `a`.
 - `listButtonText`, `listHeaderText`, `listFooterText`: **Texto do Botão da Lista**, **Cabeçalho** e **Rodapé da Lista**. `buttonHeaderText` e `buttonFooterText` (título e rodapé dos botões) e `botfiles` (provavelmente a imagem de capa) estavam sempre vazios.
 - `enableElse`: `true` ou `false`, o **Caminho alternativo (ELSE)**.
 - `semResposta`: presente só quando o **Sem resposta** está ligado, com `minutos` inteiro (vistos: 120, 1320, 1440 e 2880). Para desligar, omita a chave.
+- `variavelDaOpcao`: do servidor MCP, visto em 06/12/2026 (`atendimento-mcp` 1.0.0, acesso de operador com **Pode agir**), não observado em `.json` exportado pelo painel. O nome de uma variável, com ou sem os `%`, onde o motor guarda o `number` da opção escolhida, para usar depois como `%nome%`; vazio ou ausente, não guarda, e o caminho do fluxo não muda. Pela descrição, é o campo **Guardar a opção escolhida na variável (opcional)** da nota de 04/12/2026, que dá o que o nome aceita: letras, números, `_`, `-` e `.`, sem espaços, até 60 caracteres (`references/docs/recursos/atualizacoes-2026-12-04.md`). Os onze campos do exemplo acima têm no catálogo os mesmos nomes do arquivo exportado; o gerador grava este com o nome do catálogo, sem os `%`, e o bloco vai para **Conferir no editor**. Como o painel o exporta não foi visto.
 - Limites do artigo para a lista: opção até 20 caracteres, descrição até 72, botão da lista até 20, cabeçalho e rodapé até 60, texto principal até 1024.
 
 Saídas:
@@ -195,7 +196,7 @@ Saída: `a`. Os campos **Sem resposta** e **Mover de setor por inatividade** do 
 "data": { "message": "%nome%", "arrayOption": [] }
 ```
 
-`message` é o nome da variável entre `%`. Saída: `a`. Posição no fluxo: logo depois da fonte do dado (Pergunta, Menu, Execução de Código JS ou Início), só com Intervalo no meio.
+`message` é o nome da variável entre `%`. Saída: `a`. Posição no fluxo: logo depois da fonte do dado (Pergunta, Menu, Avaliação do Atendimento, Execução de Código JS ou Início), só com Intervalo no meio (Variável (`references/docs/recursos/bloco-variavel.md`)).
 
 ### `condition` (Condição)
 
@@ -205,6 +206,7 @@ Saída: `a`. Os campos **Sem resposta** e **Mover de setor por inatividade** do 
 
 - `key` é o **Tipo**, `condition` é a **Condição** e `value` é o **Valor**. Só três combinações foram observadas; veja a seção 7 antes de usar.
 - No tipo Anúncio há mais um objeto: `"anuncio": { "campo": "id", "operador": "igual", "valor": "<ID do anúncio>" }`, e `value` traz um resumo em texto que contém esse ID.
+- No tipo **Variável**, do servidor MCP, visto em 06/12/2026 (`atendimento-mcp` 1.0.0, acesso de operador com **Pode agir**), não observado em `.json` exportado pelo painel: `"key": 13`, `"condition": 1` (o catálogo manda gravar 1 e diz que o motor a ignora) e o objeto `"variavel": { "nome": "var_plano", "operador": "igual", "valor": "1" }`. `nome` é a variável do fluxo, com ou sem os `%` (aceita caminho, como `cliente.nome`); `operador` é `igual`, `diferente`, `contem` ou `naoContem`; `valor` é o texto comparado e aceita `%variáveis%`; `value` é só o resumo do cartão. Pela descrição, são os campos **Variável**, **Comparação** e **Texto** da nota de 04/12/2026 (`references/docs/recursos/atualizacoes-2026-12-04.md`). Os campos que o arquivo exportado traz (`key`, `condition`, `value` e o objeto `anuncio`, com `campo`, `operador` e `valor`) têm no catálogo os mesmos nomes; o gerador grava o tipo Variável com os nomes do catálogo, e o bloco vai para **Conferir no editor**. Como o painel o exporta não foi visto, nem o texto que o editor põe em `value`: o gerador escreve um resumo próprio, como `%var_plano% igual a "1"`.
 
 Saídas: `a` e `b`. Hipótese forte, não confirmada: `a` = **Verdadeiro**, `b` = **Falso** (seção 7). Conferir no editor.
 
@@ -296,7 +298,8 @@ Visto em 23/11/2026 no que o editor grava ao salvar um fluxo com o bloco, não n
 | `condition.data.key` | `1` | Observado (7 blocos), significado não confirmado. Hipótese forte: **Resposta da Pergunta**. Os 7 blocos estão em cadeias que começam logo depois de Execução de Código JS → Intervalo → Variável, e em 5 deles o `value` é igual a um texto que um bloco de código do fluxo devolve no `return`; o artigo diz que esse tipo, depois de uma Variável, compara o valor que ela guardou. É lastro indireto: conferir no editor. |
 | `condition.data.key` | `12` | **Confirmado: Anúncio.** Vem com o objeto `anuncio` e `campo` igual a `id`, um dos dados que o artigo lista para esse tipo. |
 | `condition.data.key` | `2` | Observado (1 bloco), significado não confirmado. Indício de que é **Tag**: o `value` é uma lista separada por vírgula, e um dos itens é o nome de uma tag usada no mesmo fluxo. |
-| `condition.data.key` | demais | Não observados: Horário, É Dia Útil?, É Feriado?, Qual Dia da Semana?, ID da Conexão, Status do Atendimento, Protocolo Fechado, Postagem, Tipo de Postagem. Também o tipo **Variável**, da WS-30.361.0: a nota de 04/12/2026 descreve os campos da janela (**Variável**, **Comparação**, **Texto**) e não diz como ficam no arquivo (`references/docs/recursos/atualizacoes-2026-12-04.md`); o catálogo de 03/12/2026 é anterior a ele. |
+| `condition.data.key` | `13` | Não observado em `.json` exportado pelo painel. É o tipo **Variável**, da WS-30.361.0: a nota de 04/12/2026 descreve os campos da janela (**Variável**, **Comparação**, **Texto**) e não diz como ficam no arquivo (`references/docs/recursos/atualizacoes-2026-12-04.md`). O formato vem do servidor MCP, visto em 06/12/2026 (`atendimento-mcp` 1.0.0, acesso de operador com **Pode agir**): `key` 13 com o objeto `variavel` (seção 6). O gerador grava assim. Teste de 06/12/2026: o `fluxo_validar` do servidor aceitou o desenho que o gerador produz (0 erros, 0 avisos), mas aceita também a `key` 13 sem o objeto `variavel`; o formato segue sem prova fora do catálogo. |
+| `condition.data.key` | demais | Não observados: Horário, É Dia Útil?, É Feriado?, Qual Dia da Semana?, ID da Conexão, Status do Atendimento, Protocolo Fechado, Postagem, Tipo de Postagem. |
 | `condition.data.condition` | `1` (com `key` 1) | Observado (7 blocos), significado não confirmado. Hipótese: **Igual**. O `value` é idêntico ao texto comparado, o que também serviria a **Contém**. |
 | `condition.data.condition` | `3` (com `key` 2) | Observado (1 bloco), significado não confirmado. Hipótese: **Contém**, a única condição de Tag que o artigo descreve com lista separada por vírgula. |
 | `condition.data.condition` | `11` (com `key` 12) | Observado (8 blocos), significado não confirmado. A comparação de fato parece estar em `anuncio.operador` (`"igual"`). |
@@ -307,7 +310,7 @@ Visto em 23/11/2026 no que o editor grava ao salvar um fluxo com o bloco, não n
 | `switch` `operator` | `"possui"` | **Confirmado: possui a tag** (uma tag por regra, e o nome da regra igual ao da tag). Outros valores não observados. |
 | `interval.data.sec` e item `interval` | texto com número | **Confirmado: segundos** (o `label` do bloco repete o número com "seg."). |
 
-Regra de uso: valor "não confirmado" só entra em um JSON gerado se a combinação inteira foi observada, e o bloco vai para a lista **Conferir no editor** da entrega, com o que deve estar escolhido em cada campo. Para qualquer outra Condição, use o roteiro de montagem ou um marcador (seção 10).
+Regra de uso: valor "não confirmado" só entra em um JSON gerado se a combinação inteira foi observada, e o bloco vai para a lista **Conferir no editor** da entrega, com o que deve estar escolhido em cada campo. Exceção: a Condição do tipo **Variável** entra pelo catálogo do servidor MCP de 06/12/2026, sem ter sido observada em arquivo exportado, e também vai para **Conferir no editor**. Para qualquer outra Condição, use o roteiro de montagem ou um marcador (seção 10).
 
 ## 8. IDs de Setor e de tag são da conta
 
@@ -326,9 +329,11 @@ Sem os IDs, use marcadores: `"sec": 0` e `"secName": "TROCAR: Setor Comercial"` 
 
 Para estes, **não gere JSON**. Use o roteiro de montagem, importe o que dá e complete no editor ou, com as ferramentas do MCP na sessão, crie o rascunho por elas (`references/mcp-fluxos.md`).
 
-Asaas, Avaliação do Atendimento, Botões, Carrossel de Produtos, Contato, É Seguidor?, Encerrar Mensagem Rápida, Enviar Figurinha, Enviar Localização, GPT Assistant (OpenAI), HTTP Request, Link do Chat Externo, Operador, Oportunidade, PDV (pedido no fluxo), Pixel META, Pular para, Randomizador, Remover Tag, Reservas (agendar no fluxo), Responder Comentário, Retornar último atendimento, Rodízio, Template, Trocar Fluxo, Typebot, Webview.
+Agente de IA, Asaas, Avaliação do Atendimento, Botões, Carrossel de Produtos, Contato, É Seguidor?, Encerrar Mensagem Rápida, Enviar Figurinha, Enviar Localização, GPT Assistant (OpenAI), HTTP Request, Link do Chat Externo, Operador, Oportunidade, PDV (pedido no fluxo), Pixel META, Pular para, Randomizador, Remover Tag, Reservas (agendar no fluxo), Responder Comentário, Retornar último atendimento, Rodízio, Template, Trocar Fluxo, Typebot, Webview.
 
-Também sem formato observado, dentro de blocos conhecidos: Menu em Texto e Menu em Botões; o campo **Guardar a opção escolhida na variável (opcional)** do Menu; itens Áudio, Vídeo e Arquivo do Conteúdo; os tipos de Condição fora dos três da seção 7; as comparações do Switch (tags) fora de **possui a tag**; **Sem resposta** na Pergunta; **Setor vinculado ao fluxo** no Horário de Expediente; Intervalo com mais de 2 minutos (saída **Janela expirada**), em **Minutos** ou **Horas**, ou com **Cancelar a espera (o fluxo para aqui)**.
+Também sem formato observado, dentro de blocos conhecidos: Menu em Texto e Menu em Botões; itens Áudio, Vídeo e Arquivo do Conteúdo; os tipos de Condição fora dos três da seção 7 e do tipo **Variável**; as comparações do Switch (tags) fora de **possui a tag**; **Sem resposta** na Pergunta; **Setor vinculado ao fluxo** no Horário de Expediente; Intervalo com mais de 2 minutos (saída **Janela expirada**), em **Minutos** ou **Horas**, ou com **Cancelar a espera (o fluxo para aqui)**.
+
+O tipo **Variável** da Condição e o campo **Guardar a opção escolhida na variável (opcional)** do Menu também não foram observados em arquivo exportado, mas têm formato no catálogo do servidor MCP de 06/12/2026, e o gerador os grava por ele (seção 6).
 
 ## 10. Como gerar e conferir
 
@@ -341,7 +346,7 @@ Também sem formato observado, dentro de blocos conhecidos: Menu em Texto e Menu
    python3 scripts/validar_fluxo.py caminho/do/fluxo.json --final  # marcador vira erro
    ```
 
-   Ele confere: um único Início, IDs únicos, ligações que apontam para blocos existentes, saídas coerentes com o tipo (opções do menu, regras do switch), saídas sem ligação, blocos não alcançáveis, ciclo sem espera, limites de texto do Menu em Lista, Variável longe da fonte do dado e valores a trocar. Código de saída diferente de zero quer dizer erro. Tipo de bloco que não está nesta página vira aviso, não erro. `python3 scripts/validar_fluxo.py --teste` roda o autoteste.
+   Ele confere: um único Início, IDs únicos, ligações que apontam para blocos existentes, saídas coerentes com o tipo (opções do menu, regras do switch), saídas sem ligação, blocos não alcançáveis, ciclo sem espera, limites de texto do Menu em Lista, o nome em `variavelDaOpcao` do Menu, a Condição do tipo Variável (objeto `variavel` com `nome` e um dos quatro `operador`), Variável longe da fonte do dado e valores a trocar. Código de saída diferente de zero quer dizer erro. Tipo de bloco que não está nesta página vira aviso, não erro. `python3 scripts/validar_fluxo.py --teste` roda o autoteste.
 4. **Só edite o JSON direto** quando precisar de algo que está nesta página e o gerador não cobre (a Condição de Anúncio, por exemplo). Gere o resto com o gerador, altere o arquivo e rode o validador de novo.
 5. **Sem terminal**, não há como rodar gerador nem validador: prefira o roteiro de montagem. Se ainda assim entregar um JSON, confira à mão a lista do item 3 e diga na resposta que nenhum script foi executado.
 
@@ -349,16 +354,16 @@ O validador confere a **estrutura**. Ele não sabe se o texto está bom, se o Se
 
 ## 11. O que o catálogo do servidor MCP confirma e acrescenta
 
-Do `fluxo_catalogo_blocos`, visto em 03/12/2026 (`atendimento-mcp` 1.0.0, acesso de operador com **Pode agir**). O catálogo descreve o desenho que as ferramentas `fluxo_*` aceitam e o que o motor lê em cada bloco; não descreve o arquivo exportado. Onde coincide com o observado, a hipótese ganha lastro. Onde acrescenta, é pista para ler um arquivo exportado, **não licença para gerar**: o gerador e o validador continuam no que foi observado, e nada do que está só na coluna da direita foi importado por arquivo. Há pontos em que o catálogo difere do observado; eles não mudaram esta página. O catálogo muda com a versão: a fonte viva é o do acesso da pessoa (`references/mcp-fluxos.md`).
+Do `fluxo_catalogo_blocos`, visto em 03/12/2026 (`atendimento-mcp` 1.0.0, acesso de operador com **Pode agir**); os tipos `condition` e `menu` foram relidos em 06/12/2026, pelo mesmo tipo de acesso. O catálogo descreve o desenho que as ferramentas `fluxo_*` aceitam e o que o motor lê em cada bloco; não descreve o arquivo exportado. Onde coincide com o observado, a hipótese ganha lastro. Onde acrescenta, é pista para ler um arquivo exportado, **não licença para gerar**: o gerador e o validador continuam no que foi observado, com duas exceções de 06/12/2026 (a `key` 13 da Condição e o `variavelDaOpcao` do Menu, na seção 6), e nada do que está só na coluna da direita foi importado por arquivo. Há pontos em que o catálogo difere do observado; eles não mudaram esta página. O catálogo muda com a versão: a fonte viva é o do acesso da pessoa (`references/mcp-fluxos.md`).
 
 | Tipo | O catálogo confirma | O catálogo acrescenta |
 |---|---|---|
 | `start` | um por fluxo, com `id` `"1"`; saída `a` | |
 | `singleBlock` | `seq` e `elements`; `number` com o prefixo do tipo do item; `img` com `value`, `caption` e `original` | itens `audio` (com `record`, mensagem de voz), `video` e `doc` (com `caption`); um item de `seq` sem elemento correspondente derruba o bloco |
-| `menu` | os campos; saídas `a` + `number`, `else` e `semResposta` | `menuType` `""` ou `"text"` (texto numerado) e `"buttons"`; até 24 opções; `semResposta.minutos` de 1 a 10080; `botfiles` é o id do arquivo de capa |
+| `menu` | os campos; saídas `a` + `number`, `else` e `semResposta` | `menuType` `""` ou `"text"` (texto numerado) e `"buttons"`; até 24 opções; `semResposta.minutos` de 1 a 10080; `botfiles` é o id do arquivo de capa; visto em 06/12/2026: `variavelDaOpcao`, a variável que guarda o `number` da opção escolhida |
 | `question` | `message`; saída `a` | `semResposta: { minutos }`, com a saída `semResposta`; `moverPorInatividade` (`false` dispensa a regra de inatividade da conexão) |
 | `variable`, `internal`, `close` | `message`; `arrayOption` é gravado pela janela e o motor não usa | |
-| `condition` | `key` 1 = texto digitado, 2 = tag (pelo nome), 12 = anúncio; `condition` 1 = igual, 3 = contém; com `key` 12, a `condition` é ignorada; `a` = Verdadeiro, `b` = Falso | as outras `key` (3 horário, 4 dia útil, 5 dia da semana, 6 id da conexão, 7 status, 8 postagem, 9 tipo de postagem, 10 feriado, 11 protocolo fechado) e as combinações válidas com `condition`: consulte o catálogo |
+| `condition` | `key` 1 = texto digitado, 2 = tag (pelo nome), 12 = anúncio; `condition` 1 = igual, 3 = contém; com `key` 12, a `condition` é ignorada; `a` = Verdadeiro, `b` = Falso | as outras `key` (3 horário, 4 dia útil, 5 dia da semana, 6 id da conexão, 7 status, 8 postagem, 9 tipo de postagem, 10 feriado, 11 protocolo fechado; visto em 06/12/2026: 13 variável do fluxo, com o objeto `variavel`) e as combinações válidas com `condition`: consulte o catálogo |
 | `switch` | saídas `regra-<id>` e `fallback`; `"possui"` | `"naoPossui"`, `"qualquer"` e `"todas"` |
 | `tag` | `sec` é o id da tag; `secName` só serve ao desenho | |
 | `interval` | `sec` é o total em segundos | `valor`, `unidade` (`segundos`, `minutos`, `horas`), `aoResponder` (`continuar`, `cancelar`); saída `janelaExpirada`; total de 1 a 86400 segundos |

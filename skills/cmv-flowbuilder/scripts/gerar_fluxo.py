@@ -8,7 +8,9 @@ Uso:
 
 A descrição compacta está explicada em references/descricao-compacta.md, com um exemplo em
 assets/descricao-exemplo.json. Só entram os blocos cujo formato foi observado num arquivo exportado
-(references/formato-json.md); os demais são montados no editor.
+(references/formato-json.md); os demais são montados no editor. Duas exceções, gravadas pelo catálogo
+do servidor MCP de 06/12/2026 e não observadas em arquivo exportado: a Condição por variável e a
+variável da opção do Menu.
 
 Código de saída: 0 gerado sem erros, 1 com erros do validador, 2 descrição inválida ou ilegível.
 """
@@ -37,10 +39,10 @@ HORARIO_NA_EMPRESA = [
 # tipo da descrição: (campos obrigatórios, campos opcionais)
 CAMPOS = {
     "conteudo": ({"itens"}, set()),
-    "menu": ({"mensagem", "opcoes"}, {"botao", "cabecalho", "rodape", "resposta_invalida", "sem_resposta_minutos"}),
+    "menu": ({"mensagem", "opcoes"}, {"botao", "cabecalho", "rodape", "resposta_invalida", "sem_resposta_minutos", "variavel"}),
     "pergunta": ({"mensagem"}, set()),
     "variavel": ({"nome"}, set()),
-    "condicao": ({"valor"}, {"compara"}),
+    "condicao": ({"valor"}, {"compara", "variavel", "operador"}),
     "switch": ({"regras"}, set()),
     "tag": ({"nome"}, {"id"}),
     "intervalo": ({"segundos"}, set()),
@@ -103,15 +105,30 @@ def construir(b):
         if b.get("sem_resposta_minutos"):
             dados["semResposta"] = {"minutos": int(b["sem_resposta_minutos"])}
             saidas["sem_resposta"] = "semResposta"
-        return "menu", dados, 155, 145 + 24 * max(len(saidas) - 2, 0), saidas, None
+        nota = None
+        if b.get("variavel"):  # campo do catálogo do servidor MCP (06/12/2026), não observado em arquivo exportado
+            dados["variavelDaOpcao"] = str(b["variavel"]).strip("%")
+            if not validar_fluxo.NOME_DE_VARIAVEL.fullmatch(dados["variavelDaOpcao"]):
+                raise ValueError("variavel aceita letras, números, _, - e ., sem espaços, até 60 caracteres")
+            nota = f"o campo Guardar a opção escolhida na variável deve mostrar “{dados['variavelDaOpcao']}” (gravado pelo catálogo do servidor MCP, não observado em arquivo exportado); ele guarda o número da opção, não o texto"
+        return "menu", dados, 155, 145 + 24 * max(len(saidas) - 2, 0), saidas, nota
     if tipo == "pergunta":
         return "question", {"message": b["mensagem"], "arrayOption": []}, 198, 92, UMA, "preencha Sem resposta e Mover de setor por inatividade, se o fluxo precisar: o arquivo não leva esses campos"
     if tipo == "variavel":
         return "variable", {"message": "%" + str(b["nome"]).strip("%") + "%", "arrayOption": []}, 198, 92, UMA, None
     if tipo == "condicao":
+        if b.get("compara") == "variavel":  # formato do catálogo do servidor MCP (06/12/2026), não observado em arquivo exportado
+            operadores = {"igual": "Igual a", "diferente": "Diferente de", "contem": "Contém", "naoContem": "Não contém"}
+            variavel, operador, valor = str(b.get("variavel", "")).strip("%"), b.get("operador", "igual"), str(b["valor"])
+            if not variavel or operador not in operadores:
+                raise ValueError("com compara “variavel”, informe variavel (o nome dela) e, se quiser, operador: igual (o padrão), diferente, contem ou naoContem")
+            nota = f"deve estar com Tipo Variável, Variável “{variavel}”, Comparação {operadores[operador]} e Texto “{valor}” (gravado pelo catálogo do servidor MCP, não observado em arquivo exportado); confira também se a saída Verdadeiro leva ao caminho certo"
+            dados = {"key": 13, "condition": 1, "value": f'%{variavel}% {operadores[operador].lower()} "{valor}"',  # value é só o resumo do cartão
+                     "variavel": {"nome": variavel, "operador": operador, "valor": valor}}
+            return "condition", dados, 198, 216, {"verdadeiro": "a", "falso": "b"}, nota
         modos = {"resposta": (1, 1, "Tipo Resposta da Pergunta, Condição Igual"), "tags": (2, 3, "Tipo Tag, Condição Contém")}
-        if b.get("compara", "resposta") not in modos:
-            raise ValueError("compara aceita “resposta” ou “tags”; as outras condições não têm formato observado")
+        if b.get("compara", "resposta") not in modos or {"variavel", "operador"} & set(b):
+            raise ValueError("compara aceita “resposta”, “tags” ou “variavel” (só esta usa variavel e operador); as outras condições não têm formato observado")
         chave, condicao, esperado = modos[b.get("compara", "resposta")]
         nota = f"deve estar com {esperado} e Valor “{b['valor']}”; confira também se a saída Verdadeiro leva ao caminho certo"
         return "condition", {"key": chave, "condition": condicao, "value": b["valor"]}, 198, 216, {"verdadeiro": "a", "falso": "b"}, nota
@@ -253,7 +270,7 @@ def gerar_arquivo(entrada, saida, final=False):
     Path(saida).write_text(json.dumps(fluxo, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     codigo = validar_fluxo.validar_arquivo(saida, final)
     if conferir:
-        print(f"\nCONFERIR NO EDITOR ({len(conferir)}): formato observado, com significado não confirmado")
+        print(f"\nCONFERIR NO EDITOR ({len(conferir)}): o que o arquivo grava sem confirmação ou não leva")
         for item in conferir:
             print(f"  - {item}")
     if na_empresa(fluxo):
@@ -314,6 +331,23 @@ def autoteste():
     assert {n["type"] for n in fluxo["nodes"]} == set(validar_fluxo.NOMES), "algum tipo observado ficou sem gerador"
     assert any("Gerenciamento Por Setor" in aviso for aviso in na_empresa(fluxo)), "fluxo com Horário de Expediente sem o aviso da configuração da empresa"
 
+    por_variavel = {
+        "blocos": [
+            {"apelido": "menu", "tipo": "menu", "mensagem": "Qual plano?", "opcoes": ["Básico", "Completo"], "sem_resposta_minutos": 30, "variavel": "%var_plano%"},
+            {"apelido": "e_basico", "tipo": "condicao", "compara": "variavel", "variavel": "var_plano", "valor": 1},
+            {"apelido": "basico", "tipo": "encerrar", "mensagem": "Plano Básico."},
+            {"apelido": "completo", "tipo": "encerrar", "mensagem": "Plano Completo."},
+        ],
+        "ligacoes": [["inicio", "menu"], ["menu", 1, "e_basico"], ["menu", 2, "e_basico"], ["menu", "sem_resposta", "completo"],
+                     ["e_basico", "verdadeiro", "basico"], ["e_basico", "falso", "completo"]],
+    }
+    fluxo, conferir = montar(por_variavel)
+    erros, avisos, _, _ = validar_fluxo.conferir(fluxo)
+    assert not erros and not avisos and len(conferir) == 2, (erros, avisos, conferir)
+    assert fluxo["nodes"][1]["data"]["variavelDaOpcao"] == "var_plano", fluxo["nodes"][1]["data"]
+    condicao = fluxo["nodes"][2]["data"]
+    assert condicao == {"key": 13, "condition": 1, "value": '%var_plano% igual a "1"', "variavel": {"nome": "var_plano", "operador": "igual", "valor": "1"}}, condicao
+
     def recusa(nome, mudar, trecho):
         d = json.loads(json.dumps(todos))
         mudar(d)
@@ -333,9 +367,13 @@ def autoteste():
     recusa("saída não informada", lambda d: d["ligacoes"].append(["menu", "fim"]), "escreva [origem, saída, destino]")
     recusa("saída de bloco final", lambda d: d["ligacoes"].append(["fim", "ola"]), "bloco final")
     recusa("condição sem formato", lambda d: d["blocos"][6].update(compara="horario"), "não têm formato observado")
+    recusa("condição por variável sem a variável", lambda d: d["blocos"][6].update(compara="variavel"), "informe variavel")
+    recusa("operador que não existe", lambda d: d["blocos"][6].update(compara="variavel", variavel="nome_ok", operador="maior"), "informe variavel")
+    recusa("operador fora da condição por variável", lambda d: d["blocos"][6].update(operador="contem"), "só esta usa")
+    recusa("variável da opção com espaço", lambda d: d["blocos"][9].update(variavel="meu plano"), "sem espaços")
     recusa("intervalo longo", lambda d: d["blocos"][4].update(segundos=300), "Janela expirada")
     recusa("intervalo longo no Conteúdo", lambda d: d["blocos"][0].update(itens=["Olá", 300]), "de 1 a 120 segundos")
-    print("Autoteste do gerador: tudo certo (exemplo de assets, fluxo com os 15 tipos e 11 descrições recusadas).")
+    print("Autoteste do gerador: tudo certo (exemplo de assets, fluxo com os 15 tipos, Condição por variável com a variável da opção do Menu e 15 descrições recusadas).")
     return 0
 
 

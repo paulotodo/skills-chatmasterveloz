@@ -47,6 +47,8 @@ RE_ENTRADA_ATTR = re.compile(r"^### `(data-[\w-]+)`\n(.*?)(?=^### |\Z)", re.S | 
 RE_VALOR_LIVRE = re.compile(r"…|\.\.\.|\bo id\b|\bos ids\b|o número|quant[ao]s|o caminho|os nomes|ISO 8601|JSON|"
                             r"percentual|hexadecimal|como está gravado|e outro|o motivo do registro|"
                             r"o nível do registro|o status do atendimento|o total|identificador|o nome d")
+# valor listado que é molde, não valor (`cat_<id>` em data-saida): a lista não enumera todos
+RE_VALOR_MOLDE = re.compile(r"\w[\w.-]*<[\w-]+>[\w.<>-]*")
 RE_SEGREDO = re.compile(r"(?<![\w-])\w*token\w*(?![\w-])|\bapi[_-]?key\b|\bBearer\b|\bAuthorization\b|"
                         r"\b\w*(?:senha|password|secret)\w*[\"']?\s*[:=]\s*[\"'`]", re.I)
 RE_HTML = re.compile(r"\b(?:innerHTML|outerHTML|insertAdjacentHTML)\b|\bdocument\.write\b")
@@ -87,7 +89,8 @@ def carregar_catalogo():
                 lista = set(re.findall(r"`([^`]+)`", txt))
                 # fechada: enumera no estilo do catálogo (`a` · `b`) e não tem pista de valor livre.
                 # shortcut: é heurística sobre o texto; se acusar valor que a entrada admite, leia a entrada
-                fechada = len(lista) >= 2 and " · `" in txt and not RE_VALOR_LIVRE.search(txt)
+                fechada = (len(lista) >= 2 and " · `" in txt and not RE_VALOR_LIVRE.search(txt)
+                           and not any(RE_VALOR_MOLDE.fullmatch(v) for v in lista))
                 info = valores.setdefault(m.group(1), {"lista": set(), "fechada": True, "onde": []})
                 info["lista"] |= lista
                 info["fechada"] = info["fechada"] and fechada
@@ -482,6 +485,10 @@ def autoteste(cat):
                    '[data-action="resolver"]: valor não conferido: o valor não está entre os citados',
                    '[data-unread-count="3"]: valor não conferido'):
         assert any(trecho in m for m in a), (trecho, a)
+    # valor com molde (`cat_<id>` em data-saida): avisa em vez de acusar; `--dashboard-destaque-<nome>` não abre a lista
+    p, a, u = roda('[data-saida="sucesso"], [data-saida="cat_12"], [data-destaque="vermelho"] { color: red; }')
+    assert len(p) == 1 and '[data-destaque="vermelho"]' in p[0], p
+    assert len(a) == 1 and '[data-saida="cat_12"]: valor não conferido' in a[0], a
     p, a, u = roda("""document.querySelector('.custom-css-login-link[data-link="signup"]');""", "t.js")
     assert len(p) == 1 and '[data-link="signup"]' in p[0], p
 

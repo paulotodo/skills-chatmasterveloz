@@ -54,7 +54,11 @@ plataforma:recursos/adicionar-whatsapp-oficial.md
 plataforma:recursos/avaliacoes-em-configuracoes.md
 plataforma:recursos/remarketing-em-tags.md   # remarketing da tag: fluxo ou template aprovado
 plataforma:recursos/editar-mensagem-enviada-ao-cliente.md   # corrigir a mensagem já enviada
-plataforma:recursos/atualizacoes-2026-11-21.md   # Mensagem a todos os atendimentos (só descrita nesta nota e na de 22/11)
+plataforma:recursos/atualizacoes-2026-11-21.md   # Mensagem a todos os atendimentos (a nota em que chegou)
+plataforma:recursos/quadro-de-atendimentos-por-atendente.md   # o artigo da Mensagem a todos os atendimentos
+plataforma:recursos/board-de-oportunidades.md   # Ação em massa na etapa do CRM: vira agendamento por contato
+plataforma:recursos/aba-geral-em-setores-e-chatbot.md   # {{queue_extra1}} e {{queue_extra2}} no agendamento feito com o Setor
+plataforma:recursos/empresa-e-regiao-em-configuracoes.md   # horário de Brasília e mudança de hora
 plataforma:recursos/atualizacoes-2026-11-22.md   # Mensagem a todos: chega ao Chat Externo e mostra os filtros do Quadro
 plataforma:recursos/atualizacoes-2026-11-23.md   # Quadro: sem resposta não conta o aviso da fila
 plataforma:recursos/atualizacoes-2026-11-25.md   # busca das respostas rápidas no próprio perfil; Enviado automaticamente; Posts do Instagram

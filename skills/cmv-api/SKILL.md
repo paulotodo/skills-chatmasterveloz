@@ -138,7 +138,7 @@ Cite o artigo usado: título e o link da linha **Fonte** do cabeçalho. Se algo 
 | API × webhook | A API a pessoa chama quando quer algo; o webhook chama o sistema dela quando algo acontece. O Webhook Trigger é o sentido contrário: um endereço do CMV que o sistema externo chama. | `api/api-x-webhook.md`, `api/webhooks.md` |
 | Erro de autorização | Conferir token e endereço, nessa ordem; com Token da Empresa, conferir se a conexão foi informada; e se a chamada é das que só aceitam o Token da Empresa. | `api/estrutura-de-api.md` |
 
-Outras credenciais que aparecem na conversa e não são token de API: o **Token de Validação** para incorporar um atendimento por iframe (`recursos/incorporar-atendimento-em-outro-sistema.md`) e as chaves de serviços de terceiros que se colam no CMV, como OpenAI, Meta, Asaas, Mercado Pago, PagSeguro, PagGPix e Google Maps (`recursos/integracoes.md` e os artigos `recursos/token-*.md`, `recursos/access-token-*.md`, `recursos/credenciais-paggpix.md`, `recursos/chave-google-maps.md`).
+Outras credenciais que aparecem na conversa e não são token de API: o **Token de Validação** para incorporar um atendimento por iframe (`recursos/incorporar-atendimento-em-outro-sistema.md`) e as chaves de serviços de terceiros que se colam no CMV, como OpenAI, Meta, Asaas, Mercado Pago, PagSeguro, PaggPix e Google Maps (`recursos/integracoes.md` e os artigos `recursos/token-*.md`, `recursos/access-token-*.md`, `recursos/credenciais-paggpix.md`, `recursos/chave-google-maps.md`).
 
 ## Segurança
 

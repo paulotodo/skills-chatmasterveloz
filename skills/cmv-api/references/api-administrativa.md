@@ -173,7 +173,7 @@ Os artigos se contradizem ou se calam nestes pontos. Não escolha um lado: diga 
 
 ## 10. Como entregar
 
-- **A forma é a mesma** do resto da skill: molde de `references/moldes-de-codigo.md`, token em variável de ambiente, status e corpo da resposta à mostra, valores de exemplo marcados para trocar. `GET /api/companies` e `GET /api/invoices/listar` são GET com corpo (variação no fim dos moldes).
+- **A forma é a mesma** do resto da skill: molde de `references/moldes-de-codigo.md`, token em variável de ambiente, status e corpo da resposta à mostra, valores de exemplo marcados para trocar. `GET /api/companies` e `GET /api/invoices/listar` são GET com corpo (seção **Variações** dos moldes).
 - **Diga de quem é o token**, com as palavras do aviso do artigo (seção 2), e que o token de uma empresa cliente não serve.
 - **Teste sem risco:** os artigos administrativos não indicam uma chamada de teste. A de listar planos é só de leitura ("nada é alterado") e a de contar empresas devolve só números, mas esta exige o Token da Empresa.
 

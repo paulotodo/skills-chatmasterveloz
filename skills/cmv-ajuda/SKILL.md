@@ -99,7 +99,7 @@ As duas documentações divergem em alguns pontos, listados no fim de `reference
 
 **Quando usar `references/docs/revendedor/`:** quando quem pergunta é o revendedor, e para achar o nome da opção que libera um recurso para o cliente. Alguns arquivos de lá têm o mesmo nome de um artigo da Central (`revendedor/recursos/configuracoes.md` × `recursos/configuracoes.md`): abra e cite sempre com a pasta `revendedor/`. Das APIs administrativas do revendedor só veio o artigo de pré-requisitos (`revendedor/api/pre-requisitos-apis.md`); as chamadas ficam na skill `cmv-api`.
 
-**Aviso sobre o `00-LEIA-PRIMEIRO.md`:** ele descreve a documentação completa e cita `INDICE-api.md`, `INDICE-api-endpoints.md`, a pasta `api/`, a pasta `../docs-css-chatmasterveloz/` e o script `_gerar.py`. Nada disso está nesta skill. A referência da API fica na skill `cmv-api` e a de CSS e JS, na `cmv-painel-css-js`.
+**Aviso sobre o `00-LEIA-PRIMEIRO.md`:** ele descreve a documentação completa e cita `INDICE-api.md`, `INDICE-api-endpoints.md`, os artigos de API, a pasta `../docs-css-chatmasterveloz/` e o script `_gerar.py`. Nada disso está nesta skill. A referência da API fica na skill `cmv-api` e a de CSS e JS, na `cmv-painel-css-js`.
 
 ### Áreas do menu (primeiro nível de `INDICE-recursos.md`)
 
@@ -193,7 +193,7 @@ Nesta seção, arquivo citado sem pasta está em `references/docs/recursos/`.
 
 **No QR Code, dois artigos dão passos diferentes para a conexão que caiu.** `adicionar-whatsapp-qrcode.md`, seção "Quando a conexão cai", lista três botões do card: **Reconectar** (tenta retomar a sessão), **Novo QR** (gera outro código) e **Excluir Sessão** (apaga a sessão e começa do zero), este "quando os dois anteriores não resolvem". `conexao-desconectada.md` começa direto por **Excluir Sessão**, depois **Reiniciar Conexões** (nos três pontinhos; reinicia todas as conexões da empresa) e **Ver QR Code**, e avisa para não clicar na lixeira. Apresente os dois, começando pelo primeiro, que não apaga a sessão, e diga que a documentação diverge.
 
-Janela de atendimento, templates e Limitador só existem na conexão oficial. Em artigos que valem para os dois (botões do fluxo, agendamento, número bloqueado), procure a tabela por canal ou a seção "API Oficial" dentro do artigo.
+No WhatsApp, janela de atendimento, templates e Limitador só existem na conexão oficial (o Direct do Instagram tem a sua própria **Janela de Atendimento ao Cliente**: `direct.md`). Em artigos que valem para os dois (botões do fluxo, agendamento, número bloqueado), procure a tabela por canal ou a seção "API Oficial" dentro do artigo.
 
 **As etiquetas `[Básica]`, `[Pro]`, `[Oficial]`, `[Hub]`, `[Webchat]` citadas no `00-LEIA-PRIMEIRO.md` são da referência da API e não aparecem nestes artigos.** Aqui o canal vem escrito por extenso: "conexão oficial", "API Oficial", "WhatsApp Oficial" ou "canal oficial" de um lado; "conexão por QR Code", "WhatsApp QRCode" ou "canal não oficial" do outro. Os artigos da Central não explicam o que é cada etiqueta. A documentação do revendedor explica duas: Básica e Pro são as bibliotecas do WhatsApp por QR Code, que o campo **API Não Oficial** do cadastro da empresa (tela do Super Admin) mostra com os nomes técnicos **Baileys** e **APIdoZap Pro** (`revendedor/api/pre-requisitos-apis.md`). **A Básica (Baileys) foi descontinuada na plataforma, e os clientes que a usam devem migrar para a Pro** (`revendedor/recursos/canais-e-e-mail-em-plataforma.md`; confirmado pelo dono das skills em 24/11/2026). A Central não traz esse aviso, e nenhum artigo descreve o passo a passo da migração: ao cliente, diga que ela se pede a quem fornece a plataforma. Se a pessoa usar um desses nomes (Básica, Pro, Hub) e a resposta depender do canal, pergunte se o número foi conectado lendo um QR Code ou pela conta da Meta.
 
@@ -230,7 +230,7 @@ Janela de atendimento, templates e Limitador só existem na conexão oficial. Em
 | A pessoa diz | Procure por | Onde |
 |---|---|---|
 | fila, departamento | Setor | `setores-e-chatbot.md` |
-| atendente, operador, usuário | a mesma pessoa; o perfil dela se chama **User** ("agente", nos artigos, é o assistente de IA) | `tipos-de-perfil.md` |
+| atendente, operador, usuário | a mesma pessoa; o perfil dela se chama **User** ("agente", nos artigos, é o assistente de IA; a exceção é o **Ranking de Agentes** do Dashboard, que lista as pessoas da equipe) | `tipos-de-perfil.md`, `equipe-canais-no-dashboard.md` |
 | conversa, chat, atendimento | ticket (protocolo é outra coisa) | `ticket-x-protocolo.md` |
 | finalizar, fechar, concluir | encerrar; o botão é **Resolver** | `encerrar-ticket.md` |
 | chatbot, robô, menu automático | menu de Setores na conexão, ou fluxo do FlowBuilder | `chatbot-e-menu-de-setores-na-conexao.md`, `flowbuilder.md` |
@@ -279,11 +279,11 @@ Busca: mapa por objetivo → `recursos/encerrar-por-inatividade.md`. Entrega: um
 **Exemplo 2: por que não funciona.** Pedido: "meu whatsapp desconectou, como reconecto?"
 A resposta depende do canal, então pergunte primeiro: "O número foi conectado lendo um QR Code ou pela conta da Meta (API Oficial)?". QR Code → dois artigos, com passos diferentes: primeiro o de `recursos/adicionar-whatsapp-qrcode.md` (**Reconectar**; se não voltar, **Novo QR**), depois, se não resolver, o de `recursos/conexao-desconectada.md` (**Excluir Sessão**, **Reiniciar Conexões**, **Ver QR Code**, com o aviso de não clicar na lixeira), dizendo que a documentação traz os dois caminhos e citando as duas fontes. Oficial → `recursos/verificar-agora-e-reconectar.md` (**Verificar agora**, **Reconectar**, com o aviso de não excluir a conexão). Os artigos dizem a causa e como reconectar; não dizem o que acontece com as mensagens enquanto a conexão está caída, então isso não entra na resposta como fato.
 
-**Exemplo 3: o que mudou.** Pedido: "teve novidade no PDV esse mês?"
+**Exemplo 3: o que mudou.** Pedido: "teve novidade no PDV em novembro?"
 Busca: `grep -l -i 'pdv' recursos/atualizacoes-2026-11-*.md`, depois as seções de PDV de cada dia. Entrega: lista curta por data, uma linha por novidade, o que exige ação e os links dos artigos de cada dia.
 
 **Exemplo 4: a resposta muda conforme o público.** Pedido: "como mudo a cor do painel?"
-A Central de Ajuda não documenta mudar as cores do painel: trata só da aparência de páginas vistas pelo cliente (Web Chat, Chat Externo, Link na Bio, Cardápio e Loja Digital). A documentação do revendedor documenta: cores em **Configurações › Cores** (`revendedor/recursos/configuracoes-cores.md`) e logotipos em **Configurações › Logotipos / Ícones** (`revendedor/recursos/configuracoes-logotipos-icones.md`). As duas telas são do Super Admin e valem para a instância inteira; logotipo por empresa não existe. Ao cliente: confirme se era o painel, diga que cores e logotipos são da instância e que a mudança se pede a quem fornece a plataforma, sem mandar abrir essas telas. Ao revendedor: passe o caminho, com o título e o link do artigo. CSS e JS são da skill `cmv-painel-css-js`.
+A Central de Ajuda não documenta mudar as cores do painel: do painel, só traz o botão **Tema**, na barra de cima, que alterna entre o modo claro e o escuro (`trilhas/conheca-a-tela-da-plataforma.md`); o resto é a aparência de páginas vistas pelo cliente (Web Chat, Chat Externo, Link na Bio, Cardápio e Loja Digital). A documentação do revendedor documenta: cores em **Configurações › Cores** (`revendedor/recursos/configuracoes-cores.md`) e logotipos em **Configurações › Logotipos / Ícones** (`revendedor/recursos/configuracoes-logotipos-icones.md`). As duas telas são do Super Admin e valem para a instância inteira; logotipo por empresa não existe, e cor por empresa só pelo **CSS desta empresa**, no cadastro dela, que também é do Super Admin (`revendedor/recursos/configuracoes-editar-empresa.md`). Ao cliente: confirme se era o painel, mostre o botão **Tema**, diga que cores e logotipos são da instância e que a mudança se pede a quem fornece a plataforma, sem mandar abrir essas telas. Ao revendedor: passe o caminho, com o título e o link do artigo. CSS e JS são da skill `cmv-painel-css-js`.
 
 ## Onde termina esta skill
 
