@@ -389,7 +389,7 @@ body[data-sip-call="ringing"] .custom-css-appbar-toolbar { background: #b91c1c !
 /* CMV-FIM */
 ```
 
-As duas primeiras regras valem na lista de atendimentos e na de grupos (as duas áreas de `.custom-css-ticket-item` no `10`).
+As duas primeiras regras valem na lista de atendimentos e na de grupos (as duas áreas de `.custom-css-ticket-item` no `10`). Para o `data-status` do cartão, o `06` diz só "o status do atendimento", sem listar os valores; `pending` é o que ele lista para o status do atendimento em `data-ticket-status` (`pending` · `open`, e `closed` nos Kanbans) e nos cartões de status do Dashboard (`open` · `pending` · `closed`). Peça para a pessoa confirmar o valor pelo Inspecionar.
 
 ## 14. Kanban e Quadro com a cor da etapa
 

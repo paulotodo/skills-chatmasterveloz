@@ -1,4 +1,4 @@
-# Artigos incluídos nesta skill (111)
+# Artigos incluídos nesta skill (114)
 
 - [Aba Avisos em Reservas](recursos/aba-avisos-em-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-reservas>
 - [Aba Avisos em Serviços](recursos/aba-avisos-em-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-servicos>
@@ -46,6 +46,7 @@
 - [Editar Resposta Rápida](recursos/editar-resposta-rapida.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/editar-resposta-rapida>
 - [Entenda a API Oficial](recursos/entenda-a-api-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/entenda-a-api-oficial>
 - [Erros de Entrega do WhatsApp Oficial](recursos/erros-de-entrega-do-whatsapp-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/erros-de-entrega-do-whatsapp-oficial>
+- [Estatísticas e Informações do Dashboard](recursos/estatisticas-e-informacoes-do-dashboard.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/estatisticas-e-informacoes-do-dashboard>
 - [Excluir Agendamento](recursos/excluir-agendamento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/excluir-agendamento>
 - [Excluir Resposta Rápida](recursos/excluir-resposta-rapida.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/excluir-resposta-rapida>
 - [Fontes de Contatos para Campanhas](recursos/fontes-de-contatos-para-campanhas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/fontes-de-contatos-para-campanhas>
@@ -92,6 +93,7 @@
 - [Modo Híbrido (Coex + QR CODE)](recursos/whatsapp-modo-hibrido-oficial-e-qrcode.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/whatsapp-modo-hibrido-oficial-e-qrcode>
 - [Gestão de Templates](recursos/whatsapp-oficial-gestao-de-templates.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/whatsapp-oficial-gestao-de-templates>
 - [WhatsApp Oficial x Não Oficial](recursos/whatsapp-oficial-x-nao-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/whatsapp-oficial-x-nao-oficial>
+- [Canais e e-mail em Plataforma](revendedor/recursos/canais-e-e-mail-em-plataforma.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/canais-e-e-mail-em-plataforma>
 - [Agendamentos](revendedor/recursos/como-habilitar-agendamentos.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-agendamentos>
 - [Campanhas](revendedor/recursos/como-habilitar-campanhas.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-campanhas>
 - [Mail Marketing](revendedor/recursos/como-habilitar-mail-marketing.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-mail-marketing>
@@ -109,5 +111,6 @@
 - [Medir quanto você já enviou no mês](trilhas/medir-quanto-voce-ja-enviou-no-mes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/medir-quanto-voce-ja-enviou-no-mes>
 - [Reduzir a quantidade de mensagem que passa pela API oficial](trilhas/reduzir-a-quantidade-de-mensagem-que-passa-pela-api-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/reduzir-a-quantidade-de-mensagem-que-passa-pela-api-oficial>
 - [Resolva Quando a Meta Recusa ou Segura o Envio](trilhas/resolva-quando-a-meta-recusa-ou-segura-o-envio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/resolva-quando-a-meta-recusa-ou-segura-o-envio>
+- [Responda em Segundos o que Todo Cliente Pergunta](trilhas/responda-em-segundos-o-que-todo-cliente-pergunta.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/responda-em-segundos-o-que-todo-cliente-pergunta>
 - [Responda por Quem Saiu um Instante](trilhas/responda-por-quem-saiu-um-instante.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/responda-por-quem-saiu-um-instante>
 - [Saiba na Hora que Chegou Cliente](trilhas/saiba-na-hora-que-chegou-cliente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/saiba-na-hora-que-chegou-cliente>

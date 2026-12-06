@@ -17,7 +17,7 @@ plataforma:recursos/*mcp*.md                  # os dez artigos da seção MCP (a
 plataforma:recursos/atualizacoes-2026-11-21.md  # Rodízio que aguarda na fila: a nota diverge do artigo da API
 plataforma:recursos/atualizacoes-2026-11-25.md  # Pedido por m², transcrição do áudio enviado e marca Enviado externamente: nas notas, sem artigo de API
 plataforma:recursos/atualizacoes-2026-11-29.md  # Consulta dos produtos pelos assistentes do MCP: na nota, sem artigo
-plataforma:recursos/atualizacoes-2026-12-01.md  # Reenvio automático do template enviado pela API e estado do atendimento em Aguardando no webhook da conexão: na nota, sem artigo
+plataforma:recursos/atualizacoes-2026-12-01.md  # Reenvio automático do template enviado pela API (a opção vem em Habilitado; o balão da falha reenvia) e estado do atendimento em Aguardando no webhook da conexão: este, na nota, sem artigo
 plataforma:recursos/atualizacoes-2026-12-02.md  # Opções de volta em abas, com a busca Pesquisar opção: a nota diverge do artigo do MCP, que fala em filtro
 plataforma:recursos/atualizacoes-2026-12-04.md  # Conversas de outro sistema no histórico (insertMessage), status das mensagens no webhook (message.update), link de pagamento ao confirmar o pedido e template de Autenticação: na nota, sem artigo de API
 plataforma:recursos/atualizacoes-2026-12-05.md  # Ferramentas de Instagram e de campanhas do MCP, campo codigoDeBarras no cadastro e na busca de produtos e seção do Webhook da Blacklist: na nota

@@ -28,7 +28,7 @@ Modelos prontos por objetivo, para adaptar ao negócio do usuário. Não entregu
 - **Nome do template:** os nomes são sugestões. As regras de formato do nome não estão documentadas; ajuste ao que a tela aceitar.
 - **Categoria do template:** é indicada a categoria coerente com o artigo Mensagem Template. Quem decide é a Meta, na análise.
 - **Sem emojis** nos modelos. Se a marca usa, acrescente no máximo um, e nunca em cobrança.
-- Em template de Marketing e em campanha, o modelo já traz a opção de saída ("responda PARAR"). Combine com o usuário o que a equipe faz quando alguém responde PARAR: o tratamento automático dessa resposta não está documentado. O recurso descrito para parar os envios a um número é a **Blacklist**, que também impede o número de abrir atendimento (seção 9 de `references/regras-por-tipo-de-mensagem.md`).
+- Em template de Marketing e em campanha, o modelo já traz a opção de saída ("responda PARAR"). Combine com o usuário o que a equipe faz quando alguém responde PARAR: o tratamento automático dessa resposta não está documentado. O recurso descrito para parar os envios a um número é a **Blacklist**, que também impede o número de abrir atendimento; o artigo cita pelo nome o envio pela API e o agendamento, não a campanha (seção 9 de `references/regras-por-tipo-de-mensagem.md`).
 
 ---
 
@@ -143,8 +143,10 @@ Atalho: `/cobranca acordo`
 - Uso: campanha pela API Oficial, com os valores de cada cliente nos campos extras da lista. Não use em agendamento: o preenchimento de variáveis de template em agendamento não está documentado.
 
 ```
-Olá, {{1}}. Sua fatura de {{2}}, no valor de {{3}}, vence em {{4}}. Link para pagamento: {{5}}
+Olá, {{1}}. Sua fatura de {{2}}, no valor de {{3}}, vence em {{4}}. Link para pagamento: {{5}}. Em caso de dúvida, responda a esta mensagem.
 ```
+
+O texto não termina na variável: pelo artigo Template Recusado, Pausado ou Desabilitado, variável no começo ou no fim do texto faz a Meta recusar o template.
 
 | Variável | Significado | Exemplo | Campo na lista de campanha |
 |---|---|---|---|
@@ -442,7 +444,7 @@ Olá, {{1}}! Aqui é da [Nome da Empresa]. Faz um tempo que não nos falamos e s
 
 `{{1}}` nome (extra2), `{{2}}` benefício (extra3), `{{3}}` data limite (extra4). Se o benefício e a data são iguais para todos, preencha os campos extras de uma vez pela **Edição em Massa** da lista.
 
-Versão curta do próprio artigo Mensagem Template:
+Versão curta do próprio artigo Mensagem Template (termina em variável, o que o artigo Template Recusado, Pausado ou Desabilitado aponta como causa de recusa: escreva uma palavra depois da `{{2}}`):
 
 ```
 Oi {{1}}, faz tempo que não nos falamos! Selecionamos uma oferta especial para você voltar: {{2}}

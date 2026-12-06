@@ -37,6 +37,8 @@ plataforma:trilhas/responda-por-quem-saiu-um-instante.md
 plataforma:trilhas/encerre-com-despedida-quem-parou-de-responder.md
 plataforma:trilhas/deixe-uma-mensagem-pronta-para-enviar-depois.md   # agendar pela conversa: botão ADICIONAR, HISTÓRICO
 plataforma:recursos/blacklist.md   # número bloqueado pela empresa: nada é enviado a ele; agendamento fica com erro
+plataforma:trilhas/responda-em-segundos-o-que-todo-cliente-pergunta.md   # resposta rápida na conversa: a barra sozinha não abre a lista; a caixa mostra {{name}} como foi escrita
+plataforma:recursos/estatisticas-e-informacoes-do-dashboard.md   # bloco API Oficial: envios e custo; sem os preços cadastrados pela plataforma, só as contagens
 # pedidos pelo autor da skill: variáveis {{...}} e mensagens de setor/conexão
 plataforma:recursos/mustaches.md
 plataforma:recursos/mensagem-de-ausencia.md
@@ -94,3 +96,4 @@ revendedor:recursos/como-habilitar-campanhas.md
 revendedor:recursos/como-habilitar-agendamentos.md
 revendedor:recursos/como-habilitar-mail-marketing.md
 revendedor:recursos/configuracoes-planos.md
+revendedor:recursos/canais-e-e-mail-em-plataforma.md   # Preços da API Oficial: os valores do custo estimado do Dashboard
