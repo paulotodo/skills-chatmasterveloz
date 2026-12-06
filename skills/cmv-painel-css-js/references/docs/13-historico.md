@@ -1,8 +1,36 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.339.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.388.0 -->
 
 # Histórico
 
 O que MUDOU em elemento que já tinha gancho, e se foi acréscimo ou troca. De fora não há como saber se um atributo novo substituiu algo — e a diferença é um realce que some sem ninguém entender por quê.
+
+### 30.371.0
+
+- Relatos 560–589: o selo de quem saiu das vendas no "Quem acessa" do funil (`.custom-css-crm-acesso-fora-das-vendas` com `data-fora-das-vendas`), a ajuda do aviso ao operador abaixo da chave na janela do Setor (`.custom-css-setor-notificar-operador-ajuda`) e o motivo do erro na janela do agendamento (`.custom-css-agendamento-erro-motivo`). Só acréscimos.
+
+### 30.346.0
+
+- Rodada C: as explicações do Custo Meta (`.custom-css-custo-meta-nota` com `data-nota`), a assinatura na janela de escrever e-mail (`.custom-css-email-assinatura` com `data-incluir`, e `.custom-css-email-assinatura-previa`), a cor inicial do cabeçalho do WebChat (`data-cor="cabecalho"`) e a variável da opção no bloco Menu do FlowBuilder (`.custom-css-fluxo-menu-variavel`).
+
+### 30.345.0
+
+- Rodada 542–558: o aviso do período do texto sem datas (`.custom-css-atendimentos-periodo-do-texto` com `data-dias`), os tickets distintos na barra da seleção (`data-tickets-da-busca`), o aviso de nenhuma conexão do canal do contato no agendamento (`.custom-css-agendamento-sem-conexao-do-canal`) e o formulário de Autenticação também no NOVO TEMPLATE (`.custom-css-waba-template-autenticacao`).
+
+### 30.344.0
+
+- Rodada 541–559: o nome da etapa no cartão do Agente de IA (`.custom-css-flow-node-agente-ia-etapa`), a resposta descartada e o aviso sem permissão no Registro da IA (`.custom-css-registro-da-ia-descartada`, `.custom-css-registro-da-ia-sem-permissao`) e a situação do lead em cada clique do link curto (`.custom-css-link-curto-lead` com `data-lead`).
+
+### 30.342.0
+
+- Agente de IA do fluxo: o cartão `.custom-css-flow-node-agente-ia` (cada saída `.custom-css-flow-node-item[data-tipo="saida"]` com `data-saida`; a mensagem de saída `.custom-css-flow-node-agente-ia-saida`) e a janela `.custom-css-modal-flow-agente-ia` (as seções `.custom-css-flow-agente-ia-secao` com `data-secao`, cada categoria `.custom-css-flow-agente-ia-categoria` com `data-categoria`, cada informação a coletar `.custom-css-flow-agente-ia-variavel`).
+
+### 30.341.0
+
+- Estatística das saídas do fluxo: o botão `[data-action="estatisticas"]` na barra do editor, a barra `.custom-css-flow-estatistica-barra` (com `data-periodo`; os períodos `.custom-css-flow-estatistica-periodo`, o resumo `.custom-css-flow-estatistica-resumo`, os botões `[data-action="atualizar-estatistica"]` e `[data-action="zerar-estatistica"]`), o rótulo de cada saída `.custom-css-flow-estatistica-saida` (`data-pct`, `data-total`, `data-juntas`) e o selo de cada bloco `.custom-css-flow-estatistica-bloco` (`data-passagens`, `data-pararam`).
+
+### 30.340.0
+
+- Registro da IA: a tela `.custom-css-page-registro-da-ia` (os filtros `.custom-css-registro-da-ia-filtros` com `data-registro-filtro`, a lista `.custom-css-registro-da-ia-lista`, cada linha `.custom-css-registro-da-ia-item` com `data-registro-tipo` e `data-registro-situacao`, o botão `.custom-css-registro-da-ia-exportar`) e a janela `.custom-css-modal-registro-da-ia` (os passos `.custom-css-registro-da-ia-passo` com `data-passo`, as mensagens lidas `.custom-css-registro-da-ia-lida` com `data-papel`, as instruções `.custom-css-registro-da-ia-instrucoes`, as consultas `.custom-css-registro-da-ia-consulta` com `data-origem`, a resposta `.custom-css-registro-da-ia-resposta` e o motivo `.custom-css-registro-da-ia-motivo` com `data-tem-motivo` e o botão `.custom-css-registro-da-ia-explicar`).
 
 ### 30.334.0
 

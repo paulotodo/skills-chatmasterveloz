@@ -1,8 +1,8 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.339.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.388.0 -->
 
 # Modais
 
-419 modais. Todos carregam também `custom-css-modal`, então `.custom-css-modal { border-radius: 12px; }` pega os 419 de uma vez.
+426 modais. Todos carregam também `custom-css-modal`, então `.custom-css-modal { border-radius: 12px; }` pega os 426 de uma vez.
 
 - `.custom-css-modal-accept-ticket`
 - `.custom-css-modal-acessos-do-usuario`
@@ -19,6 +19,9 @@
 - `.custom-css-modal-avisos-da-tarefa`
 - `.custom-css-modal-avisos-das-parcelas`
 - `.custom-css-modal-avisos-do-projeto`
+- `.custom-css-modal-blacklist`
+- `.custom-css-modal-blacklist-historico`
+- `.custom-css-modal-blacklist-importar`
 - `.custom-css-modal-botfile`
 - `.custom-css-modal-botfile-previa`
 - `.custom-css-modal-botfile-url`
@@ -192,6 +195,7 @@
 - `.custom-css-modal-flow-add-img`
 - `.custom-css-modal-flow-add-text`
 - `.custom-css-modal-flow-add-video`
+- `.custom-css-modal-flow-agente-ia`
 - `.custom-css-modal-flow-asaas`
 - `.custom-css-modal-flow-avaliacao`
 - `.custom-css-modal-flow-away`
@@ -258,6 +262,7 @@
 - `.custom-css-modal-gupshup`
 - `.custom-css-modal-hybrid-mode`
 - `.custom-css-modal-identidade-da-pagina`
+- `.custom-css-modal-imagem-ampliada`
 - `.custom-css-modal-import-progress`
 - `.custom-css-modal-import-session`
 - `.custom-css-modal-importar-convidados`
@@ -325,6 +330,7 @@
 - `.custom-css-modal-plano-de-parcelas`
 - `.custom-css-modal-pontos-de-iamanager`
 - `.custom-css-modal-portal-do-cliente`
+- `.custom-css-modal-previa-do-produto`
 - `.custom-css-modal-product`
 - `.custom-css-modal-product-import`
 - `.custom-css-modal-projeto`
@@ -347,6 +353,7 @@
 - `.custom-css-modal-rcs`
 - `.custom-css-modal-recibos-chat-interno`
 - `.custom-css-modal-reconnect-choose`
+- `.custom-css-modal-registro-da-ia`
 - `.custom-css-modal-regra-do-quadro`
 - `.custom-css-modal-regras-do-quadro`
 - `.custom-css-modal-remarketing-log`

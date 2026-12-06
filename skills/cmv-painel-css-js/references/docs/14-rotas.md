@@ -1,6 +1,6 @@
-<!-- gerado por _gerar.py · fonte: bundle WS-30.339.0 -->
+<!-- gerado por _gerar.py · fonte: bundle WS-30.388.0 -->
 
-# Rotas (URLs) do frontend (166)
+# Rotas (URLs) do frontend (173)
 
 Lidas do roteador do bundle, na ordem em que são declaradas. Servem para o JS decidir pela `location.pathname`. O catálogo **não** publica qual `#custom-css-<página>` pertence a qual rota: confirme inspecionando a tela. `:param` é parâmetro; `?` no fim é opcional.
 
@@ -27,6 +27,8 @@ Lidas do roteador do bundle, na ordem em que são declaradas. Servem para o JS d
 | `/loja/:slug/p/:produto` | não |
 | `/reservas/:slug` | não |
 | `/agendar/:codigo` | não |
+| `/live/:codigo/transmissao/:convite?` | não |
+| `/live/:codigo/convidado/:convite` | não |
 | `/live/:codigo` | não |
 | `/convidado/:token` | não |
 | `/gravacao/:codigo` | não |
@@ -129,12 +131,16 @@ Lidas do roteador do bundle, na ordem em que são declaradas. Servem para o JS d
 | `/products` | sim |
 | `/servicos` | sim |
 | `/lives` | sim |
+| `/veiculos` | sim |
+| `/blacklist` | sim |
 | `/lives/:id/estudio` | sim |
+| `/lives/:id/moderar` | sim |
 | `/servicos/ordens/:ordemId` | sim |
 | `/groups` | sim |
 | `/amqp-messages` | sim |
 | `/sip-logs` | sim |
 | `/gravacoes` | sim |
+| `/salas` | sim |
 | `/links-de-agendamento` | sim |
 | `/assistente` | sim |
 | `/pedidos` | sim |
@@ -162,6 +168,7 @@ Lidas do roteador do bundle, na ordem em que são declaradas. Servem para o JS d
 | `/comandas` | sim |
 | `/gpt-analyzer` | sim |
 | `/answer-from-ia` | sim |
+| `/registro-da-ia` | sim |
 | `/translation-manager` | sim |
 | `/messages-backup` | sim |
 | `/chats/:id?` | sim |
