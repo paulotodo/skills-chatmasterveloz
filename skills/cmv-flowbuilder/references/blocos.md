@@ -21,7 +21,7 @@ Guia rápido para escolher o bloco. Os campos, os limites e as mensagens de tela
 | oferecer opções, cada uma com um caminho | Menu |
 | botões de link, de copiar código ou de resposta pronta, todos seguindo pelo mesmo caminho | Botões |
 | pedir um dado (nome, CPF, e-mail) | Pergunta, e logo depois Variável |
-| decidir por texto, tag, horário, dia, conexão, anúncio | Condição |
+| decidir por texto, variável do fluxo, tag, horário, dia, conexão, anúncio | Condição |
 | decidir por tags com vários caminhos de uma vez | Switch (tags) |
 | separar dentro e fora do expediente de um Setor | Horário de Expediente |
 | passar para a equipe | Setor (quem estiver livre), Operador (pessoa certa) ou Rodízio (distribuição) |
@@ -61,6 +61,7 @@ Lidas em Como o Fluxo Roda (`references/docs/recursos/como-o-fluxo-roda.md`) e B
 - Use para: a triagem. Uma saída por opção, mais **Resposta inválida** (com o **Caminho alternativo (ELSE)** marcado) e **Sem resposta** (com os minutos preenchidos).
 - Cuidado: o artigo não diz em quais canais a lista e os botões do Menu chegam como lista e como botões, salvo o **WebChat**, onde o **Menu em Lista** abre pelo botão da lista e só a última mensagem com opções aceita o toque (ver o quadro no fim desta página). No **Menu em Texto**, não numere as opções na mensagem, porque a plataforma já numera. Na lista e nos botões, opção com até 20 caracteres. **Menu em Botões** vai até 3 opções; com mais, o menu não chega ao cliente. Sem ELSE, a resposta fora das opções só reenvia o menu. Áudio em resposta a um Menu em Texto não conta como escolha. O rodapé da lista pode não aparecer, conforme o canal.
 - Catálogo: até 24 opções. Em dois pontos ele diverge do artigo, sem desempate: sem ELSE, diz que o motor responde "Opção inválida"; no Menu em Botões com mais de 3 opções, diz que o menu "vira lista". Fique com o que vale nos dois: ELSE marcado e até 3 botões.
+- A partir da WS-30.361.0, o campo **Guardar a opção escolhida na variável (opcional)** guarda a opção para usar como `%nome%` nos blocos seguintes, sem mudar o caminho do fluxo. O nome aceita letras, números, `_`, `-` e `.`, sem espaços, até 60 caracteres. Guarda o **número** da opção, não o texto: numa Condição do tipo **Variável**, compare com o número (nota de 04/12/2026: `references/docs/recursos/atualizacoes-2026-12-04.md`; o artigo do Menu ainda não traz o campo e manda pôr um bloco Variável logo depois).
 
 **Pergunta** · `references/docs/recursos/bloco-pergunta.md` · JSON: `question` (sem os campos de inatividade)
 - Use para: pedir um dado e esperar. Para guardar a resposta, **Variável logo depois**.
@@ -73,6 +74,7 @@ Lidas em Como o Fluxo Roda (`references/docs/recursos/como-o-fluxo-roda.md`) e B
 **Template** · `references/docs/recursos/bloco-template.md` · JSON: não
 - Use para: mensagem aprovada pela Meta; é o único jeito de o fluxo falar com quem não escreveu nas últimas 24 horas.
 - Cuidado: só conexão do WhatsApp Oficial; só templates aprovados aparecem; todo envio é cobrado pela Meta. O texto do template é assunto da skill `cmv-mensagens`. Catálogo: sem template escolhido, ou fora do WhatsApp da API oficial, o bloco dá erro e o fluxo para ali.
+- A partir da WS-30.361.0, o código de cada botão do template vira variável do fluxo (nota de 04/12/2026, numa linha só: `references/docs/recursos/atualizacoes-2026-12-04.md`). A nota não diz o nome da variável nem onde ele aparece, e o artigo do bloco ainda não traz: mande conferir na conversa de teste antes de pôr numa Condição.
 
 **Avaliação do Atendimento** · `references/docs/recursos/bloco-avaliacao-do-atendimento.md` · JSON: não
 - Use para: pesquisa de satisfação no meio do fluxo, com uma pesquisa do menu **Avaliações**.
@@ -80,7 +82,7 @@ Lidas em Como o Fluxo Roda (`references/docs/recursos/como-o-fluxo-roda.md`) e B
 
 **PDV (pedido no fluxo)** · `references/docs/recursos/pdv-pedido-no-fluxo.md` · JSON: não
 - Use para: o cliente montar e confirmar um pedido pela conversa. Saídas **Pedido confirmado**, **Desistiu** e **Sem resposta**.
-- Cuidado: o bloco confirma o pedido, mas não envia a nota nem registra o pagamento.
+- Cuidado: o bloco confirma o pedido, mas não envia a nota nem registra o pagamento. A partir da WS-30.361.0, com a opção **Enviar o link de pagamento ao confirmar o pedido** das Opções do PDV apontando para uma conta de pagamento, o link vai sozinho para a conversa quando o pedido é confirmado, também pelo fluxo; não vai quando o pedido prevê pagar na entrega ou já está pago (nota de 04/12/2026: `references/docs/recursos/atualizacoes-2026-12-04.md`).
 
 **Reservas (agendar no fluxo)** · `references/docs/recursos/reservas-agendar-no-fluxo.md` · JSON: não
 - Use para: o cliente escolher pelo número a oferta, o dia e o horário livre e confirmar a reserva pela conversa. Saídas **Reservou** e **Não reservou**, mais **Sem resposta** com os minutos preenchidos.
@@ -113,7 +115,7 @@ Lidas em Como o Fluxo Roda (`references/docs/recursos/como-o-fluxo-roda.md`) e B
 **Variável** · `references/docs/recursos/bloco-variavel.md` · JSON: `variable`
 - Use para: guardar a resposta de uma Pergunta, a opção de um Menu, a nota de uma Avaliação, o `return` de um código ou a última mensagem antes do Início.
 - Cuidado: a Variável vem **logo depois** da fonte do dado; a única peça que pode ficar no meio é um Intervalo. Depois do HTTP Request ela não é necessária (e guardaria outra coisa). Usar a variável antes de guardá-la mostra `%nome%` escrito para o cliente.
-- Variáveis que chegam ao fluxo sem Pergunta nem bloco Variável: as da automação do Instagram que iniciou o fluxo, como `%instagram_texto%` (armadilha 17 do `SKILL.md`), e, no **WebChat**, os campos extras do formulário inicial (até 8, criados em **ADICIONAR CAMPO**, na aba **Geral** da conexão, em **Campos do formulário inicial**). Cada linha mostra a variável, como *No fluxo: %cnpj%*: o nome do campo sem acento, em minúsculas e com `_` no lugar do espaço (*ID do cliente* vira `%id_do_cliente%`). Campo opcional em branco: a mensagem leva a variável escrita, sem o valor (a regra do nome está no artigo do bloco; o resto é da nota de 28/11/2026, WS-30.242.0: `references/docs/recursos/atualizacoes-2026-11-28.md`). Também as **Informações a coletar** do bloco **Agente de IA**, gravadas quando a etapa conclui (artigo do bloco Variável).
+- Variáveis que chegam ao fluxo sem Pergunta nem bloco Variável: as da automação do Instagram que iniciou o fluxo, como `%instagram_texto%` (armadilha 17 do `SKILL.md`), e, no **WebChat**, os campos extras do formulário inicial (até 8, criados em **ADICIONAR CAMPO**, na aba **Geral** da conexão, em **Campos do formulário inicial**). Cada linha mostra a variável, como *No fluxo: %cnpj%*: o nome do campo sem acento, em minúsculas e com `_` no lugar do espaço (*ID do cliente* vira `%id_do_cliente%`). Campo opcional em branco: a mensagem leva a variável escrita, sem o valor (a regra do nome está no artigo do bloco; o resto é da nota de 28/11/2026, WS-30.242.0: `references/docs/recursos/atualizacoes-2026-11-28.md`). Também as **Informações a coletar** do bloco **Agente de IA**, gravadas quando a etapa conclui (artigo do bloco Variável), e, pela nota de 04/12/2026 (WS-30.361.0), a opção que o **Menu** guarda no campo próprio e o código de cada botão do **Template** (`references/docs/recursos/atualizacoes-2026-12-04.md`).
 
 **Tag** e **Remover Tag** · Tag (`references/docs/recursos/bloco-tags.md`), Remover Tag (`references/docs/recursos/bloco-remover-tag.md`) · JSON: `tag`; Remover Tag não
 - Use para: marcar interesse ou etapa, e limpar a marca anterior. É a tag que dispara o remarketing.
@@ -139,8 +141,10 @@ Lidas em Como o Fluxo Roda (`references/docs/recursos/como-o-fluxo-roda.md`) e B
 ## Decidir o caminho
 
 **Condição** · `references/docs/recursos/bloco-condicao.md` · JSON: `condition` (só três combinações observadas)
-- Use para: uma pergunta de sim ou não sobre a resposta, uma tag, o horário, o dia, a conexão, o status, o tempo desde o último encerramento, o anúncio ou a publicação. Saídas **Verdadeiro** e **Falso**.
+- Use para: uma pergunta de sim ou não sobre a resposta, uma variável do fluxo, uma tag, o horário, o dia, a conexão, o status, o tempo desde o último encerramento, o anúncio ou a publicação. Saídas **Verdadeiro** e **Falso**.
 - Cuidado: **Igual** compara a resposta inteira e o acento conta (*nao* não é *Não*). Lista separada por vírgula só funciona no **Contém**. **Contém** aceita resposta maior do que você queria (*Não realizei* contém *realizei*); para resposta exata, Expressão Regular. Logo depois de uma Variável, a Condição compara o valor da Variável; sem Variável, compara a resposta da Pergunta ou a opção do Menu que veio antes. **É Dia Útil?** não conta o sábado. Horário é o de Brasília. Ligue sempre o **Falso**.
+- Tipo **Variável**, a partir da WS-30.361.0 (nota de 04/12/2026: `references/docs/recursos/atualizacoes-2026-12-04.md`; o artigo do bloco ainda não traz): compara o valor de uma variável do fluxo com um texto. Campos **Variável** (o nome, com ou sem `%`, como `%botaoOk%`; a que não existe conta como vazia), **Comparação** (**Igual a**, **Diferente de**, **Contém** ou **Não contém**) e **Texto** (aceita `%variáveis%`; maiúsculas e espaços nas pontas não contam; no **Contém**, alternativas separadas por vírgula). Com a opção guardada pelo Menu, compare com o número: `%var_plano%` **Igual a** `1`. Se o acento conta nesse tipo, a nota não diz.
+- A partir da WS-30.383.0, cada Condição do tipo **Variável** deixa na conversa uma linha interna, só para a equipe, com a variável, a comparação, o caminho seguido e o valor que o fluxo leu, como *"Condição: %var% igual a "sim" → Verdadeiro (valor: "SIM")"* (nota de 05/12/2026: `references/docs/recursos/atualizacoes-2026-12-05.md`). No arquivo .json e no catálogo de 03/12/2026, o tipo **Variável** não tem formato visto: roteiro de montagem.
 
 **Switch (tags)** · `references/docs/recursos/bloco-switch-tags.md` · JSON: `switch` (só **possui a tag** observado)
 - Use para: vários caminhos por tag num bloco só. Uma saída por regra, mais **Nenhuma condição atendida**.
@@ -159,7 +163,7 @@ Lidas em Como o Fluxo Roda (`references/docs/recursos/como-o-fluxo-roda.md`) e B
 - Cuidado: depende da opção **Automação Instagram** do plano.
 
 **Agente de IA** · `references/docs/recursos/bloco-agente-de-ia.md` · JSON: não; fora do catálogo de 03/12/2026, só entra pelo editor
-- Use para: a IA conversar com o cliente numa etapa, seguindo o **Mini prompt da etapa**, e decidir a saída: **Concluído**, **Não concluído** (o cliente chegou ao **Limite de mensagens do cliente**, que começa em 10), uma por **Categoria** (até 8) e, com minutos preenchidos, **Sem resposta**. As **Informações a coletar** (até 10) viram variáveis `%nome%` quando a etapa conclui, sem bloco Variável. Chegou na WS-30.343.0 (`references/docs/recursos/atualizacoes-2026-12-02.md`).
+- Use para: a IA conversar com o cliente numa etapa, seguindo o **Mini prompt da etapa**, e decidir a saída: **Concluído**, **Não concluído** (o cliente chegou ao **Limite de mensagens do cliente**, que começa em 10), uma por **Categoria** (até 8) e, com minutos preenchidos, **Sem resposta**. As **Informações a coletar** (até 10) viram variáveis `%nome%` quando a etapa conclui, sem bloco Variável. Chegou na WS-30.343.0 (`references/docs/recursos/atualizacoes-2026-12-02.md`). Pela nota de 04/12/2026 (WS-30.361.0), as informações chegam aos blocos seguintes por **Concluído**, por **Não concluído** ou por uma categoria, vazias quando o cliente não disse; o artigo ainda diz que são gravadas ao concluir (`references/docs/recursos/atualizacoes-2026-12-04.md`).
 - Cuidado: ligue todas as saídas. Não dê ao mini prompt, como objetivo, o que uma categoria decide: se ele manda concluir num caso que é de uma categoria, a conversa sai por **Concluído**; em triagem, mini prompt neutro. A **Mensagem ao sair por uma categoria**, preenchida, substitui a resposta da IA. O nome da **Variável** aceita só letras, números e `_`. Quem conversa é a IA configurada no menu **Integrações** (configurá-la é da `cmv-agente-ia`); cada decisão fica no menu **Registro da IA**, com o motivo. Não é o GPT Assistant: aquele entrega a conversa à IA do Setor dali em diante; este devolve ao fluxo. Se o bloco depende de opção do plano, o artigo não diz.
 
 **Pular para** · `references/docs/recursos/bloco-pular-para.md` · JSON: não (no arquivo, voltar a um bloco é uma ligação comum)

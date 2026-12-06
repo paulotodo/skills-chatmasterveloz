@@ -1,4 +1,4 @@
-# Artigos incluídos nesta skill (482)
+# Artigos incluídos nesta skill (488)
 
 - [Endpoints da API (328)](INDICE-api-endpoints.md)
 - [Índice — APIs (380 artigos)](INDICE-api.md)
@@ -390,6 +390,9 @@
 - [Atualizações 29/11/2026](recursos/atualizacoes-2026-11-29.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-29>
 - [Atualizações 01/12/2026](recursos/atualizacoes-2026-12-01.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-01>
 - [Atualizações 02/12/2026](recursos/atualizacoes-2026-12-02.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-02>
+- [Atualizações 04/12/2026](recursos/atualizacoes-2026-12-04.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-04>
+- [Atualizações 05/12/2026](recursos/atualizacoes-2026-12-05.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-05>
+- [Blacklist](recursos/blacklist.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/blacklist>
 - [Chave Google Maps](recursos/chave-google-maps.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/chave-google-maps>
 - [- Conectar um Assistente ao MCP](recursos/conectar-um-assistente-ao-mcp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/conectar-um-assistente-ao-mcp>
 - [Credenciais PaggPix](recursos/credenciais-paggpix.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/credenciais-paggpix>
@@ -402,9 +405,11 @@
 - [Links de agendamento](recursos/links-de-agendamento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/links-de-agendamento>
 - [- Manual Técnico do MCP](recursos/manual-tecnico-do-mcp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/manual-tecnico-do-mcp>
 - [MCP (assistentes de IA)](recursos/mcp-assistentes-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/mcp-assistentes-de-ia>
+- [Mensagens automáticas em Configurações](recursos/mensagens-automaticas-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/mensagens-automaticas-em-configuracoes>
 - [n8n via FlowBuilder Nativo](recursos/n8n-via-flowbuilder.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/n8n-via-flowbuilder>
 - [n8n via Webhook](recursos/n8n-via-webhook.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/n8n-via-webhook>
 - [- O que o Assistente Faz pelo MCP](recursos/o-que-o-assistente-faz-pelo-mcp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/o-que-o-assistente-faz-pelo-mcp>
+- [Permissões Blacklist](recursos/permissoes-blacklist.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-blacklist>
 - [- Permissões MCP (assistentes de IA)](recursos/permissoes-mcp-assistentes-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-mcp-assistentes-de-ia>
 - [Provedor de IA](recursos/provedor-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/provedor-de-ia>
 - [- Servidores MCP da Empresa](recursos/servidores-mcp-da-empresa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/servidores-mcp-da-empresa>
@@ -415,6 +420,7 @@
 - [Token PagSeguro (PagBank)](recursos/token-pagseguro-pagbank.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/token-pagseguro-pagbank>
 - [- Tokens do MCP](recursos/tokens-do-mcp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/tokens-do-mcp>
 - [Vendas em Configurações](recursos/vendas-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/vendas-em-configuracoes>
+- [Videochamadas e vídeos](recursos/videochamadas-e-videos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/videochamadas-e-videos>
 - [- Visão Geral MCP (assistentes de IA)](recursos/visao-geral-mcp-assistentes-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-mcp-assistentes-de-ia>
 - [Web Chat](recursos/web-chat.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/web-chat>
 - [Webhook da Avaliação pela IA](recursos/webhook-da-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-da-avaliacao-pela-ia>

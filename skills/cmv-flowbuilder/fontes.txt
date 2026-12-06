@@ -13,6 +13,8 @@ plataforma:recursos/atualizacoes-2026-11-27.md  # card do fluxo mostra Setor e C
 plataforma:recursos/atualizacoes-2026-11-28.md  # variáveis na Msg Interna, campos próprios do formulário do WebChat que viram variável do fluxo
 plataforma:recursos/atualizacoes-2026-11-29.md  # respostas rápidas das Automações do Instagram que iniciam fluxo, autenticação do Webhooks | Triggers
 plataforma:recursos/atualizacoes-2026-12-02.md  # bloco Agente de IA, Estatística das saídas do editor, legenda com variáveis no Conteúdo
+plataforma:recursos/atualizacoes-2026-12-04.md  # Condição do tipo Variável, variável da opção no Menu, código do botão do template como variável, Informações a coletar do Agente de IA nas outras saídas, link de pagamento ao confirmar o pedido do fluxo
+plataforma:recursos/atualizacoes-2026-12-05.md  # linha interna da Condição do tipo Variável na conversa
 plataforma:recursos/o-que-o-assistente-faz-pelo-mcp.md  # fluxos pelo MCP sempre em rascunho, confirmação por código, atalho criar_fluxo
 plataforma:recursos/permissoes-mcp-assistentes-de-ia.md  # só o acesso do administrador monta fluxos pelo MCP
 plataforma:recursos/automacoes-do-instagram.md  # a tela Automações do Instagram: modelos, os passos Quando, Faça e Ajustes, o fluxo que ela inicia e as variáveis dele

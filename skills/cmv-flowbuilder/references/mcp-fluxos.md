@@ -145,6 +145,7 @@ Do catálogo de 03/12/2026: 49 tipos. O `data` de cada um não está aqui: consu
 - **Esperam a resposta** (`esperaResposta`): `menu`, `question`, `avaliacao`, `pdv`, `reservas`, `newgpt`, `newtypebot`; `button`, só com botão de resposta rápida; `wbh`, só com `condition` 1 (MENU).
 - **Sem artigo na cópia desta skill:** `ixc` ("Integração com o IXC Provedor: 2ª via de boleto/PIX ou religue").
 - **Fora do catálogo de 03/12/2026:** o bloco **Agente de IA** (`references/docs/recursos/bloco-agente-de-ia.md`). Não invente o `type`: esse bloco entra pelo editor.
+- **Depois do catálogo de 03/12/2026:** o tipo **Variável** da Condição e o campo do Menu que guarda a opção numa variável chegaram na WS-30.361.0 (`references/docs/recursos/atualizacoes-2026-12-04.md`). A nota não dá os campos de `data`: chame `fluxo_catalogo_blocos` com `tipo` `condition` ou `menu` no acesso da pessoa e use só o que ele devolver; se não trouxer, o campo entra pelo editor.
 
 ## 6. Armadilhas que o catálogo revela
 

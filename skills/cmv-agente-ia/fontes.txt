@@ -1,10 +1,14 @@
 subarvore:Inteligência Artificial
-# A subárvore já traz o Copiloto de mensagens, a Sugestão de resposta IA e a Base de Conhecimento do GPT Assistant.
+# A subárvore já traz o Copiloto de mensagens, a Sugestão de resposta IA, a Base de Conhecimento do GPT Assistant
+# e, desde 02/12, o Registro da IA.
 subarvore:Avaliação pela IA       # o artigo principal e os doze de como ligar, alertas, relatório, permissões, webhook...
 subarvore:Assistente de IA        # o menu de consultas da equipe e os artigos de CRM, reservas e vendas perdidas nele
 plataforma:recursos/token-openai.md
 plataforma:recursos/provedor-de-ia.md   # card Provedor de IA (Integrações), que vale para os prompts
 plataforma:recursos/bloco-gpt-assistant-openai.md
+# Bloco Agente de IA do FlowBuilder Nativo: a IA conversa numa etapa do fluxo com o mini prompt do bloco. Entra para
+# separar do GPT Assistant e apontar o Registro da IA; o desenho do fluxo é da cmv-flowbuilder.
+plataforma:recursos/bloco-agente-de-ia.md
 # Acrescentados pela autoria da skill: onde o assistente é ligado ao Setor e à Conexão,
 # onde ficam os IDs usados nos comandos, quem enxerga os menus de IA e a atualização
 # que mudou a janela do prompt (Modelo da IA, Comandos da IA, Agente OpenAI desligado).
@@ -53,8 +57,16 @@ plataforma:recursos/atualizacoes-2026-11-28.md
 plataforma:recursos/atualizacoes-2026-11-29.md
 plataforma:recursos/atualizacoes-2026-11-30.md
 # 01/12: a opção Interpretar imagens e arquivos da janela do prompt (a IA do Setor lê as fotos e os arquivos
-# do cliente), que nesse dia ainda não estava em nenhum artigo.
+# do cliente), que nesse dia ainda não estava em nenhum artigo (hoje está no Tipo Prompt; a nota guarda a versão).
 plataforma:recursos/atualizacoes-2026-12-01.md
+# 02/12 a 05/12: o Registro da IA e o bloco Agente de IA (02/12, com a versão em que chegaram; os dois têm artigo).
+# Só nas notas: a situação Descartada do Registro da IA, a foto e o PDF no Chat Externo e, na IA que vende pelo PDV,
+# a busca do produto, o preço do pack, a foto pela conexão Oficial e o link de pagamento ao confirmar (04/12);
+# a busca com as palavras em qualquer ordem (05/12). O Instagram e as campanhas pelo assistente de IA conectado
+# (05/12) são do MCP, assunto da cmv-api.
+plataforma:recursos/atualizacoes-2026-12-02.md
+plataforma:recursos/atualizacoes-2026-12-04.md
+plataforma:recursos/atualizacoes-2026-12-05.md
 # IA que vende pelo PDV: a opção que faz a IA do Setor (os prompts) responder preço e estoque e montar o pedido.
 plataforma:recursos/ia-que-vende-pelo-pdv-em-configuracoes.md
 # A IA do atendimento consulta os sistemas da empresa por um servidor MCP (citado no Tipo Prompt). O artigo

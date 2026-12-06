@@ -24,11 +24,11 @@ Modelos prontos por objetivo, para adaptar ao negócio do usuário. Não entregu
 - **Mensagem de saudação do Setor:** `{{name}}`, confirmada no artigo do campo.
 - **Template da API Oficial:** `{{1}}`, `{{2}}`… em sequência. Cada modelo traz o que cada número significa e em qual campo extra da lista de campanha ele vai (o **extra2** é a `{{1}}`). Para campanha, no máximo cinco variáveis no corpo.
 - **Aviso automático de agenda** (Links de agendamento, Consultório, Reservas): cada módulo tem a sua lista de variáveis, na seção 12 de `references/regras-por-tipo-de-mensagem.md`. As de um módulo não valem no outro, nem em resposta rápida, campanha ou template.
-- **Campos sem variável documentada** (mensagem simples de campanha, agendamento, mensagem de aniversário, fora de expediente, ausência, conclusão): os modelos vêm sem variável.
+- **Campos sem variável documentada** (mensagem simples de campanha, agendamento, mensagem de aniversário, conclusão): os modelos vêm sem variável. Os de fora de expediente do Setor e de ausência também vêm sem variável, mas as trilhas confirmam `{{name}}` nesses dois campos e na despedida por inatividade da Conexão (seções 7 e 8 de `references/regras-por-tipo-de-mensagem.md`): use se o usuário quiser o nome do cliente.
 - **Nome do template:** os nomes são sugestões. As regras de formato do nome não estão documentadas; ajuste ao que a tela aceitar.
 - **Categoria do template:** é indicada a categoria coerente com o artigo Mensagem Template. Quem decide é a Meta, na análise.
 - **Sem emojis** nos modelos. Se a marca usa, acrescente no máximo um, e nunca em cobrança.
-- Em template de Marketing e em campanha, o modelo já traz a opção de saída ("responda PARAR"). Combine com o usuário o que a equipe faz quando alguém responde PARAR: o tratamento automático dessa resposta não está documentado.
+- Em template de Marketing e em campanha, o modelo já traz a opção de saída ("responda PARAR"). Combine com o usuário o que a equipe faz quando alguém responde PARAR: o tratamento automático dessa resposta não está documentado. O recurso descrito para parar os envios a um número é a **Blacklist**, que também impede o número de abrir atendimento (seção 9 de `references/regras-por-tipo-de-mensagem.md`).
 
 ---
 

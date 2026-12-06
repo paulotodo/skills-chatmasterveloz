@@ -19,6 +19,12 @@ plataforma:recursos/atualizacoes-2026-11-25.md  # Pedido por m², transcrição 
 plataforma:recursos/atualizacoes-2026-11-29.md  # Consulta dos produtos pelos assistentes do MCP: na nota, sem artigo
 plataforma:recursos/atualizacoes-2026-12-01.md  # Reenvio automático do template enviado pela API e estado do atendimento em Aguardando no webhook da conexão: na nota, sem artigo
 plataforma:recursos/atualizacoes-2026-12-02.md  # Opções de volta em abas, com a busca Pesquisar opção: a nota diverge do artigo do MCP, que fala em filtro
+plataforma:recursos/atualizacoes-2026-12-04.md  # Conversas de outro sistema no histórico (insertMessage), status das mensagens no webhook (message.update), link de pagamento ao confirmar o pedido e template de Autenticação: na nota, sem artigo de API
+plataforma:recursos/atualizacoes-2026-12-05.md  # Ferramentas de Instagram e de campanhas do MCP, campo codigoDeBarras no cadastro e na busca de produtos e seção do Webhook da Blacklist: na nota
+plataforma:recursos/blacklist.md               # Blacklist: o envio pela API é recusado, o agendamento fica com erro; o que o Webhook da Blacklist avisa
+plataforma:recursos/permissoes-blacklist.md    # Webhook da Blacklist: onde fica e quem configura
+plataforma:recursos/mensagens-automaticas-em-configuracoes.md  # Reenvio automático do template enviado pela API
+plataforma:recursos/videochamadas-e-videos.md  # Webhook das videochamadas sem contato
 # Documentação do revendedor: APIs e webhooks administrativos (token da empresa do Super Admin).
 # Vai para references/docs/revendedor/; api/pre-requisitos-apis.md existe nos dois sites, com textos diferentes.
 revendedor:INDICE-api.md

@@ -3,7 +3,7 @@
 Use este arquivo quando quem pede administra a instância. Como o mapa, ele só aponta: o payload, os campos e os avisos estão no artigo, que precisa ser aberto antes de escrever qualquer código.
 
 - Todos os caminhos são relativos a `references/docs/`. Os artigos administrativos ficam em `revendedor/api/` e os de tela do revendedor em `revendedor/recursos/`; os da Central continuam em `api/` e `recursos/`.
-- Índices: `revendedor/INDICE-api.md` (os 52 artigos, por assunto) e `revendedor/INDICE-api-endpoints.md` (os 35 endpoints). Busca: `python3 scripts/buscar_endpoint.py --conexao admin`, com palavras antes se quiser (`python3 scripts/buscar_endpoint.py empresa --conexao admin`).
+- Índices: `revendedor/INDICE-api.md` (os 54 artigos, por assunto) e `revendedor/INDICE-api-endpoints.md` (os 37 endpoints). Busca: `python3 scripts/buscar_endpoint.py --conexao admin`, com palavras antes se quiser (`python3 scripts/buscar_endpoint.py empresa --conexao admin`).
 - **não documentado** = os artigos não dizem. Diga isso à pessoa; não complete com o que a API do cliente faz.
 
 ## Sumário
@@ -32,7 +32,7 @@ O aviso de token fica no começo de cada artigo administrativo, antes da linha `
 
 | O aviso diz | Onde | O que a skill afirma |
 |---|---|---|
-| "Esta chamada exige um token da **empresa do Super Admin**." | 29 artigos | Só isso. Esses artigos não dizem se serve o token de uma Conexão, o Token da Empresa ou os dois. |
+| "Esta chamada exige um token da **empresa do Super Admin**." | 31 artigos | Só isso. Esses artigos não dizem se serve o token de uma Conexão, o Token da Empresa ou os dois. |
 | O mesmo, mais: "Serve tanto o token de uma Conexão dela quanto o **Token da Empresa**, gerado em **Configurações → Token da Empresa**. Token de outra empresa não é aceito." | Criar Empresa, Obter Faturas, Pagar Fatura, Reiniciar Conexões como Super Admin | Os dois tipos servem, desde que sejam da empresa do Super Admin. |
 | "Esta chamada exige o **Token da Empresa** da **empresa do Super Admin**." | Contar Empresas (`revendedor/api/api-admin-contar-empresas.md`), a única com selo `Empresa` | Só o Token da Empresa. Com token de conexão, mesmo de uma conexão da empresa do Super Admin, a resposta é `403`; o mesmo com o Token da Empresa de outra empresa. Não é o 401 das chamadas de selo `Empresa` do cliente. |
 | "Esta chamada **não** depende do token do Super Admin. Funciona com o token da Conexão do Ticket, ou com o Token da Empresa informando a Conexão." | Recuperar Mensagens (`revendedor/api/api-admin-recuperar-mensagens.md`) | O cliente consegue usá-la com o token dele. |
@@ -64,7 +64,7 @@ Endereço base: `https://api2.chatmasterveloz.com`. Todos os artigos desta tabel
 | Conexões | POST `/api/application/restart`: reinicia as conexões de toda a instância | `api-admin-reiniciar-conexoes-como-super-admin.md` | Sem payload; a resposta não é descrita. |
 | Conexões | POST `/api/messages/recuperar`: repõe no Ticket mensagens que chegaram ao webhook e não foram gravadas | `api-admin-recuperar-mensagens.md` | Até 500 eventos por chamada. Responde `200` mesmo com evento recusado: confira `recusados`. Ticket de outra Conexão: `400` `ERR_TICKET_DE_OUTRA_CONVERSA`. Nada é enviado ao contato. |
 | Dentro da empresa de um cliente | POST `/api/queues`, `/api/users`, `/api/flowbuilder`, `/api/quick-messages`, `/api/tags`; GET `/api/quick-messages`; PUT `/api/users/{userId}` | seção 5 | Mesmo endereço das chamadas do cliente; muda o alcance. |
-| Avisos (sino do painel) | POST, GET, PUT e DELETE em `/api/announcements`; GET `/api/announcements/show?id=`; PUT `/api/announcements/toggle-status`; POST e DELETE `/api/announcements/media-upload` | `api-admin-avisos.md` lista os oito artigos | `title` é obrigatório ao criar e em toda edição. `scope` `global` mostra em todas as empresas; `company`, só na de `companyId`. O `toggle-status` inverte o estado, não recebe valor. Anexar mídia nova não apaga o arquivo antigo do armazenamento. |
+| Avisos (sino do painel) | POST, GET, PUT e DELETE em `/api/announcements`; GET `/api/announcements/show?id=`; PUT `/api/announcements/toggle-status`; POST e DELETE `/api/announcements/media-upload`; POST e DELETE `/api/announcements/imagens` | `api-admin-avisos.md` lista os dez artigos | `title` é obrigatório ao criar e em toda edição. `scope` `global` mostra em todas as empresas; `company`, só na de `companyId`. O `toggle-status` inverte o estado, não recebe valor. Anexar mídia nova não apaga o arquivo antigo do armazenamento. Imagens a mais, além do anexo principal (`api-admin-anexar-imagens-ao-aviso.md`, `api-admin-remover-imagem-do-aviso.md`): formulário com `id` e `file` (PNG, JPG, GIF ou WEBP), repetindo `file` para várias; até 10 imagens por aviso, e se uma passar do limite ou não for imagem, nenhuma é gravada; sem anexo no aviso, a primeira vira o anexo principal. Remover é pelo `indice` na lista `imagens`, a partir de `0`, e apaga o arquivo do armazenamento. Listar e obter trazem o anexo em `mediaPath` e `mediaName` e as imagens a mais em `imagens`. |
 
 Pares parecidos com endereço diferente: criar conexão é `POST /api/nova-conexao` para o cliente (`api/api-criar-conexao.md`) e `POST /api/companies/{companyId}/whatsapps` para o revendedor; reiniciar conexões é `POST /api/whatsapp-restart` para o cliente (`api/api-reiniciar-conexoes.md`) e `POST /api/application/restart`, da instância inteira, para o revendedor.
 
@@ -80,7 +80,7 @@ Estas entram nas duas listas da seção Segurança do `SKILL.md`: confirmação 
 - **Reiniciar Conexões como Super Admin** (`revendedor/api/api-admin-reiniciar-conexoes-como-super-admin.md`): são as conexões de toda a instância, não de uma empresa.
 - **Trocar Imagens da Plataforma** (`revendedor/api/api-admin-trocar-imagens-da-plataforma.md`): substitui a imagem que estava lá, para todas as empresas.
 - **Pagar Fatura** (`revendedor/api/api-admin-pagar-fatura.md`): registra o pagamento; o artigo não diz como desfazer.
-- **Deletar Aviso** (`revendedor/api/api-admin-deletar-aviso.md`): não há como desfazer, e a mídia anexada não é apagada do armazenamento. O artigo manda tirar a mídia antes (`revendedor/api/api-admin-remover-midia-do-aviso.md`).
+- **Deletar Aviso** (`revendedor/api/api-admin-deletar-aviso.md`): não há como desfazer, e a mídia anexada não é apagada do armazenamento. O artigo manda tirar a mídia antes (`revendedor/api/api-admin-remover-midia-do-aviso.md`); das imagens a mais do aviso ele não fala.
 - **Atualizar Usuário de uma Empresa** (`revendedor/api/api-admin-atualizar-usuario-de-uma-empresa.md`): o exemplo traz todos os campos; copiado como está, altera todos de uma vez, inclusive a senha. Entregue só os campos que a pessoa quer mudar.
 - **Recuperar Mensagens** (`revendedor/api/api-admin-recuperar-mensagens.md`): a plataforma não confere se o evento veio mesmo do webhook. Quem tem o token grava qualquer texto num Ticket da Conexão, em nome do contato ou da equipe, com qualquer data. O artigo pede ao revendedor que a repasse ao cliente só se ele precisar.
 

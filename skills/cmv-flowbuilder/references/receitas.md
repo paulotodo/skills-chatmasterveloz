@@ -45,7 +45,7 @@ Não são regras da plataforma; são o que faz um robô de atendimento ser toler
          → Tag (qualificado) → [Oportunidade] → Msg Interna (resumo com as variáveis) → Conteúdo (aviso) → Setor ou Rodízio
   ```
 - **Perguntar:** quais dados qualificam, o que é um lead bom, quem recebe, se há CRM para a Oportunidade (ela pede a opção **CRM** no plano).
-- **Cuidado:** a Variável vem logo depois da Pergunta ou do Menu. Oportunidade num trecho que roda uma vez; com **Rodízio** no campo **Responsável** dela, o próprio bloco já distribui o atendimento (`references/blocos.md`). Preencha **Sem resposta** nas Perguntas, no editor.
+- **Cuidado:** a Variável vem logo depois da Pergunta ou do Menu. A partir da WS-30.361.0, o Menu também guarda a opção no campo **Guardar a opção escolhida na variável (opcional)**, mas o número dela, não o texto (`references/blocos.md`). Oportunidade num trecho que roda uma vez; com **Rodízio** no campo **Responsável** dela, o próprio bloco já distribui o atendimento (`references/blocos.md`). Preencha **Sem resposta** nas Perguntas, no editor.
 - **JSON:** sim. Oportunidade entra como `marcador`. Rodízio não tem formato observado; o artigo não descreve as saídas dele no desenho e, pelo catálogo do servidor MCP (03/12/2026), ele não tem saída e termina o fluxo, como o Setor: ponha um Setor no arquivo e diga para trocar pelo Rodízio no editor.
 
 ## 3. Horário de expediente

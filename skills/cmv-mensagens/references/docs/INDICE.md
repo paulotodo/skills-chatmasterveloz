@@ -1,4 +1,4 @@
-# Artigos incluídos nesta skill (98)
+# Artigos incluídos nesta skill (111)
 
 - [Aba Avisos em Reservas](recursos/aba-avisos-em-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-reservas>
 - [Aba Avisos em Serviços](recursos/aba-avisos-em-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-servicos>
@@ -22,12 +22,16 @@
 - [Atualizações 29/11/2026](recursos/atualizacoes-2026-11-29.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-29>
 - [Atualizações 30/11/2026](recursos/atualizacoes-2026-11-30.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-30>
 - [Atualizações 01/12/2026](recursos/atualizacoes-2026-12-01.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-01>
+- [Atualizações 04/12/2026](recursos/atualizacoes-2026-12-04.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-04>
+- [Atualizações 05/12/2026](recursos/atualizacoes-2026-12-05.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-05>
 - [Automações do Instagram](recursos/automacoes-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/automacoes-do-instagram>
 - [Avaliações em Configurações](recursos/avaliacoes-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avaliacoes-em-configuracoes>
 - [Avaliações](recursos/avaliacoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avaliacoes>
 - [Avisos ao Cliente em Projetos](recursos/avisos-ao-cliente-em-projetos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avisos-ao-cliente-em-projetos>
 - [Avisos ao Cliente em Tarefas](recursos/avisos-ao-cliente-em-tarefas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avisos-ao-cliente-em-tarefas>
+- [Blacklist](recursos/blacklist.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/blacklist>
 - [Template](recursos/bloco-template.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-template>
+- [Calculadora da API Oficial](recursos/calculadora-meta.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/calculadora-meta>
 - [Campanhas de E-mail](recursos/campanhas-de-e-mail.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/campanhas-de-e-mail>
 - [Campanhas](recursos/campanhas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/campanhas>
 - [Chatbot e Menu de Setores na Conexão](recursos/chatbot-e-menu-de-setores-na-conexao.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/chatbot-e-menu-de-setores-na-conexao>
@@ -96,5 +100,14 @@
 - [Portfólio Empresarial (BM)](revendedor/trilhas/portfolio-empresarial-bm.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/portfolio-empresarial-bm>
 - [Qualidade do Número e Limite de Envio da Conta](revendedor/trilhas/qualidade-e-limite-de-envio-do-numero.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/qualidade-e-limite-de-envio-do-numero>
 - [A cobrança do WhatsApp Oficial mudou](trilhas/a-cobranca-do-whatsapp-oficial-mudou.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/a-cobranca-do-whatsapp-oficial-mudou>
+- [Avise Quem Escreve Fora do Horário](trilhas/avise-quem-escreve-fora-do-horario.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avise-quem-escreve-fora-do-horario>
+- [Crie o Seu Primeiro Template e Retome a Conversa com Ele](trilhas/crie-o-seu-primeiro-template-e-retome-a-conversa-com-ele.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/crie-o-seu-primeiro-template-e-retome-a-conversa-com-ele>
+- [Deixe uma Mensagem Pronta para Enviar Depois](trilhas/deixe-uma-mensagem-pronta-para-enviar-depois.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/deixe-uma-mensagem-pronta-para-enviar-depois>
+- [Encerre com Despedida Quem Parou de Responder](trilhas/encerre-com-despedida-quem-parou-de-responder.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/encerre-com-despedida-quem-parou-de-responder>
+- [Entenda quando a Meta Cobra](trilhas/entenda-quando-a-meta-cobra.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/entenda-quando-a-meta-cobra>
+- [Leve ao Setor Quem Parou no Menu](trilhas/leve-ao-setor-quem-parou-no-menu.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/leve-ao-setor-quem-parou-no-menu>
 - [Medir quanto você já enviou no mês](trilhas/medir-quanto-voce-ja-enviou-no-mes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/medir-quanto-voce-ja-enviou-no-mes>
 - [Reduzir a quantidade de mensagem que passa pela API oficial](trilhas/reduzir-a-quantidade-de-mensagem-que-passa-pela-api-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/reduzir-a-quantidade-de-mensagem-que-passa-pela-api-oficial>
+- [Resolva Quando a Meta Recusa ou Segura o Envio](trilhas/resolva-quando-a-meta-recusa-ou-segura-o-envio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/resolva-quando-a-meta-recusa-ou-segura-o-envio>
+- [Responda por Quem Saiu um Instante](trilhas/responda-por-quem-saiu-um-instante.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/responda-por-quem-saiu-um-instante>
+- [Saiba na Hora que Chegou Cliente](trilhas/saiba-na-hora-que-chegou-cliente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/saiba-na-hora-que-chegou-cliente>

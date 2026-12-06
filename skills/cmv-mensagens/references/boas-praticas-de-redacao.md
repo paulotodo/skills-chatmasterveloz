@@ -99,7 +99,7 @@ Só para estes pontos é correto dizer "a documentação diz", citando o artigo.
 | Boa prática | O que a documentação diz | Artigo |
 |---|---|---|
 | Uma ideia por mensagem | Num template, uma única frase de Marketing dentro de um modelo de Utilidade faz o modelo inteiro virar Marketing. | `references/docs/recursos/mensagem-template.md` |
-| Informe e pare, em aviso de serviço | Modelo de Utilidade com linguagem vendedora é recusado pela Meta: "informe e pare. Sem adjetivo, sem chamada para ação de venda". | `references/docs/recursos/mensagem-template.md` |
+| Informe e pare, em aviso de serviço | Modelo de Utilidade com linguagem vendedora é recusado pela Meta: "informe e pare. Sem adjetivo, sem chamada para ação de venda". A trilha do WhatsApp Oficial diz que ele costuma ser aprovado e cobrado como Marketing; a orientação é a mesma. | `references/docs/recursos/mensagem-template.md`, `references/docs/trilhas/resolva-quando-a-meta-recusa-ou-segura-o-envio.md` |
 | Opção de saída | Prevenção de bloqueio no canal oficial: "inclua opt-out claro nas mensagens de marketing". Na campanha comum existe o campo **Mensagem de Descadastramento**. | `references/docs/recursos/numero-bloqueado-no-whatsapp.md`, `references/docs/recursos/nova-campanha.md` |
 | Enviar só para quem aceitou | "Nunca envie para listas compradas ou sem consentimento explícito"; no canal oficial, opt-in é exigência. | `references/docs/recursos/numero-bloqueado-no-whatsapp.md` |
 | Variações de verdade | Mensagens idênticas ou muito parecidas em sequência estão entre as causas de bloqueio no canal não oficial; a campanha comum aceita 5 variações da mesma mensagem. | `references/docs/recursos/numero-bloqueado-no-whatsapp.md`, `references/docs/recursos/nova-campanha.md` |
