@@ -1,4 +1,4 @@
-# Endpoints da API (320)
+# Endpoints da API (328)
 
 Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos da categoria APIs que não estão aqui são conceituais (webhooks, autenticação, exemplos).
 
@@ -6,6 +6,13 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 |---|---|---|
 | GET | `https://api2.chatmasterveloz.com/api/anuncios/leads?anuncioId={anuncioId}&dataInicio={dataInicio}&dataFim={dataFim}` | [API Listar Leads por Anúncio](api/api-listar-leads-por-anuncio.md) |
 | GET | `https://api2.chatmasterveloz.com/api/anuncios?dataInicio={dataInicio}&dataFim={dataFim}` | [API Relatório de Anúncios](api/api-relatorio-de-anuncios.md) |
+| GET | `https://api2.chatmasterveloz.com/api/blacklist` | [API Listar Números da Blacklist](api/api-listar-numeros-da-blacklist.md) |
+| POST | `https://api2.chatmasterveloz.com/api/blacklist` | [API Bloquear Número](api/api-bloquear-numero.md) |
+| GET | `https://api2.chatmasterveloz.com/api/blacklist/eventos` | [API Listar Auditoria da Blacklist](api/api-listar-auditoria-da-blacklist.md) |
+| GET | `https://api2.chatmasterveloz.com/api/blacklist/numero/{number}` | [API Obter o Bloqueio de um Número](api/api-obter-o-bloqueio-de-um-numero.md) |
+| PUT | `https://api2.chatmasterveloz.com/api/blacklist/{bloqueioId}` | [API Atualizar Bloqueio](api/api-atualizar-bloqueio.md) |
+| POST | `https://api2.chatmasterveloz.com/api/blacklist/{bloqueioId}/desbloquear` | [API Desbloquear Número](api/api-desbloquear-numero.md) |
+| GET | `https://api2.chatmasterveloz.com/api/blacklist/{bloqueioId}/tentativas` | [API Listar Tentativas de Contato de um Número](api/api-listar-tentativas-de-contato-de-um-numero.md) |
 | POST | `https://api2.chatmasterveloz.com/api/chat-externo/enviar-link` | [API Modo Alternativo Enviar Link](api/api-modo-alternativo-enviar-link.md) |
 | POST | `https://api2.chatmasterveloz.com/api/chat-externo/mensagem` | [API Modo Alternativo Mensagem de Texto](api/api-modo-alternativo-mensagem-de-texto.md) |
 | POST | `https://api2.chatmasterveloz.com/api/chat-externo/mensagem` | [API Chat Externo Mensagem de Texto](api/api-chat-externo-mensagem-de-texto.md) |
@@ -195,6 +202,7 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 | DELETE | `https://api2.chatmasterveloz.com/api/products` | [API Deletar Produto](api/api-deletar-produto.md) |
 | POST | `https://api2.chatmasterveloz.com/api/products` | [API Criar Produto](api/api-criar-produto.md) |
 | PUT | `https://api2.chatmasterveloz.com/api/products` | [API Atualizar Produto](api/api-atualizar-produto.md) |
+| GET | `https://api2.chatmasterveloz.com/api/products/codigo-de-barras/{codigoDeBarras}` | [API Obter um Produto pelo Código de Barras](api/api-obter-um-produto-pelo-codigo-de-barras.md) |
 | GET | `https://api2.chatmasterveloz.com/api/products/sku/{sku}` | [API Obter um Produto pelo SKU](api/api-obter-um-produto-pelo-sku.md) |
 | GET | `https://api2.chatmasterveloz.com/api/products/{produtoId}` | [API Obter um Produto](api/api-obter-um-produto.md) |
 | POST | `https://api2.chatmasterveloz.com/api/products/{produtoId}/estoque` | [API Lançar Movimentação no Estoque](api/api-lancar-movimentacao-no-estoque.md) |

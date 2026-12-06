@@ -8,7 +8,7 @@
 
 ⭐ Módulo AI.
 
-🧩 Ofereça os recursos de **inteligência artificial**, como transcrição de áudio, análise de atendimento e sugestão de resposta. Eles respondem com uma chave da OpenAI, que pode ser a da própria empresa ou a da plataforma, escolhida empresa por empresa.
+🧩 Ofereça os recursos de **inteligência artificial**, como transcrição de áudio, análise de atendimento e sugestão de resposta, e o **Registro da IA**, a tela em que o administrador da empresa confere cada resposta da IA. Os recursos respondem com uma chave da OpenAI, que pode ser a da própria empresa ou a da plataforma, escolhida empresa por empresa.
 
 > **[RESUMO]**
 >

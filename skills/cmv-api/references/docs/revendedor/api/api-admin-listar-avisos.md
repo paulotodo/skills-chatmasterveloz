@@ -44,6 +44,8 @@ Bearer {seutokenaqui}
 
 ◽ Vêm **todos** os avisos: os globais e os de qualquer empresa, do mais recente para o mais antigo, cada um com quem o criou.
 
+◽ Cada aviso traz o anexo principal em `mediaPath` (o endereço) e `mediaName` (o nome do arquivo), e as imagens a mais em `imagens`: uma lista, na ordem em que aparecem, com a `url` e o `nome` de cada imagem.
+
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.
 
 ```php

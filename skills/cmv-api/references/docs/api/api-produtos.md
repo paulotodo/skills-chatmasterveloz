@@ -10,6 +10,7 @@
 - [**API Listar Produtos**  [Todas]](../api/api-listar-produtos.md)
 - [**API Obter um Produto**  [Todas]](../api/api-obter-um-produto.md)
 - [**API Obter um Produto pelo SKU**  [Todas]](../api/api-obter-um-produto-pelo-sku.md)
+- [**API Obter um Produto pelo Código de Barras**  [Todas]](../api/api-obter-um-produto-pelo-codigo-de-barras.md)
 - [**API Atualizar Produto**  [Todas]](../api/api-atualizar-produto.md)
 - [**API Deletar Produto**  [Todas]](../api/api-deletar-produto.md)
 - [**API Lançar Movimentação no Estoque**  [Todas]](../api/api-lancar-movimentacao-no-estoque.md)

@@ -6,7 +6,7 @@
 
 ---
 
-🧩 O grupo **Monitoramento** acompanha a instância por fora: as tags do Google na página de cadastro, os números de funcionamento do servidor para o seu Prometheus e o diagnóstico de desempenho que o suporte do servidor pede. Tudo aqui vale para a instância inteira.
+🧩 O grupo **Monitoramento** acompanha a instância por fora: as tags do Google na página de cadastro, os números de funcionamento do servidor para o seu Prometheus e as opções de desempenho: o diagnóstico que o suporte do servidor pede, a coleta das métricas do Instagram e o tempo de espera do tempo real. Tudo aqui vale para a instância inteira.
 
 > **[RESUMO]**
 >
@@ -107,13 +107,19 @@ Se o servidor também tiver um **METRICS_TOKEN** definido nas variáveis de ambi
 
 ## ⚡ Diagnóstico de Desempenho
 
-A seção **Diagnóstico de Desempenho** liga o envio de um retrato do desempenho desta instância ao suporte do servidor, de tempos em tempos. A própria tela orienta ligar só quando o suporte do servidor pedir.
+A seção **Diagnóstico de Desempenho** reúne opções que mexem no desempenho da instância inteira e valem para todas as empresas: o retrato do desempenho enviado ao suporte do servidor, a coleta automática das métricas do Instagram e o tempo de espera do tempo real.
+
+O **Diagnóstico de Desempenho** liga o envio de um retrato do desempenho desta instância ao suporte do servidor, de tempos em tempos. A própria tela orienta ligar só quando o suporte do servidor pedir.
 
 ➡️ Só a pedido do suporte do servidor, escolha **Habilitado** em **Diagnóstico de Desempenho** e depois o intervalo em **Intervalo do Diagnóstico**.
 
 🔘 **Diagnóstico de Desempenho:** **Habilitado** ou **Desabilitado**. Nas palavras da tela, *"Envia ao suporte do servidor um retrato do desempenho desta instância."*
 
 🔘 **Intervalo do Diagnóstico:** de quanto em quanto tempo o retrato é enviado — **5**, **10**, **15**, **30** ou **60 min**. O campo fica travado enquanto o **Diagnóstico de Desempenho** está em **Desabilitado**.
+
+🔘 **Coleta automática das métricas do Instagram:** **Habilitado** ou **Desabilitado**. Nas palavras da tela, *"De hora em hora, lê os stories no ar de todas as contas do Instagram e guarda os números do dia. Desligada, os stories não são guardados sozinhos e o histórico diário para; a aba Métricas continua mostrando os números ao abrir ou em Atualizar. Vale para todas as empresas."*
+
+🔘 **Tempo de espera do tempo real:** **5**, **10**, **20**, **30** ou **60** segundos — quanto o servidor espera o navegador responder antes de considerar caída a conexão do tempo real. Nas palavras da tela, *"Com mais tempo, uma travada curta do servidor não desconecta todo mundo de uma vez. Recomendado: 20 segundos. Vale para todas as empresas; quem já está conectado passa a usar o novo valor ao reconectar."*
 
 > **[DUVIDAS]**
 >
@@ -138,3 +144,7 @@ A seção **Diagnóstico de Desempenho** liga o envio de um retrato do desempenh
 > **Trocar o METRICS_TOKEN derruba alguma coisa?** Só a coleta, e só até você atualizar o mesmo valor no Prometheus. O atendimento e as empresas não sentem nada — este token é só do endereço de métricas.
 >
 > **Preciso deixar o Diagnóstico de Desempenho habilitado?** Não. A própria tela pede para ligar apenas a pedido do suporte do servidor.
+>
+> **Desabilitei a Coleta automática das métricas do Instagram. As empresas ficam sem as métricas?** Não. A aba **Métricas** continua mostrando os números ao abrir ou em **Atualizar**. O que para é o histórico diário: os stories deixam de ser guardados sozinhos, de hora em hora.
+>
+> **Qual Tempo de espera do tempo real escolher?** A própria tela recomenda **20 segundos**. Com mais tempo, uma travada curta do servidor não desconecta todo mundo de uma vez. Quem já está conectado passa a usar o valor novo ao reconectar.

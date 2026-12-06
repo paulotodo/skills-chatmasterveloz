@@ -1,9 +1,9 @@
-# Artigos incluídos nesta skill (717)
+# Artigos incluídos nesta skill (739)
 
 - [Chat Master Veloz — documentação da plataforma (Central de Ajuda)](00-LEIA-PRIMEIRO.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs>
 - [Índice — artigos fora do menu (2)](INDICE-outros.md)
-- [Índice — Recursos (576 artigos)](INDICE-recursos.md)
-- [Índice — Trilhas (37 artigos)](INDICE-trilhas.md)
+- [Índice — Recursos (582 artigos)](INDICE-recursos.md)
+- [Índice — Trilhas (53 artigos)](INDICE-trilhas.md)
 - [Adicionar Tag](outros/adicionar-tag.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/adicionar-tag>
 - [Tipos de Tags](outros/tipos-de-tags.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/tipos-de-tags>
 - [Aba Avisos em Reservas](recursos/aba-avisos-em-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-reservas>
@@ -71,6 +71,7 @@
 - [Aplicativo](recursos/aplicativo.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aplicativo>
 - [Armazenamento Remoto de Arquivos](recursos/armazenamento-remoto-de-arquivos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/armazenamento-remoto-de-arquivos>
 - [Assistente de IA](recursos/assistente-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/assistente-de-ia>
+- [Atalhos de Teclado](recursos/atalhos-de-teclado.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atalhos-de-teclado>
 - [Atendimento e operador em Configurações](recursos/atendimento-e-operador-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atendimento-e-operador-em-configuracoes>
 - [Atendimento em Configurações](recursos/atendimento-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atendimento-em-configuracoes>
 - [Atendimento Otimizado](recursos/atendimento-otimizado.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atendimento-otimizado>
@@ -125,6 +126,7 @@
 - [Atualizações 01/12/2026](recursos/atualizacoes-2026-12-01.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-01>
 - [Atualizações 02/12/2026](recursos/atualizacoes-2026-12-02.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-02>
 - [Atualizações 04/12/2026](recursos/atualizacoes-2026-12-04.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-04>
+- [Atualizações 05/12/2026](recursos/atualizacoes-2026-12-05.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-05>
 - [Atualizações 12/2026](recursos/atualizacoes-2026-12.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12>
 - [Atualizações](recursos/atualizacoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes>
 - [Auditoria de Vendas](recursos/auditoria-de-vendas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/auditoria-de-vendas>
@@ -145,6 +147,7 @@
 - [Avisos da Meta na Conexão](recursos/avisos-da-meta-na-conexao.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avisos-da-meta-na-conexao>
 - [Avisos das Minhas Tarefas no WhatsApp](recursos/avisos-das-minhas-tarefas-no-whatsapp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avisos-das-minhas-tarefas-no-whatsapp>
 - [Base de Conhecimento do GPT Assistant](recursos/base-de-conhecimento-do-gpt-assistant.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/base-de-conhecimento-do-gpt-assistant>
+- [Blacklist](recursos/blacklist.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/blacklist>
 - [Agente de IA](recursos/bloco-agente-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-agente-de-ia>
 - [Asaas](recursos/bloco-asaas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-asaas>
 - [Avaliação do Atendimento](recursos/bloco-avaliacao-do-atendimento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-avaliacao-do-atendimento>
@@ -423,6 +426,7 @@
 - [Perfil Garçom e Comissão](recursos/perfil-garcom-e-comissao.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/perfil-garcom-e-comissao>
 - [Perguntas Frequentes](recursos/perguntas-frequentes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/perguntas-frequentes>
 - [Permissões Avaliação pela IA](recursos/permissoes-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-avaliacao-pela-ia>
+- [Permissões Blacklist](recursos/permissoes-blacklist.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-blacklist>
 - [Permissões Chats](recursos/permissoes-chats.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-chats>
 - [Permissões Configurações](recursos/permissoes-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-configuracoes>
 - [Permissões Consultório](recursos/permissoes-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-consultorio>
@@ -545,8 +549,10 @@
 - [Verificar agora e Reconectar](recursos/verificar-agora-e-reconectar.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/verificar-agora-e-reconectar>
 - [Verificar e Resumo do Fluxo](recursos/verificar-e-resumo-do-fluxo.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/verificar-e-resumo-do-fluxo>
 - [Videochamada com o Cliente](recursos/videochamada-com-o-cliente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/videochamada-com-o-cliente>
+- [Videochamadas e vídeos](recursos/videochamadas-e-videos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/videochamadas-e-videos>
 - [Visão Geral Agendamentos](recursos/visao-geral-agendamentos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-agendamentos>
 - [Visão Geral Avaliação pela IA](recursos/visao-geral-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-avaliacao-pela-ia>
+- [Visão Geral Blacklist](recursos/visao-geral-blacklist.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-blacklist>
 - [Visão Geral Conexões](recursos/visao-geral-conexoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-conexoes>
 - [Visão Geral Configurações](recursos/visao-geral-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-configuracoes>
 - [Visão Geral Consultório](recursos/visao-geral-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-consultorio>
@@ -682,38 +688,54 @@
 - [A cobrança do WhatsApp Oficial mudou](trilhas/a-cobranca-do-whatsapp-oficial-mudou.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/a-cobranca-do-whatsapp-oficial-mudou>
 - [Ajustes do Primeiro Dia](trilhas/ajustes-do-primeiro-dia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/ajustes-do-primeiro-dia>
 - [Atender pelo Web Chat do seu site](trilhas/atender-pelo-web-chat-do-seu-site.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atender-pelo-web-chat-do-seu-site>
+- [Avise Quem Escreve Fora do Horário](trilhas/avise-quem-escreve-fora-do-horario.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avise-quem-escreve-fora-do-horario>
 - [Baixe o guia da cobrança da meta (PDF)](trilhas/baixe-o-guia-da-cobranca-da-meta-pdf.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/baixe-o-guia-da-cobranca-da-meta-pdf>
 - [Cadastre a Sua Equipe](trilhas/cadastre-a-sua-equipe.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/cadastre-a-sua-equipe>
+- [Cadastre o Cartão que Paga a Meta](trilhas/cadastre-o-cartao-que-paga-a-meta.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/cadastre-o-cartao-que-paga-a-meta>
 - [Combine com a Equipe sem o Cliente Ver](trilhas/combine-com-a-equipe-sem-o-cliente-ver.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/combine-com-a-equipe-sem-o-cliente-ver>
 - [Como o Atendimento se Organiza](trilhas/como-o-atendimento-se-organiza.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/como-o-atendimento-se-organiza>
 - [Conecte o Seu Canal de Atendimento](trilhas/conecte-o-seu-canal-de-atendimento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/conecte-o-seu-canal-de-atendimento>
+- [Conecte o Seu Número pela Janela da Meta](trilhas/conecte-o-seu-numero-pela-janela-da-meta.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/conecte-o-seu-numero-pela-janela-da-meta>
 - [Conheça a Tela da Plataforma](trilhas/conheca-a-tela-da-plataforma.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/conheca-a-tela-da-plataforma>
 - [Controlar o que o Atendente Enxerga](trilhas/controlar-o-que-o-atendente-enxerga.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/controlar-o-que-o-atendente-enxerga>
 - [Conversa que Vira Venda com o CRM](trilhas/conversa-que-vira-venda-com-o-crm.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/conversa-que-vira-venda-com-o-crm>
+- [Crie o Seu Primeiro Template e Retome a Conversa com Ele](trilhas/crie-o-seu-primeiro-template-e-retome-a-conversa-com-ele.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/crie-o-seu-primeiro-template-e-retome-a-conversa-com-ele>
 - [Crie os Setores do Atendimento](trilhas/crie-os-setores-do-atendimento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/crie-os-setores-do-atendimento>
+- [Decida se o WhatsApp Oficial É para Você](trilhas/decida-se-o-whatsapp-oficial-e-para-voce.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/decida-se-o-whatsapp-oficial-e-para-voce>
 - [Deixe Pronto o que Você Vende](trilhas/deixe-pronto-o-que-voce-vende.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/deixe-pronto-o-que-voce-vende>
 - [Deixe uma Mensagem Pronta para Enviar Depois](trilhas/deixe-uma-mensagem-pronta-para-enviar-depois.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/deixe-uma-mensagem-pronta-para-enviar-depois>
 - [Descubra o que Está Dando Resultado](trilhas/descubra-o-que-esta-dando-resultado.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/descubra-o-que-esta-dando-resultado>
+- [Encerre com Despedida Quem Parou de Responder](trilhas/encerre-com-despedida-quem-parou-de-responder.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/encerre-com-despedida-quem-parou-de-responder>
 - [Encerre e Encontre de Novo quando Precisar](trilhas/encerre-e-encontre-de-novo-quando-precisar.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/encerre-e-encontre-de-novo-quando-precisar>
+- [Entenda quando a Meta Cobra](trilhas/entenda-quando-a-meta-cobra.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/entenda-quando-a-meta-cobra>
 - [Envie a Proposta e Receba o Aceite pelo Link](trilhas/envie-a-proposta-e-receba-o-aceite-pelo-link.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/envie-a-proposta-e-receba-o-aceite-pelo-link>
 - [Etiquete a Conversa para Achar Depois](trilhas/etiquete-a-conversa-para-achar-depois.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/etiquete-a-conversa-para-achar-depois>
 - [Feche a Venda ou Registre Por que Perdeu](trilhas/feche-a-venda-ou-registre-por-que-perdeu.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/feche-a-venda-ou-registre-por-que-perdeu>
 - [Guarde o que Precisa Lembrar do Cliente](trilhas/guarde-o-que-precisa-lembrar-do-cliente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/guarde-o-que-precisa-lembrar-do-cliente>
 - [Juntar as mensagens do atendente em uma só](trilhas/juntar-as-mensagens-do-atendente-em-uma-so.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/juntar-as-mensagens-do-atendente-em-uma-so>
+- [Leve ao Setor Quem Parou no Menu](trilhas/leve-ao-setor-quem-parou-no-menu.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/leve-ao-setor-quem-parou-no-menu>
 - [Mande Arquivo, Áudio e Responda no Ponto Certo](trilhas/mande-arquivo-audio-e-responda-no-ponto-certo.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/mande-arquivo-audio-e-responda-no-ponto-certo>
 - [Medir quanto você já enviou no mês](trilhas/medir-quanto-voce-ja-enviou-no-mes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/medir-quanto-voce-ja-enviou-no-mes>
 - [Modo Alternativo (chat externo dentro do WhatsApp)](trilhas/modo-alternativo-chat-externo-dentro-do-whatsapp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/modo-alternativo-chat-externo-dentro-do-whatsapp>
 - [Monte o Funil do Jeito que Você Vende](trilhas/monte-o-funil-do-jeito-que-voce-vende.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/monte-o-funil-do-jeito-que-voce-vende>
 - [Não Deixe Nenhuma Negociação Parada](trilhas/nao-deixe-nenhuma-negociacao-parada.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/nao-deixe-nenhuma-negociacao-parada>
+- [Nenhum Cliente sem Resposta](trilhas/nenhum-cliente-sem-resposta.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/nenhum-cliente-sem-resposta>
 - [O Dia a Dia de Quem Atende](trilhas/o-dia-a-dia-de-quem-atende.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/o-dia-a-dia-de-quem-atende>
 - [Organizando quem atende](trilhas/organizando-quem-atende.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/organizando-quem-atende>
 - [Primeiro Acesso à Plataforma](trilhas/primeiro-acesso-a-plataforma.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/primeiro-acesso-a-plataforma>
 - [Primeiros Passos](trilhas/primeiros-passos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/primeiros-passos>
 - [Reduzir a quantidade de mensagem que passa pela API oficial](trilhas/reduzir-a-quantidade-de-mensagem-que-passa-pela-api-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/reduzir-a-quantidade-de-mensagem-que-passa-pela-api-oficial>
+- [Resolva Quando a Meta Recusa ou Segura o Envio](trilhas/resolva-quando-a-meta-recusa-ou-segura-o-envio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/resolva-quando-a-meta-recusa-ou-segura-o-envio>
 - [Responda em Segundos o que Todo Cliente Pergunta](trilhas/responda-em-segundos-o-que-todo-cliente-pergunta.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/responda-em-segundos-o-que-todo-cliente-pergunta>
+- [Responda por Quem Saiu um Instante](trilhas/responda-por-quem-saiu-um-instante.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/responda-por-quem-saiu-um-instante>
+- [Saiba na Hora que Chegou Cliente](trilhas/saiba-na-hora-que-chegou-cliente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/saiba-na-hora-que-chegou-cliente>
 - [Seu Primeiro Atendimento do Começo ao Fim](trilhas/seu-primeiro-atendimento-do-comeco-ao-fim.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/seu-primeiro-atendimento-do-comeco-ao-fim>
 - [Teste a Sua Primeira Venda de Ponta a Ponta](trilhas/teste-a-sua-primeira-venda-de-ponta-a-ponta.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/teste-a-sua-primeira-venda-de-ponta-a-ponta>
+- [Teste como Cliente Fora do Horário e sem Responder](trilhas/teste-como-cliente-fora-do-horario-e-sem-responder.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/teste-como-cliente-fora-do-horario-e-sem-responder>
 - [Teste o Atendimento como Cliente](trilhas/teste-o-atendimento-como-cliente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/teste-o-atendimento-como-cliente>
 - [Teste o Seu Dia de Atendimento](trilhas/teste-o-seu-dia-de-atendimento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/teste-o-seu-dia-de-atendimento>
+- [Teste o Seu Oficial de Ponta a Ponta](trilhas/teste-o-seu-oficial-de-ponta-a-ponta.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/teste-o-seu-oficial-de-ponta-a-ponta>
 - [Transforme o Pedido de Orçamento em Oportunidade](trilhas/transforme-o-pedido-de-orcamento-em-oportunidade.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/transforme-o-pedido-de-orcamento-em-oportunidade>
+- [Use o Mesmo Número no App e na Plataforma](trilhas/use-o-mesmo-numero-no-app-e-na-plataforma.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/use-o-mesmo-numero-no-app-e-na-plataforma>
+- [WhatsApp Oficial do Zero](trilhas/whatsapp-oficial-do-zero.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/whatsapp-oficial-do-zero>
 - [Vídeos (17)](videos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/videos>

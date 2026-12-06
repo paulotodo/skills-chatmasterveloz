@@ -1,4 +1,4 @@
-# Índice — APIs (371 artigos)
+# Índice — APIs (380 artigos)
 
 Na ordem e na hierarquia do menu do site.
 
@@ -163,6 +163,14 @@ Na ordem e na hierarquia do menu do site.
     - [API Listar Contatos de uma Tag](api/api-listar-contatos-de-uma-tag.md)
     - [API Atualizar Contato](api/api-atualizar-contato.md)
     - [API Deletar TODOS os Contatos](api/api-deletar-todos-os-contatos.md)
+  - [Blacklist](api/api-blacklist.md)
+    - [API Bloquear Número](api/api-bloquear-numero.md)
+    - [API Listar Números da Blacklist](api/api-listar-numeros-da-blacklist.md)
+    - [API Obter o Bloqueio de um Número](api/api-obter-o-bloqueio-de-um-numero.md)
+    - [API Atualizar Bloqueio](api/api-atualizar-bloqueio.md)
+    - [API Desbloquear Número](api/api-desbloquear-numero.md)
+    - [API Listar Tentativas de Contato de um Número](api/api-listar-tentativas-de-contato-de-um-numero.md)
+    - [API Listar Auditoria da Blacklist](api/api-listar-auditoria-da-blacklist.md)
   - [Tags](api/api-tags.md)
     - [API Listar Tags da Empresa](api/api-listar-tags-da-empresa.md)
     - [API Criar Tag](api/api-criar-tag.md)
@@ -252,6 +260,7 @@ Na ordem e na hierarquia do menu do site.
     - [API Listar Produtos](api/api-listar-produtos.md)
     - [API Obter um Produto](api/api-obter-um-produto.md)
     - [API Obter um Produto pelo SKU](api/api-obter-um-produto-pelo-sku.md)
+    - [API Obter um Produto pelo Código de Barras](api/api-obter-um-produto-pelo-codigo-de-barras.md)
     - [API Atualizar Produto](api/api-atualizar-produto.md)
     - [API Deletar Produto](api/api-deletar-produto.md)
     - [API Lançar Movimentação no Estoque](api/api-lancar-movimentacao-no-estoque.md)

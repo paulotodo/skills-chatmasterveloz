@@ -1,4 +1,4 @@
-# Índice — APIs (52 artigos)
+# Índice — APIs (54 artigos)
 
 Na ordem e na hierarquia do menu do site.
 
@@ -50,6 +50,8 @@ Na ordem e na hierarquia do menu do site.
     - [API Anexar Mídia ao Aviso](api/api-admin-anexar-midia-ao-aviso.md)
     - [API Remover Mídia do Aviso](api/api-admin-remover-midia-do-aviso.md)
     - [API Deletar Aviso](api/api-admin-deletar-aviso.md)
+    - [API Anexar Imagens ao Aviso](api/api-admin-anexar-imagens-ao-aviso.md)
+    - [API Remover Imagem do Aviso](api/api-admin-remover-imagem-do-aviso.md)
 - [Webhooks Administrativos](api/webhooks-administrativos.md)
   - [Habilitar Webhook Administrativo](api/habilitar-webhook-administrativo.md)
   - [Alteração na Conexão](api/webhook-admin-alteracao-na-conexao.md)

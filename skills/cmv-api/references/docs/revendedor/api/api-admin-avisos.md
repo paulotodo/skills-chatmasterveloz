@@ -14,3 +14,5 @@
 - [**API Anexar Mídia ao Aviso**  [Todas]](../api/api-admin-anexar-midia-ao-aviso.md)
 - [**API Remover Mídia do Aviso**  [Todas]](../api/api-admin-remover-midia-do-aviso.md)
 - [**API Deletar Aviso**  [Todas]](../api/api-admin-deletar-aviso.md)
+- [**API Anexar Imagens ao Aviso**  [Todas]](../api/api-admin-anexar-imagens-ao-aviso.md)
+- [**API Remover Imagem do Aviso**  [Todas]](../api/api-admin-remover-imagem-do-aviso.md)

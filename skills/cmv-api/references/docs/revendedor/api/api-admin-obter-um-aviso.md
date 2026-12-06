@@ -42,6 +42,8 @@ Bearer {seutokenaqui}
 
 ◽ Para clientes que mandam corpo em GET, o `id` também é aceito no corpo.
 
+◽ O aviso traz o anexo principal em `mediaPath` (o endereço) e `mediaName` (o nome do arquivo), e as imagens a mais em `imagens`: uma lista, na ordem em que aparecem, com a `url` e o `nome` de cada imagem.
+
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.
 
 ```php

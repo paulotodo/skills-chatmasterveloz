@@ -1,4 +1,4 @@
-# Endpoints da API (35)
+# Endpoints da API (37)
 
 Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos da categoria APIs que não estão aqui são conceituais (webhooks, autenticação, exemplos).
 
@@ -7,6 +7,8 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 | DELETE | `https://api2.chatmasterveloz.com/api/announcements` | [API Deletar Aviso](api/api-admin-deletar-aviso.md) |
 | POST | `https://api2.chatmasterveloz.com/api/announcements` | [API Criar Aviso](api/api-admin-criar-aviso.md) |
 | PUT | `https://api2.chatmasterveloz.com/api/announcements` | [API Atualizar Aviso](api/api-admin-atualizar-aviso.md) |
+| DELETE | `https://api2.chatmasterveloz.com/api/announcements/imagens` | [API Remover Imagem do Aviso](api/api-admin-remover-imagem-do-aviso.md) |
+| POST | `https://api2.chatmasterveloz.com/api/announcements/imagens` | [API Anexar Imagens ao Aviso](api/api-admin-anexar-imagens-ao-aviso.md) |
 | DELETE | `https://api2.chatmasterveloz.com/api/announcements/media-upload` | [API Remover Mídia do Aviso](api/api-admin-remover-midia-do-aviso.md) |
 | POST | `https://api2.chatmasterveloz.com/api/announcements/media-upload` | [API Anexar Mídia ao Aviso](api/api-admin-anexar-midia-ao-aviso.md) |
 | GET | `https://api2.chatmasterveloz.com/api/announcements/show?id={avisoId}` | [API Obter um Aviso](api/api-admin-obter-um-aviso.md) |
