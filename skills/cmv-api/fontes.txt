@@ -33,6 +33,7 @@ revendedor:api/
 revendedor:recursos/como-habilitar-api.md
 revendedor:recursos/como-habilitar-botoes-api.md
 revendedor:recursos/configuracoes-planos.md              # opções do plano (API Externa, Botões) e os campos da API de planos
+revendedor:recursos/como-habilitar-mcp-assistentes-de-ia.md  # o revendedor só liga o MCP no plano; o resto é do administrador da empresa (seção 10 do MCP)
 revendedor:recursos/configuracoes-editar-empresa.md      # campo API Não Oficial: a biblioteca do QR Code de cada empresa
 revendedor:recursos/canais-e-e-mail-em-plataforma.md     # a Baileys (Básica) foi descontinuada
 revendedor:recursos/marca-e-acesso-em-plataforma.md      # Permitir Login de Terceiros e o campo do webhook administrativo

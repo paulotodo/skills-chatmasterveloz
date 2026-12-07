@@ -89,7 +89,7 @@ Variante, quando a pessoa quer no escuro uma cor diferente da Cor Principal (esc
   --mui-button-primary: #0f766e;
   --mui-button-primary-hover: #134e4a;
   --mui-button-primary-contrast: #ffffff;
-  /* interruptores, abas, chips, caixas de marcar: cor secundária */
+  /* cor secundária: chips, caixas de marcar, interruptores e abas (sobre estes dois o 04 se contradiz: ver abaixo) */
   --mui-secondary: #5eead4;
   --mui-secondary-dark: #2dd4bf;
   --mui-secondary-contrast: #042f2e;
@@ -97,7 +97,7 @@ Variante, quando a pessoa quer no escuro uma cor diferente da Cor Principal (esc
 /* CMV-FIM */
 ```
 
-Avise sempre: trocar `--mui-primary` não muda os botões (por isso as `--mui-button-primary*`), e o `04` lista o que as variáveis não alcançam. Para o tema **claro**, as únicas `--mui-*` documentadas são as quatro de fundo, `--mui-paper`, `--mui-background`, `--mui-paper-2` e `--mui-paper-3`, escritas em `body[data-theme="light"]` (receita 2); para a cor da marca no claro há só `--app-primary*`, a Cor Principal, que o super admin configura em Configurações → Cores, bloco **Cores Principais** (`revendedor/recursos/configuracoes-cores.md`).
+Avise sempre: trocar `--mui-primary` não muda os botões (por isso as `--mui-button-primary*`), e o `04` lista o que as variáveis não alcançam. Sobre as `--mui-secondary*` o `04` se contradiz: a entrada de `--mui-secondary` diz que ela pinta "os outros botões na cor secundária (cheio, contornado, de texto, de ícone e o redondo), os chips e selos, os interruptores, as caixas de marcar e os rádios (…), as abas"; o aviso do fim diz que "os componentes do Material-UI que usam a cor da paleta (interruptores, abas e os botões que não são o principal) continuam com o cinza". Diga os dois e peça para a pessoa conferir no painel se os interruptores, as abas e esses botões mudaram. Para o tema **claro**, as únicas `--mui-*` documentadas são as quatro de fundo, `--mui-paper`, `--mui-background`, `--mui-paper-2` e `--mui-paper-3`, escritas em `body[data-theme="light"]` (receita 2); para a cor da marca no claro há só `--app-primary*`, a Cor Principal, que o super admin configura em Configurações → Cores, bloco **Cores Principais** (`revendedor/recursos/configuracoes-cores.md`).
 
 ## 2. Fundos do tema escuro e regra que vale só no escuro
 

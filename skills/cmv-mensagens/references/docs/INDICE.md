@@ -1,5 +1,6 @@
-# Artigos incluídos nesta skill (118)
+# Artigos incluídos nesta skill (122)
 
+- [API Enviar Mensagem a Todos os Atendimentos de um Atendente](api/api-enviar-mensagem-a-todos-os-atendimentos-de-um-atendente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-mensagem-a-todos-os-atendimentos-de-um-atendente>
 - [Aba Avisos em Reservas](recursos/aba-avisos-em-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-reservas>
 - [Aba Avisos em Serviços](recursos/aba-avisos-em-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-servicos>
 - [Aba Confirmação em Cadastros do Consultório](recursos/aba-confirmacao-em-cadastros-do-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-confirmacao-em-cadastros-do-consultorio>
@@ -12,6 +13,8 @@
 - [Agenda de reservas](recursos/agenda-de-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/agenda-de-reservas>
 - [Agenda dos Serviços](recursos/agenda-dos-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/agenda-dos-servicos>
 - [Agendamentos](recursos/agendamentos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/agendamentos>
+- [Atualizações 01/11/2026](recursos/atualizacoes-2026-11-01.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-01>
+- [Atualizações 05/11/2026](recursos/atualizacoes-2026-11-05.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-05>
 - [Atualizações 17/11/2026](recursos/atualizacoes-2026-11-17.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-17>
 - [Atualizações 20/11/2026](recursos/atualizacoes-2026-11-20.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-20>
 - [Atualizações 21/11/2026](recursos/atualizacoes-2026-11-21.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-21>
@@ -90,6 +93,7 @@
 - [Resposta Rápida Envio de Mídia](recursos/resposta-rapida-envio-de-midia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/resposta-rapida-envio-de-midia>
 - [Resposta Rápida Envio de Texto](recursos/resposta-rapida-envio-de-texto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/resposta-rapida-envio-de-texto>
 - [Respostas Rápidas](recursos/respostas-rapidas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/respostas-rapidas>
+- [Serviços no Petshop](recursos/servicos-no-petshop.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/servicos-no-petshop>
 - [Template Recusado, Pausado ou Desabilitado](recursos/template-recusado-pausado-ou-desabilitado.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/template-recusado-pausado-ou-desabilitado>
 - [Visão Geral Agendamentos](recursos/visao-geral-agendamentos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-agendamentos>
 - [Visão Geral Mail Marketing](recursos/visao-geral-mail-marketing.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-mail-marketing>

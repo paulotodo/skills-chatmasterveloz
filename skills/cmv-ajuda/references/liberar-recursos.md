@@ -79,13 +79,13 @@ Seções: [Como usar](#como-usar) · [Recursos que se ligam no plano](#recursos-
 
 Regras do artigo de Planos (`revendedor/recursos/configuracoes-planos.md`) que explicam "o canal não aparece":
 
-- Cada canal oficial da Meta tem dois caminhos alternativos, o aplicativo próprio e o aplicativo da plataforma: não se habilitam os dois na mesma instância. A convenção do nome se inverte: no WhatsApp o aplicativo próprio é **WABA WL**; no Facebook e no Instagram, é **INC**.
+- Cada canal oficial da Meta tem dois caminhos alternativos, o aplicativo próprio e o aplicativo da plataforma: não se habilitam os dois "na mesma instância", segundo o artigo de Planos e os de WhatsApp e de aplicativo próprio; os do Portal do Facebook e do Instagram dizem "no mesmo plano" (`revendedor/recursos/como-habilitar-facebook-nativo-portal.md`, `revendedor/recursos/como-habilitar-instagram-nativo-portal.md`). Diga os dois. A convenção do nome se inverte: no WhatsApp o aplicativo próprio é **WABA WL**; no Facebook e no Instagram, é **INC**.
 - O campo **Conexões** do plano vale para cada canal, não como total. Em **Limite de conexões por canal**, zero proíbe o canal e em branco vale o limite geral.
 - Preencher o limite não liga o canal: enquanto a opção do canal estiver desabilitada, ele não existe para o plano.
 
 ## O que não é opção de plano
 
-Liga-se no cadastro da empresa (**Configurações › Empresas › abrir a empresa**, `revendedor/recursos/configuracoes-editar-empresa.md`) ou em **Configurações › Plataforma**. As duas telas são do Super Admin.
+Liga-se no cadastro da empresa (**Configurações › Empresas › abrir a empresa**, `revendedor/recursos/configuracoes-editar-empresa.md`) ou em **Configurações › Plataforma**. A **Plataforma** só o Super Admin vê (`revendedor/recursos/configuracoes.md`); que o cadastro da empresa também seja só dele é dedução (ver "Quem tem cada tela", em [Como usar](#como-usar)).
 
 | Recurso | Onde o Super Admin liga | Na empresa | Artigos |
 |---|---|---|---|

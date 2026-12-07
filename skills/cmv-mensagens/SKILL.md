@@ -53,7 +53,7 @@ Se o pedido já traz o suficiente, não trave: escreva, declare as suposições 
 | Avisar ou abordar clientes pela conexão oficial fora da janela | Template | Utilidade ou Marketing |
 | Mandar a mesma mensagem para muita gente | Campanha | Por QR Code: 5 variações de texto. Oficial: um template |
 | Mandar algo para um contato em data futura, ou todo mês | Agendamento | Na oficial, só com template |
-| Avisar de uma vez todos os clientes em atendimento com um atendente | Mensagem a todos os atendimentos | Pelo Quadro de atendimentos; vira um agendamento por contato; grupos ficam de fora; `{{name}}` e `{{firstName}}` |
+| Avisar de uma vez todos os clientes em atendimento com um atendente | Mensagem a todos os atendimentos | Pelo Quadro de atendimentos; vira um agendamento por contato; grupos ficam de fora (visto na tela em 25/11/2026, WS-30.215.0); `{{name}}` e `{{firstName}}` |
 | Parabenizar no dia do aniversário | Mensagem de Aniversário | Um texto só, enviado às 10h |
 | O que o cliente lê ao chegar ou fora do horário | Mensagens do Setor (e da Conexão) | Saudação, fora de expediente |
 | Aviso de que o atendente saiu; despedida | Mensagem de Ausência; Mensagem de conclusão/Despedida | Campos do Perfil, do atendente, do Setor e da Conexão |
@@ -179,7 +179,7 @@ Sugerir um teste é recomendação desta skill; os artigos não descrevem um rec
 - Agendamento só aceita destinatário já cadastrado em **Contatos**: para testar, o número de teste precisa estar lá.
 - Lista de campanha pode ser uma **Lista Manual** com um contato só (botão **Novo**), com os campos extras preenchidos.
 - A **Gestão de Templates** mostra uma prévia do texto de cada modelo. O botão **Erros de Template** mostra por que um **envio** de template já aprovado foi recusado. O motivo de um template **rejeitado na análise** não aparece ali: chega por e-mail a quem administra a conta de mensagens e fica na **Página Inicial do Suporte para Empresas**, na Meta (Template Recusado, Pausado ou Desabilitado); pela trilha Resolva Quando a Meta Recusa ou Segura o Envio, a **Gestão de Templates** também mostra o **Motivo da rejeição** ao visualizar o template **Rejeitado**.
-- Na oficial, todo template enviado é cobrado, inclusive o do teste.
+- Na oficial, todo template enviado é cobrado, inclusive o do teste. O template pausado "não é enviado e a tentativa não é cobrada" (Template Recusado, Pausado ou Desabilitado).
 - Desde 25/11/2026 (WS-30.214.0), o aviso que a plataforma manda sozinha aparece na conversa como **Enviado automaticamente**, com a data e a hora: é onde conferir se ele saiu (`references/docs/recursos/atualizacoes-2026-11-25.md`; seção 12 da ficha).
 
 No e-mail do Mail Marketing o teste é documentado: **Enviar um teste** no modelo e **Enviar teste** na campanha (seção 11 da ficha).
@@ -220,7 +220,7 @@ Caminho de arquivo desta skill (o que começa por `references/` ou `assets/`) n�
 
 **Pedido:** "cria umas respostas rápidas pra minha clínica de estética, atendo pelo WhatsApp normal com QR code"
 
-**Entrega:** contexto em uma linha (conexão por QR Code, tom próximo); tabela com oito a dez respostas rápidas (`/saudacao`, `/horario`, `/valores`, `/confirmar`, `/lembrete`, `/localizacao`, `/pix`, `/posvenda`, `/obrigado`), cada uma com tipo, texto e variáveis; a de localização no formato `<endereco> … </endereco> <mapa> … </mapa>`; passo a passo em **Respostas Rápidas** › **ADICIONAR**, com a dica de começar o atalho com `/` e o campo **Tipo de Visibilidade**, em **Configurações Avançadas** (**Global (todos os usuários)** para a equipe toda, opção que só o administrador tem); aviso de trocar os colchetes; citação do artigo Resposta Rápida Envio de Texto.
+**Entrega:** contexto em uma linha (conexão por QR Code, tom próximo); tabela com oito a dez respostas rápidas (`/saudacao`, `/horario`, `/valores`, `/confirmar`, `/lembrete`, `/localizacao`, `/pix`, `/posvenda`, `/obrigado`), cada uma com tipo, texto e variáveis; a de localização no formato `<endereco> … </endereco> <mapa> … </mapa>`; passo a passo em **Respostas Rápidas** › **ADICIONAR**, com a dica de começar o atalho com `/` e o campo **Tipo de Visibilidade**, em **Configurações Avançadas** (**Global (todos os usuários)** para a equipe toda, opção que só o administrador tem); aviso de trocar os colchetes antes de salvar e de que as MAIÚSCULAS (DATA, HORA) o atendente troca na hora de enviar (armadilha 15); citação do artigo Resposta Rápida Envio de Texto.
 
 **Pedido:** "migrei pra API oficial e preciso de um template de cobrança de mensalidade que não seja reprovado. tem como mandar automático todo dia 5? e isso vai me custar?"
 

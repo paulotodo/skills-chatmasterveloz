@@ -19,7 +19,8 @@ Modelos prontos por objetivo, para adaptar ao negócio do usuário. Não entregu
 
 ## Convenções
 
-- `[texto entre colchetes]` é para o usuário trocar à mão **antes de cadastrar**. Não é variável. Não deixe colchete sobrando numa resposta rápida de texto: no campo **Mensagem**, o atalho entre colchetes é o código das respostas rápidas de mídia e de fluxo. O que muda a cada cliente (valor, data, hora, link) não dá para trocar antes de cadastrar: ao adaptar uma resposta rápida, escreva em MAIÚSCULAS (VALOR, DATA) e diga que o atendente troca na hora de enviar (armadilha 15 do `SKILL.md`).
+- `[texto entre colchetes]` é para o usuário trocar à mão **antes de cadastrar**; numa resposta rápida, só o que é fixo do negócio (nome da empresa, endereço). Não é variável. Não deixe colchete sobrando numa resposta rápida de texto: no campo **Mensagem**, o atalho entre colchetes é o código das respostas rápidas de mídia e de fluxo.
+- Nas respostas rápidas, o que muda a cada cliente (valor, data, hora, link, serviço, produto) não dá para trocar antes de cadastrar e já vem em MAIÚSCULAS, sem colchetes (VALOR, DATA): fica assim no texto salvo, e o atendente troca na hora de enviar. Ao entregar, diga isso ao usuário e liste essas palavras à parte das que estão entre colchetes (armadilha 15 do `SKILL.md`).
 - **Resposta rápida:** as variáveis usadas são da lista oficial do artigo Mustaches (`references/docs/recursos/mustaches.md`): `{{firstName}}` primeiro nome do contato, `{{ms}}` saudação conforme a hora, `{{user}}` nome do atendente do ticket, `{{protocol}}` protocolo. O artigo da resposta rápida de texto confirma que há variáveis e dá o primeiro nome como exemplo, sem listar os códigos: recomende testar cada resposta uma vez com o próprio número.
 - **Mensagem de saudação do Setor:** `{{name}}`, confirmada no artigo do campo.
 - **Template da API Oficial:** `{{1}}`, `{{2}}`… em sequência. Cada modelo traz o que cada número significa e em qual campo extra da lista de campanha ele vai (o **extra2** é a `{{1}}`). Para campanha, no máximo cinco variáveis no corpo. Pelo artigo Template Recusado, Pausado ou Desabilitado, a Meta recusa variável no começo ou no fim do texto, fora de ordem, "com caracteres especiais, como #, $ ou %" ou "em número demais para o tamanho do texto"; o artigo não diz se o sinal conta quando está colado à variável (`#{{2}}`) ou no valor de exemplo (`R$ 189,90`), nem a proporção entre texto e variáveis.
@@ -105,7 +106,7 @@ Olá! No momento estamos fechados. Nosso atendimento no [Suporte] funciona de [s
 Atalho: `/volto`
 
 ```
-{{firstName}}, preciso conferir isso com [o setor responsável] e volto a falar com você até [hora ou dia]. Combinado?
+{{firstName}}, preciso conferir isso com o SETOR RESPONSÁVEL e volto a falar com você até HORA OU DIA. Combinado?
 ```
 
 ### Template
@@ -123,9 +124,9 @@ Atalho: `/cobranca`
 ```
 {{ms}}, {{firstName}}. Aqui é {{user}}, do financeiro da [Nome da Empresa].
 
-Consta em aberto a fatura de [referência], no valor de R$ [valor], com vencimento em [data].
+Consta em aberto a fatura de REFERÊNCIA, no valor de R$ VALOR, com vencimento em DATA.
 
-Link para pagamento: [link completo]
+Link para pagamento: LINK
 
 Se já pagou, pode desconsiderar e me enviar o comprovante por aqui.
 ```
@@ -133,7 +134,7 @@ Se já pagou, pode desconsiderar e me enviar o comprovante por aqui.
 Atalho: `/cobranca acordo`
 
 ```
-{{firstName}}, a fatura de [referência] continua em aberto e quero te ajudar a resolver. Prefere pagar hoje pelo link ([link completo]) ou combinar uma nova data?
+{{firstName}}, a fatura de REFERÊNCIA continua em aberto e quero te ajudar a resolver. Prefere pagar hoje pelo link (LINK) ou combinar uma nova data?
 ```
 
 ### Template (API Oficial) — aviso de vencimento
@@ -194,8 +195,8 @@ Atalho: `/confirmar`
 ```
 {{firstName}}, confirmando seu horário:
 
-[serviço] com [profissional]
-[dia da semana], [data], às [hora]
+SERVIÇO com PROFISSIONAL
+DIA DA SEMANA, DATA, às HORA
 [endereço]
 
 Posso confirmar? Responda SIM ou me diga outro horário.
@@ -253,7 +254,7 @@ Em reserva por diária, acrescente a linha do próprio artigo: `Saída: {{dataSa
 Atalho: `/lembrete`
 
 ```
-{{ms}}, {{firstName}}! Passando para lembrar do seu horário de [serviço] amanhã, [data], às [hora]. Se não puder vir, me avisa por aqui para eu liberar a vaga?
+{{ms}}, {{firstName}}! Passando para lembrar do seu horário de SERVIÇO amanhã, DATA, às HORA. Se não puder vir, me avisa por aqui para eu liberar a vaga?
 ```
 
 ### Agendamento (conexão por QR Code)
@@ -304,7 +305,7 @@ O artigo lista essas variáveis sem descrever o que cada uma vira: confira o res
 Atalho: `/posvenda`
 
 ```
-{{ms}}, {{firstName}}! Aqui é {{user}}, da [Nome da Empresa]. Seu [produto ou serviço] foi entregue em [data]. Deu tudo certo? Se precisar de qualquer ajuste, é só me responder por aqui.
+{{ms}}, {{firstName}}! Aqui é {{user}}, da [Nome da Empresa]. Seu PRODUTO OU SERVIÇO foi entregue em DATA. Deu tudo certo? Se precisar de qualquer ajuste, é só me responder por aqui.
 ```
 
 ### Template (API Oficial) — status do pedido
@@ -393,7 +394,7 @@ Olá, {{1}}! Aqui é da [Nome da Empresa]. Você foi atendido por nós em {{2}} 
 Atalho: `/reativar`
 
 ```
-{{ms}}, {{firstName}}! Aqui é {{user}}, da [Nome da Empresa]. Faz um tempo que você não aparece e separei [benefício concreto] para a sua volta, válido até [data]. Quer que eu te explique como funciona?
+{{ms}}, {{firstName}}! Aqui é {{user}}, da [Nome da Empresa]. Faz um tempo que você não aparece e separei BENEFÍCIO para a sua volta, válido até DATA. Quer que eu te explique como funciona?
 ```
 
 ### Campanha comum (conexão por QR Code): cinco variações
@@ -474,7 +475,7 @@ Na conexão oficial, esse texto é mensagem comum: com a janela de 24 horas fech
 Atalho: `/parabens`
 
 ```
-Parabéns, {{firstName}}! Toda a equipe da [Nome da Empresa] deseja um ótimo aniversário. Seu presente: [presente], válido até [data]. Quer que eu já deixe reservado para você?
+Parabéns, {{firstName}}! Toda a equipe da [Nome da Empresa] deseja um ótimo aniversário. Seu presente: PRESENTE, válido até DATA. Quer que eu já deixe reservado para você?
 ```
 
 ### Template (API Oficial), para campanha com a lista Por Aniversário
@@ -505,7 +506,7 @@ Parabéns, {{1}}! Hoje é o seu dia e o presente é nosso. Venha até a loja e g
 Atalho: `/carrinho`
 
 ```
-{{ms}}, {{firstName}}! Aqui é {{user}}, da [Nome da Empresa]. Vi que você separou [produto] e não concluiu a compra. Ficou alguma dúvida sobre [frete, pagamento ou prazo]? Posso te ajudar a finalizar por aqui.
+{{ms}}, {{firstName}}! Aqui é {{user}}, da [Nome da Empresa]. Vi que você separou PRODUTO e não concluiu a compra. Ficou alguma dúvida sobre [frete, pagamento ou prazo]? Posso te ajudar a finalizar por aqui.
 ```
 
 ### Template (API Oficial)

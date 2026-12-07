@@ -1,4 +1,4 @@
-# Artigos incluídos nesta skill (488)
+# Artigos incluídos nesta skill (489)
 
 - [Endpoints da API (328)](INDICE-api-endpoints.md)
 - [Índice — APIs (380 artigos)](INDICE-api.md)
@@ -485,6 +485,7 @@
 - [Canais e e-mail em Plataforma](revendedor/recursos/canais-e-e-mail-em-plataforma.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/canais-e-e-mail-em-plataforma>
 - [API](revendedor/recursos/como-habilitar-api.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-api>
 - [Botões API](revendedor/recursos/como-habilitar-botoes-api.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-botoes-api>
+- [MCP (assistentes de IA)](revendedor/recursos/como-habilitar-mcp-assistentes-de-ia.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-mcp-assistentes-de-ia>
 - [Editar Empresa em Configurações](revendedor/recursos/configuracoes-editar-empresa.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/configuracoes-editar-empresa>
 - [Planos em Configurações](revendedor/recursos/configuracoes-planos.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/configuracoes-planos>
 - [Marca e acesso em Plataforma](revendedor/recursos/marca-e-acesso-em-plataforma.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/marca-e-acesso-em-plataforma>

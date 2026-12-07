@@ -56,7 +56,10 @@ plataforma:recursos/remarketing-em-tags.md   # remarketing da tag: fluxo ou temp
 plataforma:recursos/editar-mensagem-enviada-ao-cliente.md   # corrigir a mensagem já enviada
 plataforma:recursos/atualizacoes-2026-11-21.md   # Mensagem a todos os atendimentos (a nota em que chegou)
 plataforma:recursos/quadro-de-atendimentos-por-atendente.md   # o artigo da Mensagem a todos os atendimentos
+plataforma:api/api-enviar-mensagem-a-todos-os-atendimentos-de-um-atendente.md   # Mensagem a todos pela API: na oficial vai template no lugar do body (o artigo da tela não diz)
 plataforma:recursos/board-de-oportunidades.md   # Ação em massa na etapa do CRM: vira agendamento por contato
+plataforma:recursos/atualizacoes-2026-11-01.md   # Ação em massa na etapa: na conexão oficial a mensagem pode ser um template (só nesta nota)
+plataforma:recursos/atualizacoes-2026-11-05.md   # campanha: lista importada com tag não lota o Aguardando, o atendimento só aparece quando o contato responde
 plataforma:recursos/aba-geral-em-setores-e-chatbot.md   # {{queue_extra1}} e {{queue_extra2}} no agendamento feito com o Setor
 plataforma:recursos/empresa-e-regiao-em-configuracoes.md   # horário de Brasília e mudança de hora
 plataforma:recursos/atualizacoes-2026-11-22.md   # Mensagem a todos: chega ao Chat Externo e mostra os filtros do Quadro
@@ -86,6 +89,7 @@ plataforma:recursos/permissoes-reservas.md
 plataforma:recursos/aba-avisos-em-servicos.md
 plataforma:recursos/prova-da-arte-nos-servicos.md
 plataforma:recursos/agenda-dos-servicos.md
+plataforma:recursos/servicos-no-petshop.md   # Nome do petshop "aparece para o tutor nos avisos"; Avisar o tutor reenvia o aviso da etapa
 # Avisos ao cliente dos Projetos (ficha 12); o das Tarefas já está acima
 plataforma:recursos/avisos-ao-cliente-em-projetos.md
 plataforma:recursos/parcelas-a-receber-do-projeto.md   # avisos das parcelas: lembrete e atraso, com texto e variáveis próprias

@@ -92,7 +92,7 @@ def filtrar(itens, palavras=(), metodo=None, conexao=None, exato=False):
 def autoteste():
     itens = carregar()
     admin = [it for it in itens if it["artigo"].startswith("revendedor/")]
-    # O total esperado vem do título do próprio índice ("# Endpoints da API (320)"): com o número fixo aqui,
+    # O total esperado vem do título do próprio índice ("# Endpoints da API (N)"): com o número fixo aqui,
     # cada endpoint novo na documentação derrubava a atualização diária de todas as skills.
     titulo = (DOCS / "INDICE-api-endpoints.md").read_text(encoding="utf-8").splitlines()[0]
     declarado = int(re.search(r"\((\d+)\)", titulo).group(1))

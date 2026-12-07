@@ -44,8 +44,8 @@ Os campos **Setor para Atendimento Humano (Transbordo)** e **Mensagem de Transbo
 - **Mensagens curtas e uma pergunta por vez.** No WhatsApp, bloco longo não é lido e duas perguntas juntas recebem resposta para uma só.
 - **Comando pela janela, critério no texto.** A janela **COMANDOS DA IA** escreve a instrução e o bloco no fim do prompt; o texto de **Quando a IA deve fazer isso** aponta para a lista de situações escrita no corpo do prompt. Assim a lista fica num lugar só, e o bloco vem com os ids certos.
 - **Exemplo não contradiz regra.** Nos exemplos de resposta, a situação que pede transferência aparece como descrição entre parênteses, e não como uma frase solta: o modelo imita exemplos, e uma resposta escrita sem o bloco ensinaria a IA a não transferir.
-- **O canal é um marcador.** A frase "Você atende por..." serve para a IA ajustar o jeito de escrever ao canal em que a empresa atende. Não é afirmação sobre a plataforma: os artigos de IA não trazem a lista dos tipos de conexão em que o GPT Assistant funciona (o Tipo Prompt cita o WhatsApp, o WebChat e o Chat Externo só ao falar do áudio do cliente), e é o primeiro teste que mostra isso no canal da pessoa. As regras de COMO ESCREVER foram pensadas para WhatsApp; em outro canal, revise-as.
-- **Sem regra que dependa da hora.** O artigo Registro da IA diz que o texto que a IA recebe traz, com o prompt e a base de conhecimento, "a data e a hora daquele momento" (`references/docs/recursos/registro-da-ia.md`); nenhum artigo descreve regra de horário escrita no campo **Prompt** nem variável de data e hora para ele. Por precaução desta skill, a mensagem de transferência informa o horário da equipe em vez de mandar a IA decidir se ela está aberta.
+- **O canal é um marcador.** A frase "Você atende por..." serve para a IA ajustar o jeito de escrever ao canal em que a empresa atende. Não é afirmação sobre a plataforma: os artigos de IA não trazem a lista dos tipos de conexão em que o GPT Assistant funciona (o Tipo Prompt cita o WhatsApp, o WebChat e o Chat Externo só ao falar do áudio do cliente, e a Aba Geral do Setor põe a transcrição só "no WhatsApp"), e é o primeiro teste que mostra isso no canal da pessoa. As regras de COMO ESCREVER foram pensadas para WhatsApp; em outro canal, revise-as.
+- **Sem regra que dependa da hora.** O artigo Registro da IA diz que o texto que a IA recebe traz, com o prompt e a base de conhecimento, "a data e a hora daquele momento" (`references/docs/recursos/registro-da-ia.md`); nenhum artigo descreve regra de horário escrita no campo **Prompt** nem variável de data e hora para ele. Por precaução desta skill, a mensagem de transferência informa o horário da equipe em vez de mandar a IA decidir se ela está aberta. Só vale escrever regra de horário depois que passar o teste do dia e da hora (`assets/plano-de-testes.md`, grupo O).
 - **Prompt enxuto.** Conhecimento geral sobre modelos de linguagem (não é afirmação da documentação do CMV): as instruções costumam ser processadas a cada resposta, então texto repetido custa e dilui as regras importantes.
 
 ## Esqueleto
@@ -164,11 +164,11 @@ Quando o pedido inclui "agendar" ou "deixar marcado", escolha com a pessoa uma d
    a) Nome completo.
    b) [[DADO DO NEGÓCIO, SE HOUVER]]
 4. Combine o dia e a hora seguindo a instrução do comando de agenda, no fim deste texto.
-5. Se o horário não puder ser marcado, diga que a equipe vai falar com o cliente para combinar outro.
+5. Quando pedir ao cliente que confirme o dia e a hora, diga na mesma mensagem que a equipe confirma o agendamento em seguida. O sistema pode recusar o horário sem que você fique sabendo: não diga que o horário está garantido.
 [[INSERIR AQUI O COMANDO DE AGENDA PELA JANELA "COMANDOS DA IA" DO PAINEL. NÃO DIGITAR À MÃO.]]
 ```
 
-O que dizer à pessoa: "Se a sua equipe usa a agenda da plataforma, a IA pode marcar sozinha: ela confirma o dia e a hora com o cliente e a plataforma recusa horário ocupado. Antes de confiar, a gente testa três coisas: um pedido normal, dois pedidos para o mesmo horário e um pedido para uma data que já passou." O roteiro de inserção está em `references/configuracao-painel.md`, etapa 5, e os testes no grupo L de `assets/plano-de-testes.md`. O que foi visto em teste com horário ocupado e com cancelamento, e o que escrever no prompt por causa disso, está em `references/comandos-e-capacidades.md`, seção 4.
+O que dizer à pessoa: "Se a sua equipe usa a agenda da plataforma, a IA pode marcar sozinha: ela confirma o dia e a hora com o cliente e a plataforma recusa horário ocupado. Num teste, a recusa ficou só numa nota interna para a equipe, sem aviso ao cliente: por isso a IA avisa que a equipe confirma o horário. Antes de confiar, a gente testa três coisas: um pedido normal, dois pedidos para o mesmo horário e um pedido para uma data que já passou." O roteiro de inserção está em `references/configuracao-painel.md`, etapa 5, e os testes no grupo L de `assets/plano-de-testes.md`. O que foi visto em teste com horário ocupado e com cancelamento, e o que escrever no prompt por causa disso, está em `references/comandos-e-capacidades.md`, seção 4.
 
 O exemplo completo abaixo usa a variante A.
 
@@ -284,5 +284,5 @@ Com terminal, o script confere os itens 1 a 4 (modo rascunho enquanto houver lac
 4. O prompt tem a regra dos códigos (precaução desta skill).
 5. Tudo que a IA pode afirmar veio da pessoa; nada foi preenchido com dado de exemplo.
 6. Existe regra de transferência para "quero falar com uma pessoa" e para "não sei".
-7. Nenhuma regra depende da hora ou da data atual (precaução desta skill).
+7. Nenhuma regra depende da hora ou da data atual, salvo depois que passou o teste do dia e da hora (precaução desta skill).
 8. A proteção das instruções está no texto.
