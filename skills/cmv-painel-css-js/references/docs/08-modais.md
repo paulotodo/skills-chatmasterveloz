@@ -1,12 +1,14 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.388.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.406.0 -->
 
 # Modais
 
-426 modais. Todos carregam também `custom-css-modal`, então `.custom-css-modal { border-radius: 12px; }` pega os 426 de uma vez.
+432 modais. Todos carregam também `custom-css-modal`, então `.custom-css-modal { border-radius: 12px; }` pega os 432 de uma vez.
 
 - `.custom-css-modal-accept-ticket`
 - `.custom-css-modal-acessos-do-usuario`
 - `.custom-css-modal-advanced-search`
+- `.custom-css-modal-afastamento`
+- `.custom-css-modal-afastamentos-relatorio`
 - `.custom-css-modal-agenda`
 - `.custom-css-modal-agendamento-do-ticket`
 - `.custom-css-modal-amqp-message`
@@ -119,6 +121,7 @@
 - `.custom-css-modal-confirmation-usuario-derrubar-sessao`
 - `.custom-css-modal-confirmation-usuario-excluir`
 - `.custom-css-modal-confirmation-webhook-excluir`
+- `.custom-css-modal-conflito-de-agenda`
 - `.custom-css-modal-consulta-de-produtos`
 - `.custom-css-modal-consultorio-agendamento`
 - `.custom-css-modal-consultorio-bloqueio`
@@ -199,6 +202,7 @@
 - `.custom-css-modal-flow-asaas`
 - `.custom-css-modal-flow-avaliacao`
 - `.custom-css-modal-flow-away`
+- `.custom-css-modal-flow-blacklist`
 - `.custom-css-modal-flow-button`
 - `.custom-css-modal-flow-carousel`
 - `.custom-css-modal-flow-category`
@@ -341,6 +345,8 @@
 - `.custom-css-modal-provedor-de-email`
 - `.custom-css-modal-proxy-diagnostic`
 - `.custom-css-modal-qrcode`
+- `.custom-css-modal-quadro-acao-em-massa`
+- `.custom-css-modal-quadro-acao-em-massa-resultado`
 - `.custom-css-modal-quadro-disparo`
 - `.custom-css-modal-quadro-tags`
 - `.custom-css-modal-queue`

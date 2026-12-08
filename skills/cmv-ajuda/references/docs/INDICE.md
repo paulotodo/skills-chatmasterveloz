@@ -1,8 +1,8 @@
-# Artigos incluídos nesta skill (739)
+# Artigos incluídos nesta skill (741)
 
 - [Chat Master Veloz — documentação da plataforma (Central de Ajuda)](00-LEIA-PRIMEIRO.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs>
 - [Índice — artigos fora do menu (2)](INDICE-outros.md)
-- [Índice — Recursos (582 artigos)](INDICE-recursos.md)
+- [Índice — Recursos (584 artigos)](INDICE-recursos.md)
 - [Índice — Trilhas (53 artigos)](INDICE-trilhas.md)
 - [Adicionar Tag](outros/adicionar-tag.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/adicionar-tag>
 - [Tipos de Tags](outros/tipos-de-tags.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/tipos-de-tags>
@@ -127,6 +127,8 @@
 - [Atualizações 02/12/2026](recursos/atualizacoes-2026-12-02.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-02>
 - [Atualizações 04/12/2026](recursos/atualizacoes-2026-12-04.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-04>
 - [Atualizações 05/12/2026](recursos/atualizacoes-2026-12-05.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-05>
+- [Atualizações 06/12/2026](recursos/atualizacoes-2026-12-06.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-06>
+- [Atualizações 07/12/2026](recursos/atualizacoes-2026-12-07.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-07>
 - [Atualizações 12/2026](recursos/atualizacoes-2026-12.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12>
 - [Atualizações](recursos/atualizacoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes>
 - [Auditoria de Vendas](recursos/auditoria-de-vendas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/auditoria-de-vendas>

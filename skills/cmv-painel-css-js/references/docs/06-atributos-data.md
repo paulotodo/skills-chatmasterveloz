@@ -1,8 +1,8 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.388.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.406.0 -->
 
 # Atributos de estado
 
-Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Valores abaixo.
+Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Valores abaixo.
 
 ### `data-a-cobrar`
 
@@ -37,7 +37,7 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 ### `data-acao`
 
 - **Onde:** os botões de ação dos cartões e das tabelas dos cadastros: Tags, Setores, Respostas Rápidas, Categorias (de setores e de fluxos), Usuários (o cartão e as janelas de encerrar e de transferir os tickets), Contatos, Webhooks, Templates WABA, Arquivos do Bot, Contas de e-mail e Avaliações; o ícone de conversar dos Aniversariantes da Dashboard; o botão de concluir e de reabrir da lista de Tarefas
-- **Valores:** o verbo do botão, em português. Em toda tela: `editar` · `excluir`. E os de cada uma — Tags: `ver-contatos`. Respostas Rápidas: `favoritar` (a estrela, também `.custom-css-quickmessage-favorita`). Usuários, no cartão: `encerrar-tickets` · `transferir-tickets` · `transferir-carteira` · `trocar-senha` · `acessos` (o histórico de entradas e saídas, `.custom-css-user-btn-acessos`); nas janelas de encerrar e de transferir os tickets: `cancelar` · `confirmar`. Contatos, na tabela: `resumo` · `iniciar-conversa` · `mais-acoes` (os três pontinhos do celular, que abrem o menu com os mesmos nomes em `data-menu-action`). Webhooks: `configurar` (abre o fluxo do webhook). Templates WABA: `visualizar` · `ver-json` · `editar-midia-local` (o botão que troca a mídia de exemplo) · `enviar-para-aprovacao`. Arquivos do Bot: `copiar-url`. Contas de e-mail: `adicionar` Usuários, no cartão (29.521.0): `presenca` — a bolinha do status e da sessão da pessoa (`.custom-css-user-btn-presenca`), com o status em `data-status`. No atendimento do canal Chat Externo (29.524.0), o botão de bloquear a conversa: `bloquear-conversa` · `desbloquear-conversa` — o mesmo valor do `data-action` dele. Só no botão: recolhida no menu `⋯` da barra, a ação vira um item que leva só o `data-action`. Aniversariantes da Dashboard (29.972.0): `abrir-atendimento` (abre um atendimento com o contato). Tarefas, na lista e nos cartões (29.973.0): `concluir` · `reabrir`. Contatos, na tabela (30.266.0): `videochamada`. Tarefas, nos cartões e na lista (30.266.0): `comentarios` · `anexos` · `compartilhar` · `editar` · `excluir`. Cadastros do CRM (30.266.0): `renomear` · `desativar` · `reativar` · `salvar` · `cancelar`. Produtos (30.266.0): `editar` · `duplicar` · `excluir`.
+- **Valores:** o verbo do botão, em português. Em toda tela: `editar` · `excluir`. E os de cada uma — Tags: `ver-contatos`. Respostas Rápidas: `favoritar` (a estrela, também `.custom-css-quickmessage-favorita`). Usuários, no cartão: `encerrar-tickets` · `transferir-tickets` · `transferir-carteira` · `trocar-senha` · `acessos` (o histórico de entradas e saídas, `.custom-css-user-btn-acessos`); nas janelas de encerrar e de transferir os tickets: `cancelar` · `confirmar`. Contatos, na tabela: `resumo` · `iniciar-conversa` · `mais-acoes` (os três pontinhos do celular, que abrem o menu com os mesmos nomes em `data-menu-action`). Webhooks: `configurar` (abre o fluxo do webhook). Templates WABA: `visualizar` · `ver-json` · `editar-midia-local` (o botão que troca a mídia de exemplo) · `enviar-para-aprovacao`. Arquivos do Bot: `copiar-url`. Contas de e-mail: `adicionar` Usuários, no cartão (29.521.0): `presenca` — a bolinha do status e da sessão da pessoa (`.custom-css-user-btn-presenca`), com o status em `data-status`. No atendimento do canal Chat Externo (29.524.0), o botão de bloquear a conversa: `bloquear-conversa` · `desbloquear-conversa` — o mesmo valor do `data-action` dele. Só no botão: recolhida no menu `⋯` da barra, a ação vira um item que leva só o `data-action`. Aniversariantes da Dashboard (29.972.0): `abrir-atendimento` (abre um atendimento com o contato). Tarefas, na lista e nos cartões (29.973.0): `concluir` · `reabrir`. Contatos, na tabela (30.266.0): `videochamada`. Tarefas, nos cartões e na lista (30.266.0): `comentarios` · `anexos` · `compartilhar` · `editar` · `excluir`. Cadastros do CRM (30.266.0): `renomear` · `desativar` · `reativar` · `salvar` · `cancelar`. Produtos (30.266.0): `editar` · `duplicar` · `excluir`. Usuários, no cartão (30.395.0): `afastamento` (Férias / afastamento, só admin e supervisor), `relatorio-afastamentos` (o Relatório de afastamentos, no topo da tela, só admin e supervisor). Opções → Atendente afastado (30.395.0): `nota` · `resposta` · `transferir` · `aviso` (o liga/desliga de cada ação).
 
 ### `data-acao`
 
@@ -48,6 +48,11 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 
 - **Onde:** a confirmação na página da ordem para o cliente (`.custom-css-servicos-publica-confirmacao`)
 - **Valores:** `aprovar` · `recusar`
+
+### `data-acao-do-bloco`
+
+- **Onde:** o cartão do bloco Blacklist no desenho do fluxo (`.custom-css-flow-node-blacklist`)
+- **Valores:** `adicionar` (põe o contato na blacklist) · `remover` (tira)
 
 ### `data-acao-etapa`
 
@@ -92,7 +97,7 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 ### `data-action`
 
 - **Onde:** botões do atendimento, da lista de atendimentos, do popup de encerramento, do Chat Interno, do painel do contato, do editor de fluxo, do Quadro de Atendimentos, dos Kanbans e do CRM
-- **Valores:** na barra: `mark-as-read` (o "Marcar como lido", só com mensagem não lida) · `mark-as-unread` (o "Marcar como não lido", no mesmo lugar, quando não há não lidas — fora do atendimento encerrado) · `accept` (o Aceitar, no atendimento aguardando) · `finish` (o Encerrar, ao lado dele — só para admin e supervisor) · `resolve` · `return` · `transfer` · `schedule` · `task` · `delete` · `invite` · `call` · `files` · `flow` · `opportunity` · `summary` · `analyzer` · `contact-summary` · `accept-audio` · `external-chat-link` · `video-call` (a videochamada com o cliente) · `pdv-order` (o pedido do PDV) · `pdv-consulta` (a consulta de preço e estoque) · `mais-acoes` — são esses os nomes que a `--ticket-actions-ordem` e a `--ticket-actions-no-menu` usam (ver Propriedades). No celular, as ações ficam no menu de Ações (`.custom-css-ticket-actions-mobile` é a caixa dos botões), e `mais-acoes` é o botão que abre esse menu. No popup de encerramento: `resolve-silent` (sem mensagem) · `resolve-message` (com mensagem) · `resolve-rating` (com avaliação) — os dois primeiros são idênticos no DOM, só o texto difere. Os mesmos três valores estão nas três saídas da Tela 3 do encerramento em 3 passos (`.custom-css-modal-encerramento`), onde `resolve-message` é o botão verde, principal. No campo de mensagem (os dois compositores): `send` — o botão de enviar, que vira `forward` enquanto o modo de selecionar mensagens está ligado (o mesmo botão encaminha as escolhidas); `upload` (anexar) · `record-audio` (gravar áudio) · `emoji` · `send-contact` (enviar contato); `external-only` — o "Somente chat externo", com `aria-pressed`, como `signature` e `internal` ao lado; `extras` — o "+" que abre o painel de extras, com `aria-expanded`; `fechar-extras` — o X desse painel. Nos dois: `ver-notas-internas` — o botão das notas internas, que abre o `.custom-css-popover-notas-internas`. Só no compositor do Hub: `figurinhas` (o botão que abre o seletor de figurinhas) · `quick-favorites` (as mensagens rápidas favoritas) · `contact-notes` (as notas do contato). No menu `⋯` da barra, o item de uma ação que é interruptor (`accept-audio`) é `role="menuitemcheckbox"` com `aria-checked` — o estado de verdade, e o clique nele liga e desliga. No Chat Interno, em cada conversa da lista (`.custom-css-chats-item`): `favorite` · `mark-unread` (só na conversa sem nada por ler) · `edit` (só para quem criou a conversa) · `delete` (para quem criou e para o admin) · `privada` (o cadeado: liga e desliga a conversa privada — quem participa decide; o administrador de fora não a vê); no campo de mensagem (`.custom-css-chats-composer`): `record-audio` · `upload` · `send` — os mesmos nomes do campo de mensagem do atendimento. No painel do contato (`.custom-css-contact-drawer`): `fechar` — o X do topo, que também ganhou `aria-label`; `editar` — o botão Editar do cartão (`.contact-card-editar`). Na lista de atendimentos (`#custom-css-tickets-page`): `new-ticket` (o Novo) · `sort` (o Ordenar) · `more-filters` (o "+" que abre os filtros) · `advanced-search` (a Busca Avançada); e, no cartão do ticket, `accept` (o Aceitar do aguardando) · `spy` (o olho do Espiar) · `finish` (o Encerrar do aguardando, só para admin e supervisor). No card do Quadro de Atendimentos: `pin` (a estrela de fixar, `.custom-css-quadro-fixar`) · `finish` (o Encerrar, `.custom-css-quadro-encerrar`, quando o encerrar está ligado na barra do quadro). No card dos quatro Kanbans: `spy` (o olho, que abre a conversa numa janela). No editor de fluxo, na barra de cima (`.custom-css-flow-barra`): `voltar-a-lista` (o atalho de volta à lista de fluxos) · `desfazer` · `refazer` · `buscar` · `resumo` · `estatisticas` (a estatística das saídas; na barra dela, `atualizar-estatistica` · `zerar-estatistica`) · `organizar` · `verificar` · `versoes` · `salvar` — os três que abrem um painel (`buscar`, `resumo` e `versoes`) dizem em `aria-pressed` se ele está aberto; em cada bloco do desenho do fluxo (`.custom-css-flow-node-acoes`): `copiar` · `excluir`; e, na janela de escolher o bloco (`.custom-css-flow-escolher-item`), o tipo do bloco que o item cria (`menu`, `question`, `switch`…). Nas atividades da oportunidade (`.custom-css-atividades`): `criar-atividade` (criar, ou salvar a que está em edição) · `cancelar-edicao` · `editar-atividade` (o assunto, que abre a atividade para editar) · `concluir` / `reabrir` (o que o clique FAZ, conforme a atividade está aberta ou concluída) · `anexos` · `excluir` · `abrir-reuniao` (o link da reunião) · `copiar-link`. Na conexão do Google Calendar (`.custom-css-google-calendar-conexao`): `conectar-calendar` · `desconectar-calendar` · `escolher-agenda`. Na conciliação de conexões (`.custom-css-conciliacao-conexoes`): `filtrar-excedente` · `baixar-csv` · `detalhar-empresa` (abre e fecha a linha da empresa) · `limpar-conexoes` (apaga as conexões da empresa). Nas regras de encadeamento dos funis do CRM: `adicionar-regra` · `remover-regra`. No atendimento do canal Chat Externo, a barra (e o menu de Ações do celular) tem também `bloquear-conversa` · `desbloquear-conversa` — o que o clique faz, conforme a conversa está liberada ou bloqueada; o mesmo valor vai no `data-acao` do botão — recolhida no menu `⋯` da barra, o item leva só o `data-action`, como todo item desse menu · No Chat Interno, na conversa aberta: `buscar-na-conversa` (a lupa do cabeçalho, que abre a busca) e, na busca, `fechar-busca`; no campo de mensagem, `emoji` e `figurinhas` (os seletores); na barra da mensagem em edição, acima do campo (`.custom-css-chat-interno-editando`), `cancelar-edicao` — o X que desiste · No cartão do #protocolo do chat interno (`.custom-css-chats-protocolo`), `espiar-protocolo` — o olho, que abre a conversa do atendimento · no Cardápio Digital: `novo-cupom` (abre a janela do cupom novo) · `editar-cupom` · `remover-cupom` · `salvar-cupom` (o botão da janela) · na Avaliação pela IA: `salvar-avaliacao-ia` (o Salvar da configuração) · `salvar-webhook-avaliacao-ia` (o Salvar do webhook dela, em Webhooks e integrações) · `avaliar-agora` (roda a avaliação na hora) · `exportar-avaliacoes` (baixa a lista em CSV) · `abrir-conversa` (abre o atendimento avaliado) · `marcar-aula-vista` (marca a aula como lida) · no Consultório: `abrir-teleconsulta` (abre a sala da teleconsulta, na recepção) · `copiar-link-teleconsulta` (copia o link do paciente) · `enviar-link-teleconsulta` (manda o link no atendimento, no painel do contato) · no prontuário: `abrir-prontuario` (o botão na lista de pacientes) · `registrar-prontuario` (salva o registro, ou a retificação) · `retificar-prontuario` (escreve a correção de um registro) · `criar-chave-prontuario` e `restaurar-chave-prontuario` (o botão da chave, nas opções do Consultório) · `novo-modelo-documento` e `salvar-modelo-documento` (os modelos de documento, nas opções do Consultório) · `novo-documento`, `emitir-documento`, `pdf-documento`, `cancelar-documento` e `confirmar-cancelamento-documento` (os documentos do paciente, na janela do prontuário) · `enviar-documento` (enviar o documento, no painel do contato) · `nova-receita`, `adicionar-item-receita`, `remover-item-receita` e `emitir-receita` (a receita, nos documentos do paciente) · `cobranca-da-consulta` (abre a cobrança da consulta, no painel do contato) · nos E-mails: `buscar-anteriores-na-busca` (traz as mensagens anteriores quando a busca não acha nada nas já trazidas) · na Avaliação pela IA, o processo ideal nas Opções: `adicionar-etapa` · `subir-etapa` · `descer-etapa` · `remover-etapa` · `salvar-processo`; no relatório: `ver-quem-saiu` (filtra quem não seguiu a etapa) · `ver-etapas` (abre as etapas da avaliação) · na aba Hoje: `ver-atendimentos` (abre o relatório do vendedor, na etapa em que ele saiu) · `abrir-pior-conversa`; na janela da avaliação aberta pelo alerta do sino: `abrir-conversa-do-alerta` · `fechar-detalhe`; nas Opções: `salvar-alertas` (a nota do alerta) · nos Projetos: `salvar-avisos-do-projeto` (o Salvar da janela dos avisos ao cliente) · em Configurações → Opções: `limpar-busca-das-opcoes` (o X de "Pesquisar opção") · no aviso das filas sem expediente: `abrir-expediente` (o link para o Gerenciamento de Expediente) · no Painel de Pedidos: `cancelar-pedido-do-painel` (o Cancelar pedido do cartão) e, na janela do motivo (`.custom-css-modal-cancelar-pedido-do-painel`), `voltar-do-cancelamento` · `confirmar-cancelamento-do-pedido` · `confirmar-recusa-do-pedido` (o Recusar do pedido em Novo)
+- **Valores:** na barra: `mark-as-read` (o "Marcar como lido", só com mensagem não lida) · `mark-as-unread` (o "Marcar como não lido", no mesmo lugar, quando não há não lidas — fora do atendimento encerrado) · `accept` (o Aceitar, no atendimento aguardando) · `finish` (o Encerrar, ao lado dele — só para admin e supervisor) · `resolve` · `return` · `transfer` · `schedule` · `task` · `delete` · `invite` · `call` · `files` · `flow` · `opportunity` · `summary` · `analyzer` · `contact-summary` · `accept-audio` · `external-chat-link` · `video-call` (a videochamada com o cliente) · `pdv-order` (o pedido do PDV) · `pdv-consulta` (a consulta de preço e estoque) · `mais-acoes` — são esses os nomes que a `--ticket-actions-ordem` e a `--ticket-actions-no-menu` usam (ver Propriedades). No celular, as ações ficam no menu de Ações (`.custom-css-ticket-actions-mobile` é a caixa dos botões), e `mais-acoes` é o botão que abre esse menu. No popup de encerramento: `resolve-silent` (sem mensagem) · `resolve-message` (com mensagem) · `resolve-rating` (com avaliação) — os dois primeiros são idênticos no DOM, só o texto difere. Os mesmos três valores estão nas três saídas da Tela 3 do encerramento em 3 passos (`.custom-css-modal-encerramento`), onde `resolve-message` é o botão verde, principal. No campo de mensagem (os dois compositores): `send` — o botão de enviar, que vira `forward` enquanto o modo de selecionar mensagens está ligado (o mesmo botão encaminha as escolhidas); `upload` (anexar) · `record-audio` (gravar áudio) · `emoji` · `send-contact` (enviar contato); `external-only` — o "Somente chat externo", com `aria-pressed`, como `signature` e `internal` ao lado; `extras` — o "+" que abre o painel de extras, com `aria-expanded`; `fechar-extras` — o X desse painel. Nos dois: `ver-notas-internas` — o botão das notas internas, que abre o `.custom-css-popover-notas-internas`. Só no compositor do Hub: `figurinhas` (o botão que abre o seletor de figurinhas) · `quick-favorites` (as mensagens rápidas favoritas) · `contact-notes` (as notas do contato). No menu `⋯` da barra, o item de uma ação que é interruptor (`accept-audio`) é `role="menuitemcheckbox"` com `aria-checked` — o estado de verdade, e o clique nele liga e desliga. No Chat Interno, em cada conversa da lista (`.custom-css-chats-item`): `favorite` · `mark-unread` (só na conversa sem nada por ler) · `edit` (só para quem criou a conversa) · `delete` (para quem criou e para o admin) · `privada` (o cadeado: liga e desliga a conversa privada — quem participa decide; o administrador de fora não a vê); no campo de mensagem (`.custom-css-chats-composer`): `record-audio` · `upload` · `send` — os mesmos nomes do campo de mensagem do atendimento. No painel do contato (`.custom-css-contact-drawer`): `fechar` — o X do topo, que também ganhou `aria-label`; `editar` — o botão Editar do cartão (`.contact-card-editar`). Na lista de atendimentos (`#custom-css-tickets-page`): `new-ticket` (o Novo) · `sort` (o Ordenar) · `more-filters` (o "+" que abre os filtros) · `advanced-search` (a Busca Avançada); e, no cartão do ticket, `accept` (o Aceitar do aguardando) · `spy` (o olho do Espiar) · `finish` (o Encerrar do aguardando, só para admin e supervisor). No card do Quadro de Atendimentos: `pin` (a estrela de fixar, `.custom-css-quadro-fixar`) · `finish` (o Encerrar, `.custom-css-quadro-encerrar`, quando o encerrar está ligado na barra do quadro). No card dos quatro Kanbans: `spy` (o olho, que abre a conversa numa janela). No editor de fluxo, na barra de cima (`.custom-css-flow-barra`): `voltar-a-lista` (o atalho de volta à lista de fluxos) · `desfazer` · `refazer` · `buscar` · `resumo` · `estatisticas` (a estatística das saídas; na barra dela, `atualizar-estatistica` · `zerar-estatistica`) · `organizar` · `opcoes-do-fluxo` (o nome, a categoria e as opções do fluxo) · `verificar` · `versoes` · `salvar` — os três que abrem um painel (`buscar`, `resumo` e `versoes`) dizem em `aria-pressed` se ele está aberto; em cada bloco do desenho do fluxo (`.custom-css-flow-node-acoes`): `copiar` · `excluir`; e, na janela de escolher o bloco (`.custom-css-flow-escolher-item`), o tipo do bloco que o item cria (`menu`, `question`, `switch`…). Nas atividades da oportunidade (`.custom-css-atividades`): `criar-atividade` (criar, ou salvar a que está em edição) · `cancelar-edicao` · `editar-atividade` (o assunto, que abre a atividade para editar) · `concluir` / `reabrir` (o que o clique FAZ, conforme a atividade está aberta ou concluída) · `anexos` · `excluir` · `abrir-reuniao` (o link da reunião) · `copiar-link`. Na conexão do Google Calendar (`.custom-css-google-calendar-conexao`): `conectar-calendar` · `desconectar-calendar` · `escolher-agenda`. Na conciliação de conexões (`.custom-css-conciliacao-conexoes`): `filtrar-excedente` · `baixar-csv` · `detalhar-empresa` (abre e fecha a linha da empresa) · `limpar-conexoes` (apaga as conexões da empresa). Nas regras de encadeamento dos funis do CRM: `adicionar-regra` · `remover-regra`. No atendimento do canal Chat Externo, a barra (e o menu de Ações do celular) tem também `bloquear-conversa` · `desbloquear-conversa` — o que o clique faz, conforme a conversa está liberada ou bloqueada; o mesmo valor vai no `data-acao` do botão — recolhida no menu `⋯` da barra, o item leva só o `data-action`, como todo item desse menu · No Chat Interno, na conversa aberta: `buscar-na-conversa` (a lupa do cabeçalho, que abre a busca) e, na busca, `fechar-busca`; no campo de mensagem, `emoji` e `figurinhas` (os seletores); na barra da mensagem em edição, acima do campo (`.custom-css-chat-interno-editando`), `cancelar-edicao` — o X que desiste · No cartão do #protocolo do chat interno (`.custom-css-chats-protocolo`), `espiar-protocolo` — o olho, que abre a conversa do atendimento · no Cardápio Digital: `novo-cupom` (abre a janela do cupom novo) · `editar-cupom` · `remover-cupom` · `salvar-cupom` (o botão da janela) · na Avaliação pela IA: `salvar-avaliacao-ia` (o Salvar da configuração) · `salvar-webhook-avaliacao-ia` (o Salvar do webhook dela, em Webhooks e integrações) · `avaliar-agora` (roda a avaliação na hora) · `exportar-avaliacoes` (baixa a lista em CSV) · `abrir-conversa` (abre o atendimento avaliado) · `marcar-aula-vista` (marca a aula como lida) · no Consultório: `abrir-teleconsulta` (abre a sala da teleconsulta, na recepção) · `copiar-link-teleconsulta` (copia o link do paciente) · `enviar-link-teleconsulta` (manda o link no atendimento, no painel do contato) · no prontuário: `abrir-prontuario` (o botão na lista de pacientes) · `registrar-prontuario` (salva o registro, ou a retificação) · `retificar-prontuario` (escreve a correção de um registro) · `criar-chave-prontuario` e `restaurar-chave-prontuario` (o botão da chave, nas opções do Consultório) · `novo-modelo-documento` e `salvar-modelo-documento` (os modelos de documento, nas opções do Consultório) · `novo-documento`, `emitir-documento`, `pdf-documento`, `cancelar-documento` e `confirmar-cancelamento-documento` (os documentos do paciente, na janela do prontuário) · `enviar-documento` (enviar o documento, no painel do contato) · `nova-receita`, `adicionar-item-receita`, `remover-item-receita` e `emitir-receita` (a receita, nos documentos do paciente) · `cobranca-da-consulta` (abre a cobrança da consulta, no painel do contato) · nos E-mails: `buscar-anteriores-na-busca` (traz as mensagens anteriores quando a busca não acha nada nas já trazidas) · na Avaliação pela IA, o processo ideal nas Opções: `adicionar-etapa` · `subir-etapa` · `descer-etapa` · `remover-etapa` · `salvar-processo`; no relatório: `ver-quem-saiu` (filtra quem não seguiu a etapa) · `ver-etapas` (abre as etapas da avaliação) · na aba Hoje: `ver-atendimentos` (abre o relatório do vendedor, na etapa em que ele saiu) · `abrir-pior-conversa`; na janela da avaliação aberta pelo alerta do sino: `abrir-conversa-do-alerta` · `fechar-detalhe`; nas Opções: `salvar-alertas` (a nota do alerta) · nos Projetos: `salvar-avisos-do-projeto` (o Salvar da janela dos avisos ao cliente) · em Configurações → Opções: `limpar-busca-das-opcoes` (o X de "Pesquisar opção") · no aviso das filas sem expediente: `abrir-expediente` (o link para o Gerenciamento de Expediente) · no Painel de Pedidos: `cancelar-pedido-do-painel` (o Cancelar pedido do cartão) e, na janela do motivo (`.custom-css-modal-cancelar-pedido-do-painel`), `voltar-do-cancelamento` · `confirmar-cancelamento-do-pedido` · `confirmar-recusa-do-pedido` (o Recusar do pedido em Novo) · no Quadro de Atendimentos, na barra: `selecionar-atendimentos` (liga a seleção dos cartões, com `aria-pressed`); na barra das ações em massa (`.custom-css-quadro-acoes-em-massa`): `em-massa-tagPor` · `em-massa-setor` · `em-massa-operador` · `em-massa-encerrar` · `em-massa-limpar`; e, na confirmação, `em-massa-confirmar`
 
 ### `data-action`
 
@@ -109,6 +114,11 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 - **Onde:** o botão do código de quem autoriza, no cadastro do usuário
 - **Valores:** `apagar-codigo-de-autorizacao` (marca para apagar no Salvar) · `manter-codigo-de-autorizacao` (desfaz)
 
+### `data-action`
+
+- **Onde:** a lista de atividades da oportunidade (`.custom-css-atividade`), a partir da WS-30.403.0
+- **Valores:** `abrir-tarefa` (o assunto, `.custom-css-atividade-titulo`: abre a tarefa completa) · `editar-atividade` (o lápis, `.custom-css-atividade-edicao-rapida`: a edição rápida no formulário ao lado)
+
 ### `data-action-rotulo`
 
 - **Onde:** o texto ao lado do ícone na barra agrupada (`.custom-css-ticket-acao-rotulo`)
@@ -123,6 +133,16 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 
 - **Onde:** a linha de um usuário em "Quem vê qual agenda" do Consultório (`.custom-css-consultorio-acesso`)
 - **Valores:** `sim` (o administrador, que vê todas) · `nao`
+
+### `data-afastamento-id`
+
+- **Onde:** cada afastamento da lista na janela Férias / afastamento de Usuários (`.custom-css-afastamento-item`)
+- **Valores:** o id do afastamento
+
+### `data-afastamento-id`
+
+- **Onde:** o quadro "Transferir os atendimentos abertos" na janela Férias / afastamento (`.custom-css-afastamento-transferir`) e cada linha do Relatório de afastamentos (`.custom-css-afastamentos-relatorio-linha`)
+- **Valores:** o id do afastamento
 
 ### `data-agenda-google`
 
@@ -288,6 +308,11 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 
 - **Onde:** cada aviso da aba Avisos dos Serviços (`.custom-css-servicos-aviso`)
 - **Valores:** `true` ligado (sai sozinho na etapa) · `false` desligado
+
+### `data-atrasada`
+
+- **Onde:** cada tarefa no calendário do Meu dia (`.custom-css-meu-dia-calendario-tarefa`)
+- **Valores:** `true` quando o dia da tarefa já passou (atrasada); ausente nas outras
 
 ### `data-atrasada`
 
@@ -628,6 +653,11 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 
 - **Onde:** as colunas do Ranking de Agentes e da lista do número do Dashboard (`.custom-css-modal-dashboard-lista`)
 - **Valores:** no Ranking: `mensagens-enviadas` · `mensagens-por-atendimento` · `custo-por-atendimento` (além de `primeira-resposta` e `no-sla`); na lista: `contato` · `atendente` · `setor` · `tempo` · `acoes`
+
+### `data-coluna`
+
+- **Onde:** as células de números do Relatório de afastamentos (`.custom-css-afastamentos-relatorio-linha` e `.custom-css-afastamentos-relatorio-total`)
+- **Valores:** `tratados` · `transferidos` · `notas` · `respostas` · `avisos` · `comFalha`
 
 ### `data-coluna-pausada`
 
@@ -998,6 +1028,11 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 
 - **Onde:** o formulário da janela de Campanhas (`.custom-css-gamificacao-campanha-form`)
 - **Valores:** `true` quando o formulário está mudando uma campanha que já existe · `false` quando está criando uma nova
+
+### `data-editando`
+
+- **Onde:** o formulário da janela Férias / afastamento de Usuários (`.custom-css-afastamento-form`)
+- **Valores:** `true` quando está mudando um afastamento que já existe · `false` quando está marcando um novo
 
 ### `data-editavel`
 
@@ -1859,6 +1894,11 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 - **Onde:** lista do gerenciador de grupos de template
 - **Valores:** sem valor — marca a lista inteira
 
+### `data-live-aba`
+
+- **Onde:** o painel ao lado do vídeo no estúdio da live (`.custom-css-live-estudio-controles`): a aba aberta (WS-30.389.0)
+- **Valores:** `controles` · `moderacao` · `convidados` · `vendas` · `retransmissao`
+
 ### `data-live-acao`
 
 - **Onde:** as opções de chamar ao palco, remover e apagar no menu da mensagem da moderação da live (`.custom-css-live-moderacao-menu`)
@@ -1919,6 +1959,11 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 - **Onde:** cada opção do menu de câmera e microfone do estúdio da live (`.custom-css-live-estudio-menu-dispositivos`)
 - **Valores:** `camera` ou `microfone`
 
+### `data-live-efeito`
+
+- **Onde:** o botão "Efeitos" no estúdio da live (`.custom-css-live-estudio-efeitos`): se a câmera está com fundo ou maquiagem (WS-30.391.0)
+- **Valores:** `ligado` · `desligado`
+
 ### `data-live-enquete`
 
 - **Onde:** o resultado da enquete no painel de vendas (`.custom-css-live-vendas-resultado`) e a enquete da página pública (`.custom-css-live-publica-enquete`)
@@ -1938,6 +1983,11 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 
 - **Onde:** cada destino na lista da retransmissão da live (`.custom-css-live-retransmissao-destino`)
 - **Valores:** `parada`, `transmitindo` ou `falhou`
+
+### `data-live-gravacao`
+
+- **Onde:** a gravação da live no estúdio: o botão de gravar (`.custom-css-live-estudio-gravar`) e o aviso depois do fim (`.custom-css-live-estudio-aviso-da-gravacao`) (WS-30.392.0)
+- **Valores:** `gravando` · `parada` (o botão) · `salvando` · `pronta` · `repriseNoAr` · `falhou` (o aviso)
 
 ### `data-live-interesse`
 
@@ -1989,10 +2039,20 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 - **Onde:** o palco do vídeo no estúdio e na página pública da live: o formato do vídeo que está chegando
 - **Valores:** largura / altura em pixels, ex.: `720 / 1280` (celular em pé), `1280 / 720` (deitado ou webcam); antes do vídeo, `9 / 16`
 
+### `data-live-publico`
+
+- **Onde:** o bloco "Quem assistiu" da live (`.custom-css-live-publico`): o público escolhido para a tag e a campanha (WS-30.390.0)
+- **Valores:** `assistiram` · `interessados`
+
 ### `data-live-reacao`
 
 - **Onde:** cada reação na janela da live (`.custom-css-live-modal-reacao`) e cada botão de reagir da página pública (`.custom-css-live-publica-reacao`)
 - **Valores:** `emoji` ou `imagem` (a figurinha da marca)
+
+### `data-live-reprise`
+
+- **Onde:** a reprise na página pública da live (`.custom-css-live-publica-reprise`): se ela tem prazo para sair do ar (WS-30.392.0)
+- **Valores:** `com-prazo` · `sem-prazo`
 
 ### `data-live-retransmissao`
 
@@ -2518,6 +2578,11 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 
 - **Onde:** cada origem das visitas nas métricas do Link na Bio (`.custom-css-link-na-bio-metricas-origem`)
 - **Valores:** `instagram` · `whatsapp` · `facebook` · `google` · `direto` · `outro`
+
+### `data-origem`
+
+- **Onde:** cada atendimento no detalhe do Relatório de afastamentos (`.custom-css-afastamentos-relatorio-atendimento`)
+- **Valores:** `mensagem` (o cliente escreveu no atendimento do afastado) · `inicio` (transferido pelo "Transferir os abertos agora")
 
 ### `data-origem`
 
@@ -3104,6 +3169,11 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 - **Onde:** cada linha do estado das rodadas na Avaliação pela IA, em Configurações → Opções, logo abaixo do "Avaliar agora" (dentro de `.custom-css-avaliacao-ia-rodadas`; a linha leva também `.custom-css-avaliacao-ia-rodada-<valor>`)
 - **Valores:** `rodando` (há uma rodada agora) · `nenhuma` (ainda não houve) · `naoTerminou` (começou e não terminou) · `ultima` (a última: avaliados, ignorados, falhas e aulas) · `motivo` (por que falharam) · `proxima` (quando é a próxima)
 
+### `data-rodando`
+
+- **Onde:** o quadro "Transferir os atendimentos abertos" na janela Férias / afastamento (`.custom-css-afastamento-transferir`)
+- **Valores:** `true` enquanto a transferência está em andamento (a barra de progresso aparece) · `false` antes de começar
+
 ### `data-rotulo-editar`
 
 - **Onde:** no botão de editar do balão de link do editor de texto (`a.ql-action`)
@@ -3181,8 +3251,13 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 
 ### `data-selecionado`
 
-- **Onde:** cada linha da tabela da Pesquisa de atendimentos (`.custom-css-atendimentos-linha`) e cada cartão do celular (`.custom-css-atendimentos-cartao`), para quem pode pôr tag
-- **Valores:** `true` — o atendimento está marcado para receber tags em massa · `false` — não está
+- **Onde:** cada linha da tabela da Pesquisa de atendimentos (`.custom-css-atendimentos-linha`) e cada cartão do celular (`.custom-css-atendimentos-cartao`), para quem pode pôr tag; e cada cartão do Quadro de Atendimentos (`.custom-css-quadro-card`), com a seleção ligada
+- **Valores:** `true` — o atendimento está marcado para a ação em massa (na Pesquisa, as tags; no Quadro, tag, setor, operador ou encerrar) · `false` — não está
+
+### `data-selecionados`
+
+- **Onde:** a barra das ações em massa do Quadro de Atendimentos (`.custom-css-quadro-acoes-em-massa`), que aparece com cartões marcados
+- **Valores:** quantos atendimentos estão marcados (`1`, `2`…)
 
 ### `data-selecionando`
 
@@ -3302,7 +3377,7 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 ### `data-settings-secao`
 
 - **Onde:** cada seção de Configurações (`.custom-css-settings-secao`) e a faixa dela (`.custom-css-section-header`)
-- **Valores:** `empresa` · `expediente` · `permissoes` · `rodizio` · `transferencias` · `bot` · `ia-pdv` · `avaliacoes` · `chamadas` · `grupos` · `contatos-campos` · `mensagens` · `sons-notificacoes` · `carteiras` · `pdv` (só com o PDV) · `webhooks` · `pixel-meta` · `google-analytics-paginas` · `mcp` · `crm` · `armazenamento` · `seguranca` · `logs` · `sistema` (desde a WS-29.936.0; `aniversario` virou parte de `mensagens` e `2fa`, de `seguranca`); e, só para o super: `senha` · `global` · `smtp` · `google-calendar` · `ifood-plataforma` · `pix-efi` · `mercado-pago` · `stripe` · `asaas` · `paypal` · `patibill` · `pwa` · `baileys` · `ajuda` · `nome-app` · `layout-v2` · `apps-externos` · `waba` · `google-analytics` · `infra` · `desempenho`
+- **Valores:** `empresa` · `expediente` · `permissoes` · `rodizio` · `transferencias` · `bot` · `ia-pdv` · `atendente-afastado` · `avaliacoes` · `chamadas` · `grupos` · `contatos-campos` · `mensagens` · `sons-notificacoes` · `carteiras` · `pdv` (só com o PDV) · `webhooks` · `pixel-meta` · `google-analytics-paginas` · `mcp` · `crm` · `armazenamento` · `seguranca` · `logs` · `sistema` (desde a WS-29.936.0; `aniversario` virou parte de `mensagens` e `2fa`, de `seguranca`); e, só para o super: `senha` · `global` · `smtp` · `google-calendar` · `ifood-plataforma` · `pix-efi` · `mercado-pago` · `stripe` · `asaas` · `paypal` · `patibill` · `pwa` · `baileys` · `ajuda` · `nome-app` · `layout-v2` · `apps-externos` · `waba` · `google-analytics` · `infra` · `desempenho`
 
 ### `data-settings-secao`
 
@@ -3409,6 +3484,16 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 - **Onde:** a página de autorização do MCP (`.custom-css-autorizar-mcp`)
 - **Valores:** `carregando` · `pedido` (a pergunta, com Permitir e Recusar) · `erro`
 
+### `data-situacao`
+
+- **Onde:** cada afastamento da lista na janela Férias / afastamento de Usuários (`.custom-css-afastamento-item`)
+- **Valores:** `agendado` (ainda não começou) · `vigente` (valendo agora) · `encerrado` (terminou ou foi encerrado)
+
+### `data-situacao`
+
+- **Onde:** cada linha do Relatório de afastamentos (`.custom-css-afastamentos-relatorio-linha`)
+- **Valores:** `agendado` · `vigente` · `encerrado`
+
 ### `data-situacao-na-tela`
 
 - **Onde:** a situação escrita no cartão da agenda das Reservas (dentro de `.custom-css-reservas-agenda-reserva`)
@@ -3458,6 +3543,11 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 
 - **Onde:** o tamanho de cada gravação pronta na tela de Gravações (`.custom-css-gravacoes-tamanho`) e o botão Baixar da janela da gravação (`.custom-css-gravacoes-baixar`)
 - **Valores:** o tamanho do arquivo em bytes (`2684354560`...); ausente quando o armazenamento não informou
+
+### `data-tarefa`
+
+- **Onde:** cada tarefa no calendário do Meu dia (`.custom-css-meu-dia-calendario-tarefa`)
+- **Valores:** o número da tarefa
 
 ### `data-tarefa`
 
@@ -3569,6 +3659,11 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 - **Onde:** cartão do ticket, cabeçalho e ficha do contato; e a linha (e o cartão, no celular) da Pesquisar
 - **Valores:** o id. Na Pesquisar é o id do ATENDIMENTO, e não o número da linha (o protocolo)
 
+### `data-ticket-id`
+
+- **Onde:** cada atendimento no detalhe do Relatório de afastamentos (`.custom-css-afastamentos-relatorio-atendimento`)
+- **Valores:** o id do atendimento
+
 ### `data-ticket-name`
 
 - **Onde:** cartão do ticket
@@ -3663,6 +3758,11 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 
 - **Onde:** cada linha do histórico na página do acompanhamento (`.custom-css-acompanhamento-publico-linha`)
 - **Valores:** `criada` · `etapa` · `ganha` · `perdida` · `reaberta`
+
+### `data-tipo`
+
+- **Onde:** o selo de quem está de férias ou afastado, ao lado do nome em Usuários, no cabeçalho do atendimento e na coluna do Quadro (`.custom-css-selo-afastamento`)
+- **Valores:** `ferias` · `afastado` · `licenca` · `folga`
 
 ### `data-tipo-conexao`
 
@@ -3846,6 +3946,11 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 
 ### `data-visao`
 
+- **Onde:** o cartão das tarefas do Meu dia (`.custom-css-meu-dia-tarefas`), cada botão Lista | Calendário (`.custom-css-meu-dia-visao-botao`) e o calendário (`.custom-css-meu-dia-calendario`)
+- **Valores:** `lista` · `calendario` no cartão e nos botões; no calendário, `week` (a semana) · `day` (o dia)
+
+### `data-visao`
+
 - **Onde:** os botões da visão no topo do Quadro de Atendimentos
 - **Valores:** `colunas` (as colunas do quadro) · `tags` · `atendentes` (as de aguardando e uma por atendente)
 
@@ -3868,6 +3973,11 @@ Formato: um título `###` por **Atributo** (779 itens), com os campos Onde · Va
 
 - **Onde:** a etiqueta "Vista por" de uma aula da IA já vista
 - **Valores:** `sim`
+
+### `data-volta`
+
+- **Onde:** o selo de quem está de férias ou afastado (`.custom-css-selo-afastamento`)
+- **Valores:** o fim do afastamento, em data e hora ISO (quando a pessoa volta)
 
 ### `data-volume`
 

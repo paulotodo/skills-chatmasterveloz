@@ -1,4 +1,4 @@
-# Índice — Recursos (582 artigos)
+# Índice — Recursos (584 artigos)
 
 Na ordem e na hierarquia do menu do site.
 
@@ -533,6 +533,8 @@ Na ordem e na hierarquia do menu do site.
 - [Vídeos](videos.md)
 - [Atualizações](recursos/atualizacoes.md)
   - [Atualizações 12/2026](recursos/atualizacoes-2026-12.md)
+    - [Atualizações 07/12/2026](recursos/atualizacoes-2026-12-07.md)
+    - [Atualizações 06/12/2026](recursos/atualizacoes-2026-12-06.md)
     - [Atualizações 05/12/2026](recursos/atualizacoes-2026-12-05.md)
     - [Atualizações 04/12/2026](recursos/atualizacoes-2026-12-04.md)
     - [Atualizações 02/12/2026](recursos/atualizacoes-2026-12-02.md)

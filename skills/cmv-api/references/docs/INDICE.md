@@ -1,7 +1,7 @@
-# Artigos incluídos nesta skill (489)
+# Artigos incluídos nesta skill (506)
 
-- [Endpoints da API (328)](INDICE-api-endpoints.md)
-- [Índice — APIs (380 artigos)](INDICE-api.md)
+- [Endpoints da API (344)](INDICE-api-endpoints.md)
+- [Índice — APIs (397 artigos)](INDICE-api.md)
 - [API Adicionar Tags ao Ticket](api/api-adicionar-tags-ao-ticket.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-adicionar-tags-ao-ticket>
 - [Agendamentos](api/api-agendamentos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-agendamentos>
 - [API Anexar Arquivo na Tarefa](api/api-anexar-arquivo-na-tarefa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-anexar-arquivo-na-tarefa>
@@ -23,6 +23,7 @@
 - [API Atualizar Oportunidade V1](api/api-atualizar-oportunidade-v1.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-oportunidade-v1>
 - [API Atualizar Oportunidade](api/api-atualizar-oportunidade.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-oportunidade>
 - [API Atualizar os Quadros de um Usuário](api/api-atualizar-os-quadros-de-um-usuario.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-os-quadros-de-um-usuario>
+- [API Atualizar Parcela do Projeto](api/api-atualizar-parcela-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-parcela-do-projeto>
 - [API Atualizar Pedido](api/api-atualizar-pedido.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-pedido>
 - [API Atualizar Produto](api/api-atualizar-produto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-produto>
 - [API Atualizar Projeto](api/api-atualizar-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-projeto>
@@ -31,6 +32,7 @@
 - [API Atualizar Regra do Quadro](api/api-atualizar-regra-do-quadro.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-regra-do-quadro>
 - [API Atualizar Reserva de Mesa](api/api-atualizar-reserva-de-mesa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-reserva-de-mesa>
 - [API Atualizar Reserva](api/api-atualizar-reserva.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-reserva>
+- [API Atualizar Sessão do Projeto](api/api-atualizar-sessao-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-sessao-do-projeto>
 - [API Atualizar Setor](api/api-atualizar-setor.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-setor>
 - [API Atualizar Tags do Ticket](api/api-atualizar-tags-do-ticket.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-tags-do-ticket>
 - [API Atualizar Tarefa do Projeto](api/api-atualizar-tarefa-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-tarefa-do-projeto>
@@ -62,7 +64,9 @@
 - [Chat Interno](api/api-chat-interno.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-chat-interno>
 - [Conexões](api/api-conexoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-conexoes>
 - [API Conferir as Datas de uma Série de Reservas](api/api-conferir-as-datas-de-uma-serie-de-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-conferir-as-datas-de-uma-serie-de-reservas>
+- [API Conferir Conflitos da Sessão do Projeto](api/api-conferir-conflitos-da-sessao-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-conferir-conflitos-da-sessao-do-projeto>
 - [API Conferir Quem Recebe a Mensagem a Todos os Atendimentos de um Atendente](api/api-conferir-quem-recebe-a-mensagem-a-todos-os-atendimentos-de-um-atendente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-conferir-quem-recebe-a-mensagem-a-todos-os-atendimentos-de-um-atendente>
+- [API Confirmar o Número do Cliente pelo Link de Agendamento](api/api-confirmar-o-numero-do-cliente-pelo-link-de-agendamento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-confirmar-o-numero-do-cliente-pelo-link-de-agendamento>
 - [API Confirmar Pedido](api/api-confirmar-pedido.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-confirmar-pedido>
 - [API Consultar o Status dos Usuários](api/api-consultar-o-status-dos-usuarios.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-consultar-o-status-dos-usuarios>
 - [Consultório](api/api-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-consultorio>
@@ -82,6 +86,7 @@
 - [API Criar Oportunidade V1](api/api-criar-oportunidade-v1.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-oportunidade-v1>
 - [API Criar Oportunidade](api/api-criar-oportunidade.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-oportunidade>
 - [API Criar Paciente](api/api-criar-paciente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-paciente>
+- [API Criar Parcelas do Projeto](api/api-criar-parcelas-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-parcelas-do-projeto>
 - [API Criar Pedido](api/api-criar-pedido.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-pedido>
 - [API Criar Produto](api/api-criar-produto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-produto>
 - [API Criar Projeto](api/api-criar-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-projeto>
@@ -93,6 +98,7 @@
 - [API Criar Reserva](api/api-criar-reserva.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-reserva>
 - [API Criar Resposta Rápida](api/api-criar-resposta-rapida.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-resposta-rapida>
 - [API Criar Série de Reservas](api/api-criar-serie-de-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-serie-de-reservas>
+- [API Criar Sessão do Projeto](api/api-criar-sessao-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-sessao-do-projeto>
 - [API Criar Setor](api/api-criar-setor.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-setor>
 - [API Criar Tag](api/api-criar-tag.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-tag>
 - [API Criar Tarefa no Projeto](api/api-criar-tarefa-no-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-tarefa-no-projeto>
@@ -100,6 +106,7 @@
 - [API Criar Ticket](api/api-criar-ticket.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-ticket>
 - [API Criar Usuário](api/api-criar-usuario.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-usuario>
 - [CRM](api/api-crm.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-crm>
+- [API Dar Baixa na Parcela do Projeto](api/api-dar-baixa-na-parcela-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-dar-baixa-na-parcela-do-projeto>
 - [API Deletar Agendamento](api/api-deletar-agendamento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-agendamento>
 - [API Deletar Anexo da Tarefa](api/api-deletar-anexo-da-tarefa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-anexo-da-tarefa>
 - [API Deletar Coluna do Projeto](api/api-deletar-coluna-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-coluna-do-projeto>
@@ -107,11 +114,13 @@
 - [API Deletar Endereço do Cliente](api/api-deletar-endereco-do-cliente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-endereco-do-cliente>
 - [API Deletar Oportunidade V1](api/api-deletar-oportunidade-v1.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-oportunidade-v1>
 - [API Deletar Oportunidade](api/api-deletar-oportunidade.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-oportunidade>
+- [API Deletar Parcela do Projeto](api/api-deletar-parcela-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-parcela-do-projeto>
 - [API Deletar Produto](api/api-deletar-produto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-produto>
 - [API Deletar Projeto](api/api-deletar-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-projeto>
 - [API Deletar Publicação do Instagram](api/api-deletar-publicacao-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-publicacao-do-instagram>
 - [API Deletar Quadro](api/api-deletar-quadro.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-quadro>
 - [API Deletar Regra do Quadro](api/api-deletar-regra-do-quadro.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-regra-do-quadro>
+- [API Deletar Sessão do Projeto](api/api-deletar-sessao-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-sessao-do-projeto>
 - [API Deletar Tag](api/api-deletar-tag.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-tag>
 - [API Deletar Tarefa](api/api-deletar-tarefa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-tarefa>
 - [API Deletar TODOS os Contatos](api/api-deletar-todos-os-contatos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-deletar-todos-os-contatos>
@@ -146,6 +155,7 @@
 - [API Enviar Mensagem a Todos os Atendimentos de um Atendente](api/api-enviar-mensagem-a-todos-os-atendimentos-de-um-atendente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-mensagem-a-todos-os-atendimentos-de-um-atendente>
 - [API Enviar Mensagem no Chat Interno](api/api-enviar-mensagem-no-chat-interno.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-mensagem-no-chat-interno>
 - [API Enviar Mídia para Publicação do Instagram](api/api-enviar-midia-para-publicacao-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-midia-para-publicacao-do-instagram>
+- [API Enviar o Código de Confirmação pelo Link de Agendamento](api/api-enviar-o-codigo-de-confirmacao-pelo-link-de-agendamento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-o-codigo-de-confirmacao-pelo-link-de-agendamento>
 - [API Enviar Status de Imagem](api/api-enviar-status-de-imagem.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-status-de-imagem>
 - [API Enviar Status de Texto](api/api-enviar-status-de-texto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-status-de-texto>
 - [API Enviar Status de Vídeo](api/api-enviar-status-de-video.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-status-de-video>
@@ -167,6 +177,7 @@
 - [Fluxos](api/api-fluxos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-fluxos>
 - [API Gerar Legenda do Instagram com IA](api/api-gerar-legenda-do-instagram-com-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-gerar-legenda-do-instagram-com-ia>
 - [API Gerar Link de Login Automático](api/api-gerar-link-de-login-automatico.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-gerar-link-de-login-automatico>
+- [API Gerar Link de Pagamento da Parcela do Projeto](api/api-gerar-link-de-pagamento-da-parcela-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-gerar-link-de-pagamento-da-parcela-do-projeto>
 - [Gravações](api/api-gravacoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-gravacoes>
 - [API Gravando….](api/api-gravando-pro.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-gravando-pro>
 - [API Gravando…](api/api-gravando.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-gravando>
@@ -176,6 +187,7 @@
 - [API Importar Sessão](api/api-importar-sessao.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-importar-sessao>
 - [API Iniciar um Fluxo do FlowBuilder Nativo](api/api-iniciar-um-fluxo-do-flowbuilder.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-iniciar-um-fluxo-do-flowbuilder>
 - [API Iniciar um Fluxo do Typebot](api/api-iniciar-um-fluxo-do-typebot.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-iniciar-um-fluxo-do-typebot>
+- [API Inserir Mensagem no Histórico do Ticket](api/api-inserir-mensagem-no-historico-do-ticket.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-inserir-mensagem-no-historico-do-ticket>
 - [API Instagram Botão Quick Reply](api/api-instagram-botao-quick-reply.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-instagram-botao-quick-reply>
 - [API Instagram Enviar Áudio por URL](api/api-instagram-enviar-audio-por-url.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-instagram-enviar-audio-por-url>
 - [API Instagram Enviar Documento por URL](api/api-instagram-enviar-documento-por-url.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-instagram-enviar-documento-por-url>
@@ -187,6 +199,7 @@
 - [API Janela de Atendimento](api/api-janela-de-atendimento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-janela-de-atendimento>
 - [API Lançar Movimentação no Estoque](api/api-lancar-movimentacao-no-estoque.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-lancar-movimentacao-no-estoque>
 - [API Ligar Paciente a um Contato](api/api-ligar-paciente-a-um-contato.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-ligar-paciente-a-um-contato>
+- [Links de Agendamento](api/api-links-de-agendamento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-links-de-agendamento>
 - [API Listar Agendamentos](api/api-listar-agendamentos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-agendamentos>
 - [API Listar Anexos da Tarefa](api/api-listar-anexos-da-tarefa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-anexos-da-tarefa>
 - [API Listar Atendimentos do Quadro](api/api-listar-atendimentos-do-quadro.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-atendimentos-do-quadro>
@@ -230,6 +243,7 @@
 - [API Listar Oportunidades](api/api-listar-oportunidades.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-oportunidades>
 - [API Listar Origens de Venda](api/api-listar-origens-de-venda.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-origens-de-venda>
 - [API Listar Pacotes das Reservas](api/api-listar-pacotes-das-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-pacotes-das-reservas>
+- [API Listar Parcelas do Projeto](api/api-listar-parcelas-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-parcelas-do-projeto>
 - [API Listar Pedidos](api/api-listar-pedidos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-pedidos>
 - [API Listar Produtos](api/api-listar-produtos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-produtos>
 - [API Listar Profissionais do Consultório](api/api-listar-profissionais-do-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-profissionais-do-consultorio>
@@ -246,6 +260,7 @@
 - [API Listar Rodízios](api/api-listar-rodizios.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-rodizios>
 - [API Listar Salas do Consultório](api/api-listar-salas-do-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-salas-do-consultorio>
 - [API Listar Serviços do Consultório](api/api-listar-servicos-do-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-servicos-do-consultorio>
+- [API Listar Sessões do Projeto](api/api-listar-sessoes-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-sessoes-do-projeto>
 - [API Listar Setores da Empresa](api/api-listar-setores-da-empresa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-setores-da-empresa>
 - [API Listar Setores de Produção](api/api-listar-setores-de-producao.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-setores-de-producao>
 - [API Listar Situações dos Projetos](api/api-listar-situacoes-dos-projetos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-situacoes-dos-projetos>
@@ -263,6 +278,7 @@
 - [API Marcar Pedido como Pronto](api/api-marcar-pedido-como-pronto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-marcar-pedido-como-pronto>
 - [API Marcar Pedido como Saiu para Entrega](api/api-marcar-pedido-como-saiu-para-entrega.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-marcar-pedido-como-saiu-para-entrega>
 - [API Marcar Pedido em Preparo](api/api-marcar-pedido-em-preparo.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-marcar-pedido-em-preparo>
+- [API Marcar um Horário pelo Link de Agendamento](api/api-marcar-um-horario-pelo-link-de-agendamento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-marcar-um-horario-pelo-link-de-agendamento>
 - [API Mensagem de Lista](api/api-mensagem-de-lista-pro.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-mensagem-de-lista-pro>
 - [API Mensagem de Lista](api/api-mensagem-de-lista.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-mensagem-de-lista>
 - [API Mensagem de Texto via LID](api/api-mensagem-de-texto-via-lid.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-mensagem-de-texto-via-lid>
@@ -288,6 +304,7 @@
 - [API Obter o Resumo do Cliente no PDV](api/api-obter-o-resumo-do-cliente-no-pdv.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-o-resumo-do-cliente-no-pdv>
 - [API Obter o Saldo de Pacotes do Cliente](api/api-obter-o-saldo-de-pacotes-do-cliente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-o-saldo-de-pacotes-do-cliente>
 - [API Obter o Status de uma Tarefa](api/api-obter-o-status-de-uma-tarefa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-o-status-de-uma-tarefa>
+- [API Obter os Horários Livres de um Link de Agendamento](api/api-obter-os-horarios-livres-de-um-link-de-agendamento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-os-horarios-livres-de-um-link-de-agendamento>
 - [API Obter os Quadros de um Usuário](api/api-obter-os-quadros-de-um-usuario.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-os-quadros-de-um-usuario>
 - [API Obter QR Code](api/api-obter-qr-code.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-qr-code>
 - [API Obter Relatório do PDV](api/api-obter-relatorio-do-pdv.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-relatorio-do-pdv>

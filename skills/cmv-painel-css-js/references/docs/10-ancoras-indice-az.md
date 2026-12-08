@@ -1,6 +1,6 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.388.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.406.0 -->
 
-# Âncoras específicas, de A a Z (3891)
+# Âncoras específicas, de A a Z (3977)
 
 Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada área contém está em `09-ancoras-por-area.md`.
 
@@ -17,6 +17,16 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-acompanhamento-publico-passo` — áreas: `AcompanhamentoPublico`
 - `.custom-css-acompanhamento-publico-situacao` — áreas: `AcompanhamentoPublico`
 - `.custom-css-acompanhamento-publico-topo` — áreas: `AcompanhamentoPublico`
+- `.custom-css-afastamento-form` — áreas: `AfastamentoModal`
+- `.custom-css-afastamento-item` — áreas: `AfastamentoModal`
+- `.custom-css-afastamento-lista` — áreas: `AfastamentoModal`
+- `.custom-css-afastamento-transferir` — áreas: `AfastamentoModal`
+- `.custom-css-afastamentos-relatorio-atendimento` — áreas: `AfastamentosRelatorioModal`
+- `.custom-css-afastamentos-relatorio-detalhe` — áreas: `AfastamentosRelatorioModal`
+- `.custom-css-afastamentos-relatorio-filtros` — áreas: `AfastamentosRelatorioModal`
+- `.custom-css-afastamentos-relatorio-linha` — áreas: `AfastamentosRelatorioModal`
+- `.custom-css-afastamentos-relatorio-tabela` — áreas: `AfastamentosRelatorioModal`
+- `.custom-css-afastamentos-relatorio-total` — áreas: `AfastamentosRelatorioModal`
 - `.custom-css-agenda-dia-da-semana` — áreas: `Schedules`
 - `.custom-css-agenda-dia-numero` — áreas: `Schedules`
 - `.custom-css-agenda-dia` — áreas: `Schedules`
@@ -152,6 +162,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-atendimentos-vazio` — áreas: `Atendimentos`
 - `.custom-css-atendimentos-venda-perdida` — áreas: `Atendimentos`
 - `.custom-css-atividade-descricao` — áreas: `AtividadesDaOportunidade`
+- `.custom-css-atividade-edicao-rapida` — áreas: `AtividadesDaOportunidade`
 - `.custom-css-atividade-link` — áreas: `AtividadesDaOportunidade`
 - `.custom-css-atividade-mcp-abas` — áreas: `AtividadeDoMcp`
 - `.custom-css-atividade-mcp-aprovacao` — áreas: `AtividadeDoMcp`
@@ -164,6 +175,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-atividade-mcp-texto` — áreas: `AtividadeDoMcp`
 - `.custom-css-atividade-mcp-vazio` — áreas: `AtividadeDoMcp`
 - `.custom-css-atividade-prazo` — áreas: `AtividadesDaOportunidade`
+- `.custom-css-atividade-titulo` — áreas: `AtividadesDaOportunidade`
 - `.custom-css-atividade` — áreas: `AtividadesDaOportunidade`
 - `.custom-css-atividades-agenda` — áreas: `AtividadesDaOportunidade`
 - `.custom-css-atividades-cancelar` — áreas: `AtividadesDaOportunidade`
@@ -255,12 +267,16 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-blacklist-busca` — áreas: `Blacklist`
 - `.custom-css-blacklist-evento` — áreas: `Blacklist`
 - `.custom-css-blacklist-filtro-situacao` — áreas: `Blacklist`
+- `.custom-css-blacklist-filtro-tipo` — áreas: `Blacklist`
 - `.custom-css-blacklist-historico-conexoes` — áreas: `Blacklist`
 - `.custom-css-blacklist-historico-mensagens` — áreas: `Blacklist`
 - `.custom-css-blacklist-historico-tentativas` — áreas: `Blacklist`
 - `.custom-css-blacklist-importacao-erro` — áreas: `Blacklist`
 - `.custom-css-blacklist-importacao-resumo` — áreas: `Blacklist`
+- `.custom-css-blacklist-importar-tipo` — áreas: `Blacklist`
 - `.custom-css-blacklist-importar` — áreas: `Blacklist`
+- `.custom-css-blacklist-item` — áreas: `BlacklistModal`
+- `.custom-css-blacklist-itens` — áreas: `BlacklistModal`
 - `.custom-css-blacklist-linha` — áreas: `Blacklist`
 - `.custom-css-blacklist-modelo` — áreas: `Blacklist`
 - `.custom-css-blacklist-motivo` — áreas: `BlacklistModal`
@@ -271,9 +287,12 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-blacklist-observacoes` — áreas: `BlacklistModal`
 - `.custom-css-blacklist-sem-acesso` — áreas: `Blacklist`
 - `.custom-css-blacklist-situacao` — áreas: `Blacklist`
+- `.custom-css-blacklist-subtitulo-tipos` — áreas: `Blacklist`
 - `.custom-css-blacklist-tabela` — áreas: `Blacklist`
 - `.custom-css-blacklist-tentativa` — áreas: `Blacklist`
 - `.custom-css-blacklist-tentativas` — áreas: `Blacklist`
+- `.custom-css-blacklist-tipo-do-bloqueio` — áreas: `Blacklist`
+- `.custom-css-blacklist-tipo` — áreas: `BlacklistModal`
 - `.custom-css-blacklist-total-bloqueados` — áreas: `Blacklist`
 - `.custom-css-blacklist-total-mensagens` — áreas: `Blacklist`
 - `.custom-css-blacklist-total-tentativas` — áreas: `Blacklist`
@@ -291,6 +310,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-btn-notas-mais` — áreas: `NotasInternasDoTicket`
 - `.custom-css-btn-open-form` — áreas: `Annoucements`, `Campaigns`, `ContactListItems`, `Contacts`, `FlowBuilder`, `FlowCategories`, `GroupManagement`, `Products`, `Prompts`, `QueueCategories`, `Queues`, `QuickMessages`, `Ratings`, `Schedules`, `ShortLinks`, `Tags`, `Users`, `Webhook`
 - `.custom-css-btn-refresh` — áreas: `RemarketingLogs`
+- `.custom-css-btn-relatorio-afastamentos` — áreas: `Users`
 - `.custom-css-btn-ver-notas-internas` — áreas: `NotasInternasDoTicket`
 - `.custom-css-busca-contato-nome` — áreas: `OpcaoDoContatoComTags`
 - `.custom-css-busca-contato-opcao` — áreas: `OpcaoDoContatoComTags`
@@ -319,6 +339,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-button-answer-from-ia-use` — áreas: `AnswerFromIABar`
 - `.custom-css-button` — áreas: `AnswerFromIABar`, `AnswerFromIASettings`, `PontosDeIAManager`, `TicketsKanban`
 - `.custom-css-caixa-recebido-online` — áreas: `Caixa`
+- `.custom-css-campanha-envio-ignorado` — áreas: `CampaignReport`
 - `.custom-css-campo-com-mencao-lista` — áreas: `CampoComMencao`
 - `.custom-css-campo-com-mencao` — áreas: `CampoComMencao`
 - `.custom-css-campo-do-projeto-sim` — áreas: `CamposDoProjeto`
@@ -569,6 +590,8 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-conexao-rcs-credencial-nao-conferida` — áreas: `Connections`
 - `.custom-css-conexao-url-api-valor` — áreas: `ApiUrlHint`
 - `.custom-css-conexao-url-api` — áreas: `ApiUrlHint`
+- `.custom-css-conflito-de-agenda-item` — áreas: `AvisoDeConflitoDeAgenda`
+- `.custom-css-conflito-de-agenda-motivos` — áreas: `AvisoDeConflitoDeAgenda`
 - `.custom-css-connection-acoes` — áreas: `Connections`
 - `.custom-css-connection-badge` — áreas: `MetaAccountStatusBanner`
 - `.custom-css-connection-canal` — áreas: `Connections`
@@ -1299,6 +1322,11 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-flow-agente-ia-secao` — áreas: `FlowBuilderAgenteIaModal`
 - `.custom-css-flow-agente-ia-variavel` — áreas: `FlowBuilderAgenteIaModal`
 - `.custom-css-flow-barra` — áreas: `FlowBuilderConfig`
+- `.custom-css-flow-blacklist-acao` — áreas: `FlowBuilderBlacklistModal`
+- `.custom-css-flow-blacklist-aviso-total` — áreas: `FlowBuilderBlacklistModal`
+- `.custom-css-flow-blacklist-item` — áreas: `FlowBuilderBlacklistModal`
+- `.custom-css-flow-blacklist-itens` — áreas: `FlowBuilderBlacklistModal`
+- `.custom-css-flow-blacklist-tipo` — áreas: `FlowBuilderBlacklistModal`
 - `.custom-css-flow-btn-novo` — áreas: `FlowBuilderConfig`
 - `.custom-css-flow-busca-campo` — áreas: `FlowBuilderConfig`
 - `.custom-css-flow-busca-resultado` — áreas: `FlowBuilderConfig`
@@ -1353,6 +1381,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-flow-node-audio` — áreas: `FlowBuilderConfig`
 - `.custom-css-flow-node-avaliacao` — áreas: `FlowBuilderConfig`
 - `.custom-css-flow-node-away` — áreas: `FlowBuilderConfig`
+- `.custom-css-flow-node-blacklist` — áreas: `FlowBuilderConfig`
 - `.custom-css-flow-node-button` — áreas: `FlowBuilderConfig`
 - `.custom-css-flow-node-cabecalho` — áreas: `FlowBuilderConfig`
 - `.custom-css-flow-node-carousel` — áreas: `FlowBuilderConfig`
@@ -1411,6 +1440,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-flow-node-wbh` — áreas: `FlowBuilderConfig`
 - `.custom-css-flow-node-webview` — áreas: `FlowBuilderConfig`
 - `.custom-css-flow-node` — áreas: `FlowBuilderConfig`
+- `.custom-css-flow-opcoes` — áreas: `FlowBuilderConfig`
 - `.custom-css-flow-painel-direito` — áreas: `FlowBuilderConfig`
 - `.custom-css-flow-painel-esquerdo` — áreas: `FlowBuilderConfig`
 - `.custom-css-flow-palco` — áreas: `FlowBuilderConfig`
@@ -1832,6 +1862,9 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-live-convidados-tirar` — áreas: `ConvidadosDaLive`
 - `.custom-css-live-convidados` — áreas: `VideoDaLive`
 - `.custom-css-live-copiar` — áreas: `Lives`
+- `.custom-css-live-estudio-aba` — áreas: `LiveEstudio`
+- `.custom-css-live-estudio-abas` — áreas: `LiveEstudio`
+- `.custom-css-live-estudio-aviso-da-gravacao` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-barra-comecar` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-barra-encerrar` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-barra-numeros` — áreas: `LiveEstudio`
@@ -1843,45 +1876,62 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-live-estudio-convidados` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-dispositivos` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-editar` — áreas: `LiveEstudio`
+- `.custom-css-live-estudio-efeitos` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-encerrar` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-fixada` — áreas: `LiveEstudio`
+- `.custom-css-live-estudio-gravando` — áreas: `LiveEstudio`
+- `.custom-css-live-estudio-gravar` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-mensagem` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-mensagens` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-menu-dispositivos` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-moderacao` — áreas: `LiveEstudio`
+- `.custom-css-live-estudio-modo-de-teste` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-novas` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-numeros` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-palco` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-pausa-aviso` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-pausa` — áreas: `LiveEstudio`
+- `.custom-css-live-estudio-reabrir-painel` — áreas: `LiveEstudio`
+- `.custom-css-live-estudio-reabrir-topo` — áreas: `LiveEstudio`
+- `.custom-css-live-estudio-reabrir` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-reconectando` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-remover-todos` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-retransmissao` — áreas: `LiveEstudio`
+- `.custom-css-live-estudio-rolagem` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-situacao` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-sobreposicao` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-tela-aberta` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-tela-aviso` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-tela` — áreas: `LiveEstudio`
 - `.custom-css-live-estudio-vendas` — áreas: `LiveEstudio`
+- `.custom-css-live-modal-aba` — áreas: `LiveModal`
+- `.custom-css-live-modal-abas` — áreas: `LiveModal`
 - `.custom-css-live-modal-adicionar-comando` — áreas: `LiveModal`
 - `.custom-css-live-modal-adicionar-oferta` — áreas: `LiveModal`
 - `.custom-css-live-modal-botao` — áreas: `LiveModal`
 - `.custom-css-live-modal-comando` — áreas: `LiveModal`
 - `.custom-css-live-modal-confirmar-telefone` — áreas: `LiveModal`
 - `.custom-css-live-modal-faltas` — áreas: `LiveModal`
+- `.custom-css-live-modal-gravacao-formato` — áreas: `LiveModal`
+- `.custom-css-live-modal-gravacao-imagem` — áreas: `LiveModal`
+- `.custom-css-live-modal-gravacao` — áreas: `LiveModal`
 - `.custom-css-live-modal-modelo` — áreas: `LiveModal`
 - `.custom-css-live-modal-moderacao` — áreas: `LiveModal`
 - `.custom-css-live-modal-moderadores` — áreas: `LiveModal`
+- `.custom-css-live-modal-numeros-de-teste` — áreas: `LiveModal`
 - `.custom-css-live-modal-oferta` — áreas: `LiveModal`
+- `.custom-css-live-modal-painel` — áreas: `LiveModal`
 - `.custom-css-live-modal-patrocinador` — áreas: `VideoDaLive`
 - `.custom-css-live-modal-patrocinadores` — áreas: `VideoDaLive`
 - `.custom-css-live-modal-reacao` — áreas: `VideoDaLive`
 - `.custom-css-live-modal-reacoes` — áreas: `VideoDaLive`
+- `.custom-css-live-modal-reprise-ate` — áreas: `LiveModal`
 - `.custom-css-live-modal-salvar` — áreas: `LiveModal`
 - `.custom-css-live-modal-segundo-botao` — áreas: `LiveModal`
 - `.custom-css-live-modal-sobreposicao` — áreas: `VideoDaLive`
 - `.custom-css-live-modal-sugestao` — áreas: `LiveModal`
 - `.custom-css-live-modal-tela-de-pausa` — áreas: `VideoDaLive`
+- `.custom-css-live-modal-teste` — áreas: `LiveModal`
 - `.custom-css-live-modal-vendas` — áreas: `LiveModal`
 - `.custom-css-live-modal-video-linha` — áreas: `VideoDaLive`
 - `.custom-css-live-modal-video` — áreas: `VideoDaLive`
@@ -1903,6 +1953,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-live-moderacao-vendas` — áreas: `LiveModeracao`
 - `.custom-css-live-moderacao` — áreas: `ModeracaoDaLive`
 - `.custom-css-live-moderar` — áreas: `Lives`
+- `.custom-css-live-modo-de-teste` — áreas: `Lives`
 - `.custom-css-live-palco-controles` — áreas: `LivePalco`
 - `.custom-css-live-palco-entrada` — áreas: `LivePalco`
 - `.custom-css-live-palco-erro` — áreas: `LivePalco`
@@ -1961,9 +2012,19 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-live-publica-reacao` — áreas: `LivePublica`
 - `.custom-css-live-publica-reacoes` — áreas: `LivePublica`
 - `.custom-css-live-publica-reenviar-codigo` — áreas: `LivePublica`
+- `.custom-css-live-publica-reprise-video` — áreas: `LivePublica`
+- `.custom-css-live-publica-reprise` — áreas: `LivePublica`
+- `.custom-css-live-publica-selo-reprise` — áreas: `LivePublica`
 - `.custom-css-live-publica-selo` — áreas: `LivePublica`
 - `.custom-css-live-publica-titulo` — áreas: `LivePublica`
 - `.custom-css-live-publica` — áreas: `LivePublica`
+- `.custom-css-live-publico-campanha` — áreas: `PublicoDaLive`
+- `.custom-css-live-publico-recorte` — áreas: `PublicoDaLive`
+- `.custom-css-live-publico-tag-aplicar` — áreas: `PublicoDaLive`
+- `.custom-css-live-publico-tag-modal` — áreas: `PublicoDaLive`
+- `.custom-css-live-publico-tag` — áreas: `PublicoDaLive`
+- `.custom-css-live-publico` — áreas: `PublicoDaLive`
+- `.custom-css-live-reabrir` — áreas: `Lives`
 - `.custom-css-live-reacao-imagem` — áreas: `VideoDaLive`
 - `.custom-css-live-reacao-voando` — áreas: `LiveEstudio`
 - `.custom-css-live-retransmissao-adicionar` — áreas: `RetransmissaoDaLive`
@@ -2157,6 +2218,10 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-meu-dia-atalho` — áreas: `MeuDia`
 - `.custom-css-meu-dia-atalhos` — áreas: `MeuDia`
 - `.custom-css-meu-dia-atualizar` — áreas: `MeuDia`
+- `.custom-css-meu-dia-calendario-atrasadas` — áreas: `CalendarioDoMeuDia`
+- `.custom-css-meu-dia-calendario-incompleto` — áreas: `CalendarioDoMeuDia`
+- `.custom-css-meu-dia-calendario-tarefa` — áreas: `CalendarioDoMeuDia`
+- `.custom-css-meu-dia-calendario` — áreas: `CalendarioDoMeuDia`
 - `.custom-css-meu-dia-da-equipe` — áreas: `MeuDia`
 - `.custom-css-meu-dia-mencao` — áreas: `MeuDia`
 - `.custom-css-meu-dia-mencoes` — áreas: `MeuDia`
@@ -2176,6 +2241,8 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-meu-dia-vazio` — áreas: `MeuDia`
 - `.custom-css-meu-dia-ver-dia-de` — áreas: `MeuDia`
 - `.custom-css-meu-dia-ver-todas` — áreas: `MeuDia`
+- `.custom-css-meu-dia-visao-botao` — áreas: `MeuDia`
+- `.custom-css-meu-dia-visao` — áreas: `MeuDia`
 - `.custom-css-meus-numeros-comparacao` — áreas: `MeusNumeros`
 - `.custom-css-meus-numeros-numero` — áreas: `MeusNumeros`
 - `.custom-css-migrar-escolha-titulo` — áreas: `MigrateTicketsModal`
@@ -2719,6 +2786,12 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-propostas-table` — áreas: `Propostas`
 - `.custom-css-provedor-de-email` — áreas: `ProvedoresDeEmailSection`
 - `.custom-css-provedores-de-email` — áreas: `ProvedoresDeEmailSection`
+- `.custom-css-quadro-acao-em-massa-pulados` — áreas: `AcoesEmMassaDoQuadro`
+- `.custom-css-quadro-acao-em-massa-resumo` — áreas: `AcoesEmMassaDoQuadro`
+- `.custom-css-quadro-acoes-em-massa-botao` — áreas: `AcoesEmMassaDoQuadro`
+- `.custom-css-quadro-acoes-em-massa-limpar` — áreas: `AcoesEmMassaDoQuadro`
+- `.custom-css-quadro-acoes-em-massa-quantos` — áreas: `AcoesEmMassaDoQuadro`
+- `.custom-css-quadro-acoes-em-massa` — áreas: `AcoesEmMassaDoQuadro`
 - `.custom-css-quadro-acoes` — áreas: `TicketsKanban`
 - `.custom-css-quadro-barra` — áreas: `TicketsKanban`
 - `.custom-css-quadro-btn-config` — áreas: `TicketsKanban`
@@ -2728,6 +2801,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-quadro-btn-ordem` — áreas: `TicketsKanban`
 - `.custom-css-quadro-btn-pausa` — áreas: `TicketsKanban`
 - `.custom-css-quadro-btn-regras` — áreas: `TicketsKanban`
+- `.custom-css-quadro-btn-selecionar` — áreas: `TicketsKanban`
 - `.custom-css-quadro-btn-sem-resposta` — áreas: `TicketsKanban`
 - `.custom-css-quadro-btn-so-os-meus` — áreas: `TicketsKanban`
 - `.custom-css-quadro-busca-limpar` — áreas: `TicketsKanban`
@@ -2740,6 +2814,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-quadro-card-pilulas` — áreas: `TicketsKanban`
 - `.custom-css-quadro-card-previa` — áreas: `TicketsKanban`
 - `.custom-css-quadro-card-regra` — áreas: `TicketsKanban`
+- `.custom-css-quadro-card-selecao` — áreas: `TicketsKanban`
 - `.custom-css-quadro-card` — áreas: `TicketsKanban`
 - `.custom-css-quadro-coluna-atendente` — áreas: `TicketsKanban`
 - `.custom-css-quadro-coluna-avatar` — áreas: `TicketsKanban`
@@ -2748,6 +2823,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-quadro-coluna-cor` — áreas: `TicketsKanban`
 - `.custom-css-quadro-coluna-corpo` — áreas: `TicketsKanban`
 - `.custom-css-quadro-coluna-regra` — áreas: `TicketsKanban`
+- `.custom-css-quadro-coluna-selecao` — áreas: `TicketsKanban`
 - `.custom-css-quadro-coluna-titulo` — áreas: `TicketsKanban`
 - `.custom-css-quadro-coluna-vazia` — áreas: `TicketsKanban`
 - `.custom-css-quadro-coluna` — áreas: `TicketsKanban`
@@ -3305,6 +3381,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-salas-livres-nova` — áreas: `Salas`
 - `.custom-css-salas-livres-videos` — áreas: `Salas`
 - `.custom-css-salas-livres` — áreas: `Salas`
+- `.custom-css-schedule-aviso-blacklist` — áreas: `ScheduleModal`
 - `.custom-css-schedules-desligado` — áreas: `SchedulesForm`
 - `.custom-css-section-header-icone` — áreas: `NewTicketModal`, `NewTicketModalTicket`, `NewTicketModalTicketOfficial`, `Settings`, `TranslationManager`
 - `.custom-css-section-header-subtitulo` — áreas: `TranslationManager`, `WABATemplates`
@@ -3316,6 +3393,8 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-seletor-periodo-grupo` — áreas: `SeletorDePeriodo`
 - `.custom-css-seletor-periodo-tipo` — áreas: `SeletorDePeriodo`
 - `.custom-css-seletor-periodo` — áreas: `SeletorDePeriodo`
+- `.custom-css-selo-afastamento` — áreas: `SeloDoAfastamento`
+- `.custom-css-selo-blacklist` — áreas: `SeloDaBlacklist`
 - `.custom-css-send-limit-breakdown` — áreas: `LimitadorDeEnvioModal`
 - `.custom-css-servicos-abas` — áreas: `Servicos`
 - `.custom-css-servicos-adicionar-peca` — áreas: `Servicos`
@@ -3526,6 +3605,10 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-settings-abas-topo` — áreas: `Settings`
 - `.custom-css-settings-abas` — áreas: `Settings`
 - `.custom-css-settings-acoes-do-ticket` — áreas: `Settings`
+- `.custom-css-settings-atendente-afastado-acao` — áreas: `Settings`
+- `.custom-css-settings-atendente-afastado-liga` — áreas: `Settings`
+- `.custom-css-settings-atendente-afastado-salvar` — áreas: `Settings`
+- `.custom-css-settings-atendente-afastado` — áreas: `Settings`
 - `.custom-css-settings-busca-destaque` — áreas: `Settings`
 - `.custom-css-settings-busca-nenhum` — áreas: `Settings`
 - `.custom-css-settings-busca-resultado` — áreas: `Settings`
@@ -3541,6 +3624,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-settings-expediente-status-automatico` — áreas: `Settings`
 - `.custom-css-settings-indice-da-aba` — áreas: `Settings`
 - `.custom-css-settings-indice-item` — áreas: `Settings`
+- `.custom-css-settings-intervalo-entre-compromissos` — áreas: `Settings`
 - `.custom-css-settings-login-automatico-copiar-chave` — áreas: `Settings`
 - `.custom-css-settings-login-automatico-link-fixo` — áreas: `Settings`
 - `.custom-css-settings-login-automatico-trocar-chave` — áreas: `Settings`
@@ -3573,6 +3657,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-settings-webhook-da-blacklist` — áreas: `Settings`
 - `.custom-css-settings-webhook-da-live` — áreas: `Settings`
 - `.custom-css-settings-webhook-das-salas` — áreas: `Settings`
+- `.custom-css-settings-webhook-do-afastamento` — áreas: `Settings`
 - `.custom-css-settings-webhook-do-mcp` — áreas: `Settings`
 - `.custom-css-short-link-aviso` — áreas: `ShortLinkModal`
 - `.custom-css-short-link-info` — áreas: `ShortLinkModal`
@@ -3751,6 +3836,7 @@ Uma linha por classe, com as áreas (componentes) onde ela aparece. O que cada �
 - `.custom-css-transfer-ticket-sem-setor` — áreas: `TransferTicketModalCustom`
 - `.custom-css-user-aviso-da-avaliacao-ia` — áreas: `UserModal`
 - `.custom-css-user-btn-acessos` — áreas: `Users`
+- `.custom-css-user-btn-afastamento` — áreas: `Users`
 - `.custom-css-user-btn-presenca` — áreas: `PresencaDoUsuarioMenu`
 - `.custom-css-user-busca-da-resposta-rapida` — áreas: `UserModal`
 - `.custom-css-user-limite-de-atendimentos` — áreas: `UserModal`

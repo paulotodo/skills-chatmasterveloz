@@ -1,9 +1,13 @@
-# Endpoints da API (328)
+# Endpoints da API (344)
 
 Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos da categoria APIs que não estão aqui são conceituais (webhooks, autenticação, exemplos).
 
 | Método | Endpoint | Artigo |
 |---|---|---|
+| GET | `https://api2.chatmasterveloz.com/api/agendar-publico/{codigoDoLink}` | [API Obter os Horários Livres de um Link de Agendamento](api/api-obter-os-horarios-livres-de-um-link-de-agendamento.md) |
+| POST | `https://api2.chatmasterveloz.com/api/agendar-publico/{codigoDoLink}` | [API Marcar um Horário pelo Link de Agendamento](api/api-marcar-um-horario-pelo-link-de-agendamento.md) |
+| POST | `https://api2.chatmasterveloz.com/api/agendar-publico/{codigoDoLink}/codigo` | [API Enviar o Código de Confirmação pelo Link de Agendamento](api/api-enviar-o-codigo-de-confirmacao-pelo-link-de-agendamento.md) |
+| POST | `https://api2.chatmasterveloz.com/api/agendar-publico/{codigoDoLink}/confirmar` | [API Confirmar o Número do Cliente pelo Link de Agendamento](api/api-confirmar-o-numero-do-cliente-pelo-link-de-agendamento.md) |
 | GET | `https://api2.chatmasterveloz.com/api/anuncios/leads?anuncioId={anuncioId}&dataInicio={dataInicio}&dataFim={dataFim}` | [API Listar Leads por Anúncio](api/api-listar-leads-por-anuncio.md) |
 | GET | `https://api2.chatmasterveloz.com/api/anuncios?dataInicio={dataInicio}&dataFim={dataFim}` | [API Relatório de Anúncios](api/api-relatorio-de-anuncios.md) |
 | GET | `https://api2.chatmasterveloz.com/api/blacklist` | [API Listar Números da Blacklist](api/api-listar-numeros-da-blacklist.md) |
@@ -217,6 +221,17 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 | POST | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/etapas` | [API Criar Coluna do Projeto](api/api-criar-coluna-do-projeto.md) |
 | DELETE | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/etapas/{etapaId}` | [API Deletar Coluna do Projeto](api/api-deletar-coluna-do-projeto.md) |
 | PUT | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/etapas/{etapaId}` | [API Atualizar Coluna do Projeto](api/api-atualizar-coluna-do-projeto.md) |
+| GET | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/parcelas` | [API Listar Parcelas do Projeto](api/api-listar-parcelas-do-projeto.md) |
+| POST | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/parcelas` | [API Criar Parcelas do Projeto](api/api-criar-parcelas-do-projeto.md) |
+| DELETE | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/parcelas/{parcelaId}` | [API Deletar Parcela do Projeto](api/api-deletar-parcela-do-projeto.md) |
+| PUT | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/parcelas/{parcelaId}` | [API Atualizar Parcela do Projeto](api/api-atualizar-parcela-do-projeto.md) |
+| POST | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/parcelas/{parcelaId}/link` | [API Gerar Link de Pagamento da Parcela do Projeto](api/api-gerar-link-de-pagamento-da-parcela-do-projeto.md) |
+| POST | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/parcelas/{parcelaId}/pagar` | [API Dar Baixa na Parcela do Projeto](api/api-dar-baixa-na-parcela-do-projeto.md) |
+| GET | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/sessoes` | [API Listar Sessões do Projeto](api/api-listar-sessoes-do-projeto.md) |
+| POST | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/sessoes` | [API Criar Sessão do Projeto](api/api-criar-sessao-do-projeto.md) |
+| POST | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/sessoes/conflitos` | [API Conferir Conflitos da Sessão do Projeto](api/api-conferir-conflitos-da-sessao-do-projeto.md) |
+| DELETE | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/sessoes/{sessaoId}` | [API Deletar Sessão do Projeto](api/api-deletar-sessao-do-projeto.md) |
+| PUT | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/sessoes/{sessaoId}` | [API Atualizar Sessão do Projeto](api/api-atualizar-sessao-do-projeto.md) |
 | POST | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/tarefas` | [API Criar Tarefa no Projeto](api/api-criar-tarefa-no-projeto.md) |
 | PUT | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/tarefas/{tarefaId}` | [API Atualizar Tarefa do Projeto](api/api-atualizar-tarefa-do-projeto.md) |
 | GET | `https://api2.chatmasterveloz.com/api/projetos?situacao={situacaoDoProjeto}&contactId={contactId}&busca={busca}` | [API Listar Projetos](api/api-listar-projetos.md) |
@@ -309,6 +324,7 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 | POST | `https://api2.chatmasterveloz.com/api/tickets/updateAPI` | [API Atualizar Ticket](api/api-atualizar-ticket.md) |
 | DELETE | `https://api2.chatmasterveloz.com/api/tickets/{ticketId}` | [API Apagar Ticket](api/api-apagar-ticket.md) |
 | GET | `https://api2.chatmasterveloz.com/api/tickets/{ticketId}` | [API Obter um Ticket](api/api-obter-um-ticket.md) |
+| POST | `https://api2.chatmasterveloz.com/api/tickets/{ticketId}/insertMessage` | [API Inserir Mensagem no Histórico do Ticket](api/api-inserir-mensagem-no-historico-do-ticket.md) |
 | GET | `https://api2.chatmasterveloz.com/api/tickets/{ticketId}/janela` | [API Janela de Atendimento](api/api-janela-de-atendimento.md) |
 | GET | `https://api2.chatmasterveloz.com/api/tickets/{ticketId}/messages?limit={limit}&pageNumber={pageNumber}` | [API Listar Mensagens do Ticket](api/api-listar-mensagens-do-ticket.md) |
 | POST | `https://api2.chatmasterveloz.com/api/tickets/{ticketId}/registro` | [API Mensagem Registro do Atendimento](api/api-mensagem-registro-do-atendimento.md) |

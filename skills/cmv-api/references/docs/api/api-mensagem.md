@@ -46,4 +46,5 @@
 - [**API Obter uma Mensagem Template Meta**  [Oficial]](../api/api-obter-uma-mensagem-template-meta.md)
 - [**API Gupshup Mensagem Template**  [Gupshup]](../api/api-gupshup-mensagem-template.md)
 - [**API RCS Mensagem Template**  [RCS]](../api/api-rcs-mensagem-template.md)
+- [**API Inserir Mensagem no Histórico do Ticket**  [Todas]](../api/api-inserir-mensagem-no-historico-do-ticket.md)
 - [**API Editar Mensagem no Painel**  [Todas]](../api/api-editar-mensagem-no-painel.md)
