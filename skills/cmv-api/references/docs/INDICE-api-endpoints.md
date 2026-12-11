@@ -1,4 +1,4 @@
-# Endpoints da API (344)
+# Endpoints da API (359)
 
 Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos da categoria APIs que não estão aqui são conceituais (webhooks, autenticação, exemplos).
 
@@ -13,7 +13,11 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 | GET | `https://api2.chatmasterveloz.com/api/blacklist` | [API Listar Números da Blacklist](api/api-listar-numeros-da-blacklist.md) |
 | POST | `https://api2.chatmasterveloz.com/api/blacklist` | [API Bloquear Número](api/api-bloquear-numero.md) |
 | GET | `https://api2.chatmasterveloz.com/api/blacklist/eventos` | [API Listar Auditoria da Blacklist](api/api-listar-auditoria-da-blacklist.md) |
+| POST | `https://api2.chatmasterveloz.com/api/blacklist/lote` | [API Bloquear e Desbloquear Números em Massa](api/api-bloquear-e-desbloquear-numeros-em-massa.md) |
 | GET | `https://api2.chatmasterveloz.com/api/blacklist/numero/{number}` | [API Obter o Bloqueio de um Número](api/api-obter-o-bloqueio-de-um-numero.md) |
+| GET | `https://api2.chatmasterveloz.com/api/blacklist/resumo` | [API Obter o Resumo da Blacklist](api/api-obter-o-resumo-da-blacklist.md) |
+| GET | `https://api2.chatmasterveloz.com/api/blacklist/verificar?numero={number}` | [API Verificar Número na Blacklist](api/api-verificar-numero-na-blacklist.md) |
+| GET | `https://api2.chatmasterveloz.com/api/blacklist/{bloqueioId}` | [API Obter Bloqueio pelo ID](api/api-obter-bloqueio-pelo-id.md) |
 | PUT | `https://api2.chatmasterveloz.com/api/blacklist/{bloqueioId}` | [API Atualizar Bloqueio](api/api-atualizar-bloqueio.md) |
 | POST | `https://api2.chatmasterveloz.com/api/blacklist/{bloqueioId}/desbloquear` | [API Desbloquear Número](api/api-desbloquear-numero.md) |
 | GET | `https://api2.chatmasterveloz.com/api/blacklist/{bloqueioId}/tentativas` | [API Listar Tentativas de Contato de um Número](api/api-listar-tentativas-de-contato-de-um-numero.md) |
@@ -175,6 +179,10 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 | PUT | `https://api2.chatmasterveloz.com/api/oportunidade` | [API Atualizar Oportunidade V1](api/api-atualizar-oportunidade-v1.md) |
 | GET | `https://api2.chatmasterveloz.com/api/pdv/categorias` | [API Listar Categorias de Produto](api/api-listar-categorias-de-produto.md) |
 | GET | `https://api2.chatmasterveloz.com/api/pdv/clientes/{contactId}` | [API Obter o Resumo do Cliente no PDV](api/api-obter-o-resumo-do-cliente-no-pdv.md) |
+| GET | `https://api2.chatmasterveloz.com/api/pdv/cupons` | [API Listar Cupons de Desconto](api/api-listar-cupons-de-desconto.md) |
+| POST | `https://api2.chatmasterveloz.com/api/pdv/cupons` | [API Criar Cupom de Desconto](api/api-criar-cupom-de-desconto.md) |
+| DELETE | `https://api2.chatmasterveloz.com/api/pdv/cupons/{cupomId}` | [API Deletar Cupom de Desconto](api/api-deletar-cupom-de-desconto.md) |
+| PUT | `https://api2.chatmasterveloz.com/api/pdv/cupons/{cupomId}` | [API Atualizar Cupom de Desconto](api/api-atualizar-cupom-de-desconto.md) |
 | POST | `https://api2.chatmasterveloz.com/api/pdv/enderecos` | [API Criar Endereço do Cliente](api/api-criar-endereco-do-cliente.md) |
 | POST | `https://api2.chatmasterveloz.com/api/pdv/enderecos/importar` | [API Importar Endereços do Cliente](api/api-importar-enderecos-do-cliente.md) |
 | DELETE | `https://api2.chatmasterveloz.com/api/pdv/enderecos/{enderecoId}` | [API Deletar Endereço do Cliente](api/api-deletar-endereco-do-cliente.md) |
@@ -182,6 +190,12 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 | GET | `https://api2.chatmasterveloz.com/api/pdv/enderecos?number=5511955892164` | [API Listar Endereços do Cliente](api/api-listar-enderecos-do-cliente.md) |
 | GET | `https://api2.chatmasterveloz.com/api/pdv/formas-de-pagamento` | [API Listar Descontos e Taxas das Formas de Pagamento](api/api-listar-descontos-e-taxas-das-formas-de-pagamento.md) |
 | GET | `https://api2.chatmasterveloz.com/api/pdv/frete?cep={cep}&bairro={bairro}` | [API Cotar Frete](api/api-cotar-frete.md) |
+| GET | `https://api2.chatmasterveloz.com/api/pdv/loja` | [API Obter a Loja do PDV](api/api-obter-a-loja-do-pdv.md) |
+| PUT | `https://api2.chatmasterveloz.com/api/pdv/loja` | [API Atualizar a Loja do PDV](api/api-atualizar-a-loja-do-pdv.md) |
+| GET | `https://api2.chatmasterveloz.com/api/pdv/loja/situacao` | [API Obter a Situação da Loja do PDV](api/api-obter-a-situacao-da-loja-do-pdv.md) |
+| PUT | `https://api2.chatmasterveloz.com/api/pdv/loja/situacao` | [API Atualizar a Situação da Loja do PDV](api/api-atualizar-a-situacao-da-loja-do-pdv.md) |
+| GET | `https://api2.chatmasterveloz.com/api/pdv/mesas/agenda?dia={dataDaReserva}` | [API Obter a Agenda das Mesas](api/api-obter-a-agenda-das-mesas.md) |
+| GET | `https://api2.chatmasterveloz.com/api/pdv/mesas/disponibilidade` | [API Obter a Disponibilidade das Mesas](api/api-obter-a-disponibilidade-das-mesas.md) |
 | GET | `https://api2.chatmasterveloz.com/api/pdv/mesas?tipo={tipoDaMesa}&ativa={mesaAtiva}` | [API Listar Mesas e Comandas](api/api-listar-mesas-e-comandas.md) |
 | POST | `https://api2.chatmasterveloz.com/api/pdv/pedidos` | [API Criar Pedido](api/api-criar-pedido.md) |
 | GET | `https://api2.chatmasterveloz.com/api/pdv/pedidos/{pedidoId}` | [API Obter um Pedido](api/api-obter-um-pedido.md) |
@@ -227,6 +241,7 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 | PUT | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/parcelas/{parcelaId}` | [API Atualizar Parcela do Projeto](api/api-atualizar-parcela-do-projeto.md) |
 | POST | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/parcelas/{parcelaId}/link` | [API Gerar Link de Pagamento da Parcela do Projeto](api/api-gerar-link-de-pagamento-da-parcela-do-projeto.md) |
 | POST | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/parcelas/{parcelaId}/pagar` | [API Dar Baixa na Parcela do Projeto](api/api-dar-baixa-na-parcela-do-projeto.md) |
+| POST | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/parcelas/{parcelaId}/reabrir` | [API Desfazer a Baixa da Parcela do Projeto](api/api-desfazer-a-baixa-da-parcela-do-projeto.md) |
 | GET | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/sessoes` | [API Listar Sessões do Projeto](api/api-listar-sessoes-do-projeto.md) |
 | POST | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/sessoes` | [API Criar Sessão do Projeto](api/api-criar-sessao-do-projeto.md) |
 | POST | `https://api2.chatmasterveloz.com/api/projetos/{projetoId}/sessoes/conflitos` | [API Conferir Conflitos da Sessão do Projeto](api/api-conferir-conflitos-da-sessao-do-projeto.md) |

@@ -1,4 +1,4 @@
-# Índice — Recursos (584 artigos)
+# Índice — Recursos (590 artigos)
 
 Na ordem e na hierarquia do menu do site.
 
@@ -202,6 +202,7 @@ Na ordem e na hierarquia do menu do site.
   - [Aba VoIP / Chamadas em Equipe](recursos/aba-voip-chamadas-em-equipe.md)
   - [Limite de Atendimentos Simultâneos](recursos/limite-de-atendimentos-simultaneos.md)
   - [Ações sobre um Usuário](recursos/acoes-sobre-um-usuario.md)
+  - [Férias e Afastamento de Atendente](recursos/ferias-e-afastamento-de-atendente.md)
   - [Usuário Não Consegue Entrar na Plataforma](recursos/usuario-nao-consegue-entrar-na-plataforma.md)
 - [Setores & Chatbot](recursos/setores-e-chatbot.md)
   - [Visão Geral Setores & Chatbot](recursos/visao-geral-setores-e-chatbot.md)
@@ -251,6 +252,7 @@ Na ordem e na hierarquia do menu do site.
     - [Msg Interna](recursos/bloco-msg-interna.md)
     - [Tag](recursos/bloco-tags.md)
     - [Remover Tag](recursos/bloco-remover-tag.md)
+    - [Blacklist](recursos/bloco-blacklist.md)
     - [Oportunidade](recursos/bloco-oportunidade.md)
     - [Condição](recursos/bloco-condicao.md)
     - [Pular para](recursos/bloco-pular-para.md)
@@ -306,6 +308,7 @@ Na ordem e na hierarquia do menu do site.
     - [Empresa e região em Configurações](recursos/empresa-e-regiao-em-configuracoes.md)
     - [Gerenciamento de Expediente em Configurações](recursos/gerenciamento-de-expediente-em-configuracoes.md)
     - [Sons e Notificações em Configurações](recursos/sons-e-notificacoes-em-configuracoes.md)
+    - [Recesso da empresa em Configurações](recursos/recesso-da-empresa-em-configuracoes.md)
   - [Atendimento em Configurações](recursos/atendimento-em-configuracoes.md)
     - [Atendimento e operador em Configurações](recursos/atendimento-e-operador-em-configuracoes.md)
     - [Distribuição e rodízio em Configurações](recursos/distribuicao-e-rodizio-em-configuracoes.md)
@@ -316,6 +319,7 @@ Na ordem e na hierarquia do menu do site.
   - [Automação em Configurações](recursos/automacao-em-configuracoes.md)
     - [Bot e FlowBuilder Nativo em Configurações](recursos/bot-e-flowbuilder-em-configuracoes.md)
     - [Mensagens automáticas em Configurações](recursos/mensagens-automaticas-em-configuracoes.md)
+    - [Atendente afastado em Configurações](recursos/atendente-afastado-em-configuracoes.md)
     - [Avaliações em Configurações](recursos/avaliacoes-em-configuracoes.md)
   - [Chamadas em Configurações](recursos/chamadas-em-configuracoes.md)
   - [Vendas em Configurações](recursos/vendas-em-configuracoes.md)
@@ -533,6 +537,8 @@ Na ordem e na hierarquia do menu do site.
 - [Vídeos](videos.md)
 - [Atualizações](recursos/atualizacoes.md)
   - [Atualizações 12/2026](recursos/atualizacoes-2026-12.md)
+    - [Atualizações 09/12/2026](recursos/atualizacoes-2026-12-09.md)
+    - [Atualizações 08/12/2026](recursos/atualizacoes-2026-12-08.md)
     - [Atualizações 07/12/2026](recursos/atualizacoes-2026-12-07.md)
     - [Atualizações 06/12/2026](recursos/atualizacoes-2026-12-06.md)
     - [Atualizações 05/12/2026](recursos/atualizacoes-2026-12-05.md)

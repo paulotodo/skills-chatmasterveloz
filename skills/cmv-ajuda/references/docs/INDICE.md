@@ -1,8 +1,8 @@
-# Artigos incluídos nesta skill (741)
+# Artigos incluídos nesta skill (747)
 
 - [Chat Master Veloz — documentação da plataforma (Central de Ajuda)](00-LEIA-PRIMEIRO.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs>
 - [Índice — artigos fora do menu (2)](INDICE-outros.md)
-- [Índice — Recursos (584 artigos)](INDICE-recursos.md)
+- [Índice — Recursos (590 artigos)](INDICE-recursos.md)
 - [Índice — Trilhas (53 artigos)](INDICE-trilhas.md)
 - [Adicionar Tag](outros/adicionar-tag.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/adicionar-tag>
 - [Tipos de Tags](outros/tipos-de-tags.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/tipos-de-tags>
@@ -72,6 +72,7 @@
 - [Armazenamento Remoto de Arquivos](recursos/armazenamento-remoto-de-arquivos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/armazenamento-remoto-de-arquivos>
 - [Assistente de IA](recursos/assistente-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/assistente-de-ia>
 - [Atalhos de Teclado](recursos/atalhos-de-teclado.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atalhos-de-teclado>
+- [Atendente afastado em Configurações](recursos/atendente-afastado-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atendente-afastado-em-configuracoes>
 - [Atendimento e operador em Configurações](recursos/atendimento-e-operador-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atendimento-e-operador-em-configuracoes>
 - [Atendimento em Configurações](recursos/atendimento-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atendimento-em-configuracoes>
 - [Atendimento Otimizado](recursos/atendimento-otimizado.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atendimento-otimizado>
@@ -129,6 +130,8 @@
 - [Atualizações 05/12/2026](recursos/atualizacoes-2026-12-05.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-05>
 - [Atualizações 06/12/2026](recursos/atualizacoes-2026-12-06.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-06>
 - [Atualizações 07/12/2026](recursos/atualizacoes-2026-12-07.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-07>
+- [Atualizações 08/12/2026](recursos/atualizacoes-2026-12-08.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-08>
+- [Atualizações 09/12/2026](recursos/atualizacoes-2026-12-09.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-09>
 - [Atualizações 12/2026](recursos/atualizacoes-2026-12.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12>
 - [Atualizações](recursos/atualizacoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes>
 - [Auditoria de Vendas](recursos/auditoria-de-vendas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/auditoria-de-vendas>
@@ -153,6 +156,7 @@
 - [Agente de IA](recursos/bloco-agente-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-agente-de-ia>
 - [Asaas](recursos/bloco-asaas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-asaas>
 - [Avaliação do Atendimento](recursos/bloco-avaliacao-do-atendimento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-avaliacao-do-atendimento>
+- [Blacklist](recursos/bloco-blacklist.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-blacklist>
 - [Botões](recursos/bloco-botoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-botoes>
 - [Carrossel de Produtos](recursos/bloco-carrossel-de-produtos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-carrossel-de-produtos>
 - [Condição](recursos/bloco-condicao.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-condicao>
@@ -307,6 +311,7 @@
 - [Exportar Contatos](recursos/exportar-contatos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/exportar-contatos>
 - [Facebook Messenger](recursos/facebook-messenger.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/facebook-messenger>
 - [Favoritos no Menu](recursos/favoritos-no-menu.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/favoritos-no-menu>
+- [Férias e Afastamento de Atendente](recursos/ferias-e-afastamento-de-atendente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/ferias-e-afastamento-de-atendente>
 - [Filtros do Dashboard](recursos/filtros-do-dashboard.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/filtros-do-dashboard>
 - [FlowBuilder Nativo](recursos/flowbuilder.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/flowbuilder>
 - [Fontes de Contatos para Campanhas](recursos/fontes-de-contatos-para-campanhas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/fontes-de-contatos-para-campanhas>
@@ -477,6 +482,7 @@
 - [Permissões CRM](recursos/quem-visualiza-o-que-no-crm.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/quem-visualiza-o-que-no-crm>
 - [Ranking de Vendas](recursos/ranking-de-vendas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/ranking-de-vendas>
 - [Recepção do Consultório](recursos/recepcao-do-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/recepcao-do-consultorio>
+- [Recesso da empresa em Configurações](recursos/recesso-da-empresa-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/recesso-da-empresa-em-configuracoes>
 - [Recuperar Senha](recursos/recuperar-senha.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/recuperar-senha>
 - [Registro da IA](recursos/registro-da-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/registro-da-ia>
 - [Registro de Atividades](recursos/registro-de-atividades.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/registro-de-atividades>

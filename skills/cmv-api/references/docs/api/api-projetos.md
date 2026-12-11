@@ -23,6 +23,7 @@
 - [**API Atualizar Parcela do Projeto**  [Empresa]](../api/api-atualizar-parcela-do-projeto.md)
 - [**API Deletar Parcela do Projeto**  [Empresa]](../api/api-deletar-parcela-do-projeto.md)
 - [**API Dar Baixa na Parcela do Projeto**  [Empresa]](../api/api-dar-baixa-na-parcela-do-projeto.md)
+- [**API Desfazer a Baixa da Parcela do Projeto**  [Empresa]](../api/api-desfazer-a-baixa-da-parcela-do-projeto.md)
 - [**API Gerar Link de Pagamento da Parcela do Projeto**  [Empresa]](../api/api-gerar-link-de-pagamento-da-parcela-do-projeto.md)
 - [**API Criar Sessão do Projeto**  [Empresa]](../api/api-criar-sessao-do-projeto.md)
 - [**API Listar Sessões do Projeto**  [Empresa]](../api/api-listar-sessoes-do-projeto.md)

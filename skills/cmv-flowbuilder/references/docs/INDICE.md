@@ -1,4 +1,4 @@
-# Artigos incluídos nesta skill (94)
+# Artigos incluídos nesta skill (95)
 
 - [API Criar Fluxo](api/api-criar-fluxo.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-fluxo>
 - [Aba Geral em Setores & Chatbot](recursos/aba-geral-em-setores-e-chatbot.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-geral-em-setores-e-chatbot>
@@ -21,6 +21,7 @@
 - [Agente de IA](recursos/bloco-agente-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-agente-de-ia>
 - [Asaas](recursos/bloco-asaas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-asaas>
 - [Avaliação do Atendimento](recursos/bloco-avaliacao-do-atendimento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-avaliacao-do-atendimento>
+- [Blacklist](recursos/bloco-blacklist.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-blacklist>
 - [Botões](recursos/bloco-botoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-botoes>
 - [Carrossel de Produtos](recursos/bloco-carrossel-de-produtos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-carrossel-de-produtos>
 - [Condição](recursos/bloco-condicao.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-condicao>

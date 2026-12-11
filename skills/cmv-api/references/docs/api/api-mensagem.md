@@ -34,7 +34,7 @@
 - [**API WebChat Mensagem de Lista**  [Webchat]](../api/api-webchat-mensagem-de-lista.md)
 - [**API Facebook Mensagem de Lista**  [Facebook]](../api/api-facebook-mensagem-de-lista.md)
 - [**API Instagram Mensagem de Lista**  [Instagram]](../api/api-instagram-mensagem-de-lista.md)
-- [**API Enviar Contato**  [Pro]](../api/api-enviar-contato.md)
+- [**API Enviar Contato**  [Básica] [Pro]](../api/api-enviar-contato.md)
 - [**API Enviar Figurinha**  [Pro] [Oficial]](../api/api-enviar-figurinha.md)
 - [**API Listar Figurinhas**  [Todas]](../api/api-listar-figurinhas.md)
 - [**API Listar Mensagens do Ticket**  [Todas]](../api/api-listar-mensagens-do-ticket.md)

@@ -8,7 +8,7 @@
 
 🧩 Envia **um cartão de contato** para adicionar ou iniciar uma conversa.
 
-**API:** Básica
+**API:** Pro
 
 ##### Endpoint
 
@@ -33,26 +33,36 @@ Bearer {seutokenaqui}
 ```javascript
 {
   "number": "5511955892164",
+  "ticketId": 700,
   "body": "Nome do contato",
   "optionList": {
     "phone": "5511888888888",
-    "company": "Empresa do contato",
-    "address": "Endereço do contato, 999"
+    "company": "Empresa do contato"
   }
 }
 ```
 
-➡️ **“number”:** telefone do destinatário no formato ddi ddd numero (somente números).
+➡️ **“number”:** telefone do destinatário no formato ddi ddd numero (somente números). **Obrigatório**, mesmo quando o `ticketId` é informado.
 
-➡️ **“body”:** nome do contato.
+➡️ **“ticketId”:** ID do Ticket. **Opcional** — não substitui o `number`: só escolhe em qual atendimento o cartão fica gravado.
 
-➡️ **“optionList”:** dados extras sobre o contato, sendo que:
+◽ É o número entre parênteses no cabeçalho da conversa. Em **João da Silva (52) | #25678**, o ticketId é o **52**.
 
-◽ `phone`: telefone.
+◽ O **25678** é o protocolo, e não serve nesta chamada.
+
+◽ Atendimento que não existe é recusado.
+
+◽ Sem ele, o cartão fica gravado no atendimento do contato nesta conexão. Em qualquer caso, o atendimento fica como estava: o envio não reabre a conversa encerrada.
+
+➡️ **“body”:** nome do contato que vai no cartão.
+
+➡️ **“optionList”:** dados do contato que vai no cartão, sendo que:
+
+◽ `phone`: telefone, com DDI e DDD (somente números). **Obrigatório** — sem ele, a chamada é recusada.
 
 ◽ `company`: empresa.
 
-◽ `address`: endereço.
+◽ A resposta traz, em `ticket`, o atendimento em que o cartão ficou gravado.
 
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.
 
@@ -72,11 +82,11 @@ curl_setopt_array($curl, array(
   CURLOPT_CUSTOMREQUEST => 'POST',
   CURLOPT_POSTFIELDS =>'{
   "number": "5511955892164",
+  "ticketId": 700,
   "body": "Nome do contato",
   "optionList": {
     "phone": "5511888888888",
-    "company": "Empresa do contato",
-    "address": "Endereço do contato, 999"
+    "company": "Empresa do contato"
   }
 }',
   CURLOPT_HTTPHEADER => array(
@@ -94,5 +104,5 @@ echo $response;
 cURL:
 
 ```bash
-curl -X POST 'https://api2.chatmasterveloz.com/api/messages/sendContact' -H 'Authorization: Bearer {seutokenaqui}' -H 'Content-Type: application/json' --data '{"number":"5511955892164","body":"Nome do contato","optionList":{"phone":"5511888888888","company":"Empresa do contato","address":"Endereço do contato, 999"}}'
+curl -X POST 'https://api2.chatmasterveloz.com/api/messages/sendContact' -H 'Authorization: Bearer {seutokenaqui}' -H 'Content-Type: application/json' --data '{"number":"5511955892164","ticketId":700,"body":"Nome do contato","optionList":{"phone":"5511888888888","company":"Empresa do contato"}}'
 ```
