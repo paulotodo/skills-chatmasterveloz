@@ -80,7 +80,7 @@ Os dois campos alimentam o card **Consumo de Voz**.
 
 🔘 **JS desta empresa:** o comportamento só desta empresa, depois do login, *"além do JS geral"*. Passa a valer no próximo carregamento da página.
 
-🔘 **CSS do Chat Externo (Modo Alternativo):** vale só na página de chat que o cliente final abre pelo link. Como aquela página tem marcação própria, use nela as âncoras `custom-css-chat-*`.
+🔘 **CSS do Chat Externo (Modo Alternativo):** vale só na página de chat que o cliente final abre pelo link. Como aquela página tem marcação própria, use nela as âncoras `custom-css-chat-*`. Preenchido, este campo vale no lugar do **CSS Global do Chat Externo**, do card **Cores**, sem somar com ele; vazio, vale o global.
 
 ## ⚡Aba Avançado
 

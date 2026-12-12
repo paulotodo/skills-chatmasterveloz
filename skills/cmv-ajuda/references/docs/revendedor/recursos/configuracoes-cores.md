@@ -74,6 +74,16 @@ O CSS também personaliza partes da plataforma pelo nome de cada uma:
 
 Os nomes de cada parte estão no link **Ver todas as classes e como usá-las**, no bloco de CSS.
 
+## CSS Global do Chat Externo
+
+🔘 **CSS Global do Chat Externo:** a aparência da página de chat que o cliente final abre pelo link, para o Chat Externo de todas as empresas. Como aquela página tem marcação própria, use nela as âncoras `custom-css-chat-*`. **Salvar CSS do Chat Externo** grava, e não precisa recarregar: nas palavras da tela, *"a página recebe o novo CSS na próxima vez que abrir."* Por exemplo, para arredondar o balão da mensagem:
+
+```
+.custom-css-chat-bubble { border-radius: 16px !important; }
+```
+
+Uma empresa pode ter o próprio CSS do Chat Externo, no campo **CSS do Chat Externo (Modo Alternativo)** do cadastro dela. Nas palavras da tela, *"o dela prevalece; vazio, entra este."* O CSS da empresa entra no lugar do global: os dois não se somam.
+
 ## JS Personalizado
 
 🔘 **JS pré-login — público:** injetado no fim do `<body>` em todo o frontend, inclusive na tela de login. A sintaxe é validada ao salvar, e código quebrado é recusado. Erros na execução aparecem no console como `[custom-js]`. **Salvar JS** grava, e a página recarrega.
@@ -103,5 +113,7 @@ Nas palavras da tela: *"Quando alguém compartilha o endereço do painel no What
 > **Uma empresa quer cores diferentes das outras.** O que é geral fica aqui. Por empresa, use **CSS desta empresa** no card dela, no menu **Configurações  ›  Empresas**, e desligue **Usar a customização geral (CSS e JS)** lá.
 >
 > **Mudei `--mui-paper` no `:root` e o tema claro não mudou.** No tema claro, as variáveis de área (`--mui-background`, `--mui-paper`, `--mui-paper-2` e `--mui-paper-3`) vão em `body[data-theme="light"]`; o `:root` muda o tema escuro.
+>
+> **Salvei o CSS Global do Chat Externo e o chat de uma empresa não mudou.** Confira se essa empresa tem o campo **CSS do Chat Externo (Modo Alternativo)** preenchido: o dela vale no lugar do global. Para usar o global, deixe o campo vazio no cadastro dela, no menu **Configurações  ›  Empresas**.
 >
 > **Coloquei CSS e a tela de login não mudou.** Foi no campo pós-login. A tela de entrada só lê o campo **pré-login — público**.

@@ -30,9 +30,13 @@
 
 🔘 **Favicon 32x32:** o ícone da aba do navegador.
 
-🔘 **Ícone 256x256:** o ícone maior — aplicativo instalado e atalhos.
+🔘 **Ícone 256x256:** o ícone maior, usado nos atalhos.
 
-🔘 **Apple Touch Icon:** o ícone na tela inicial de iPhone e iPad.
+🔘 **Apple Touch Icon:** o ícone na tela inicial de iPhone e iPad, de 180x180. O fundo transparente vira branco no iPhone.
+
+🔘 **Ícone do app 192x192** e **Ícone do app 512x512:** o ícone do painel instalado como aplicativo, com o desenho inteiro.
+
+🔘 **Ícone do app 512x512 (maskable):** a versão para o Android, com o desenho no círculo do centro (80%) e o fundo preenchido, para o ícone não sair cortado.
 
 ⚠️ Só **PNG**, um arquivo por envio. **Logotipos / Ícones** não mostra a imagem atual: para conferir, recarregue a plataforma e olhe o lugar de destino.
 

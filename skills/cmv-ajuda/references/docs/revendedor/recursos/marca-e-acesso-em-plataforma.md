@@ -6,7 +6,7 @@
 
 ---
 
-🧩 O grupo **Marca e acesso** é o primeiro da **Plataforma** e cuida de duas coisas: como a plataforma se apresenta — o nome, o aplicativo instalado, a central de ajuda e a tela de entrada — e quem pode entrar nela — o cadastro público, o login por outros sistemas e a regra de senha. Tudo aqui vale para todas as empresas da instância.
+🧩 O grupo **Marca e acesso** é o primeiro da **Plataforma** e cuida de duas coisas: como a plataforma se apresenta (o nome, o aplicativo instalado, a central de ajuda e a tela de entrada) e quem pode entrar nela (o cadastro público, o login por outros sistemas, a regra de senha e o desafio contra robôs). Tudo aqui vale para todas as empresas da instância.
 
 > **[RESUMO]**
 >
@@ -14,7 +14,7 @@
 >
 > ➡️ Acesse o menu **Configurações  ›  Plataforma**. **Marca e acesso** é o primeiro grupo da página.
 >
-> ➡️ Cada campo grava assim que você muda o valor. Não há botão Salvar.
+> ➡️ Cada campo grava assim que você muda o valor, sem botão Salvar. A exceção é a seção **CAPTCHA no login e no cadastro**, que só grava no **Salvar** dela.
 
 ## ⚡ Nome da Aplicação
 
@@ -159,6 +159,34 @@ A seção **Segurança de Senha** liga, para a instância inteira, a exigência 
 
 ⚠️ Senhas já cadastradas não mudam sozinhas. A regra passa a ser cobrada quando alguém cria ou troca uma senha.
 
+## ⚡ CAPTCHA no login e no cadastro
+
+A seção **CAPTCHA no login e no cadastro** liga um desafio de segurança contra robôs na tela de login do painel e no cadastro de nova empresa, para todas as empresas. A própria seção mostra a situação: *"Desligado."* ou *"Ligado:"*, com o nome do provedor.
+
+#### ➡️ Ligar o CAPTCHA
+
+➡️ Ative **Ligar o CAPTCHA** e escolha o **Provedor**.
+
+➡️ Crie o site no painel do provedor, pelo link que a seção mostra, e preencha a **Chave do site** e a **Chave secreta**.
+
+➡️ Escolha em quais telas o desafio aparece e o que fazer **Se o provedor não responder**.
+
+➡️ Resolva o desafio que aparece na própria seção e clique em **Salvar**. O aviso *"CAPTCHA salvo."* confirma.
+
+#### ➡️ Os campos
+
+🔘 **Provedor:** **Cloudflare Turnstile**, **Google reCAPTCHA v2** ou **hCaptcha**.
+
+🔘 **Chave do site:** nas palavras da tela, *"A chave pública, que vai para a tela."*
+
+🔘 **Chave secreta:** *"Só o servidor usa. Não volta para esta tela."* Com uma chave já guardada, preencha só para trocar. Com o CAPTCHA desligado, a opção **Apagar a chave secreta guardada** remove a que ficou salva.
+
+🔘 **No login do painel** e **No cadastro de nova empresa:** as telas que pedem o desafio. É preciso escolher pelo menos uma. Nas palavras da tela, *"O login automático das integrações e a API ficam de fora."*
+
+🔘 **Se o provedor não responder:** **Deixar entrar sem o desafio** vale *"Só quando o provedor estiver fora do ar para o servidor também; fica no registro."* **Não deixar ninguém entrar** é *"Mais seguro, mas ninguém entra (nem você) enquanto o provedor estiver fora do ar."*
+
+⚠️ Para ligar o CAPTCHA, ou trocar o provedor ou as chaves, é preciso resolver o desafio da seção antes de salvar. Nas palavras da tela, *"ele confere as chaves antes de gravar, para ninguém ficar trancado do lado de fora."*
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
@@ -190,3 +218,9 @@ A seção **Segurança de Senha** liga, para a instância inteira, a exigência 
 > **Liguei o Exigir senha forte e ninguém foi obrigado a trocar a senha.** É o esperado: a opção não força troca. Ela recusa senha fraca daqui para a frente.
 >
 > **O Exigir senha forte vale só para a minha empresa?** Não. A seção **Segurança de Senha** é da instância; todas as empresas passam a seguir a regra.
+>
+> **O botão Salvar do CAPTCHA não fica disponível.** Falta resolver o desafio que aparece na seção **CAPTCHA no login e no cadastro**. Resolvido, a tela mostra *"Desafio resolvido. Agora é só salvar."*
+>
+> **Ao salvar o CAPTCHA, a tela diz que o provedor recusou o teste.** A **Chave do site** ou a **Chave secreta** está errada. Confira as duas no painel do provedor escolhido e preencha de novo.
+>
+> **Um usuário lê *Resolva a verificação de segurança antes de continuar.* ao entrar.** O CAPTCHA está ligado em **No login do painel**: ele precisa resolver o desafio da tela de login antes de clicar em **Entrar**.

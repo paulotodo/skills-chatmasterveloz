@@ -67,9 +67,15 @@ Bearer {seutokenaqui}
 
 ➡️ **“notation”:** `1` grava o texto como **anotação interna** no atendimento, em vez de mandar a mensagem ao cliente.
 
-➡️ **“template”:** o template aprovado, para agendar o envio nos canais oficiais.
+➡️ **“template”:** o template aprovado, para agendar o envio nos canais oficiais: o `name`, o `language` e os `components`, como vêm na lista de templates da Conexão — por exemplo, `{"name": "recebemos_seu_contato", "language": "pt_BR", "components": [ … ]}`.
 
-◽ Acompanham o template os campos `templateVariables` (os valores das variáveis), `headerMedia` (a mídia do cabeçalho) e `buttonValues` (os valores dos botões).
+◽ No agendamento com template, o contato recebe só o template: o `body` continua obrigatório, mas não é enviado.
+
+➡️ **“templateVariables”:** os valores das variáveis do template, pelo número de cada uma: `{"1": "Daniel"}` preenche o `{{1}}`.
+
+➡️ **“headerMedia”:** a mídia do cabeçalho, no template com imagem: o `type` e a `url` pública do arquivo, como `{"type": "image", "url": "https://seusite.com.br/imagem.jpg"}`.
+
+➡️ **“buttonValues”:** os valores dos botões do template, um por botão: `[{"text": "Saiba mais", "value": "https://seusite.com.br/"}]`.
 
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.
 
