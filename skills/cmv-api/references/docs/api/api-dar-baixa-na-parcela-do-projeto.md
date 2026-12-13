@@ -50,7 +50,13 @@ Bearer {seutokenaqui}
 
 ➡️ **“pagoEm”:** dia do pagamento, no formato `AAAA-MM-DD`. Sem informar, é hoje.
 
+◽ Data depois de hoje é recusada.
+
 ◽ A parcela que já está paga é recusada.
+
+◽ A baixa fica registrada no **Histórico** do projeto, com o nome da parcela e, no lugar de quem fez, **API (Token da Empresa)**.
+
+◽ A baixa feita por engano se desfaz: a parcela volta a pendente pela chamada `POST /api/projetos/{projetoId}/parcelas/{parcelaId}/reabrir` ou em **Desfazer o pagamento**, na parcela, em **Parcelas a receber** do projeto.
 
 ◽ O link de pagamento que a parcela tiver deixa de valer.
 

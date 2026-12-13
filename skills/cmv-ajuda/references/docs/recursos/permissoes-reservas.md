@@ -8,7 +8,7 @@
 
 🧩 As Reservas não mostram a mesma coisa para todo mundo. A equipe inteira trabalha na **Agenda de reservas**; montar as Reservas, ler os números do relatório e ligar o webhook ficam com o administrador.
 
-## O que cada perfil faz                                          
+## O que cada perfil faz                                                
 
 | Nas Reservas | Administrador | Supervisor | Atendente |
 |---|---|---|---|
@@ -17,8 +17,11 @@
 | Ver os números da aba **Relatório** | sim | não | não |
 | Botões **Nova reserva** e **Pacotes** na **Agenda de reservas** | sim | sim | sim |
 | **Vender pacote** e **Cancelar** na janela **Pacotes dos clientes** | sim | aparecem | aparecem |
+| Seção **Reservas** no painel **Informações** do atendimento, com **Nova reserva**, **Abrir**, **Remarcar** e **Cancelar** | sim | aparecem | aparecem |
 
 O **Gestor** da **Agenda de reservas** — as abas do dia, o mapa do mês, a entrada e a saída do hóspede — é usado pelo administrador e pelo supervisor. O atendente também abre o **Gestor** e cancela reservas por ele. O aviso de pedido de cancelamento do cliente chega no sino de notificações do administrador e do supervisor.
+
+A seção **Reservas** do atendimento não tem permissão própria: ela aparece em todo atendimento que a pessoa consegue abrir.
 
 Com **Acesso Limitado** ligado no cadastro da pessoa, a **Agenda de reservas** não aparece no menu dela.
 
@@ -28,7 +31,7 @@ No menu **Reservas**, na aba **Recursos**, o campo **Usuário do sistema** liga 
 
 ## Cancelar com o código de quem autoriza
 
-Na aba **Permissões** do cadastro de cada pessoa, no menu **Equipe**, a opção **Pode cancelar reservas** decide se ela cancela uma reserva sozinha. Com **Não**, cancelar abre a janela de autorização: em **Quem autoriza**, escolha quem vai liberar o cancelamento, e essa pessoa digita o código dela. A reserva cancelada assim mostra quem cancelou e quem autorizou.
+Na aba **Permissões** do cadastro de cada pessoa, no menu **Equipe**, a opção **Pode cancelar reservas** decide se ela cancela uma reserva sozinha. Com **Não**, cancelar pela Agenda de reservas ou pelo atendimento abre a janela de autorização: em **Quem autoriza**, escolha quem vai liberar o cancelamento, e essa pessoa digita o código dela. A reserva cancelada assim mostra quem cancelou e quem autorizou.
 
 Quem autoriza pode ser qualquer pessoa da equipe — administrador, supervisor ou atendente — que tenha o **Código de quem autoriza** gravado na aba **Geral** do cadastro e **Pode cancelar reservas** em **Sim**.
 

@@ -60,7 +60,9 @@ Com a equipe já na videochamada, o cliente que abre o link do cliente não entr
 
 🔘 **A página de entrada:** o link abre no navegador do cliente, sem login e sem instalar nada. A página mostra **Videochamada**, o campo **Seu nome**, que já vem com o nome do contato, e os botões **Entrar com vídeo** e **Entrar só com áudio**.
 
-🔘 **Durante a chamada:** o cliente tem **Desligar o microfone**, **Desligar a câmera**, **Desligar a supressão de ruído**, **Compartilhar a tela**, **Efeitos**, **Tela cheia** e **Sair da chamada**. Na janela da equipe, o número em *"2 na chamada"* sobe quando ele entra.
+🔘 **A autorização da gravação:** quando a empresa grava as videochamadas com o cliente e pede a autorização dele antes de gravar, a página de entrada também mostra o texto da autorização, como *"Esta chamada pode ser gravada. Você autoriza a gravação da sua imagem e da sua voz?"*, e as opções **Autorizo a gravação** e **Não autorizo**. **Entrar com vídeo** e **Entrar só com áudio** só ficam disponíveis depois da resposta. Com a gravação em **Não gravar**, a página não pergunta.
+
+🔘 **Durante a chamada:** o cliente tem **Desligar o microfone**, **Desligar a câmera**, **Desligar a supressão de ruído**, **Compartilhar a tela**, **Efeitos**, **Tela cheia**, **Abrir o chat** e **Sair da chamada**. Na janela da equipe, o número em *"2 na chamada"* sobe quando ele entra.
 
 🔘 **Quando o cliente deixa a chamada:** a página mostra *"Você saiu da videochamada. Pode fechar esta página."*
 
@@ -87,6 +89,28 @@ Com a equipe já na videochamada, o cliente que abre o link do cliente não entr
 🔘 **Abrir em janela separada:** leva a chamada para uma janela própria, que pode ir para outro monitor. O painel mostra *"A chamada está numa janela separada"*, e **Trazer de volta para o painel** devolve a chamada à janela de antes.
 
 🔘 **Sair da chamada:** encerra a sua participação.
+
+## Chat da chamada
+
+Durante a videochamada, a equipe, o cliente e os convidados também conversam por escrito, para passar um endereço, um número ou um link sem precisar ditar. Todos na chamada leem o que for escrito.
+
+🔘 **Abrir o chat:** o botão fica na barra da chamada, antes de **Sair da chamada**, na janela da equipe e na página de quem entrou pelo link. Ele abre o painel **Chat da chamada**, e **Fechar o chat** fecha o painel. Na janela da equipe, o painel abre embaixo do vídeo no tamanho padrão e ao lado do vídeo na janela ampliada e na maximizada, sem cobrir os botões da chamada. Com o chat aberto, o pedido *"[nome] quer entrar"* continua à vista, e dá para clicar em **Aceitar** sem fechar o painel. Na página do cliente, o painel fica à direita dos vídeos, com os botões livres embaixo.
+
+🔘 **Escreva uma mensagem:** o campo do chat da chamada. Enter envia, e Shift+Enter quebra a linha. Cada mensagem tem até 1.000 caracteres e leva só texto, sem arquivo. O link que começa com `https://` fica clicável e abre em outra aba.
+
+🔘 **Quem escreveu:** cada mensagem do chat da chamada mostra o nome da pessoa e a hora. A sua aparece como *Você*.
+
+🔘 **Mensagens não lidas:** com o chat fechado, o botão **Abrir o chat** mostra quantas mensagens chegaram. A equipe recebe também um aviso na tela, com o nome de quem escreveu e o começo do texto. Quando o cliente volta à chamada, o que já estava escrito não conta como mensagem nova.
+
+🔘 **Quem entra depois:** a pessoa da equipe que entra com a videochamada em andamento lê o que já foi escrito no chat. O cliente também: ao entrar, ele já vê o que a equipe escreveu antes, e, se sair e voltar, mesmo depois de fechar a página ou pelo link aberto em outro aparelho, encontra todas as mensagens, com o nome e a hora.
+
+🔘 **O chat e a IA das gravações:** na videochamada gravada, com a **IA nas gravações das chamadas** ligada, a IA usa também o que foi escrito no chat para fazer a análise e a **ATA da reunião**.
+
+🔘 **Com a videochamada gravada:** o chat fica junto da gravação, e não numa nota da conversa. Na página **Gravações**, o **Assistir** da gravação termina com a parte **Chat da chamada**, com todas as mensagens da chamada, também as escritas antes de a gravação começar e depois que ela parou, cada uma com o nome de quem escreveu e a hora.
+
+🔘 **Sem gravação:** quando a videochamada termina, a conversa do atendimento recebe uma nota interna, **💬 Chat da videochamada**, com as mensagens do chat, cada uma com a hora e o nome de quem escreveu. O cliente não vê a nota. Videochamada sem nenhuma mensagem no chat não deixa nota.
+
+⚠️ Cada videochamada tem o próprio chat: a próxima videochamada começa com o chat vazio.
 
 ## Ver de perto a tela compartilhada
 
@@ -154,6 +178,8 @@ Se a videochamada é gravada, quem decide é a empresa, na opção **Gravação 
 
 🔘 **Gravar a chamada:** aparece na janela da chamada quando a empresa deixa a gravação pelo botão. Enquanto grava, a equipe vê **Gravando**, e **Parar a gravação** encerra.
 
+🔘 **Autorização do cliente:** com **Pedir a autorização do cliente antes de gravar** em **Sim, pedir a autorização**, no mesmo menu, o cliente responde se autoriza a gravação antes de entrar. Nas palavras da tela: *"Sem a autorização de todos os de fora, a chamada não grava."* Quando ele não autoriza, vale a opção **Se o cliente não autorizar**: **Seguir a chamada sem gravar** (*"Seguindo sem gravar, a gravação para e o botão Gravar fica bloqueado naquela chamada."*) ou **O cliente não entra na chamada**.
+
 🔘 **Aviso de gravação:** nas palavras da tela, *"A gravação (áudio e vídeo) entra na conversa como vídeo, só para a equipe. Todos na chamada veem o aviso de que ela está sendo gravada."* Na página do cliente, o aviso é *"Esta chamada está sendo gravada"*.
 
 🔘 **O vídeo na conversa:** quando a gravação termina, o vídeo entra na conversa do atendimento com o texto **Gravação da videochamada**.
@@ -180,6 +206,8 @@ Se a videochamada é gravada, quem decide é a empresa, na opção **Gravação 
 >
 > **Recusei a entrada do cliente na videochamada sem querer. Ele ainda consegue entrar?** Consegue. A página dele mostra o botão **Pedir de novo**; quando ele clica, o aviso volta para a janela da chamada, e basta clicar em **Aceitar**.
 >
+> **O chat aberto atrapalha aceitar o cliente na videochamada?** Não. Com o **Chat da chamada** aberto, o pedido *"[nome] quer entrar"* continua à vista, com **Aceitar** e **Recusar**, e o painel do chat não cobre os botões da chamada.
+>
 > **Dá para aproximar a tela compartilhada na videochamada?** Dá. Sobre a imagem compartilhada, use **Aproximar**, a roda do mouse ou dois cliques, e arraste para mover; **Tamanho real (como na tela de quem compartilha)** mostra a tela no tamanho de quem compartilha, e **Ajustar à janela** volta ao tamanho da janela. Vale na janela da equipe e na página de quem entrou pelo link.
 >
 > **Dá para esconder as câmeras e ver só a tela compartilhada na videochamada?** Dá. Clique em **Mostrar só a tela**, sobre a imagem compartilhada; **Mostrar as câmeras** traz as câmeras de volta.
@@ -188,6 +216,12 @@ Se a videochamada é gravada, quem decide é a empresa, na opção **Gravação 
 >
 > **Dá para trocar o microfone ou a câmera no meio da videochamada?** Dá. Na janela da chamada, o botão **Câmera, microfone e alto-falante** abre as três listas de aparelhos; a troca vale na hora, sem sair da chamada, e fica guardada no navegador para as próximas.
 >
+> **Dá para mandar um link ou um endereço por escrito durante a videochamada com o cliente?** Dá. Clique em **Abrir o chat**, na barra da chamada, e escreva: todos na chamada leem. O cliente tem o mesmo botão na página dele.
+>
+> **O cliente que sai da videochamada e volta vê o que já foi escrito no chat?** Vê. Ao voltar pelo link, mesmo depois de fechar a página ou por outro aparelho, ele encontra todas as mensagens do **Chat da chamada**, com o nome e a hora. Já na primeira entrada, ele lê o que a equipe escreveu antes de ele entrar.
+>
+> **O que foi escrito no chat da videochamada fica guardado no atendimento?** Sem gravação, fica: quando a videochamada termina, a conversa do atendimento recebe a nota interna **💬 Chat da videochamada**, com as mensagens, a hora e o nome de quem escreveu, e o cliente não vê a nota. Com a videochamada gravada, o chat fica junto da gravação, na parte **Chat da chamada** do **Assistir**, na página **Gravações**. Com a **IA nas gravações das chamadas** ligada, a IA usa também o que foi escrito na análise e na **ATA da reunião**.
+>
 > **A supressão de ruído da videochamada vem ligada?** Vem. Ao entrar na chamada, o botão já mostra **Desligar a supressão de ruído**; clique nele para desligar e em **Ligar a supressão de ruído** para ligar de novo. O cliente tem o mesmo botão na página dele.
 >
 > **Dá para marcar uma videochamada com o cliente para outro dia?** Dá. No menu **Tarefas**, crie uma tarefa do **Tipo** **Reunião** e deixe a **Sala da reunião** em **Nossa videochamada**. O link vale de 30 minutos antes do horário até 4 horas depois, e nasce quando a tarefa é salva.
@@ -195,6 +229,8 @@ Se a videochamada é gravada, quem decide é a empresa, na opção **Gravação 
 > **Como convido alguém por e-mail para a reunião marcada?** Depois de salvar a tarefa, clique em **Convidar por e-mail**, ao lado de **Entrar na reunião**. A pessoa recebe o link da sala e o arquivo para adicionar à agenda, por uma conta de e-mail da empresa.
 >
 > **O cliente vê a gravação da videochamada?** Não. Pela própria tela, a gravação entra na conversa como vídeo só para a equipe, e a transcrição e a análise entram como nota interna. Durante a chamada, todos veem o aviso de que ela está sendo gravada.
+>
+> **O cliente não consegue clicar em Entrar com vídeo na videochamada. Por quê?** Quando a empresa grava as videochamadas e pede a autorização do cliente, os botões de entrar só ficam disponíveis depois que ele responde **Autorizo a gravação** ou **Não autorizo**. Com **O cliente não entra na chamada**, no menu **Configurações  ›  Opções  ›  Chamadas**, só **Autorizo a gravação** libera a entrada.
 >
 > **A transcrição da videochamada não apareceu na conversa.** Confira com o administrador duas coisas: a opção **IA nas gravações das chamadas**, no menu **Configurações  ›  Opções  ›  Chamadas**, e o **Token OpenAI**, no menu **Integrações**. É essa chave que a IA das gravações usa, ou a chave de IA que a conta já tem configurada — nesse caso, o card **OPEN.AI** avisa. Com a opção em **Somente a análise**, é o esperado: a conversa recebe só a **Análise da videochamada**.
 >

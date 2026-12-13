@@ -40,6 +40,8 @@ Bearer {seutokenaqui}
 
 ◽ As sessões vêm na ordem do dia e do horário, cada uma com o `id`, a `situacao`, a `equipe` e o `checklist`.
 
+◽ Cada pessoa da `equipe` traz o `userId`, o `papelId` e o `papelNome`, o nome do papel. Sem papel, os dois últimos vêm `null`.
+
 ◽ As canceladas também vêm na lista.
 
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.

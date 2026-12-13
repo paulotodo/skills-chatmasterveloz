@@ -103,6 +103,8 @@ Bearer {seutokenaqui}
 
 ◽ A resposta traz a tarefa com quem criou, o responsável e o atendimento vinculado.
 
+◽ Com dia e horário, a resposta também traz em `conflitosDeAgenda` os compromissos de quem é responsável que o horário cobre (`sobreposicao`) ou deixa mais perto do que o **Intervalo mínimo entre compromissos** da empresa (`intervalo`). É só aviso: a mudança é gravada mesmo assim.
+
 ◽ Tarefa que não existe, ou de outra empresa, responde **não encontrada**. Valor que um campo não aceita é recusado, e a resposta diz qual campo corrigir.
 
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.

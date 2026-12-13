@@ -26,6 +26,8 @@
 
 🔘 **Status e sessão:** muda o status da pessoa e pode tirá-la do painel na hora. Detalhe abaixo.
 
+🔘 **Férias / afastamento:** o guarda-sol, entre **Status e sessão** e **Trocar Senha**. Marca férias, licença, folga ou afastamento, com início e fim. Se o período já está valendo e a pessoa tem atendimentos abertos, a plataforma oferece transferir todos para um Setor, em **Aguardando**.
+
 🔘 **Trocar Senha:** abre **Trocar Senha do Usuário**, que mostra *Alterando a senha de:* e o nome da pessoa — confira antes de salvar. Define a senha nova sem precisar da antiga. Use quando ela esqueceu, ou quando você precisa cortar o acesso de quem sabia a senha. Quando a plataforma exige senha forte (opção **Exigir senha forte**), a janela mostra o que falta e recusa senha com menos de 8 caracteres ou sem maiúscula, minúscula, número e caractere especial. No seu próprio card, a chave abre **Trocar Minha Senha**, que pede a **Senha Atual**, como no menu **Minha conta  ›  Trocar Senha**.
 
 🔘 **Editar:** abre o cadastro, com as quatro abas.
@@ -49,6 +51,8 @@ E no **…**:
 O botão **Status e sessão** fica no card de cada pessoa, ao lado de **Trocar Senha**, e tem a cor do status atual dela. Ele abre um menu com quatro opções.
 
 🔘 **Online**, **Ausente** e **Offline:** mudam o status da pessoa na hora. Ausente e Offline não recebem atendimentos do rodízio. A pessoa é avisada na tela a cada troca, com o nome de quem mudou — por exemplo, *"Seu status foi alterado para Ausente por Maria"* ou *"Seu status foi alterado para Online por Maria"*.
+
+📌 Ao lado do status, o card mostra também a atividade da pessoa, como **Ativo agora** ou **Inativo há 15 min**: há quanto tempo ela não mexe na plataforma. A atividade é só para acompanhar a equipe: ela não muda o Online, o Ausente ou o Offline, nem o rodízio. Para mudar o status, use **Status e sessão**.
 
 🔘 **Derrubar sessão:** tira a pessoa do painel na hora, em todas as abas e aparelhos, depois de uma confirmação. O status dela vira **Offline**, e ela cai na tela de login com o aviso *"Sua sessão foi encerrada por um administrador. Entre de novo para continuar."*
 
@@ -85,6 +89,8 @@ Os atendimentos que estavam **abertos** com a pessoa voltam para o **Aguardando*
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
+>
+> **A pessoa vai sair de férias. Uso Transferir Tickets ou Férias / afastamento?** Para passar tudo a um colega escolhido, use **Transferir Tickets**. Para deixar os atendimentos num Setor, à espera de quem puder pegar, marque o período em **Férias / afastamento** e aceite a oferta de transferir os abertos. Nos dois casos, vale marcar o período: a equipe vê até quando a pessoa está fora.
 >
 > **O Encerrar Tickets encerra também o que está em Aguardando?** Sim: encerra tudo o que está no nome da pessoa, inclusive os atendimentos em **Aguardando** com ela.
 >

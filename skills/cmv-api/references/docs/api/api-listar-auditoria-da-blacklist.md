@@ -6,14 +6,14 @@
 
 ---
 
-🧩 Obter a **auditoria da Blacklist**: quem incluiu, alterou, desbloqueou ou bloqueou de novo cada número, quando e por onde.
+🧩 Obter a **auditoria da Blacklist**: quem bloqueou, alterou ou desbloqueou cada número, os prazos que venceram e o que foi ignorado, com a data e a origem.
 
 **API:** Todas
 
 ##### Endpoint
 
 ```
-https://api2.chatmasterveloz.com/api/blacklist/eventos
+https://api2.chatmasterveloz.com/api/blacklist/auditoria
 ```
 
 ##### Método
@@ -36,13 +36,29 @@ Bearer {seutokenaqui}
 
 ➡️ Esta chamada não tem payload. Os filtros são informados como **query** na URL, e todos são opcionais.
 
-◽ **blacklistId:** só os eventos de um número — o `id` do bloqueio, como em `?blacklistId=12`.
+◽ **numero:** só os eventos de um número, com DDD: com ou sem o 55 e com ou sem o nono dígito. Número incompleto, como `0089`, é recusado.
 
-◽ **pagina:** a página, a partir de `1`. Vêm 50 eventos por página.
+◽ **blacklistId:** só os eventos de um bloqueio, pelo `id` dele, como em `?blacklistId=12`.
 
-◽ Os eventos vêm do mais novo para o mais antigo, em `eventos`, com `total`, `pagina` e `temMais`.
+◽ **acao:** `bloqueou`, `editou`, `desbloqueou`, `expirou` (o prazo venceu), `envio_ignorado` (um envio barrado) ou `contato_ignorado` (uma tentativa de contato ignorada). Para mais de uma, separe por vírgula: `?acao=bloqueou,desbloqueou`. Ação que não existe é recusada, mesmo junto de outras.
 
-◽ Cada evento traz quando foi (`em`), o `numero`, a ação em `acao` — `incluido`, `alterado`, `desbloqueado` ou `rebloqueado` (bloqueado de novo) —, por onde em `origem` — `painel` (a tela da Blacklist), `atendimento`, `importacao`, `api` ou `sistema` — e o `userId` de quem fez, quando houver.
+◽ **origem:** `painel` (a tela da Blacklist), `atendimento`, `importacao` (a planilha), `api`, `fluxo` (um fluxo do FlowBuilder Nativo) ou `sistema` (prazo vencido, envio barrado e tentativa ignorada).
+
+◽ **desde** e **ate:** o período dos eventos, em `AAAA-MM-DD` ou `DD/MM/AAAA`. Os dois dias entram inteiros, no fuso da empresa, e dá para informar só um deles. Com o `ate` antes do `desde`, a chamada é recusada.
+
+◽ **pagina:** a página, a partir de `1`.
+
+◽ **porPagina:** quantos eventos por página, de `1` a `200`. Sem ele, vêm 50.
+
+➡️ **A resposta traz `eventos`, do mais novo para o mais antigo, `total`, `pagina`, `porPagina` e `temMais`.**
+
+◽ Cada evento traz quando foi (`em`), o `numero`, o `blacklistId`, a `origem`, o `usuario` que fez, com `id` e `nome` (`null` quando não foi uma pessoa), e o que aconteceu em `evento`, com os mesmos nomes do filtro **acao**.
+
+◽ O campo `acao` da resposta separa o `bloqueou` em dois: `incluido` (a primeira vez) e `rebloqueado` (bloqueado de novo).
+
+◽ Em `detalhes` vem o que mudou: no `editou`, os campos em `alterado`, com `antes` e `depois`; no `desbloqueou`, o `motivo`, quando informado; no `envio_ignorado`, o `envio` barrado; no `contato_ignorado`, o `protocolo`, a `conexao` e o `canal`. No que foi feito por um fluxo, vêm o `fluxo` e o `ticketId`.
+
+◽ O endereço `/api/blacklist/eventos` responde igual, com os mesmos filtros.
 
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.
 
@@ -52,7 +68,7 @@ Bearer {seutokenaqui}
 $curl = curl_init();
 
 curl_setopt_array($curl, array(
-  CURLOPT_URL => 'https://api2.chatmasterveloz.com/api/blacklist/eventos',
+  CURLOPT_URL => 'https://api2.chatmasterveloz.com/api/blacklist/auditoria',
   CURLOPT_RETURNTRANSFER => true,
   CURLOPT_ENCODING => '',
   CURLOPT_MAXREDIRS => 10,
@@ -75,5 +91,5 @@ echo $response;
 cURL:
 
 ```bash
-curl -X GET 'https://api2.chatmasterveloz.com/api/blacklist/eventos' -H 'Authorization: Bearer {seutokenaqui}'
+curl -X GET 'https://api2.chatmasterveloz.com/api/blacklist/auditoria' -H 'Authorization: Bearer {seutokenaqui}'
 ```

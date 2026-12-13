@@ -58,7 +58,7 @@ O atendimento volta ao **Aguardando**, sem atendente, quando o cliente responde 
 
 No envio, a conversa ganha uma nota, só para a equipe, que conta o que aconteceu: qual tag venceu, qual fluxo foi enviado e em que Setor o atendimento volta quando o cliente responder. Por exemplo: *"🏷️ Remarketing: a tag "Aguardando retorno" venceu e o fluxo "Recuperação" foi enviado ao cliente. O atendimento continua encerrado; quando o cliente responder, ele volta ao Aguardando no Setor "Vendas"."* A nota aparece mesmo com **Registrar Logs de Ação dos Atendimentos?** em **Não**.
 
-O administrador acompanha cada remarketing no menu **Logs de Remarketing**. O envio aparece como **Disparado**, e o envio para um atendimento encerrado traz a explicação *"Disparo silencioso: o atendimento … fica encerrado até o contato responder."* O remarketing que não foi enviado aparece com o motivo — com o template numa conexão que não é da API oficial, **Conexão sem template (não é da API oficial)**. Nas palavras da tela, *"Os registros são apagados automaticamente depois de 48 horas."*
+O administrador acompanha cada remarketing no menu **Logs de Remarketing**. O envio aparece como **Disparado**, e o envio para um atendimento encerrado traz a explicação *"Disparo silencioso: o atendimento … fica encerrado até o contato responder."* O remarketing que não foi enviado aparece com o motivo, que também dá para escolher no filtro **Motivo**: com o template numa conexão que não é da API oficial, **Conexão sem template (não é da API oficial)**; com o contato bloqueado para o remarketing na **Blacklist**, **Contato na blacklist**. Nas palavras da tela, *"Os registros são apagados automaticamente depois de 48 horas."*
 
 > **[DUVIDAS]**
 >
@@ -79,6 +79,8 @@ O administrador acompanha cada remarketing no menu **Logs de Remarketing**. O en
 > **Como a equipe sabe que o remarketing foi enviado para um atendimento encerrado?** Pela nota que a conversa ganha no envio, só para a equipe: ela diz qual tag venceu, qual fluxo foi enviado e em que Setor o atendimento volta quando o cliente responder. O menu **Logs de Remarketing** também registra o envio como **Disparado**.
 >
 > **O remarketing da tag pode enviar um template da API oficial do WhatsApp?** Pode: na aba **Remarketing** da tag, em **O que enviar**, escolha **Um template aprovado (API Oficial)** e o template em **ESCOLHER TEMPLATE**. Nas palavras da tela, ele é enviado pela API oficial do WhatsApp mesmo fora da janela de 24 horas; nas outras conexões, não é enviado, e o registro do remarketing diz por quê.
+>
+> **O remarketing da tag não foi enviado e o motivo é Contato na blacklist. Por quê?** O contato está na **Blacklist** com um bloqueio que inclui o remarketing, e o fluxo não é enviado a ele. A linha do menu **Logs de Remarketing** diz o tipo do bloqueio, como *Ignorado – blacklist (só disparos)*. Para o contato voltar a receber, o bloqueio precisa ser alterado ou desfeito no menu **Blacklist**.
 >
 > **Posso ter vários remarketings ao mesmo tempo?** Sim. Um mesmo cliente pode ter a tag "Boleto Pendente" (que dispara em 1 dia) e a tag "Cliente VIP" (que dispara em 1 mês). Os cronômetros rodam em paralelo.
 >

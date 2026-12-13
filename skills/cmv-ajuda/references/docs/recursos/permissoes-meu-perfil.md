@@ -24,6 +24,8 @@
 
 As mensagens da aba **Geral** são a **Despedida ao encerrar**, a **Mensagem de Despedida**, a **Mensagem de Ausência** e o **Ativar Siga-Me**: os três perfis as encontram no próprio Perfil.
 
+O item **Atalhos de teclado** do menu **Minha conta** aparece para o administrador e para o atendente. A janela **Atalhos de teclado** mostra só os atalhos do que a pessoa pode usar: sem **Acesso a Contatos** no cadastro, a linha *Ir para Contatos* não aparece.
+
 Para o atendente e o supervisor, a janela **Editar Usuário** do próprio Perfil tem só duas abas, **Geral** e **Permissões**. O que define o acesso de cada pessoa fica no cadastro dela no menu **Equipe**, com o administrador.
 
 ## O administrador e o próprio cadastro

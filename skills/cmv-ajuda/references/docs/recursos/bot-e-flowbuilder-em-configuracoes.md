@@ -34,6 +34,10 @@ Acesse o menu **Configurações  ›  Opções  ›  Automação**, seção **Bo
 
 🔘 **Mensagem de Saudação para setor único?:** decide se o cliente recebe a **Mensagem de saudação** do Setor quando a Conexão aponta para um único Setor, sem menu de escolha. Com **Sim**, a saudação do Setor é enviada assim que o cliente escreve; com **Não**, ela não é enviada. Nos dois casos a saudação da Conexão fica de fora: com um Setor só, não há menu para ela abrir.
 
+🔘 **Enviar a saudação no máximo uma vez por dia para o contato?:** com **Sim**, o contato que já recebeu uma saudação no dia não recebe outra nos próximos atendimentos do mesmo dia. Vale para qualquer saudação: quem recebeu a do Setor de manhã não recebe a da Conexão quando volta à tarde. Quem volta e cai no menu de Setores recebe o menu só com as opções, sem a saudação da Conexão; ao escolher o Setor, recebe só a posição na espera, quando ela é informada, sem a saudação do Setor. Com **Não**, a saudação é enviada a cada atendimento novo. Nas palavras da tela, a opção *"Evita mensagens repetidas e cobranças desnecessárias da API Oficial."*
+
+Com essa opção em **Sim** ou em **Não**, o cliente que escreve de novo enquanto aguarda no Setor, antes de alguém assumir o atendimento, não recebe a saudação outra vez.
+
 🔘 **Informar a Posição no Setor?** e **Mensagem de Posição no Setor:** com **Sim**, o cliente que entra num Setor e fica aguardando recebe, logo depois da saudação do Setor, a posição dele na espera — a contagem inclui todos os que aguardam naquele Setor, ele mesmo também. O texto vem de **Mensagem de Posição no Setor** e é seguido do número da posição. No texto, `{{ms}}` vira a saudação do horário (Bom dia, Boa tarde…) e `{{name}}`, o nome do cliente: com `{{ms}} *{{name}}*, sua posição na fila de atendimento é:`, a cliente Maria recebe pela manhã *"Bom dia Maria, sua posição na fila de atendimento é: 3"*. Quando o Setor escolhido tem **Opções do Chatbot**, a posição não é enviada enquanto o cliente escolhe a opção.
 
 ## Concatenação no FlowBuilder Nativo
@@ -63,6 +67,8 @@ Para retomar antes do prazo, o cadastro do contato mostra o aviso de que a autom
 > **Escolhi Botões em Lista no Tipo Chatbot e o cliente continua recebendo texto.** O formato depende do canal da Conexão. Se não aparecer como botão, o canal não suporta e a plataforma cai para texto.
 >
 > **Minha Conexão tem um Setor só. O cliente recebe a saudação do Setor?** Depende de **Mensagem de Saudação para setor único?**, nesta seção: com **Sim**, recebe assim que escreve; com **Não**, não recebe.
+>
+> **O cliente volta no mesmo dia e recebe a saudação de novo. Como evito?** Ligue **Enviar a saudação no máximo uma vez por dia para o contato?**, nesta seção: com **Sim**, quem já recebeu uma saudação no dia não recebe outra nos próximos atendimentos do mesmo dia, e o menu de Setores volta só com as opções.
 >
 > **O cliente deveria saber quantos estão na frente dele. Onde ligo isso?** Em **Informar a Posição no Setor?**, nesta seção: com **Sim**, quem entra num Setor e aguarda recebe a posição logo depois da saudação do Setor. O texto do aviso fica em **Mensagem de Posição no Setor**.
 >

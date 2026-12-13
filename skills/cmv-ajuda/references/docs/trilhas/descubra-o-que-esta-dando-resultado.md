@@ -20,11 +20,11 @@
 
 ## Três perguntas, três abas
 
-No Relatório de vendas, venda é oportunidade ganha, contada na data em que foi ganha.
+No Relatório de vendas, venda é oportunidade ganha, contada na data em que foi ganha, ou atendimento encerrado com uma tag que conta como venda. O atendimento que tem as duas conta uma venda só, pela oportunidade. O filtro **Fonte da venda** separa as duas.
 
 ➡️ **O que vende:** a aba **POR PRODUTO** mostra cada produto com a quantidade, o valor e o % do total. O valor de cada venda é dividido entre os produtos dela.
 
-➡️ **De onde vem:** a aba **POR ORIGEM** soma as vendas pela **Origem da venda** escolhida na oportunidade.
+➡️ **De onde vem:** a aba **POR ORIGEM** soma as vendas pela **Origem da venda** escolhida na oportunidade. As vendas registradas no encerramento ficam na linha **Encerramento de atendimento**.
 
 ➡️ **Por que perde:** a aba **PERDAS** lista os motivos, com a quantidade e o valor das oportunidades perdidas no período.
 

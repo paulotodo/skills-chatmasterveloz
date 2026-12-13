@@ -110,6 +110,8 @@ Bearer {seutokenaqui}
 
 ◽ A janela **Editar Tarefa** mostra o que a chamada gravou — o tipo, a sala, o lembrete e a repetição —, e o histórico da tarefa diz que ela foi criada *Pela API*.
 
+◽ Com dia e horário, a resposta traz em `conflitosDeAgenda` os compromissos de quem é responsável que o novo horário cobre (`sobreposicao`) ou deixa mais perto do que o **Intervalo mínimo entre compromissos** da empresa (`intervalo`). É só aviso: a tarefa é criada mesmo assim. Sem conflito, ou sem horário, vem `[]`.
+
 ◽ Quando algo vem fora do esperado — título vazio, `createdBy` ausente ou de outra empresa, um valor que o campo não aceita —, a chamada é recusada e a resposta diz qual campo corrigir.
 
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.

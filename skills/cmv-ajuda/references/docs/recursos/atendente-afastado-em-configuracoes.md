@@ -8,7 +8,7 @@
 
 🧩 A seção **Atendente afastado** decide o que a plataforma faz quando o cliente escreve num atendimento que está com alguém de férias, de licença, de folga ou afastado. Você liga só o que quiser: uma nota para a equipe, uma resposta ao cliente, a transferência para um Setor e um aviso a quem coordena.
 
-O período de cada pessoa é marcado no card dela, no menu **Equipe  ›  Férias / afastamento**. A seção **Atendente afastado** guarda a regra da empresa, que vale para todos os períodos.
+O período de cada pessoa é marcado no menu **Férias e afastamentos**, pelo botão **FÉRIAS / AFASTAMENTO** na linha dela, ou pelo guarda-sol, no card dela no menu **Equipe**. A seção **Atendente afastado** guarda a regra da empresa, que vale para todos os períodos.
 
 > **[RESUMO]**
 >
@@ -52,7 +52,7 @@ As ações da seção **Atendente afastado** acontecem quando o cliente escreve 
 
 Em cada afastamento, as ações acontecem uma vez por protocolo. Se o cliente mandar várias mensagens seguidas, recebe uma resposta só. Se o atendimento for encerrado e o cliente voltar, o protocolo novo que ficar com a pessoa afastada é tratado de novo.
 
-📌 Cada afastamento pode ter o próprio **Setor de destino** e os próprios textos, que valem no lugar dos que estão na seção **Atendente afastado**. A ação, porém, precisa estar ligada na seção.
+📌 Cada afastamento pode ter o próprio **Setor de destino** e os próprios textos, que valem no lugar dos que estão na seção **Atendente afastado**; com **Padrão da empresa** no **Setor de destino** do afastamento, vale o Setor desta seção. No afastamento que o supervisor marca, o **Setor de destino** só pode ser um dos Setores dele. A ação, porém, precisa estar ligada na seção.
 
 > **[DUVIDAS]**
 >
@@ -62,7 +62,7 @@ Em cada afastamento, as ações acontecem uma vez por protocolo. Se o cliente ma
 >
 > **Liguei só Responder o cliente, sem Transferir para um setor. O que acontece com o atendimento?** Ele continua com quem está afastado. Para outra pessoa atender, ligue também **Transferir para um setor (Aguardando, sem atendente)**.
 >
-> **Posso usar um texto diferente para as férias de uma pessoa?** Pode. No menu **Equipe  ›  Férias / afastamento**, preencha **Resposta ao cliente** ou **Nota interna** nos ajustes daquele período.
+> **Posso usar um texto diferente para as férias de uma pessoa?** Pode. No menu **Férias e afastamentos**, abra **FÉRIAS / AFASTAMENTO** na linha da pessoa e preencha **Resposta ao cliente** ou **Nota interna** nos ajustes daquele período.
 >
 > **Como abro a conversa do cliente pelo aviso de atendente afastado?** Pelo link da mensagem, ou pelo olho **Espiar a conversa**, no card do atendimento logo abaixo do aviso. O número depois do `#` no aviso é o protocolo do atendimento.
 >

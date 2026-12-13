@@ -18,7 +18,7 @@ E existem **dois jeitos** de fazer isso, escolhidos na mesma tela. A diferença 
 >
 > #### Resumo Prático
 >
-> ➡️ Acesse o menu **Conexões**, abra **Ações** e escolha **Adicionar WhatsApp Oficial**.
+> ➡️ Acesse o menu **Conexões**, abra **Ações** e escolha **Adicionar WhatsApp Oficial (App próprio)** ou **Adicionar WhatsApp Oficial (Portal)** — o nome muda conforme o plano.
 >
 > ➡️ Entre com a conta do Facebook que administra o seu negócio.
 >
@@ -76,7 +76,9 @@ Aqui você aponta em qual **portfólio empresarial** essa conta de WhatsApp vai 
 
 ## De volta à plataforma
 
-A conexão é criada e abre o cadastro, dividido em **quatro abas**. Só a primeira precisa estar preenchida agora; as outras podem esperar.
+Concluída a janela da Meta, a janela da plataforma mostra os números da conta, cada um com o nome verificado e a qualidade; o que já está conectado aparece como **Já cadastrado**. Escolha o número e clique em **Confirmar**: a conexão é criada.
+
+O cadastro dela tem **quatro abas**. Agora, preencha o **Nome** na aba **Geral** e marque o Setor na aba **Setores & Tempos**; o resto pode esperar.
 
 ### ⚡ Geral
 
@@ -90,11 +92,15 @@ A conexão é criada e abre o cadastro, dividido em **quatro abas**. Só a prime
 
 🔘 **Novo ticket ao reabrir** e **Novo ticket ao transferir:** decidem se a conversa continua no mesmo atendimento ou se abre um novo. Com um atendimento novo, o histórico anterior não vai junto.
 
-🔘 **Modo alternativo (chat externo por link):** liga o Modo Alternativo nesta conexão, com os campos **Texto do botão do chat externo**, **Mensagem que acompanha o link** e **Chat externo autenticado**.
+🔘 **Modo alternativo (chat externo por link):** liga o Modo Alternativo nesta conexão, com os campos **Texto do botão do chat externo**, **Mensagem que acompanha o link**, **Chat externo autenticado** e **Aparência do chat externo** (cor principal, nome no topo e frase abaixo do nome).
 
 🔘 **Bloquear mensagem comum fora da janela de 24h (exige template):** com ele ligado, a plataforma recusa antes de enviar e avisa na conversa, em vez de deixar a Meta recusar depois.
 
+🔘 **Permitir abrir ticket sem template:** a opção para abrir o atendimento com a janela de 24 horas fechada. Nas palavras da tela, *"Com a janela de 24h fechada, a equipe abre e direciona o atendimento sem enviar template. Nada é enviado ao cliente; para falar com ele fora da janela, continua sendo preciso um template."* É esta opção que traz o botão **Abrir sem template** ao **Novo Ticket** da conexão.
+
 🔘 **Resposta na Volta e o bot:** decide o que acontece quando o contato responde e há uma mensagem guardada esperando. As opções são a resposta ser enviada e o bot não rodar, ou a resposta ser enviada e o bot rodar em seguida.
+
+🔘 **Código de teste da Meta (Test Events):** aparece quando o Pixel da Meta faz parte do seu plano. Serve só para testar no Gerenciador de Eventos da Meta: com o código preenchido, os eventos desta conexão vão como teste e não contam nas campanhas. Apague depois de testar.
 
 🔘 **Arquivo de Capa:** imagem enviada ao cliente no começo da conversa.
 
@@ -108,7 +114,7 @@ Os textos automáticos desta conexão, todos opcionais, e a regra da despedida:
 
 🔘 **Mensagem de conclusão:** quando o atendimento é encerrado com mensagem de encerramento e nem o atendente nem o Setor têm uma despedida própria.
 
-🔘 **Mensagem de fora de expediente:** quando o cliente escreve fora do horário.
+🔘 **Mensagem de fora de expediente:** quando o cliente escreve com o Setor fechado e o Setor não tem a mensagem dele. Quando o Setor tem a dele, vale a do Setor. O horário é o de cada Setor: a conexão não tem horário próprio. Sem esta e sem a do Setor, o Setor fechado não manda a mensagem de fora do horário e segue só a regra **Abrir Atendimentos Fora do Expediente?**, no menu **Configurações  ›  Opções  ›  Geral**: com **Não**, o atendimento é encerrado na hora, sem mensagem nenhuma; com **Sim**, fica em **Aguardando** no Setor.
 
 🔘 **Mensagem de avaliação:** o convite para o cliente avaliar o atendimento.
 

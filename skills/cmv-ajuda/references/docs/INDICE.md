@@ -1,8 +1,8 @@
-# Artigos incluídos nesta skill (748)
+# Artigos incluídos nesta skill (751)
 
 - [Chat Master Veloz — documentação da plataforma (Central de Ajuda)](00-LEIA-PRIMEIRO.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs>
 - [Índice — artigos fora do menu (2)](INDICE-outros.md)
-- [Índice — Recursos (591 artigos)](INDICE-recursos.md)
+- [Índice — Recursos (594 artigos)](INDICE-recursos.md)
 - [Índice — Trilhas (53 artigos)](INDICE-trilhas.md)
 - [Adicionar Tag](outros/adicionar-tag.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/adicionar-tag>
 - [Tipos de Tags](outros/tipos-de-tags.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/tipos-de-tags>
@@ -133,6 +133,8 @@
 - [Atualizações 08/12/2026](recursos/atualizacoes-2026-12-08.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-08>
 - [Atualizações 09/12/2026](recursos/atualizacoes-2026-12-09.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-09>
 - [Atualizações 10/12/2026](recursos/atualizacoes-2026-12-10.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-10>
+- [Atualizações 11/12/2026](recursos/atualizacoes-2026-12-11.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-11>
+- [Atualizações 12/12/2026](recursos/atualizacoes-2026-12-12.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-12>
 - [Atualizações 12/2026](recursos/atualizacoes-2026-12.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12>
 - [Atualizações](recursos/atualizacoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes>
 - [Auditoria de Vendas](recursos/auditoria-de-vendas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/auditoria-de-vendas>
@@ -302,6 +304,7 @@
 - [Erros do Fluxo](recursos/erros-do-fluxo.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/erros-do-fluxo>
 - [Escrever, Responder e Encaminhar E-mails](recursos/escrever-responder-e-encaminhar-e-mails.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/escrever-responder-e-encaminhar-e-mails>
 - [Estatísticas e Informações do Dashboard](recursos/estatisticas-e-informacoes-do-dashboard.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/estatisticas-e-informacoes-do-dashboard>
+- [Estoques por loja](recursos/estoques-por-loja.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/estoques-por-loja>
 - [Etapas do Funil](recursos/etapas-do-funil.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/etapas-do-funil>
 - [Excluir Agendamento](recursos/excluir-agendamento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/excluir-agendamento>
 - [Excluir Contato](recursos/excluir-contato.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/excluir-contato>

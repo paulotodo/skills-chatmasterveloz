@@ -8,7 +8,7 @@
 
 🧩 O bloco **Agente de IA** põe uma inteligência artificial para conversar com o cliente durante uma etapa do fluxo. Ela segue o **Mini prompt da etapa**, entende o que o cliente escreve com as próprias palavras e decide por qual saída o fluxo segue: a etapa concluiu, não concluiu, ou a conversa se encaixou numa das categorias cadastradas.
 
-É como um recepcionista que conversa com quem chega, anota o que precisa e indica a porta certa, sem que você precise prever cada resposta num menu. As informações que a IA coleta viram variáveis do fluxo quando a etapa conclui, para os blocos seguintes usarem.
+É como um recepcionista que conversa com quem chega, anota o que precisa e indica a porta certa, sem que você precise prever cada resposta num menu. As informações que a IA coleta viram variáveis do fluxo, para os blocos seguintes usarem.
 
 **🏷️ Categoria: Mensagem - Dados - Roteador**
 
@@ -16,7 +16,7 @@ Ideal para:
 
 ☑️ **Triagem por assunto:** Entende o pedido escrito do jeito do cliente e leva a conversa ao caminho certo do fluxo, como vendas ou suporte.
 
-☑️ **Coleta de dados em conversa:** Pergunta o que faltar, como o produto procurado e o orçamento, e entrega cada resposta como variável do fluxo ao concluir a etapa.
+☑️ **Coleta de dados em conversa:** Pergunta o que faltar, como o produto procurado e o orçamento, e entrega cada resposta como variável do fluxo para os blocos seguintes.
 
 ☑️ **Conversa no lugar do menu:** Troca a lista de opções numeradas por uma conversa, sem perder o controle do caminho que o fluxo segue.
 
@@ -48,7 +48,7 @@ A janela **Adicionar bloco: Agente de IA** tem estes campos, de cima para baixo:
 
 🔘 **Mensagem ao sair por uma categoria:** a mensagem enviada ao cliente quando o fluxo segue por uma categoria, no lugar da resposta da IA. Aceita os dados do contato, como `{{firstName}}`. Vazia, a própria IA responde, como em *"Vou encaminhar sua solicitação para a equipe de vendas."*
 
-🔘 **Informações a coletar:** cada linha tem a **Variável**, o nome que a informação recebe, e o **O que coletar**, que diz à IA o que descobrir. A IA pergunta o que faltar e, quando a etapa conclui, grava cada informação como variável do fluxo, que os blocos seguintes usam entre `%`, como `%produto%`. O botão **ADICIONAR INFORMAÇÃO** acrescenta uma linha, até 10 informações.
+🔘 **Informações a coletar:** cada linha tem a **Variável**, o nome que a informação recebe, e o **O que coletar**, que diz à IA o que descobrir. A IA pergunta o que faltar. Quando o fluxo segue por **Concluído**, por uma categoria ou por **Não concluído**, cada informação vira variável do fluxo, que os blocos seguintes usam entre `%`, como `%produto%`, e a que o cliente não informou fica vazia. O botão **ADICIONAR INFORMAÇÃO** acrescenta uma linha, até 10 informações.
 
 🔘 **Limite de mensagens do cliente:** quantas mensagens o cliente pode mandar nesta etapa. Quando ele chega a esse número sem a etapa concluir, o fluxo segue pela saída **Não concluído**. No bloco novo, o campo vem com **10**.
 
@@ -62,13 +62,15 @@ A janela **Adicionar bloco: Agente de IA** tem estes campos, de cima para baixo:
 
 No desenho, o bloco **Agente de IA** mostra o **Nome da etapa**, o começo do mini prompt e, quando a **Mensagem ao sair por uma categoria** está preenchida, o quadro **Interrupção do agente** com esse texto. As saídas ficam embaixo:
 
-🔘 **Concluído:** a IA cumpriu o objetivo do **Mini prompt da etapa**. As **Informações a coletar** ficam gravadas como variáveis ao concluir.
+🔘 **Concluído:** a IA cumpriu o objetivo do **Mini prompt da etapa**.
 
 🔘 **Não concluído:** o cliente chegou ao **Limite de mensagens do cliente** sem a etapa concluir.
 
 🔘 **Uma saída por categoria:** com o nome de cada **Categoria**, na ordem em que foram cadastradas.
 
 🔘 **Sem resposta:** aparece só com minutos preenchidos, com o tempo ao lado, como *Sem resposta · 1 min*.
+
+Pela saída **Concluído**, pela **Não concluído** e pela de cada categoria, as **Informações a coletar** seguem para os próximos blocos como variáveis: a que o cliente disse vai preenchida, e a que ele não informou vai vazia.
 
 ⚠️ Ligue cada saída a um próximo passo, inclusive **Não concluído** e **Sem resposta**. Saída sem ligação faz o fluxo parar ali.
 
@@ -77,6 +79,8 @@ No desenho, o bloco **Agente de IA** mostra o **Nome da etapa**, o começo do mi
 O **Mini prompt da etapa** diz o objetivo da etapa e quando ela está concluída. O que deve levar a conversa por uma categoria fica só na categoria, no **Quando sair por ela**.
 
 Não dê ao mini prompt, como objetivo, o que uma categoria decide. Se o mini prompt manda concluir assim que o cliente disser o produto, a conversa de quem relata um defeito num produto também conclui, e segue por **Concluído** em vez da categoria de suporte. Numa etapa de triagem por categorias, um mini prompt neutro, como *entenda o assunto do cliente e encaminhe*, deixa a decisão com as categorias.
+
+Com **Informações a coletar** cadastradas, a IA pode perguntar o que falta antes de seguir por uma categoria, até a conversa chegar ao **Limite de mensagens do cliente** e seguir por **Não concluído**. Quando a categoria deve valer assim que o caso aparece, diga isso no mini prompt, como *saia pela categoria Vendas assim que o cliente pedir orçamento, sem perguntar mais nada*.
 
 ## Quem conversa e onde ver o que a IA decidiu
 
@@ -90,7 +94,7 @@ Cada resposta da IA nesta etapa fica registrada no menu **Registro da IA**, com 
 >
 > **Qual a diferença entre o bloco Agente de IA e levar a conversa a um Setor atendido por IA?** O **Agente de IA** conversa só durante uma etapa, seguindo o **Mini prompt da etapa** escrito no próprio bloco, e devolve a conversa ao fluxo por uma das saídas, que seguem para os próximos blocos. Levar a conversa a um Setor atendido por IA entrega o atendimento à IA daquele Setor, que responde dali em diante.
 >
-> **Quando as Informações a coletar do Agente de IA viram variável?** Quando a etapa conclui. O fluxo segue pela saída **Concluído** com cada informação gravada com o nome escrito no campo **Variável**, e os blocos seguintes a usam entre `%`, como `%produto%`, sem precisar de um bloco Variável.
+> **Quando as Informações a coletar do Agente de IA viram variável?** Quando o fluxo deixa a etapa pela saída **Concluído**, pela **Não concluído** ou pela de uma categoria. Cada informação chega aos blocos seguintes com o nome escrito no campo **Variável**, e eles a usam entre `%`, como `%produto%`, sem precisar de um bloco Variável. A informação que o cliente não deu chega vazia.
 >
 > **A mensagem que fez o fluxo começar conta no Limite de mensagens do cliente do Agente de IA?** Não. Conta só o que o cliente escreve depois que a conversa chega à etapa.
 >
@@ -107,3 +111,5 @@ Cada resposta da IA nesta etapa fica registrada no menu **Registro da IA**, com 
 > **A janela mostra "Escreva o mini prompt da etapa.":** o **Mini prompt da etapa** ficou vazio. **Solução:** escreva o objetivo da etapa e clique em **Adicionar**.
 >
 > **A conversa segue por Concluído quando devia seguir por uma categoria:** o **Mini prompt da etapa** manda concluir num caso que também cabe numa categoria, como concluir ao saber o produto quando o cliente relata um defeito nele. **Solução:** tire do mini prompt o que a categoria decide e descreva o caso no **Quando sair por ela**; numa etapa de triagem, use um mini prompt neutro.
+>
+> **A IA continua perguntando e a conversa segue por Não concluído, em vez da categoria:** com **Informações a coletar** cadastradas, a IA pode pedir o que falta antes de sair, até o **Limite de mensagens do cliente**. **Solução:** diga no **Mini prompt da etapa** que a conversa sai pela categoria assim que o caso aparecer, sem perguntar mais nada.

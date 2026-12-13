@@ -26,7 +26,7 @@
 
 🔘 **Pode agir:** sem ela, o token só lê: atendimentos, conversas, contatos, tarefas, oportunidades e reservas. Marcada, *"além de ler, o assistente responde clientes, transfere e encerra atendimentos, cria contatos, tarefas, oportunidades e reservas — sempre com as permissões deste usuário, e tudo fica na Auditoria."*
 
-🔘 **Definir limites para este token:** abre os limites do acesso — Setores, Conexões, mensagens por dia, horário e aprovação antes de enviar. Os mesmos limites podem ser mudados depois, pelo botão **Limites** da lista.
+🔘 **Definir limites para este token:** abre os limites do acesso — Setores, Conexões, mensagens por dia, horário e aprovação antes de enviar. Sob **Só nestes setores** e **Só nestas conexões**, a tela explica: *"Com setores ou conexões escolhidos, o assistente só vê e age nos atendimentos deles. Com conexões escolhidas, também só cria, muda e liga automações do Instagram nessas contas."* Os mesmos limites podem ser mudados depois, pelo botão **Limites** da lista.
 
 🔘 **Gerar token:** fica desligado enquanto falta o nome ou o usuário, ou enquanto um limite está inválido.
 
@@ -77,6 +77,8 @@ Clique em **Revogar** na linha do token. A janela pergunta *"Revogar o token «n
 > **O token do MCP sem Pode agir consegue responder um cliente?** Não. Sem **Pode agir**, o token só lê: atendimentos, conversas, contatos, tarefas, oportunidades e reservas. Com **Pode agir**, ele também responde clientes e cuida dos cadastros, sempre com as permissões do usuário escolhido.
 >
 > **O que acontece com o token quando o usuário é desativado?** Pela própria tela, o token para de valer na hora.
+>
+> **Escolhi uma Conexão nos limites do token do MCP. O assistente ainda mexe nas automações do Instagram de outra conta?** Não. Numa conta do Instagram fora das Conexões escolhidas, o assistente não vê os detalhes de uma automação, não simula e não cria, edita, liga, desliga ou exclui automações. Ele recebe *"Esta conta do Instagram está fora das conexões que este token pode usar."* Só os Setores escolhidos, sem Conexão, não limitam as automações.
 >
 > **Qual a diferença entre Token e OAuth na coluna Origem?** **Token** é o acesso gerado nesta seção pelo administrador. **OAuth** é o assistente que a própria pessoa conectou pelo login, no claude.ai, no ChatGPT ou no Claude Code.
 

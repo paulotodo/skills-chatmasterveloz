@@ -36,7 +36,7 @@ Isso importa por três motivos práticos. Primeiro, as regras de conteúdo são 
 
 ⚡ **Custo por mensagem.** O WhatsApp comum não cobra. Na API Oficial a Meta cobra pelo que a sua empresa envia, com regras próprias sobre o que é cobrado e quando.
 
-⚡ **Janela de atendimento.** Existe um prazo depois da mensagem do cliente dentro do qual você escreve livremente. Fora dele, só sai mensagem aprovada previamente.
+⚡ **Janela de atendimento.** Existe um prazo depois da mensagem ou da ligação do cliente dentro do qual você escreve livremente. Fora dele, só é enviada mensagem aprovada previamente.
 
 ## Os três que pegam todo mundo
 
@@ -50,7 +50,7 @@ O resumo, em uma frase: **o cliente escrever para você abre um prazo em que a c
 >
 > **A API Oficial impede que meu número seja bloqueado?** Não impede, reduz muito. O número passa a ser reconhecido pela Meta, mas continua sujeito às regras de conteúdo e pode ser restrito se as violar.
 >
-> **Preciso de CNPJ para usar a API Oficial?** Para começar a atender, não. Para tirar o limite inicial de disparos e mostrar o nome da empresa na conversa, sim: é a verificação do Portfólio Empresarial.
+> **Preciso de CNPJ para usar a API Oficial?** Para começar a atender, não. A verificação do Portfólio Empresarial, feita com o CNPJ, é um dos caminhos para sair do limite inicial de clientes novos por dia. O nome da empresa no alto da conversa é outra coisa: vem do **nome de exibição** aprovado pela Meta, não da verificação.
 >
 > **Quem me cobra pelas mensagens?** A Meta, direto no meio de pagamento cadastrado na sua conta dela.
 >

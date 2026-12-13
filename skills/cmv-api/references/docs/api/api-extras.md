@@ -13,3 +13,5 @@
 - [**API Enviar Status de Imagem**  [Pro]](../api/api-enviar-status-de-imagem.md)
 - [**API Enviar Status de Vídeo**  [Pro]](../api/api-enviar-status-de-video.md)
 - [**API Horário de Expediente**  [Todas]](../api/api-horario-de-expediente.md)
+- [**API Obter o Recesso da Empresa**  [Todas]](../api/api-obter-o-recesso-da-empresa.md)
+- [**API Atualizar o Recesso da Empresa**  [Todas]](../api/api-atualizar-o-recesso-da-empresa.md)

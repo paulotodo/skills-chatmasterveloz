@@ -102,7 +102,7 @@ O botão **Lançar na mesa**, no alto da página **Mesas e Comandas**, lança o 
 
 🔘 **Escolha a mesa:** a lista mostra a situação de cada mesa, como *"Mesa 1 · livre (abre a conta)"* e *"Mesa 2 · conta aberta"*. Na mesa livre, o pedido abre a conta. Na mesa com conta aberta, o pedido soma na conta.
 
-🔘 **Procurar produto (nome ou código):** o produto entra na lista de itens, com **−** e **+** para a quantidade. O produto com variação ou adicionais abre a janela das opções, como *"Escolha de 1 a 2"*.
+🔘 **Procurar produto (nome ou código):** o produto entra na lista de itens, com **−** e **+** para a quantidade. O produto com variação ou adicionais abre a janela das opções, como *"Escolha de 1 a 2"*. O produto vendido a granel entra com a quantidade em branco e, no lugar do **−** e do **+**, o seletor **g** ou **kg**: digite o peso, como 250 g.
 
 🔘 **Observação do pedido:** aparece no card do pedido no **Painel de pedidos**.
 

@@ -44,10 +44,6 @@ A cor da faixa diz o tamanho do problema, e a lista de cada cor é fixa.
 
 🟡 **Aviso** — algo está fora do lugar, mas não parou tudo:
 
-◽ Conta não inscrita nos webhooks, e por isso não recebe mensagens
-
-◽ ID da conta divergente do que a Meta reconhece
-
 ◽ Reconectando, por troca de aparelho
 
 🔵 **Informativo** — aconteceu algo e você só precisa saber:
@@ -80,13 +76,11 @@ E diz ainda quem provocou: **pelo usuário** ou **pelo sistema**.
 
 ## O que fazer com cada tipo
 
-🔘 **Restrição, violação ou conta desabilitada.** É decisão da Meta sobre o comportamento do número. A plataforma não desfaz isso. O caminho é o painel da Meta, e o artigo de número bloqueado nesta mesma seção explica como contestar.
+🔘 **Restrição, violação ou conta desabilitada.** É decisão da Meta sobre o comportamento do número. A plataforma não desfaz isso. O caminho é o painel da Meta, e o artigo sobre número bloqueado, na seção de Conexões, explica como contestar.
 
-🔘 **Token expirado ou app sem permissão.** A autorização entre a sua conta na Meta e a plataforma caiu ou ficou incompleta. Use o **Reconectar** no card, pelo mesmo caminho que foi usado no cadastro.
+🔘 **Token expirado ou app sem permissão.** A autorização entre a sua conta na Meta e a plataforma caiu ou ficou incompleta. O próprio aviso diz o caminho: no de token expirado, refazer a ligação pela edição da Conexão (**Editar**); no de app sem permissão, revisar as permissões na Meta. No card da oficial, o botão **Reconectar** aparece quando a autorização vence.
 
-🔘 **Conta não inscrita nos webhooks.** O número está de pé, mas as mensagens chegam numa fila que ninguém lê. É o caso em que o atendimento simplesmente para de aparecer, sem a Conexão parecer caída.
-
-🔘 **ID divergente.** O número mudou na Meta e não é mais o mesmo que está aqui. Reconectar misturaria histórico de dois números diferentes, então esse caso pede revisão manual.
+🔘 **O número mudou na Meta.** O card avisa *"O número mudou na Meta — reconectar aqui misturaria o histórico. Revise manualmente."*: o número cadastrado na Meta não é mais o desta Conexão, e reconectar misturaria o histórico de dois números diferentes. Esse caso pede revisão manual.
 
 🔘 **Reconectando por troca de aparelho.** É transitório, e costuma se resolver sozinho.
 
@@ -98,7 +92,7 @@ E diz ainda quem provocou: **pelo usuário** ou **pelo sistema**.
 >
 > **A faixa apareceu e sumiu sozinha. Perdi alguma coisa?** Não necessariamente. Avisos transitórios, como a troca de aparelho, somem quando a situação se normaliza.
 >
-> **Meu número continua conectado, mas a faixa diz que não recebo mensagens. Como assim?** É o caso da conta sem inscrição nos webhooks: a Conexão está de pé, mas o que chega não é entregue à plataforma. O card da Conexão oficial tem um botão que pergunta à Meta e refaz a inscrição.
+> **O card não mostra faixa, mas as mensagens pararam de chegar. O que faço?** Clique em **VERIFICAR AGORA** no card da Conexão oficial: ele consulta a Meta e acerta o estado da Conexão, sem pedir nada ao cliente.
 >
 > **A faixa diz violação de política. A plataforma pode reverter?** Não. A decisão é da Meta e se contesta no painel dela.
 >

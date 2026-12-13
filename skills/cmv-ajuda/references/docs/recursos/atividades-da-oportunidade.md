@@ -38,15 +38,17 @@ Na sala que gera o link pela plataforma, a tela avisa *"Salve a atividade para g
 
 Cada atividade criada aparece em **Histórico de Atividades**, com o assunto, a data e a hora, o responsável e quanto falta — *Faltam 1d*, por exemplo. Na reunião com link, o histórico traz **Entrar na reunião** e **Copiar link**. Para mandar o link ao cliente, use **Copiar link** e envie na conversa.
 
-Ao lado de cada atividade ficam três ícones:
+Clicar no assunto da atividade abre a tarefa completa, na janela **Editar Tarefa**, com a checklist, os comentários, os anexos e os avisos. Ao salvar, a lista mostra a mudança, e a oportunidade continua aberta.
+
+Ao lado de cada atividade ficam os ícones:
+
+🔘 **Editar aqui ao lado** (lápis): leva a atividade para o formulário ao lado, para mudar a data, a hora ou outro campo sem sair da oportunidade. **Salvar alterações** grava, com a confirmação *"Atividade atualizada"*, e **Cancelar edição** desiste da mudança.
 
 🔘 **Concluir:** marca a atividade como feita, sem pedir confirmação. Ela desce para o fim da lista, deixa de aparecer no card do Board e fica como **Realizada** no menu **Tarefas**. O ícone passa a ser **Reabrir**, para desfazer.
 
 🔘 **Anexos:** abre ali mesmo os arquivos da atividade, com o botão **Anexar arquivo**. Cada arquivo mostra o nome, quem anexou, a data e a hora e o tamanho. São os mesmos anexos da tarefa, no menu **Tarefas**.
 
 🔘 **Excluir:** apaga a atividade na hora, sem pedir confirmação. Ela some também do menu **Tarefas**.
-
-Para alterar uma atividade, clique no assunto dela: os campos voltam para o formulário, com os botões **Salvar alterações** e **Cancelar edição**.
 
 A próxima atividade da oportunidade aparece também no card do Board, com o assunto e o prazo — como *Amanhã* ou *Atrasada 1d* —, para a equipe ver o próximo passo sem abrir a negociação.
 
@@ -56,9 +58,15 @@ Cada atividade aparece também no menu **Tarefas**, como tarefa. Aberta por lá,
 
 No atendimento, a atividade aparece também no bloco **Tarefas** do painel do contato da oportunidade, com o nome da oportunidade entre o prazo e o responsável.
 
-Aberta pela conversa ou pelo link da tarefa, a janela da tarefa mostra no alto **Oportunidade** e o nome da oportunidade de onde a atividade veio, para quem cuida da tarefa saber de que negociação ela é.
+Aberta pelo assunto da atividade, pela conversa ou pelo link da tarefa, a janela da tarefa mostra no alto **Oportunidade** e o nome da oportunidade de onde a atividade veio, para quem cuida da tarefa saber de que negociação ela é.
 
 ⚠️ Excluir a oportunidade não apaga as atividades dela: elas continuam no menu **Tarefas**.
+
+## Conflito de agenda na atividade
+
+Ao salvar uma atividade com data e hora, a plataforma confere a agenda do responsável. Se ele já tem outro compromisso nesse horário, ou se o tempo entre os dois é menor que o mínimo da empresa, a tela mostra *"Conflito de agenda detectado"*, com o compromisso que já existe, o horário e a pessoa. **Revisar horário** volta ao formulário sem gravar, e **Salvar mesmo assim** grava a atividade nesse horário.
+
+O mínimo da empresa é a opção **Intervalo mínimo entre compromissos (minutos)**, no menu **Configurações  ›  Opções  ›  Geral**, seção **Gerenciamento de Expediente**.
 
 ## Atividades no Google Agenda
 
@@ -77,6 +85,8 @@ Quando a empresa integra o **Google Calendar** no menu **Integrações**, as ati
 > **Onde vejo a próxima atividade sem abrir a oportunidade?** No card do Board, com o prazo, e no menu **Meu dia**, em **Minhas tarefas**.
 >
 > **A atividade da oportunidade aparece na conversa com o cliente?** Aparece. No atendimento, o bloco **Tarefas** do painel do contato lista a atividade com o nome da oportunidade, e o clique abre a tarefa com **Oportunidade** e o nome da oportunidade no alto.
+>
+> **Como mudo a data ou a hora de uma atividade da oportunidade?** Clique no lápis **Editar aqui ao lado**, mude **Agendar para** ou **Hora** no formulário e clique em **Salvar alterações**. Para mexer também na checklist, nos comentários ou nos anexos, clique no assunto da atividade, que abre a tarefa completa.
 >
 > **Concluí uma atividade por engano. Como desfaço?** Clique em **Reabrir**, no lugar do **Concluir**.
 

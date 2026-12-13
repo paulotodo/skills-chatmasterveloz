@@ -42,9 +42,9 @@ No topo de cada conversa do **Chat Interno**, os botões **Chamada de áudio** e
 
 ## A janela da chamada
 
-🔘 **Chamada de voz:** a **Chamada de áudio** abre a janela compacta **Chamada de voz**, com o número de pessoas na chamada, **Minimizar**, **Desligar o microfone**, **Ensurdecer**, **Ligar a câmera (vira videochamada)**, **Compartilhar a tela**, **Gravar a chamada** e **Sair da chamada**. Quem liga a câmera passa para a janela de vídeo, com **Voltar para a chamada de voz**, **Ampliar**, **Maximizar**, **Tela cheia**, **Abrir em janela separada** e **Efeitos**. As outras pessoas continuam na voz e veem o aviso *"Há vídeo nesta chamada"*, com **Ver vídeo**; **Voltar para a chamada de voz** traz a janela compacta de volta.
+🔘 **Chamada de voz:** a **Chamada de áudio** abre a janela compacta **Chamada de voz**, com o número de pessoas na chamada, **Minimizar**, **Desligar o microfone**, **Ensurdecer**, **Ligar a câmera (vira videochamada)**, **Compartilhar a tela**, **Gravar a chamada**, **Abrir o chat** e **Sair da chamada**. Quem liga a câmera passa para a janela de vídeo, com **Voltar para a chamada de voz**, **Ampliar**, **Maximizar**, **Tela cheia**, **Abrir em janela separada** e **Efeitos**. As outras pessoas continuam na voz e veem o aviso *"Há vídeo nesta chamada"*, com **Ver vídeo**; **Voltar para a chamada de voz** traz a janela compacta de volta.
 
-🔘 **Durante a chamada:** a janela mostra quantas pessoas estão na chamada e tem **Desligar o microfone**, **Ligar a câmera** (ou **Desligar a câmera**), **Compartilhar a tela** e **Sair da chamada**. **Ampliar** aumenta a janela, e **Minimizar** deixa só uma barrinha, com o microfone e o botão de sair; **Restaurar** traz a janela de volta. No topo da conversa, quem está na chamada vê **Você está na chamada**.
+🔘 **Durante a chamada:** a janela mostra quantas pessoas estão na chamada e tem **Desligar o microfone**, **Ligar a câmera** (ou **Desligar a câmera**), **Compartilhar a tela**, **Abrir o chat** e **Sair da chamada**. **Ampliar** aumenta a janela, e **Minimizar** deixa só uma barrinha, com o microfone e o botão de sair; **Restaurar** traz a janela de volta. No topo da conversa, quem está na chamada vê **Você está na chamada**.
 
 🔘 **Maximizar e encaixar a janela de vídeo:** na janela de vídeo, **Maximizar** faz a janela ocupar a tela toda, e **Restaurar o tamanho** a devolve ao tamanho e ao lugar de antes; o duplo clique na barra do topo maximiza e restaura do mesmo jeito. A janela maximizada se arrasta direto: sai do maximizado na hora e segue o mouse, no tamanho ampliado. Solta na borda esquerda ou direita da tela, a janela ocupa aquela metade, com uma prévia transparente do espaço durante o arrasto, e a conversa segue livre do outro lado; solta no alto, ela maximiza. A barra lembra os gestos, com o mouse parado sobre ela: *"Arraste para mover. Solte na borda da tela para encaixar; duplo clique maximiza."* A janela da chamada de voz não maximiza nem encaixa: só se move e minimiza.
 
@@ -55,6 +55,20 @@ No topo de cada conversa do **Chat Interno**, os botões **Chamada de áudio** e
 🔘 **Supressão de ruído:** filtra o barulho de fundo do seu microfone, como ventilador, teclado e conversa ao lado. Ela já vem ligada quando você entra na chamada: **Desligar a supressão de ruído** desliga, e **Ligar a supressão de ruído** liga de novo.
 
 🔘 **Efeitos:** na janela de vídeo, o botão **Efeitos** reúne o **Fundo da câmera** e a **Maquiagem**: **Batom**, **Blush**, **Sombra**, **Delineado** e **Retoque de pele**, com a cor e a **Intensidade**. Nas palavras da tela: *"A maquiagem é aplicada no seu navegador: quem está na chamada, e a gravação, veem o vídeo já maquiado."*
+
+## Chat da chamada
+
+Na chamada de áudio ou de vídeo, quem está nela também conversa por escrito, para passar um link ou um número sem precisar ditar. É um chat só da chamada: as mensagens dele não entram na conversa do **Chat Interno**.
+
+🔘 **Abrir o chat:** o botão fica na barra da chamada, antes de **Sair da chamada**. Ele abre o painel **Chat da chamada**, e **Fechar o chat** fecha o painel. Na chamada de voz, o painel abre embaixo de quem está na chamada. Na janela de vídeo, abre embaixo do vídeo no tamanho padrão e ao lado do vídeo na janela ampliada e na maximizada. O painel do chat não cobre os botões da chamada.
+
+🔘 **Escreva uma mensagem:** o campo do chat da chamada. Enter envia, e Shift+Enter quebra a linha. Cada mensagem tem até 1.000 caracteres e leva só texto, sem arquivo. O link que começa com `https://` fica clicável e abre em outra aba.
+
+🔘 **Mensagens não lidas:** com o chat fechado, o botão **Abrir o chat** mostra quantas mensagens chegaram, e a tela avisa com o nome de quem escreveu e o começo do texto.
+
+🔘 **Quem entra depois:** quem atende com a chamada em andamento lê o que já foi escrito no chat, também na chamada de um grupo.
+
+🔘 **O chat e a IA das gravações:** na chamada gravada, com a **IA nas gravações das chamadas** ligada, a IA usa também o que foi escrito no chat para fazer a **Análise da chamada**.
 
 ## Gravação, transcrição e análise da chamada
 
@@ -81,6 +95,8 @@ No topo de cada conversa do **Chat Interno**, os botões **Chamada de áudio** e
 > **Dá para deixar a chamada de vídeo do Chat Interno numa metade da tela?** Dá. Arraste a janela de vídeo pelo topo e solte na borda esquerda ou direita da tela: ela ocupa aquela metade, e a conversa fica livre do outro lado. O duplo clique na barra ou **Restaurar o tamanho** devolvem o tamanho de antes. A chamada de voz não tem o encaixe.
 >
 > **Dá para trocar o microfone no meio de uma chamada do Chat Interno?** Dá. Na janela da chamada, o botão **Câmera, microfone e alto-falante** abre as listas de aparelhos; a troca vale na hora, sem sair da chamada, e a próxima chamada no mesmo navegador começa com o aparelho escolhido.
+>
+> **O que foi escrito no chat de uma chamada do Chat Interno fica na conversa?** Não. As mensagens do **Chat da chamada** não entram na conversa do **Chat Interno**. Para guardar um link ou um combinado, escreva na própria conversa. Com a chamada gravada e a **IA nas gravações das chamadas** ligada, a **Análise da chamada** usa também o que foi escrito no chat.
 >
 > **Preciso esperar alguém liberar a minha entrada numa chamada do Chat Interno?** Não. Quem participa da conversa entra direto na chamada ao clicar em **Atender**.
 >

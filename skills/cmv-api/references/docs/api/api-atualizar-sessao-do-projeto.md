@@ -54,6 +54,8 @@ Bearer {seutokenaqui}
 
 ➡️ **“equipe”:** opcional — a equipe **inteira**, que substitui a anterior. Cada pessoa leva o **userId** e, se quiser, o **papelId**.
 
+◽ Na resposta, cada pessoa da equipe traz também o `papelNome`, o nome do papel dela.
+
 ➡️ **“checklist”:** opcional — a lista **inteira** de itens, um texto por item, que substitui a anterior.
 
 ◽ Também valem aqui os outros campos da criação: `titulo`, `local`, `descricao`, `aviso` e `sincronizarAgenda`.

@@ -65,7 +65,7 @@ Bearer {seutokenaqui}
 
 ➡️ **“queueId”:** ID do Setor desejado (só funciona quando `"openTicket": "1"`).
 
-➡️ **“cards”:** a lista de cartões do carrossel. **Obrigatório**, com pelo menos um.
+➡️ **“cards”:** a lista de cartões do carrossel. **Obrigatório**, de 1 a 10 cartões: com mais de 10, a chamada é recusada, e nada é enviado.
 
 ◽ **“title”** e **“body”:** obrigatórios em **cada** cartão — sem um deles a chamada é recusada inteira.
 
@@ -73,13 +73,15 @@ Bearer {seutokenaqui}
 
 ◽ **“imageUrl”:** endereço público da imagem do cartão.
 
-◽ **“buttons”:** os botões daquele cartão, cada um com `id` e `text`.
+◽ **“buttons”:** os botões de **resposta** daquele cartão, cada um com `id` e `text`.
+
+◽ O cartão só aceita botão de resposta. Com um botão de link, de ligação ou de copiar código, a chamada é recusada, com o cartão e o botão na mensagem de erro, e nada é enviado.
 
 ◽ O `caption` e o `footer` do nível de cima são aceitos, mas **não chegam ao cliente**: só o que está dentro de cada cartão é enviado.
 
 ◽ A mensagem fica gravada no atendimento como **Carrossel Enviado**.
 
-⚠️ **Resposta de sucesso não garante que o cliente recebeu.** Se o motor recusar o envio — por exemplo com a conexão fora do ar — a recusa vira **nota interna** no atendimento e a resposta ainda volta como sucesso.
+⚠️ **Resposta de sucesso não garante que o cliente recebeu.** Se o motor recusar o envio — por exemplo com a conexão fora do ar — a recusa vira **mensagem interna** no atendimento e a resposta ainda volta como sucesso.
 
 ➡️ **“assinaturaIa”:** opcional — acrescente ao corpo quando quem envia é a sua IA. Mande o nome da IA, com até 100 caracteres, ou `true`, que assina como **Assistente IA**. A mensagem fica marcada como enviada pela IA e aparece na conversa com o nome dela. Sem o campo, ou com `false`, o envio fica como sempre.
 

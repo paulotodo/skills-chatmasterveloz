@@ -78,7 +78,7 @@ Acesse o menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**.
 
 ## Como fica no pedido
 
-☑️ Com o token salvo, o pedido confirmado ganha o botão **Gerar link do Asaas** na parte de pagamentos. O cliente recebe na conversa *"Pague o pedido #N (R$ X) por este link:"* com o link, e escolhe como pagar na página do Asaas.
+☑️ Com o token salvo, o pedido confirmado ganha o botão **Gerar link do Asaas** na parte de pagamentos. O cliente recebe na conversa *"Pague o pedido #N (R$ X) por este link:"* com o link, e escolhe como pagar na página do Asaas, entre as formas marcadas em **Formas de pagamento aceitas no Asaas**, na mesma seção das Opções: **PIX**, **Cartão de crédito** e **Boleto**.
 
 ☑️ Com o aviso cadastrado, o pedido fica **Pago** sozinho poucos segundos depois do pagamento. Sem o aviso, clique em **Conferir no Asaas**, na linha do link, para a plataforma buscar o pagamento.
 

@@ -22,7 +22,7 @@
 
 🔲 **EXCLUÍDAS:** abre **Tarefas excluídas**, com cada tarefa que foi excluída, quem excluiu e quando. É de lá que a tarefa é restaurada.
 
-🔲 **+ NOVA TAREFA:** botão para iniciar o cadastro de uma nova tarefa.
+🔲 **+ NOVA TAREFA:** botão para iniciar o cadastro de uma nova tarefa. Ao salvar uma tarefa com data e hora, a tela avisa quando o responsável já tem outro compromisso nesse horário ou perto dele.
 
 ⚡ **Dashboard:** painel de métricas.
 
@@ -46,7 +46,7 @@
 
 **🔘 Prioridade:** **Alta**, **Média** ou **Baixa**.
 
-**🔘 Ordenar por:** **Vencimento**, **Prioridade** ou **Título** (ordem alfabética).
+**🔘 Ordenar por:** **Vencimento**, **Prioridade** ou **Título** (ordem alfabética). Em **Vencimento**, as tarefas do mesmo dia seguem a hora de início, e as que não têm horário ficam no fim do dia. A tarefa sem data fica no topo da lista.
 
 **🔘 Escopo:** **Todas as minhas**, **Atribuídas a mim** ou **Criadas por mim** — separa o que é seu pelo papel que você tem na tarefa.
 
@@ -72,7 +72,7 @@
 
 ◽ **Horário:** tempo inicial e final da tarefa.
 
-◽ **Lembrete:** notificação de lembrete alguns minutos antes do início da tarefa.
+◽ **Lembrete:** notificação alguns minutos antes do início da tarefa, para os responsáveis por ela. Na tarefa sem responsável, vai para quem a criou.
 
 ◽ **Repetir:** frequência recorrente que essa tarefa deve se repetir.
 
@@ -110,7 +110,7 @@ Durante a ação, a tela mostra o andamento, como *"Concluindo tarefas… 0 de 5
 
 ## Fora do menu
 
-🔘 **Meu dia**, outro item do menu: as suas tarefas atrasadas, as de hoje e as dos próximos 7 dias, numa tela com as menções que você ainda não viu e os números do seu dia. A tarefa se conclui ali mesmo, na própria linha.
+🔘 **Meu dia**, outro item do menu: as suas tarefas atrasadas, as de hoje e as dos próximos 7 dias, numa tela com as menções que você ainda não viu e os números do seu dia. A tarefa se conclui ali mesmo, na própria linha. Em **CALENDÁRIO**, as suas tarefas aparecem por dia ou por semana, cada uma no seu horário.
 
 🔘 **Tarefas**, no painel do contato: no atendimento, as tarefas daquele contato que ainda não foram concluídas, com o prazo, o responsável e a situação, o botão **Nova tarefa** e, nas reuniões, **Entrar na reunião**. **Ver concluídas** mostra também as já concluídas.
 

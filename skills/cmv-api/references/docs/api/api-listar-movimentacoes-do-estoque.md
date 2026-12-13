@@ -46,11 +46,15 @@ Bearer {seutokenaqui}
 
 ◽ **variacaoId:** só os movimentos desta variação.
 
+◽ **estoqueId:** na empresa que usa os **Estoques por loja**, só os movimentos desta loja. Loja que não existe é recusada.
+
 ◽ **pageNumber:** a página, de **20 em 20**. Padrão `1`. O `hasMore` da resposta diz se há outra página, e o `count`, quantos movimentos há.
 
 ➡️ **A resposta traz o `produto`**, com o saldo em `estoque`, o `estoqueMinimo` e o `estoqueBaixo`, as `variacoes`, com o saldo de cada uma, e os `movimentos`.
 
-◽ Cada movimento traz `tipo`, `quantidade` (negativa na saída e na venda), `saldoAnterior`, `saldoPosterior`, `motivo`, `pedidoId` (o pedido da venda), `variacaoId`, quem lançou em `usuario` e `createdAt`.
+◽ Na empresa que usa os **Estoques por loja**, a resposta traz também `estoques`, com o saldo de cada loja e, em `variacoes`, o saldo de cada variação naquela loja (`variacaoId` e `saldo`). A variação só aparece numa loja depois do primeiro movimento dela ali.
+
+◽ Cada movimento traz `tipo`, `quantidade` (negativa na saída e na venda), `saldoAnterior`, `saldoPosterior`, `motivo`, `pedidoId` (o pedido da venda), `variacaoId`, quem lançou em `usuario` e `createdAt`. Com os **Estoques por loja**, cada movimento diz também a loja, em `estoque` (`id` e `nome`), que vem `null` nos movimentos de antes das lojas.
 
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.
 

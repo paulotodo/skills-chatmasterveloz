@@ -38,9 +38,11 @@ Acesse o menu **Chats**, abra o ticket do cliente e clique no ícone **Nova Tare
 
 🔘 **Atribuir para:** Selecione o **Atendente** que será o responsável pela execução dessa tarefa.
 
-🔘 **Os demais campos:** o formulário é o mesmo do menu **Tarefas**, com **Checklist**, **Tipo**, **Horários**, **Notificar antes (minutos)**, **Repetir** e **Anexos**. Com o **Tipo** **Reunião**, aparece também a **Sala da reunião**, que diz onde a reunião acontece.
+🔘 **Os demais campos:** o formulário é o mesmo do menu **Tarefas**, com **Checklist**, **Tipo**, **Horários**, **Notificar antes (minutos)**, **Repetir** e **Anexos**. O lembrete do **Notificar antes (minutos)** vai para os responsáveis pela tarefa. Com o **Tipo** **Reunião**, aparece também a **Sala da reunião**, que diz onde a reunião acontece.
 
 🔲 Para finalizar, clique em **Criar Tarefa**.
+
+Se o responsável já tem outro compromisso no horário da tarefa, a tela mostra *"Conflito de agenda detectado"* antes de gravar: **Revisar horário** volta ao formulário preenchido, e **Salvar mesmo assim** cria a tarefa.
 
 O mesmo formulário abre pelo painel do contato, no atendimento: no bloco **Tarefas**, clique em **Nova tarefa**. A janela abre como **Nova Tarefa do Ticket**, já ligada à conversa e com o número do ticket, e quem está logado vem como responsável.
 

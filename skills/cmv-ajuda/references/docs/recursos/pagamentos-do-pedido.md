@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id 0oDcz3F4bPBqr1gm1zQAyF4zZWbSDDmBOTt9Fz89QMBiEUNyx, tipo v]  
+
 🧩 Um pedido pode ser pago de uma vez ou em partes, em formas diferentes, e cada pagamento registrado entra no caixa de quem o registrou. Para o cliente que paga a distância, o pedido gera um pagamento online: um link de pagamento ou um Pix, conforme o meio conectado nas Opções do PDV.
 
 > **[RESUMO]**
@@ -18,11 +20,7 @@
 >
 > ➡️ Repita para pagar o restante em outra forma.
 >
-> ➡️ Para o cliente que paga a distância, clique no botão do pagamento online, na parte de pagamentos do pedido.
-
-## Vídeo Tutorial
-
-[Vídeo Voomly — id 0oDcz3F4bPBqr1gm1zQAyF4zZWbSDDmBOTt9Fz89QMBiEUNyx, tipo v]  
+> ➡️ Para o cliente que paga a distância, clique no botão do pagamento online, na parte de pagamentos do pedido, ou deixe o link ser enviado sozinho ao confirmar o pedido, em **Enviar o link de pagamento ao confirmar o pedido**, nas Opções do PDV.
 
 ## Registrar um pagamento
 
@@ -64,11 +62,17 @@ No pedido feito numa conversa, com um meio de pagamento online conectado, a jane
 
 ⚠️ O pagamento online cobra em reais. Com a **Moeda** da empresa em outra moeda, no menu **Configurações  ›  Opções  ›  Geral**, seção **Empresa e região**, a parte de pagamentos do pedido avisa *"O pagamento online cobra em reais e fica indisponível na moeda da empresa."*
 
+### O link enviado ao confirmar o pedido
+
+Com uma conta escolhida em **Enviar o link de pagamento ao confirmar o pedido**, nas Opções do PDV, o link de pagamento é enviado ao cliente quando o pedido é confirmado, sem clicar no botão do pagamento online. A tela da opção explica: *"Confirmado o pedido (pela equipe, pela IA ou pelo fluxo), o link da conta escolhida vai sozinho para a conversa do cliente. Não vai quando o pedido prevê pagar na entrega ou já está pago."*
+
+Quando o link não é gerado, como com o token recusado pelo Asaas, o pedido fica confirmado e **Não pago**, e a tela avisa *"O pedido foi confirmado, mas o link de pagamento não saiu. Use o botão Gerar link."* Gere o link pelo botão do pagamento online, na parte de pagamentos do pedido.
+
 ### O link do Asaas
 
 Com o token do Asaas nas Opções do PDV, o pedido confirmado ganha o botão **Gerar link do Asaas**:
 
-➡️ O cliente recebe na conversa *"Pague o pedido #8 (R$ 35,90) por este link:"* e o link de pagamento, onde escolhe como pagar.
+➡️ O cliente recebe na conversa *"Pague o pedido #8 (R$ 35,90) por este link:"* e o link de pagamento, onde escolhe como pagar entre as formas marcadas em **Formas de pagamento aceitas no Asaas**, nas Opções do PDV: **PIX**, **Cartão de crédito** e **Boleto**.
 
 ➡️ O pagamento aparece como **Link do Asaas**, com o valor, quem gerou, a data e *Aguardando o cliente*, mais **Copiar o link** e **Conferir no Asaas**. O botão do pedido vira **Reenviar link do Asaas**.
 
@@ -113,6 +117,10 @@ O entregador registra o pagamento recebido na porta do cliente, pela tela **Minh
 > **Sem nenhum pagamento online conectado, o pedido deixa de receber pagamento?** Não. O pedido continua com as formas registradas à mão.
 >
 > **O pedido avisa que o pagamento online fica indisponível na moeda da empresa. Por quê?** O pagamento online cobra em reais e só funciona com a **Moeda** da empresa em **Real brasileiro (BRL)**, no menu **Configurações  ›  Opções  ›  Geral**, seção **Empresa e região**.
+>
+> **Confirmei o pedido e o link de pagamento não foi enviado ao cliente. Por quê?** Confira **Enviar o link de pagamento ao confirmar o pedido**, nas Opções do PDV: em *Não enviar (pelo botão Gerar link)*, o link é enviado só pelo botão do pagamento online. A ajuda da opção avisa que o link não vai quando o pedido prevê pagar na entrega ou já está pago. Quando a conta de pagamento recusa o link, a confirmação avisa *"O pedido foi confirmado, mas o link de pagamento não saiu. Use o botão Gerar link."*
+>
+> **Como deixo só PIX e cartão na página de pagamento do Asaas?** Em **Formas de pagamento aceitas no Asaas**, nas Opções do PDV, desmarque **Boleto**. Cada clique é salvo na hora.
 
 > **[ERROS]**
 >

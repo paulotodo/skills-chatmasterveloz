@@ -30,6 +30,8 @@ Vale um aviso sobre alcance: todas as opções desta seção valem para **todos 
 
 🔘 **Operador Visualiza Prévias?** — em **Não**, o atendente deixa de ver o trecho da última mensagem ao lado de cada conversa na lista. Ele continua vendo que a conversa existe; deixa de ver o conteúdo dela sem abrir. Para o atendente que está com **Pode espiar conversas** em **Padrão do perfil**, no cadastro do usuário, some junto o olho de **Espiar Conversa**.
 
+🔘 **Limite de caracteres da prévia:** quantos caracteres da última mensagem aparecem ao lado de cada conversa na lista de atendimentos, de 0 a 300; passando do limite, a prévia termina em "…". Com 0, não há limite de caracteres: a prévia é cortada só onde acaba a largura da lista. A prévia ocupa sempre uma linha (a quebra de linha da mensagem vira espaço), então o que não cabe na largura é cortado com "…" mesmo abaixo do limite. A prévia mostra só o texto, sem os símbolos de formatação, como os asteriscos do negrito e os sublinhados do itálico, e o limite conta o texto já sem eles. O limite vale para a empresa toda e é gravado ao sair do campo ou com Enter, sem botão Salvar. Um número fora da faixa não é gravado como foi digitado: a tela grava outro valor e avisa qual, como em *"O limite vai de 0 a 300. Gravamos 300."*.
+
 🔘 **Muda de Aba ao Aceitar o Atendimento?** — em **Sim**, quando o atendente aceita um atendimento a tela dele muda sozinha da aba **Aguardando** para a aba **Atendendo**, já com o atendimento aceito aberto.
 
 🔘 **Operador Escolhe Conexão?** — em **Não**, o sistema define por qual Conexão a mensagem é enviada e o atendente não pode trocar. Faz diferença em empresas com mais de uma Conexão ativa.
@@ -39,6 +41,8 @@ Vale um aviso sobre alcance: todas as opções desta seção valem para **todos 
 🔘 **Operador Acessa Todos os Atendimentos do Setor?** — em **Sim**, o atendente enxerga todos os atendimentos do **Setor** a que pertence, e não apenas os que estão em nome dele. Para isso, a lista dele ganha o botão que alterna entre os atendimentos dele e os de todo o Setor (*Mostrando apenas meus atendimentos*). Em **Não**, esse botão some e a lista fica só com os seus.
 
 🔘 **Quem vê o Custo Meta no atendimento** — escolhe quem vê, no topo da conversa de cada atendimento, o custo estimado das mensagens da API Oficial: **Só administradores**, **Administradores e supervisores** ou **Toda a equipe**. Nas palavras da tela: *"O custo estimado das mensagens da API Oficial aparece no topo do chat de cada atendimento."* O valor fica na linha abaixo do nome do atendente, ou logo abaixo do nome do contato quando o atendimento não tem atendente. Clicando nele, abre o quadro **Custo Meta deste atendimento**, com as mensagens enviadas, tarifadas e não tarifadas, o valor de cada categoria (**Marketing**, **Utilidade**, **Autenticação** e **Atendimento**) e o **Total acumulado**. O próprio quadro avisa que é uma estimativa, sem impostos, câmbio nem taxas de intermediários. Quem fica fora da escolha não vê o custo.
+
+Abaixo dos números, o quadro **Custo Meta deste atendimento** explica as mensagens em notas: quantas a Meta cobrou, fora da franquia grátis do mês; quantas ficaram grátis pela franquia do número; quantas ficaram grátis porque a conversa começou por um anúncio ou botão da Meta; e quantas ainda estão sem a confirmação de cobrança da Meta, que entram no total quando ela confirmar. Quando nenhuma foi cobrada, a nota lembra que quem decide é a Meta, mensagem a mensagem: desde 1º de outubro de 2026 as mensagens de atendimento são cobradas, mas cada número tem uma franquia grátis por mês. O valor do quadro é uma estimativa, não a sua fatura.
 
 🔘 **Tags de atendimento visíveis só para quem criou?** Ligado, cada atendente vê apenas as tags de atendimento que ele mesmo criou. Tags antigas, sem autor registrado, continuam visíveis para todos. Não afeta tags de CRM nem de Encerramento, e administrador e supervisor continuam vendo tudo. Ao lado do campo há o botão **VER IMPACTO**: ele mede, no banco da empresa, quantas tags e atendimentos mudariam de visibilidade **antes** de você ligar — e diz quantas tags somem ao ligar agora.
 
@@ -86,7 +90,11 @@ Esta opção é o último nível da regra da despedida. Antes dela vale o campo 
 >
 > **Como tiro o olho de espiar de um atendente, sem mexer nos outros?** No cadastro dele, no menu **Equipe  ›  editar o usuário  ›  aba Permissões**, escolha **Não** em **Pode espiar conversas**: o olho de **Espiar Conversa** some da lista dele. Em **Padrão do perfil**, o atendente espia só com **Operador Visualiza Prévias?** ligada.
 >
-> **As opções da seção Atendimento e operador têm botão Salvar?** Não. Cada opção grava assim que você muda o valor: a tela mostra *"Atualizando..."* abaixo do campo e depois o aviso *"Operação atualizada com sucesso."*
+> **Como mostro mais texto da última mensagem na lista de atendimentos?** Em **Limite de caracteres da prévia**, aumente o número, até 300, ou use 0 para não limitar por caracteres. A prévia continua numa linha só: o que passa da largura da lista é cortado com "…" mesmo abaixo do limite.
+>
+> **Digitei 500 no Limite de caracteres da prévia e a tela avisou "Gravamos 300". O que aconteceu?** O **Limite de caracteres da prévia** vai de 0 a 300. Acima disso, a tela grava 300 e avisa com *"O limite vai de 0 a 300. Gravamos 300."*. Abaixo de 0, a tela também grava outro valor e diz qual no aviso.
+>
+> **As opções da seção Atendimento e operador têm botão Salvar?** Não. Cada opção grava assim que você muda o valor: a tela mostra *"Atualizando..."* abaixo do campo e depois o aviso *"Operação atualizada com sucesso."* No **Limite de caracteres da prévia**, o número é gravado quando você sai do campo ou aperta Enter.
 >
 > **Antes eu via "Fila" e "Departamento" — sumiram?** Não sumiu o recurso, mudou o nome. Hoje a plataforma chama de **Setor** em todo lugar: o menu é **Setores & Chatbot** e o bloco do construtor de fluxos também virou Setor. A palavra "fila" continua aparecendo quando quer dizer *espera* — o cliente que aguarda atendimento está na fila de espera do Setor.
 >
@@ -99,6 +107,8 @@ Esta opção é o último nível da regra da despedida. Antes dela vale o campo 
 > **Como libero para o atendente a página Meus números?** Em **Atendente vê os próprios números**, escolha **Sim**: cada atendente ganha o item **Meus números** no menu, com os números só dele. O Dashboard continua fechado para o perfil de atendente.
 >
 > **Quem vê o custo das mensagens da API Oficial no atendimento?** Quem a opção **Quem vê o Custo Meta no atendimento** escolhe: só os administradores, os administradores e os supervisores, ou toda a equipe. O custo estimado aparece no topo da conversa de cada atendimento, abaixo do nome do atendente.
+>
+> **O Custo Meta deste atendimento mostra R$ 0,00. A Meta não cobrou nada?** As notas do quadro **Custo Meta deste atendimento** dizem o que aconteceu: se a Meta não cobrou nenhuma das mensagens, pela franquia grátis do mês do número ou porque a conversa começou por um anúncio, ou se as mensagens ainda estão sem a confirmação de cobrança da Meta, que entram no total quando ela confirmar. O valor é uma estimativa e não é a sua fatura: a Meta cobra por mensagem entregue, conforme a categoria e a franquia do mês.
 >
 > **Os operadores que eu convidei para um atendimento continuam na conversa depois que ele é finalizado?** Depende de **Remover convidados ao finalizar o atendimento?**: em **Sim**, eles saem da conversa ao finalizar; em **Não**, continuam nela.
 

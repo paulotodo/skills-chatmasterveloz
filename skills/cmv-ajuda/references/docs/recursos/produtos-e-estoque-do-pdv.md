@@ -6,9 +6,11 @@
 
 ---
 
+[Vídeo Voomly — id KThTYWfQlSo7CyI4BdxYj8J-blw4dDMzB9ydSAZcZy7zUzk8J, tipo v]  
+
 🧩 O PDV vende o que está no cadastro de **Produtos**, e cada venda baixa o estoque na hora. Com o estoque controlado, a plataforma avisa quando um produto chega ao mínimo, antes de faltar para o cliente.
 
-Os campos de estoque ficam no próprio cadastro do produto, junto do nome, do preço e da categoria. No mesmo cadastro ficam o **Custo**, o **Preço Delivery**, as **Variações**, como tamanhos e sabores, e os **Adicionais**, como bordas e extras.
+Os campos de estoque ficam no próprio cadastro do produto, junto do nome, do preço e da categoria. No mesmo cadastro ficam o **Custo**, o **Preço Delivery**, a venda a granel e em pack, as **Variações**, como tamanhos e sabores, e os **Adicionais**, como bordas e extras.
 
 > **[RESUMO]**
 >
@@ -34,13 +36,19 @@ Os campos de estoque ficam no próprio cadastro do produto, junto do nome, do pr
 >
 > ➡️ Para dar entrada, saída ou acertar a contagem depois, use o botão **Movimentar estoque** na lista.
 >
+> ➡️ Para lançar o estoque ou a promoção de muitos produtos de uma vez, use a planilha, no botão **Mais ações** da lista.
+>
+> ➡️ Para separar o estoque por loja ou por depósito, use **Estoques por loja**, no mesmo botão **Mais ações**.
+>
 > ➡️ Para o produto seguir à venda na Loja digital quando acaba, ou ficar em pré-venda, use **Sob encomenda / pré-venda**, no mesmo cadastro.
 >
 > ➡️ Para vender por metro quadrado, como banner, lona e adesivo, ligue **Vendido por m²**, no mesmo cadastro.
-
-## Vídeo Tutorial
-
-[Vídeo Voomly — id KThTYWfQlSo7CyI4BdxYj8J-blw4dDMzB9ydSAZcZy7zUzk8J, tipo v]  
+>
+> ➡️ Para vender por quilo, litro ou metro, escolha a medida em **Vendido por**, no mesmo cadastro.
+>
+> ➡️ Para vender em pack, como o fardo com 6 latas, preencha **Unidades no pack**, no mesmo cadastro.
+>
+> ➡️ Para o leitor de código de barras achar o produto na venda, preencha o **Código de barras**, no mesmo cadastro.
 
 ## Os campos de estoque
 
@@ -54,15 +62,41 @@ Os campos de estoque ficam no próprio cadastro do produto, junto do nome, do pr
 
 Na lista de **Produtos**, cada produto mostra o saldo e o mínimo, como *"Estoque: 10 · mínimo 3"*, em vermelho quando chega ao mínimo. O filtro **Estoque baixo** mostra só esses.
 
+Na empresa que usa os **Estoques por loja**, o card mostra também, logo abaixo, o saldo de cada loja, como *"Loja Centro: 5 · Depósito: 2"*. O saldo de cada loja acompanha cada movimento, sem precisar recarregar a página.
+
 ## O custo do produto
 
-🔘 **Custo:** quanto custa uma unidade para a loja. É dele que o **Relatório do PDV** tira o lucro e a margem.
+🔘 **Custo:** quanto custa uma unidade para a loja; no produto a granel, um quilo, um litro ou um metro. É dele que o **Relatório do PDV** tira o lucro e a margem.
 
 No produto com variações, cada variação tem o seu **Custo**, e a venda usa o custo da variação vendida; a variação sem custo usa o **Custo** do produto. Os adicionais não têm custo.
 
 Cada venda guarda o custo da hora em que foi feita: mudar o custo depois não muda as vendas antigas.
 
 O campo **Custo** só aparece para administrador e supervisor. O atendente vende o produto sem ver o custo dele.
+
+## Venda a granel: por quilo, litro ou metro
+
+🔘 **Vendido por:** fica logo depois do **Tipo**, com **Unidade (o de sempre)**, **Quilo (kg)**, **Litro (L)** e **Metro (m)**. A tela explica: *"A granel: o preço, o custo e o estoque passam a ser por quilo, litro ou metro, e a venda pede o peso ou a medida."*
+
+Com **Quilo (kg)**, a ajuda muda para *"O preço, o custo e o estoque são por kg. No balcão, no pedido e na mesa, digite a quantidade em g ou em kg."*, e o **Preço** ganha o */ kg* ao lado. No **Litro (L)**, a quantidade vai em ml ou em L; no **Metro (m)**, em cm ou em m.
+
+🔘 **Embalagem de compra (opcional):** para o produto comprado em embalagem fechada e vendido aos poucos, como o saco de 5 kg. A tela explica: *"Informe quanto vem na embalagem e quanto ela custou: o custo por kg é calculado sozinho."* Preencha os dois campos, **Quantidade na embalagem** e **Custo da embalagem**, ou deixe os dois em branco. Com 5 kg por R$ 100,00, a tela mostra *"Custo por kg: R$ 20,00 (pela embalagem)"*, e o **Custo** é preenchido sozinho com 20.
+
+🔘 **Estoque inicial** e **Estoque mínimo:** passam a ser na medida do produto, com o *kg* ao lado. Na lista de **Produtos**, o card mostra o preço e o estoque na medida, como *"R$ 39,90 / kg"* e *"Estoque: 10 kg"*.
+
+Na venda, o estoque baixa o peso ou a medida vendida: uma venda de 25 g baixa 0,025 kg, e o cancelamento devolve. No **Histórico** da janela **Estoque**, a venda aparece na medida e com o número do pedido, como *"Venda · -0,25 kg · 9,5 kg · Pedido #175"*.
+
+O produto a granel não é vendido em pack: com **Vendido por** fora de **Unidade (o de sempre)**, o campo **Unidades no pack** some do cadastro.
+
+## Venda em pack
+
+🔘 **Unidades no pack:** fica logo depois do **Preço**, antes do **Preço Delivery**, para o produto vendido em pack, como o fardo com 6 latas. Informe quantas unidades vêm no pack, um número inteiro de 2 a 1000, e coloque no **Preço** o valor do pack inteiro. A tela explica: *"Vende em pack? Informe quantas unidades vêm nele e use o preço do pack acima."* Em branco, o produto é vendido como sempre.
+
+Na venda, o pack é um produto comum: cada item é um pack, pelo preço do pack. Na lista de **Produtos**, o card mostra o preço do pack, como *R$ 18,00*, e o **Balcão**, a mesa e o **Relatório do PDV** contam packs: 3 packs de R$ 18,00 aparecem no relatório como *3 · R$ 54,00*.
+
+A janela do pedido, o card do **Painel de pedidos**, o comprovante, a impressão, a via da cozinha e a nota do pedido enviada ao cliente mostram os packs e as unidades de cada um, como *"2 packs (6 unidades cada)"*, ou *"1 pack (6 unidades)"* com um pack só. No comprovante, embaixo do item, vem o preço de cada pack, como *"R$ 18,00 cada pack"*.
+
+O pedido guarda quantas unidades o pack tinha no dia da venda: mudar depois as **Unidades no pack** do cadastro não muda os pedidos já feitos.
 
 ## O Preço Delivery
 
@@ -138,9 +172,25 @@ O prato com ficha fica com **Controlar estoque** desligado: o estoque dele é o 
 
 Na venda, cada insumo baixa do estoque: um Simples com o adicional Bacon e um Duplo baixam 3 carnes, 3 fatias de queijo e 1 bacon. Quando falta insumo, o prato fica sem estoque sozinho, e a variação que usa mais insumo esgota antes das outras: com 1 fatia de queijo, o Duplo esgota e o Simples continua. A entrada do insumo devolve o prato à venda.
 
+## O código de barras
+
+🔘 **Código de barras:** fica logo depois do **SKU (código do produto)** e antes da **Marca**. É o código da embalagem ou da etiqueta — o EAN, o GTIN ou um código interno —, opcional e único na empresa, e é por ele que o leitor de código de barras do Balcão acha o produto. O código aceita letras, números e os sinais - . / +, com até 64 caracteres, e os espaços saem ao salvar: *789 0064* fica *7890064*.
+
+Na lista de **Produtos**, o card mostra o código logo abaixo do SKU, como *Código de barras: 7891000100103*, e a busca **Pesquisar produtos** acha o produto pelo código.
+
+O **Código de barras** não salva quando:
+
+➡️ Tem outro sinal ou acento, como *ABC#1* ou *açaí-1*: o campo avisa *"Use só letras, números e - . / +"*.
+
+➡️ Passa de 64 caracteres: o campo avisa *"O código de barras pode ter até 64 caracteres."*
+
+➡️ Já está em outro produto: o campo fica vermelho, com o aviso *"Já existe um produto com este código de barras:"* seguido do nome do produto que tem o código, e a janela continua aberta, sem salvar.
+
+Na planilha, no botão **Mais ações** do topo da lista, a coluna **Código de barras** vem no **Baixar modelo** e no **Exportar planilha**, e o **Importar planilha** grava o código de cada linha. A aba **Instruções** do modelo avisa: *"Formate a coluna como Texto, para o Excel não tirar o zero à esquerda nem mostrar o número em notação científica."* A linha com código inválido, como *"Código de barras inválido"*, ou com código que já é de outro produto fica de fora, e o motivo diz qual produto já tem o código, com o ID e o nome. A janela **Resultado da importação** orienta a corrigir essas linhas na planilha e importar de novo: o que já entrou é atualizado pelo ID ou pelo SKU, sem duplicar.
+
 ## A marca do produto
 
-🔘 **Marca:** fica logo depois do **SKU**, com a ajuda *"Opcional. A Loja digital organiza, busca e filtra pela marca."* Aceita até 60 caracteres, e a caixa sugere as marcas já usadas em outros produtos.
+🔘 **Marca:** fica logo depois do **Código de barras**, com a ajuda *"Opcional. A Loja digital organiza, busca e filtra pela marca."* Aceita até 60 caracteres, e a caixa sugere as marcas já usadas em outros produtos.
 
 Na lista de **Produtos**, o card mostra a marca, como *Marca: Acme*. Quando já existe produto com marca, o topo da lista ganha o filtro **Marca**, com **Todas**, **Sem marca** e cada marca, e a busca da lista também acha o produto pela marca.
 
@@ -206,27 +256,53 @@ Na empresa que tem também a Loja digital, o bloco se chama *"Onde e quando apar
 
 🔘 **Destaque no cardápio:** põe o produto na seção **Destaques**, no topo da loja, e ele continua também na categoria dele. A seção **Os mais pedidos**, logo abaixo, é automática e não depende dessa marcação.
 
-🔘 **Preço antes da promoção (riscado):** o preço antigo do produto, para anunciar a promoção. Com 15,00 nesse campo e **Preço** de 10,00, a loja mostra R$ 15,00 riscado, R$ 10,00 e *-33%*. Em branco, ou com valor menor que o **Preço**, não há promoção.
+🔘 **Preço antes da promoção (riscado):** o preço antigo do produto, para anunciar a promoção. Com 15,00 nesse campo e **Preço** de 10,00, a loja mostra R$ 15,00 riscado, R$ 10,00 e *-33%*. Em branco, não há promoção. O valor precisa ser maior que o **Preço**: igual ou menor, o produto não é salvo.
 
 🔘 **Aparece todos os dias, o dia todo** × **Só nos dias e horários marcados:** na oferta de horário, escolha os dias e os horários, com **Mais um horário** e **Tirar o horário**. O horário não passa da meia-noite: para das 22h às 2h, marque os dois dias. Na loja, a oferta mostra até quando vale ao lado do nome, como *"Até 22:00"*.
 
 ## Movimentar o estoque
 
-O botão **Movimentar estoque**, na linha do produto, abre a janela **Estoque** com o saldo atual e o mínimo:
+O botão **Movimentar estoque**, na linha do produto, abre a janela **Estoque** com o saldo atual e o mínimo. Na empresa que usa os **Estoques por loja**, a janela mostra também o saldo de cada loja, com *(Padrão)* ao lado da loja padrão.
 
-🔘 **Movimento:** **Entrada**, **Saída** ou **Ajuste (contagem)**. No ajuste, você informa o **Estoque contado** e o sistema lança a diferença.
+🔘 **Movimento:** **Entrada**, **Saída** ou **Ajuste (contagem)**. No ajuste, você informa o **Estoque contado** e o sistema lança a diferença. Com os **Estoques por loja**, a lista tem também a **Transferência**, que passa a mercadoria de uma loja para outra.
+
+🔘 **Loja:** com os **Estoques por loja**, a loja em que o movimento entra. O saldo antes e depois é o daquela loja, e o total do produto anda junto. Na **Transferência**, o campo vira **Da loja** e **Para a loja**, e a loja escolhida em **Da loja** não aparece em **Para a loja**.
 
 🔘 **Variação:** só no produto com variações. O movimento é de uma variação, escolhida aqui. A janela **Estoque** mostra o total do produto e o saldo de cada variação.
 
-🔘 **Motivo:** opcional, fica no histórico.
+🔘 **Motivo:** opcional, fica no histórico. Na **Transferência**, o motivo tem até 400 letras: acima disso, a tela avisa *"O motivo da transferência passa de 400 letras. Encurte o texto e tente de novo."*, e nada é gravado.
 
-🔘 **Registrar:** grava o movimento. O **Histórico** logo abaixo mostra data, movimento, quantidade, saldo, motivo e quem fez, e, no produto com variações, a variação de cada movimento.
+🔘 **Registrar:** grava o movimento. O **Histórico** logo abaixo mostra data, movimento, quantidade, saldo, motivo e quem fez, e, no produto com variações, a variação de cada movimento. Com os **Estoques por loja**, o **Histórico** ganha a coluna **Loja** e o filtro **Ver a loja**, com *Todas as lojas* ou uma loja só.
 
-As vendas entram no histórico sozinhas: o pedido confirmado baixa o estoque, e o pedido cancelado devolve. No produto com variações, a venda baixa o estoque da variação vendida. No prato com **Ficha de insumos**, a venda baixa os insumos, cada um com o movimento de venda e o número do pedido, e o cancelamento devolve os insumos.
+A **Transferência** registrada mostra o aviso *"Transferência registrada."* e não muda o total do produto: o **Histórico** ganha uma saída na loja de origem, com o motivo *"Transferência para Depósito — reposição"*, e uma entrada na loja de destino, com o motivo *"Transferência de Loja Centro — reposição"*. Sem saldo suficiente na loja de origem, a tela avisa *"Não há estoque suficiente para essa saída."*
+
+As vendas entram no histórico sozinhas, cada uma com o número do pedido, o mesmo da página **Pedidos**: o pedido confirmado baixa o estoque, e o pedido cancelado devolve. No produto com variações, a venda baixa o estoque da variação vendida. No prato com **Ficha de insumos**, a venda baixa os insumos, cada um com o movimento de venda e o número do pedido, e o cancelamento devolve os insumos.
+
+## Estoque e promoção pela planilha
+
+A planilha lança o estoque e a promoção de muitos produtos de uma vez. No botão **Mais ações** do topo da lista de **Produtos**, use **Baixar modelo**, para produtos novos, ou **Exportar planilha**, para partir do catálogo. Preencha estas colunas e envie o arquivo em **Importar planilha**:
+
+🔘 **Preço de (promoção):** o preço riscado, como no *de R$ 59,90 por R$ 49,90*. Precisa ser maior que o **Preço**, que continua sendo o que o cliente paga. Na atualização, **0** tira a promoção, e a célula em branco mantém a que o produto tem.
+
+🔘 **Controla estoque:** **Sim** ou **Não**. Em branco, o produto novo fica com Não, e o produto que já existe continua como estava. Mudar para **Não** guarda o saldo, que volta igual com **Sim**.
+
+🔘 **Estoque:** o saldo do produto, com até 3 casas decimais, como *2,5*. **Em branco, o saldo não muda. Preenchido, o número vira o saldo.** Só vale para o produto com **Controla estoque** em **Sim**, na planilha ou já no cadastro. Com **Controla estoque** em branco num produto que não controla estoque, a linha entra sem o saldo e aparece em **Entraram sem o estoque**; com **Não**, a linha fica de fora.
+
+🔘 **Estoque mínimo:** o mesmo **Estoque mínimo** do cadastro.
+
+O número digitado em **Estoque** entra no **Histórico** da janela **Estoque** como **Ajuste (contagem)**, com a diferença, o motivo *Planilha de produtos* e o nome de quem importou: com saldo 4 e 6 na planilha, o ajuste é de +2. Quando o número é igual ao saldo, nada é lançado.
+
+No **Exportar planilha**, a coluna **Estoque** vem em branco de propósito. Assim, importar de volta a planilha com preços e descrições novos não mexe no saldo nem desfaz as vendas feitas no meio do caminho.
+
+⚠️ O número digitado em **Estoque** não desconta as vendas feitas depois da exportação: com 30 na planilha, o saldo fica em 30, mesmo que um produto tenha sido vendido nesse tempo. Preencha a coluna só nos produtos que você acabou de contar.
+
+A coluna **Estoque** não vale para o produto com variações, que tem um saldo para cada variação, em **Movimentar estoque**, nem para o **Serviço**, que não tem estoque. Nos dois, o produto é gravado sem o saldo, e o motivo diz por quê, como *"Produto com variações: o estoque é por variação (na tela do produto ou pela API). O produto foi gravado, o Estoque não"* ou *"Serviço não tem estoque: o produto foi gravado, o Estoque não"*. No **Serviço** com **Sim** em **Controla estoque**, o produto é gravado sem o controle de estoque: *"Serviço não tem estoque: o produto foi gravado, o Controla estoque não"*.
+
+Essas linhas aparecem primeiro na janela **Resultado da importação**, no bloco **Entraram sem o estoque**, que ganha um contador ao lado de **Criados**, **Atualizados** e **Com problema**. A janela avisa: *"Estas linhas entraram, mas sem o estoque (ou com uma coluna ignorada). Não precisa cadastrar de novo: ajuste o que falta na tela do produto."* A tabela traz a **Linha**, o **SKU** e o **Motivo**, e essas linhas contam também em **Atualizados**. Depois vêm as linhas que não entraram, com o aviso *"Estas linhas não entraram. Corrija na planilha e importe de novo: o que já entrou é atualizado pelo ID ou pelo SKU, sem duplicar."*
 
 ## O aviso de estoque baixo
 
-Quando uma venda deixa o produto no mínimo ou abaixo dele, chega um aviso no sino de notificações, como *"Caneca ficou com 2 em estoque (o mínimo é 3)."* O aviso também é enviado ao **Webhook do PDV**, para um sistema de reposição saber na hora.
+Quando uma venda deixa o produto no mínimo ou abaixo dele, chega um aviso no sino de notificações, como *"Caneca ficou com 2 em estoque (o mínimo é 3)."* O aviso também é enviado ao **Webhook do PDV**, para um sistema de reposição saber na hora. A planilha que deixa o saldo abaixo do mínimo também avisa no sino.
 
 ## Vender o que não tem em estoque
 
@@ -238,9 +314,23 @@ No Cardápio digital, com **Não**, o produto com estoque zero aparece como *Ind
 >
 > #### Dúvidas Comuns
 >
+> **O leitor de código de barras não acha o produto na venda. O que preencho no cadastro?** O campo **Código de barras**, no menu **PDV  ›  Produtos**, logo depois do **SKU**, com o mesmo código da embalagem ou da etiqueta. Ele é opcional e não se repete: dois produtos não podem ter o mesmo **Código de barras**.
+>
+> **O Excel tirou o zero da frente do código de barras na planilha. Como evito?** Formate a coluna **Código de barras** como **Texto** antes de digitar ou colar os códigos, como pede a aba **Instruções** do modelo. Assim o Excel não tira o zero à esquerda nem mostra o código em notação científica.
+>
+> **O campo Código de barras ficou vermelho e o produto não salva. O que corrijo?** O aviso do campo diz o motivo: o código tem sinal ou acento (só valem letras, números e - . / +), passa de 64 caracteres ou já está em outro produto, que o aviso mostra pelo nome. Corrija o **Código de barras** na mesma janela, que continua aberta, e salve de novo.
+>
 > **O serviço baixa estoque quando é vendido?** Não. O **Tipo** **Serviço** não tem estoque e pode ser vendido sem limite de quantidade.
 >
 > **Cancelei um pedido. O estoque volta?** Sim. O cancelamento devolve ao estoque o que o pedido tinha baixado, e o movimento aparece no histórico do produto.
+>
+> **Como lanço o estoque de todos os produtos do PDV de uma vez?** Pela planilha: em **Mais ações**, clique em **Exportar planilha**, escreva **Sim** em **Controla estoque** e a quantidade contada em **Estoque**, e envie o arquivo em **Importar planilha**. O número digitado vira o saldo de cada produto.
+>
+> **Exportei a planilha de Produtos, vendi um item e importei de volta. A venda some do estoque?** Não, com a coluna **Estoque** em branco, como ela vem no **Exportar planilha**: em branco, o saldo não muda. Só a linha com um número em **Estoque** passa a ter aquele saldo.
+>
+> **A importação avisou para marcar Controla estoque = Sim. O que faço?** A linha tem número em **Estoque**, e o produto não controla estoque. Com **Controla estoque** em branco, o produto entrou sem o saldo, no bloco **Entraram sem o estoque**; com **Não**, a linha ficou de fora. Nos dois casos, escreva **Sim** em **Controla estoque** nessa linha e importe de novo.
+>
+> **O resultado mostra Entraram sem o estoque. Preciso cadastrar o produto de novo?** Não. O produto dessas linhas já está no catálogo: ajuste o que falta na tela do produto, como diz a janela. No produto com variações, o estoque de cada variação entra pelo **Movimentar estoque**; o **Serviço** não tem estoque a lançar.
 >
 > **Cadastrei variações e o campo Estoque inicial sumiu. Como dou estoque a cada variação?** Pelo botão **Movimentar estoque**, na linha do produto: escolha o **Movimento**, a **Variação** e a quantidade, e clique em **Registrar**. A janela **Estoque** mostra o saldo de cada variação.
 >
@@ -271,5 +361,13 @@ No Cardápio digital, com **Não**, o produto com estoque zero aparece como *Ind
 > **Como vendo banner por metro quadrado na Loja digital?** No cadastro do produto, ligue **Vendido por m²**, no bloco **Gráfica e personalizados**, e coloque em **Preço** o valor do metro quadrado. Na loja, o cliente informa a largura, a altura e quantas peças, e paga pela área.
 >
 > **A peça é menor que a Área mínima por peça (m²). Quanto o cliente paga?** A área mínima. Com 0,5 m² e o metro quadrado a R$ 40,00, a peça de 50 × 50 cm custa R$ 20,00, e a loja mostra *0,5 m² por peça (área mínima)*.
+>
+> **Como cadastro um produto vendido por quilo no PDV?** No cadastro do produto, escolha **Quilo (kg)** em **Vendido por** e coloque em **Preço** o valor do quilo. O custo e o estoque passam a ser por kg, e a venda pede o peso, em g ou em kg.
+>
+> **Compro em embalagem fechada e vendo a granel. Como fica o custo?** Preencha a **Embalagem de compra (opcional)** com a **Quantidade na embalagem** e o **Custo da embalagem**, os dois juntos: o custo do quilo, do litro ou do metro é calculado sozinho. Um saco de 5 kg por R$ 100,00 dá *"Custo por kg: R$ 20,00 (pela embalagem)"*.
+>
+> **Como vendo um fardo de 6 latas pelo preço do fardo?** No cadastro do produto, preencha **Unidades no pack** com 6 e coloque em **Preço** o valor do fardo inteiro. Na venda, cada item é um fardo, pelo preço dele.
+>
+> **O campo Unidades no pack sumiu do cadastro. Por quê?** O produto está vendido a granel: com **Vendido por** em quilo, litro ou metro, ele não é vendido em pack. Volte o **Vendido por** para **Unidade (o de sempre)** e o campo aparece de novo.
 >
 > **Como tiro o campo Alguma observação dos produtos no Cardápio digital?** Pela categoria: no menu **PDV  ›  Produtos  ›  Mais ações  ›  Categorias**, abra o **Editar categoria** e desligue **Pedir observação nos produtos**. Os produtos da categoria e das subcategorias deixam de mostrar o campo.

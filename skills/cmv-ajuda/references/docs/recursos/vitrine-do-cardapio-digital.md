@@ -94,6 +94,20 @@ Na pizza com sabores, a janela da loja mostra cada sabor já com a diferença en
 
 Em promoção, com o **Preço antes da promoção (riscado)** preenchido, a loja e a Mesa mostram o mesmo preço, o da promoção. Encerrada a promoção, a loja volta ao **Preço Delivery**.
 
+## Produto a granel e em pack
+
+O produto vendido por quilo, litro ou metro, escolhido em **Vendido por** no cadastro, aparece com o preço da medida, como *"R$ 80,00 / kg"* ou *"R$ 5,00 / m"*. A janela do produto pergunta *"Quanto você quer?"* e segue a seção **Na loja online** do cadastro, no menu **PDV  ›  Produtos**:
+
+🔘 **Frações prontas:** o cliente escolhe uma das porções, como *"250 g"*, *"500 g"* ou *"1 kg"*, sem digitar a quantidade. A primeira porção já vem escolhida, e o botão mostra o valor, como *"Adicionar à sacola · R$ 20,00"* nos 250 g a R$ 80,00 o quilo.
+
+🔘 **Pedido mínimo** e **De quanto em quanto:** o cliente digita a quantidade, em g no produto por quilo e em cm no produto por metro, e a regra aparece ao lado do título, como *"R$ 60,00 / kg · mínimo de 200 g · de 50 g em 50 g"*. O campo já abre com o mínimo. Com essa regra, 250 g entra na sacola e 170 g não.
+
+Com os três campos em branco, o cliente digita qualquer quantidade, e a janela mostra o texto *"Informe quanto você quer (R$ 5,00 / m)."*
+
+Na sacola, cada item mostra a quantidade escolhida, como *"500 g"* ou *"1,5 m"*, com o valor já calculado.
+
+O produto com **Unidades no pack** no cadastro aparece com o preço de cada unidade e, logo abaixo, o do pack: *"R$ 3,00 / unidade"* e *"Pack com 6 unidades por R$ 18,00"*, no card e na janela do produto. O botão e a sacola cobram o pack inteiro, como *"Adicionar à sacola · R$ 18,00"*, e a sacola mostra o item como *"Pack com 6 unidades"*.
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
@@ -111,3 +125,7 @@ Em promoção, com o **Preço antes da promoção (riscado)** preenchido, a loja
 > **Como escolho os produtos de Os mais pedidos no Cardápio digital?** A seção **Os mais pedidos** é automática. Para escolher o que aparece no topo da loja, marque **Destaque no cardápio** no cadastro do produto.
 >
 > **A Mesa do Cardápio digital avisou "Um dos produtos acabou. Revise a sacola." O que fazer?** Falta estoque para um dos itens da sacola. Diminua a quantidade ou tire o item e toque de novo em **Enviar pedido**: o pedido recusado não foi feito, e nenhuma comanda foi aberta.
+>
+> **Como vendo um produto em porções de 250 g, 500 g e 1 kg no Cardápio digital?** No cadastro do produto, no menu **PDV  ›  Produtos**, escolha *Quilo (kg)* em **Vendido por**, informe o preço do quilo e escreva *250, 500, 1000* em **Frações prontas**, na seção **Na loja online**. O cliente escolhe uma das porções, e o **Pedido mínimo** e o **De quanto em quanto** deixam de valer.
+>
+> **O cliente digitou a quantidade de um produto a granel e ele não entra na sacola do Cardápio digital. Por quê?** A quantidade está fora da regra do produto, que aparece ao lado de *"Quanto você quer?"*: com *"mínimo de 200 g · de 50 g em 50 g"*, 250 g entra e 170 g não. A regra fica no **Pedido mínimo** e no **De quanto em quanto** do cadastro do produto, no menu **PDV  ›  Produtos**.

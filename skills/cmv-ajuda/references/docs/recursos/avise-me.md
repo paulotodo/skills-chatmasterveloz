@@ -6,7 +6,7 @@
 
 ---
 
-🧩 Sua equipe demora a ver que um cliente chegou porque não está olhando a tela? O **Avise-me** envia um aviso para o WhatsApp pessoal dos usuários de um Setor sempre que uma nova conversa chega a ele e fica em **Aguardando**, venha a conversa de qualquer canal.
+🧩 Sua equipe demora a ver que um cliente chegou porque não está olhando a tela? O **Avise-me** envia um aviso para o WhatsApp pessoal dos usuários de um Setor sempre que uma conversa chega a ele e fica em **Aguardando**, venha a conversa de qualquer canal.
 
 Ideal para:
 
@@ -52,7 +52,7 @@ Acesse o menu **Configurações  ›  Opções  ›  Automação**
 
 Acesse o menu **Setores & Chatbot  ›  editar o Setor**
 
-🔘 **Notificar Operador no WhatsApp:** ligado. A partir daí, cada conversa nova que chega ao Setor e fica em **Aguardando** gera o aviso para todos os usuários com acesso ao Setor que têm **Telefone** cadastrado. O aviso vale para os atendimentos de todos os canais: os do WhatsApp avisam pela própria Conexão; os dos outros canais, pela conexão de avisos do perfil do usuário, pela Conexão padrão do usuário ou pela Conexão padrão da empresa.
+🔘 **Notificar Operador no WhatsApp:** ligado. A partir daí, cada conversa que chega ao Setor e fica em **Aguardando** — o cliente que escolheu o Setor no menu, o que entrou direto pela Conexão que tem só esse Setor, a conversa que um colega transferiu para ele e o cliente que parou no menu e foi levado ao Setor pela regra **Após** e **Mover** da Conexão — gera o aviso para todos os usuários com acesso ao Setor que têm **Telefone** cadastrado. O aviso vale para os atendimentos de todos os canais: os do WhatsApp avisam pela própria Conexão; os dos outros canais, pela conexão de avisos do perfil do usuário, pela Conexão padrão do usuário ou pela Conexão padrão da empresa.
 
 ![Opção Notificar Operador no WhatsApp no cadastro do Setor](https://clihelper.chatmasterveloz.com/docs-imagem/24946-avise-me-notificar.jpg)
 
@@ -63,6 +63,10 @@ Acesse o menu **Setores & Chatbot  ›  editar o Setor**
 > **Quem recebe o aviso do Avise-me?** Todos os usuários com acesso ao Setor que têm **Telefone** cadastrado — atendentes e supervisores, estejam on-line ou off-line na plataforma.
 >
 > **O Avise-me depende do rodízio de atendimento?** Não. O aviso é enviado quando a conversa chega ao Setor e fica em **Aguardando**. Ligado no Setor de destino de um rodízio, o **Notificar Operador no WhatsApp** também avisa quando a conversa chega ao atendente sorteado.
+>
+> **O Avise-me avisa a conversa transferida para o Setor, ou a que a Conexão leva para ele pelo Após e Mover?** Avisa. A conversa que um colega transfere para o Setor e a do cliente que parou no menu e foi levado ao Setor pela regra **Após** e **Mover** da Conexão geram o aviso ao chegar em **Aguardando**, como a do cliente que escolheu o Setor no menu e a que entra direto pela Conexão que tem só esse Setor.
+>
+> **O Avise-me avisa a conversa que chega fora do horário do Setor?** Avisa, quando a opção **Abrir Atendimentos Fora do Expediente?** está em **Sim**, no menu **Configurações  ›  Opções  ›  Geral**, seção **Gerenciamento de Expediente**: a conversa fica em **Aguardando** no Setor fechado e gera o aviso como qualquer outra — inclusive de madrugada.
 >
 > **Onde mudo o texto do aviso do Avise-me?** Em **Mensagem de Notificação Externa**, no menu **Configurações  ›  Opções  ›  Automação**, seção **Mensagens automáticas**.
 >

@@ -24,7 +24,9 @@ O pedido pela sacola vale quando o interruptor do menu **PDV  ›  Cardápio dig
 
 ➡️ O cliente abre o link e toca no produto. Na janela do produto ele escolhe a variação, os sabores (na pizza, como *"de 1 a 2 · vale a média dos sabores"*, com os ingredientes e o preço de cada sabor), a quantidade de cada adicional, até o limite (*"até 3"*), e escreve, se quiser, uma observação no campo *"Alguma observação? (opcional)"*, que mostra o exemplo escolhido pela loja. Depois toca em **Adicionar à sacola**. A janela mostra só as opções ligadas no cadastro do produto, e o preço é o **Preço Delivery** do cadastro, quando o produto tem um. Na pizza, cada sabor já aparece com a diferença do **Preço Delivery** do tamanho, e a média dos sabores é feita sobre esses preços.
 
-➡️ Na sacola, cada item mostra a observação e os botões **Editar**, que reabre o produto com **Salvar alterações**, e **Duplicar**, que repete o item.
+➡️ No produto vendido por peso ou por medida, a janela pergunta *"Quanto você quer?"*: o cliente escolhe uma porção pronta, como *"250 g"* ou *"1 kg"*, ou digita a quantidade dentro da regra que aparece ao lado do título. O botão já mostra o valor, como *"Adicionar à sacola · R$ 40,00"* nos 500 g de um produto a *"R$ 80,00 / kg"*. No produto em pack, o botão cobra o pack inteiro, como *R$ 18,00* no *"Pack com 6 unidades por R$ 18,00"*.
+
+➡️ Na sacola, cada item mostra a observação e os botões **Editar**, que reabre o produto com **Salvar alterações**, e **Duplicar**, que repete o item. O item a granel mostra a quantidade, como *"500 g"* ou *"1,5 m"*, e o pack, *"Pack com 6 unidades"*.
 
 ➡️ O cliente escolhe **Entrega**, com o endereço, o bairro, a **Cidade** e o **Estado** (e o **CEP**, quando o PDV tem faixas de CEP), ou **Retirada**, que mostra *"Retire em:"* e o endereço do restaurante. Depois escolhe como paga na entrega ou na retirada — **Dinheiro**, com **Troco para**, **Cartão** ou **Pix** —, informa **Seu nome** e, se quiser, uma **Observação**. No pedido de retirada, a forma escolhida entra como *"Pagamento na retirada"*. No **Troco para**, o valor é digitado a partir dos centavos: 1, 2, 5 e 0 viram *"R$ 12,50"*. Quando o troco fica menor que o total, a sacola avisa *"O valor do troco é menor que o total do pedido. Confira o valor em dinheiro."*
 
@@ -36,7 +38,9 @@ O pedido pela sacola vale quando o interruptor do menu **PDV  ›  Cardápio dig
 
 No pedido com entrega, a cidade e o estado vão junto com o endereço: o **Ver pedido** do **Painel de pedidos** mostra a linha *"Cidade: Curitiba - PR"*, e a impressão do pedido traz a cidade e o estado no fim da linha *"Entregar em:"*, depois do endereço e do bairro.
 
-Depois do pedido, a página mostra o acompanhamento, com as etapas **Recebido**, **Em preparo**, **Pronto** e **Entregue**, e os botões **Pedir de novo** e **Cancelar pedido**. Em **Meus pedidos** o cliente revê os pedidos que fez, e **Sair** desconecta o celular da loja.
+No pedido com produto a granel, cada item entra no PDV com a quantidade e o valor calculado: 500 g de um café a *R$ 80,00 / kg* aparecem como *500 g* e *R$ 40,00*, e 150 cm de uma fita a *R$ 5,00 / m*, como *1,5 m* e *R$ 7,50*. O pack entra como um item, com o preço do pack.
+
+Depois do pedido, a página mostra o acompanhamento, com as etapas **Recebido**, **Em preparo**, **Pronto** e **Entregue**, e os botões **Pedir de novo** e **Cancelar pedido**. Em **Meus pedidos** o cliente revê os pedidos que fez, com cada item como foi pedido: o produto a granel com a quantidade, como *"500 g · Café a granel"*, e o pack com os packs e as unidades de cada um, como *"2 packs (6 unidades cada) · Suco"*. **Sair** desconecta o celular da loja.
 
 ## O pagamento pela página
 
@@ -73,3 +77,5 @@ Na **Retirada**, a sacola não pede CEP, endereço nem bairro. Em **Informaçõe
 > **Como o cliente digita o troco no Cardápio digital?** A partir dos centavos: 1, 2, 5 e 0 viram *"R$ 12,50"*. Quando o troco fica menor que o total, a sacola avisa *"O valor do troco é menor que o total do pedido. Confira o valor em dinheiro."*
 >
 > **Por que o sabor da pizza aparece mais caro no pedido pelo Cardápio digital do que na Mesa?** O tamanho tem **Preço Delivery** no cadastro do produto, e a página soma a diferença dele ao preço de cada sabor. Com a Média a R$ 40,00 e **Preço Delivery** de R$ 44,00, a Calabresa de R$ 42,00 aparece a R$ 46,00 e a Portuguesa de R$ 46,00, a R$ 50,00; com as duas, **Adicionar à sacola** mostra R$ 48,00, a média dos dois preços já ajustados.
+>
+> **O cliente quer 300 g, mas o produto do Cardápio digital só oferece 250 g, 500 g e 1 kg. Como libero?** Com **Frações prontas** no cadastro, o cliente só escolhe uma delas. Para o cliente digitar a quantidade, apague as **Frações prontas** na seção **Na loja online** do produto, no menu **PDV  ›  Produtos**, e use, se quiser, o **Pedido mínimo** e o **De quanto em quanto**.

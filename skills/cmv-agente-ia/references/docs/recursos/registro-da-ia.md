@@ -32,7 +32,7 @@ Ideal para:
 
 ## Quem usa e por quanto tempo fica
 
-O **Registro da IA** é uma tela do administrador da empresa: o item não aparece no menu do supervisor nem do atendente.
+O **Registro da IA** é uma tela do administrador da empresa: o item não aparece no menu do supervisor nem do atendente. Quem não é administrador e abre a tela pelo endereço vê só o aviso *"Só administradores veem o Registro da IA."*
 
 Os registros ficam guardados por **90 dias**. As respostas da IA de antes da chegada do **Registro da IA** não aparecem na tela.
 
@@ -44,9 +44,9 @@ Acesse o menu **Registro da IA**
 
 🔘 **Tipo:** *IA que atende*, *Sugestão ao atendente*, *Melhoria de texto* ou *Agente do fluxo*, explicados abaixo.
 
-🔘 **Situação:** *Respondeu* ou *Falhou*.
+🔘 **Situação:** *Respondeu*, *Falhou* ou *Descartada*, explicadas abaixo.
 
-🔘 **Setor** e **Conexão:** mostram só as respostas daquele Setor ou daquela Conexão.
+🔘 **Setor** e **Conexão:** mostram só as respostas daquele Setor ou daquela Conexão. Uma Conexão já apagada que tem respostas registradas continua na lista, com *(apagada)* depois do nome.
 
 🔘 **Prompt:** mostra só as respostas de um prompt de IA da empresa.
 
@@ -68,6 +68,14 @@ A lista do **Registro da IA** mostra, em cada linha, **Quando**, **Tipo**, **Ate
 
 ➡️ **Melhoria de texto:** o texto do atendente reescrito pela IA, com o nome de quem pediu na coluna **Prompt / atendente** e, na janela de detalhe, o texto original em **Texto do atendente para melhorar**.
 
+## As situações de uma resposta
+
+🟢 **Respondeu:** a IA gerou a resposta e ela foi enviada.
+
+🔴 **Falhou:** a IA não conseguiu gerar a resposta.
+
+🟡 **Descartada:** a IA preparou a resposta, mas o cliente mandou outra mensagem antes de ela ser enviada. A resposta preparada não vai para o cliente: a IA responde tudo junto, e essa resposta única aparece no **Registro da IA** como uma linha própria, com a situação *Respondeu*.
+
 ## A lógica de uma resposta
 
 Clique na linha da resposta no **Registro da IA**. A janela mostra quando foi, o tipo, o contato, o Setor e a Conexão e, em **A lógica da resposta**, quatro passos:
@@ -78,7 +86,7 @@ Clique na linha da resposta no **Registro da IA**. A janela mostra quando foi, o
 
 🔘 **3. Fez consultas aos sistemas:** cada consulta com o nome, o sistema e o tempo que levou, o que a IA pediu (**Pediu**) e o que recebeu de volta (**Recebeu**). Sem consulta, a tela diz *"Não fez consultas: respondeu só com as instruções e a conversa."*
 
-🔘 **4. Respondeu:** o texto que a IA respondeu.
+🔘 **4. Respondeu:** o texto que a IA respondeu. Na resposta **Descartada**, o passo traz antes do texto o aviso *"Esta resposta não foi enviada: o cliente mandou outra mensagem antes de ela sair, e a IA respondeu tudo junto."*
 
 No rodapé da janela ficam o modelo de IA, o provedor, os tokens lidos e escritos e o tempo da resposta.
 
@@ -98,7 +106,7 @@ A explicação fica guardada no registro, com a data e a hora em que foi feita, 
 >
 > #### Dúvidas Comuns
 >
-> **Quem pode ver o Registro da IA?** Só o administrador da empresa: o supervisor e o atendente não têm o item **Registro da IA** no menu.
+> **Quem pode ver o Registro da IA?** Só o administrador da empresa: o supervisor e o atendente não têm o item **Registro da IA** no menu e, se abrirem a tela pelo endereço, veem o aviso *"Só administradores veem o Registro da IA."*
 >
 > **Por quanto tempo o Registro da IA guarda as respostas?** Por 90 dias. As respostas de antes da chegada do **Registro da IA** não aparecem na tela.
 >
@@ -109,3 +117,7 @@ A explicação fica guardada no registro, com a data e a hora em que foi feita, 
 > **A explicação do botão EXPLICAR O MOTIVO é gerada de novo a cada vez?** Não. A explicação fica guardada no registro, com a data e a hora, e aparece de novo quando você abre a mesma resposta. Para outra explicação, clique em **EXPLICAR DE NOVO**.
 >
 > **O EXPORTAR CSV do Registro da IA leva só a página que estou vendo?** Não. A planilha leva todos os registros do filtro, de todas as páginas.
+>
+> **O que quer dizer a situação Descartada no Registro da IA?** Que a IA preparou aquela resposta, mas o cliente escreveu de novo antes de ela ser enviada. Ela não chegou ao cliente: a IA respondeu as mensagens juntas numa resposta só, que aparece em outra linha com a situação *Respondeu*. Para listar só essas, use o filtro **Situação** em *Descartada*; na planilha do **EXPORTAR CSV**, a coluna **Situação** traz *Descartada* também.
+>
+> **A Conexão que eu apaguei some do filtro do Registro da IA?** Não, enquanto houver respostas registradas dela: a Conexão apagada aparece no filtro **Conexão** com *(apagada)* depois do nome, e as respostas dela continuam na lista.

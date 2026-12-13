@@ -44,7 +44,7 @@ Ideal para:
 
 🔘 **Faz entrega** e **Aceita retirada no local:** as formas de receber que o cliente vê na sacola. A taxa de entrega é a do PDV, cadastrada no menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**, e o cliente vê as taxas em **Horários e informações**.
 
-🔘 **Horários** e **Dias fechados:** os horários em que a loja abre e os dias em que ela não abre. Sem horário, a tela avisa *"Sem horário: a loja aparece sempre aberta"*.
+🔘 **Horários** e **Dias fechados:** os horários em que a loja abre e os dias em que ela não abre. Sem horário, a tela avisa *"Sem horário: a loja aparece sempre aberta"*. O horário que passa da meia-noite se cadastra numa linha só, com o fim menor que o início: para abrir na sexta às 18:00 e fechar às 02:00, a sexta fica das 18:00 às 02:00, e a loja continua aberta até as 02:00 do sábado. O dia com o início igual ao fim, como das 12:00 às 12:00, é recusado ao salvar, e nada é gravado. A tela avisa, com o nome do dia: *"Quarta-feira: o início é igual ao fim, e isso fecha o dia. Para abrir o dia inteiro, use 00:00 a 23:59; para não abrir, marque o dia como fechado."* Para a loja abrir o dia inteiro, o dia fica das 00:00 às 23:59.
 
 🔘 **Conexão do código e do atendimento:** a Conexão que envia ao cliente o código de entrada pelo WhatsApp. A lista tem *A conexão padrão da empresa* e as Conexões da empresa.
 
@@ -63,6 +63,24 @@ Trocar o **Endereço da loja** tira o link antigo do ar: quem abre o endereço a
 Quando a empresa dá desconto ou cobra taxa por forma de pagamento, a sacola mostra o ajuste ao lado de cada forma de pagar na entrega, como *Pix 5% de desconto*, e o total muda com a forma escolhida.
 
 ⚠️ Leia o texto do interruptor antes de salvar: para publicar a Loja digital, ele tem de mostrar **Loja no ar**.
+
+## Fechar a loja agora
+
+O **Fechar a loja agora** interrompe na hora os pedidos feitos pela página da Loja digital, numa pausa fora do planejado. Ele fica no bloco **Horários**, e a tela explica: *"Fora do horário: a loja deixa de receber pedidos na hora, até você reabrir ou pelo tempo escolhido. Os horários da semana continuam como estão."*
+
+O mesmo fechamento fica no botão **FECHAR A LOJA**, no menu **PDV  ›  Pedidos** e no **Painel de pedidos**. Ele abre a janela **Fechar ou reabrir a loja**, com uma seção para cada loja da empresa e os mesmos campos, e fecha e reabre sem passar pela configuração da loja. O botão aparece para o administrador e para quem tem **Pode fechar e reabrir a loja** em **Sim**, na aba **Permissões** do cadastro, no menu **Equipe**.
+
+🔘 **Motivo (opcional):** até 120 letras. Aparece ao lado do aviso de loja fechada, nesta tela, e na página do cliente.
+
+🔘 **Por quanto tempo:** **Até eu reabrir**, **Por 30 minutos**, **Por 60 minutos**, **Por 120 minutos** ou **Por 240 minutos**.
+
+🔘 **Fechar agora:** vale no clique, sem o **Salvar** da tela. A tela avisa *"Loja fechada agora."* e passa a mostrar até quando, como *"A loja está fechada agora — até 08:45"*.
+
+🔘 **Reabrir agora:** aparece no lugar dos campos enquanto a loja está fechada e abre a loja antes do fim do tempo. Com um tempo escolhido, ela reabre sozinha no fim dele.
+
+Com a loja fechada na hora, o selo do topo da página diz até quando e por quê, como *"Fechada até 09:34 · Cozinha lotada"*. Sem tempo escolhido, o selo mostra *"Fechada · Cozinha lotada"*; sem motivo, *"Fechada até 09:35"*. A janela de cada produto mostra o mesmo aviso. A equipe continua vendendo no **Balcão**. Depois de reabrir, a loja volta a seguir os horários da semana: fora do horário, ela continua fechada.
+
+Na empresa que tem também o Cardápio digital, cada loja fecha à parte, na tela dela ou na seção dela da janela **Fechar ou reabrir a loja**: fechar a Loja digital não interrompe os pedidos do Cardápio digital.
 
 ## O visual da Loja digital
 
@@ -120,6 +138,20 @@ Depois de entrar, o cliente abre o item pelo **Editar**, na sacola, e o campo vi
 
 Com os **Serviços** no seu plano, o pedido do produto que pede a arte também abre lá, com a medida, as peças e a arte anexada.
 
+## Produto a granel e em pack
+
+O produto vendido por quilo, litro ou metro se marca no cadastro do produto, no menu **PDV  ›  Produtos**, em **Vendido por**. É diferente do **Vendido por m²**: o produto a granel cobra pela quantidade que o cliente escolhe, como 500 g de café ou 1,5 m de fita, e o produto por m², pela área de cada peça.
+
+Na Loja digital, o card mostra o preço da medida, como *"R$ 80,00 / kg"*, e a janela do produto pergunta *"Quanto você quer?"*, conforme a seção **Na loja online** do cadastro:
+
+🔘 **Frações prontas:** até 8 porções, separadas por vírgula, como *250, 500, 1000*, em g. O cliente escolhe uma delas, como *"250 g"*, *"500 g"* ou *"1 kg"*, sem digitar a quantidade, e o botão mostra o valor: *"Adicionar à sacola · R$ 20,00"* nos 250 g a R$ 80,00 o quilo. Com as frações preenchidas, o **Pedido mínimo** e o **De quanto em quanto** não valem.
+
+🔘 **Pedido mínimo** e **De quanto em quanto:** o cliente digita a quantidade, em g no produto por quilo e em cm no produto por metro, e a janela mostra a regra, como *"R$ 60,00 / kg · mínimo de 200 g · de 50 g em 50 g"*. Com essa regra, 250 g entra na sacola e 170 g não. Com os campos em branco, o cliente digita qualquer quantidade.
+
+Na sacola, o item mostra a quantidade, como *"500 g"* ou *"1,5 m"*, e o pedido entra no PDV com a quantidade e o valor de cada item, como *500 g* a *R$ 80,00 / kg* por *R$ 40,00*.
+
+O produto vendido em pack tem o preço do pack no **Preço** e o número de unidades em **Unidades no pack**. Na Loja digital, ele aparece com o preço de cada unidade e o do pack logo abaixo, como *"R$ 3,00 / unidade"* e *"Pack com 6 unidades por R$ 18,00"*. A sacola cobra o pack inteiro, com a linha *"Pack com 6 unidades"*, e o pedido traz o pack como um item. O campo **Unidades no pack** não aparece no produto a granel.
+
 ## O link de cada produto
 
 Cada produto da Loja digital tem um link próprio: o link da loja seguido de `/p/` e a identificação do produto. O link abre a loja já com a janela daquele produto.
@@ -170,6 +202,8 @@ Cada visita à Loja digital conta no Pixel como *PageView* e no Google Analytics
 
 Só o administrador da empresa monta a Loja digital. Supervisor e atendente não têm o item **Loja digital** no menu **PDV**, e pelo endereço da tela leem *"Só o administrador da empresa edita a loja."*
 
+Fechar e reabrir a Loja digital na hora, pelo botão **FECHAR A LOJA**, é do administrador e de quem tem **Pode fechar e reabrir a loja** em **Sim**, na aba **Permissões** do cadastro, no menu **Equipe**. A permissão não abre a configuração da loja.
+
 ## Avisos para o seu sistema
 
 Com o **Webhook do PDV** preenchido no menu **Configurações  ›  Opções  ›  Integrações e segurança**, seção **Webhooks e integrações**, o seu sistema recebe o aviso `loja-alterada` a cada **Salvar** da Loja digital, mesmo quando nada mudou. O aviso está na lista **Eventos enviados**, logo abaixo do campo do **Webhook do PDV**.
@@ -218,6 +252,14 @@ Ligar ou desligar a Loja digital não tem aviso próprio: chega o `loja-alterada
 >
 > **Salvei a Loja digital e o cliente vê a loja fora do ar. O que faltou?** O interruptor ficou em **Loja fora do ar**. Ligue até o texto mostrar **Loja no ar** e clique em **Salvar**.
 >
+> **Como paro os pedidos da Loja digital por uma hora, sem mexer nos horários?** No bloco **Horários**, em **Fechar a loja agora**, escolha **Por 60 minutos** e clique em **Fechar agora**. O mesmo vale pelo botão **FECHAR A LOJA**, no menu **PDV  ›  Pedidos**. A loja reabre sozinha depois desse tempo, e os horários da semana não mudam.
+>
+> **O cliente vê por que a Loja digital está fechada?** Vê, quando a loja foi fechada na hora com um motivo: o selo do topo da página mostra até quando e o motivo, como *"Fechada até 09:34 · Cozinha lotada"*. Sem motivo, mostra só até quando.
+>
+> **Minha loja fecha depois da meia-noite. Como cadastro o horário na Loja digital?** Numa linha só: no dia em que ela abre, o horário de abrir e o de fechar, como das 18:00 às 02:00. A loja fica aberta até o fim do turno, no dia seguinte.
+>
+> **Como deixo a Loja digital aberta o dia inteiro em um dia da semana?** Nos **Horários**, cadastre o dia das 00:00 às 23:59. O dia com o início igual ao fim, como das 12:00 às 12:00, é recusado ao salvar: a tela avisa que ele fecha o dia.
+>
 > **Troquei o Endereço da loja na Loja digital. O link antigo continua funcionando?** Não. Quem abre o endereço antigo vê *"Esta loja não está no ar"*. Divulgue o link novo.
 >
 > **O bloco Tenho interesse não aparece na tela da Loja digital. Por quê?** O bloco **Tenho interesse** aparece depois que a loja é salva uma vez. Clique em **Salvar** e reabra a tela.
@@ -236,6 +278,10 @@ Ligar ou desligar a Loja digital não tem aviso próprio: chega o `loja-alterada
 >
 > **Como o cliente informa a medida do banner na Loja digital?** No produto com **Vendido por m²** ligado, a janela do produto pede a **Largura (cm)** e a **Altura (cm)** da peça e quantas peças, e mostra o preço na hora, pela área.
 >
+> **Como vendo um produto em porções de 250 g, 500 g e 1 kg na Loja digital?** No cadastro do produto, no menu **PDV  ›  Produtos**, escolha *Quilo (kg)* em **Vendido por**, informe o preço do quilo e escreva *250, 500, 1000* em **Frações prontas**, na seção **Na loja online**. O cliente escolhe uma das porções, sem digitar.
+>
+> **Vendo um suco em pack de 6 na Loja digital. Como mostro o preço de cada unidade?** No cadastro do produto, informe o preço do pack no **Preço** e 6 em **Unidades no pack**. Com o pack a R$ 18,00, a loja mostra *"R$ 3,00 / unidade"* e *"Pack com 6 unidades por R$ 18,00"*, e a sacola cobra o pack inteiro.
+>
 > **Onde o cliente anexa a arte do produto na Loja digital?** No campo **Arte** da janela do produto, que aparece quando o produto tem **Pede a arte do cliente** ligado. O campo libera depois que o cliente entra na loja com o código do WhatsApp; antes disso, a janela sugere enviar a arte depois pelo WhatsApp.
 >
 > **Onde cadastro as fotos e a ficha técnica que aparecem na Loja digital?** No cadastro de cada produto, no menu **PDV  ›  Produtos**, em **Galeria de fotos** e **Ficha técnica**.
@@ -252,4 +298,4 @@ Ligar ou desligar a Loja digital não tem aviso próprio: chega o `loja-alterada
 >
 > **Como meço as visitas da Loja digital no Pixel da Meta ou no Google Analytics?** No menu **Configurações  ›  Opções  ›  Integrações e segurança**, preencha o **ID do pixel**, na seção **Pixel da Meta**, e clique em **Salvar pixel**, ou o **ID de métricas**, na seção **Google Analytics nas páginas externas**, e clique em **Salvar Google Analytics**, com a **Loja digital** marcada na lista de páginas.
 >
-> **Quem pode editar a Loja digital?** Só o administrador da empresa. Para os outros perfis, a tela avisa *"Só o administrador da empresa edita a loja."*
+> **Quem pode editar a Loja digital?** Só o administrador da empresa. Para os outros perfis, a tela avisa *"Só o administrador da empresa edita a loja."* Fechar e reabrir a loja na hora, pelo **FECHAR A LOJA**, também pode quem tem **Pode fechar e reabrir a loja** em **Sim**.

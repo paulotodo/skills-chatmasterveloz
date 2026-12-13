@@ -12,7 +12,7 @@
 >
 > #### Resumo Prático
 >
-> ➡️ Template **Rejeitado**: abra a **GESTÃO DE TEMPLATES**, veja o motivo, corrija e envie de novo.
+> ➡️ Template **Rejeitado**: abra a **GESTÃO DE TEMPLATES**, confira o motivo que a Meta informou, corrija e envie de novo.
 >
 > ➡️ Template que não chegou ao cliente: abra **Erros de Template** e leia o código.
 >
@@ -20,7 +20,7 @@
 
 ## O template voltou Rejeitado
 
-Na **Gestão de Templates** (botão **GESTÃO DE TEMPLATES** no card da conexão), o template aparece como **Rejeitado**, e ao visualizá-lo a tela mostra o **Motivo da rejeição**. As causas mais comuns:
+Na **Gestão de Templates** (botão **GESTÃO DE TEMPLATES** no card da conexão), o template aparece como **Rejeitado**. O motivo é informado pela Meta: no e-mail que ela envia a quem administra a conta e na **Página Inicial do Suporte** da empresa no Meta Business Suite. As causas mais comuns:
 
 ◽ Variável mal escrita: chaves erradas, números fora de ordem, texto que começa ou termina com uma variável, ou variáveis demais para pouco texto.
 

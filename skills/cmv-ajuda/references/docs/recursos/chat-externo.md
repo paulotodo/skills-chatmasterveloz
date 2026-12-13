@@ -44,7 +44,7 @@ Acesse o menu **Conexões  ›  Ações  ›  Adicionar Chat Externo**. A janela
 
 🔘 **Mensagem de conclusão:** enviada quando o atendimento é encerrado com despedida.
 
-🔘 **Mensagem de fora do expediente:** enviada quando o cliente chama fora do horário de atendimento.
+🔘 **Mensagem de fora do expediente:** enviada quando o cliente chama com o Setor fechado e o Setor não tem a mensagem dele. Quando o Setor tem a dele, vale a do Setor. O horário é o de cada Setor: a conexão não tem horário próprio. Sem esta mensagem e sem a do Setor, o cliente não recebe a mensagem de fora do horário, e o atendimento segue a regra **Abrir Atendimentos Fora do Expediente?**, no menu **Configurações  ›  Opções  ›  Geral**: com **Não**, é encerrado na hora, sem mensagem nenhuma; com **Sim**, fica em **Aguardando** no Setor.
 
 🔘 **Mensagem de avaliação:** enviada para pedir que o cliente avalie o atendimento.
 
@@ -99,6 +99,8 @@ A página mostra no topo o nome da sua empresa — ou o **Nome no topo**, quando
 ## Como a conversa chega à equipe
 
 O atendimento entra em **Aguardando**, no Setor da conexão, e a equipe aceita e responde como em qualquer outro.
+
+Se o Setor tem um prompt de IA que responde o cliente, a foto e o PDF enviados pela página chegam à IA do prompt quando a caixa **Interpretar imagens e arquivos** está marcada nele.
 
 Quando a mensagem vai assinada, o cliente visualiza, na página, o nome de quem respondeu acima do texto. O atendente liga e desliga a assinatura no botão **Assinar mensagem**, dentro do **+** da caixa de mensagem, e a escolha fica guardada no navegador para as próximas mensagens. Com a opção **Operador Pode Escolher Enviar a Assinatura?** em **Não**, no menu **Configurações  ›  Opções  ›  Atendimento**, seção **Atendimento e operador**, o botão some e a mensagem vai sempre assinada.
 

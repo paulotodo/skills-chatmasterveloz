@@ -49,6 +49,8 @@ Bearer {seutokenaqui}
 
 ◽ Mudar o valor desativa o link de pagamento que a parcela tiver, porque ele cobraria o valor antigo.
 
+◽ O valor da parcela **paga** não muda, e a chamada é recusada. Para mudar, desfaça antes a baixa: pela chamada `POST /api/projetos/{projetoId}/parcelas/{parcelaId}/reabrir` ou em **Desfazer o pagamento**, na parcela, em **Parcelas a receber** do projeto. A descrição e o vencimento mudam mesmo com a parcela paga.
+
 ➡️ **“vencimento”:** data de vencimento, no formato `AAAA-MM-DD`.
 
 ➡️ **“observacao”:** observação da parcela.

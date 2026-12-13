@@ -30,7 +30,7 @@ Na tarefa que pertence a um projeto, a janela mostra também o campo **Projeto**
 
 No alto da janela, o ícone **Copiar link da tarefa** copia o endereço da tarefa para mandar a um colega. O link só abre para quem tem acesso à tarefa.
 
-Abaixo da descrição, o **Tempo dedicado** mostra quanto tempo a equipe trabalhou na tarefa pelo cronômetro, somado e por pessoa.
+Abaixo da descrição, o **Tempo dedicado** mostra quanto tempo a equipe trabalhou na tarefa pelo cronômetro, somado e por pessoa, com cada período. O administrador e o supervisor ajustam ou apagam um período pelo lápis da linha.
 
 ![Formulário exemplo como Editar Tarefa](https://clihelper.chatmasterveloz.com/docs-imagem/26096-tarefas-editar.jpg)
 
@@ -54,7 +54,9 @@ Abaixo da descrição, o **Tempo dedicado** mostra quanto tempo a equipe trabalh
 
 🔘 **Horários:** início e fim da tarefa.
 
-🔘 **Notificar antes (minutos):** o lembrete — **Sem lembrete**, **5**, **15** ou **30 minutos antes**, **1 hora**, **2 horas** ou **1 dia antes**. Nas palavras da tela: *você receberá uma notificação antes da tarefa*.
+🔘 **Agenda do dia de quem é responsável:** logo abaixo de **Horários**, os compromissos da pessoa responsável no dia da tarefa, um por linha, com o horário e o título; com **Outros responsáveis**, cada linha traz também o nome da pessoa. A própria tarefa que você está editando fica fora da caixa. Com os **Horários** preenchidos, o compromisso que bate ganha o selo **No mesmo horário** ou **Intervalo curto**, e a caixa acompanha cada troca de dia, de horário ou de responsável. O compromisso de uma tarefa que você não pode abrir aparece como *Compromisso*, sem o título.
+
+🔘 **Notificar antes (minutos):** o lembrete — **Sem lembrete**, **5**, **15** ou **30 minutos antes**, **1 hora**, **2 horas** ou **1 dia antes**. O lembrete vai para os responsáveis pela tarefa, os de **Atribuir para** e os de **Outros responsáveis**. Quem criou a tarefa só recebe o lembrete quando também é responsável, ou quando a tarefa não tem responsável. Embaixo do campo, a tela diz para quem ele vai: com outra pessoa responsável, *"O lembrete vai para os responsáveis pela tarefa, não para quem a criou"*; sem responsável, ou só com você, *"Você receberá uma notificação antes da tarefa"*.
 
 🔘 **Repetir:** a frequência com que a tarefa se repete, no **Padrão de Recorrência**: **Diariamente**, **Semanalmente** (com os **Dias da semana**), **Mensalmente** ou **Anualmente**. Ao concluir uma tarefa que se repete, a próxima já nasce na data seguinte.
 
@@ -67,6 +69,16 @@ Abaixo da descrição, o **Tempo dedicado** mostra quanto tempo a equipe trabalh
 🔲 Na tarefa concluída, o administrador vê **Reabrir** no lugar de **Finalizar**: a tela confirma *"Tarefa reaberta. Quem é responsável foi avisado."* e a tarefa volta a pendente. Reabrir é só do administrador; para o atendente, a tarefa concluída mostra só **Excluir** e **Atualizar**.
 
 Mudou alguma coisa e clicou em **Cancelar** sem salvar? A janela pergunta antes de fechar: *"Descartar as alterações?"* — *"O que você mudou nesta tarefa ainda não foi salvo. Fechar mesmo assim?"* **Cancelar** volta à janela com o que você digitou; **OK** fecha sem salvar. Sem nenhuma mudança, a janela fecha direto, sem perguntar — também pelo **X** e pela tecla **Esc**.
+
+## O aviso de conflito de agenda ao editar
+
+Ao clicar em **Atualizar** numa tarefa com data e hora de início, a plataforma confere a agenda dos responsáveis. Se um deles já tem outro compromisso nesse horário, ou se o tempo entre os dois é menor que o mínimo da empresa, a janela *"Conflito de agenda detectado"* mostra o compromisso, o horário e a pessoa. **Revisar horário** volta à tarefa sem gravar, e **Salvar mesmo assim** grava.
+
+Enquanto o horário da tarefa bater com outro compromisso, o aviso de conflito volta ao salvar, mesmo que a mudança seja só no título.
+
+A tarefa alterada por integração também tem a agenda conferida: ela é gravada, e a resposta traz os compromissos que batem.
+
+O mínimo da empresa é a opção **Intervalo mínimo entre compromissos (minutos)**, no menu **Configurações  ›  Opções  ›  Geral**, seção **Gerenciamento de Expediente**.
 
 ## Mencionar alguém na descrição
 
@@ -88,7 +100,7 @@ Com a IA das gravações ligada, a tarefa recebe também dois comentários: **Tr
 
 ## O histórico da tarefa
 
-No fim da janela da tarefa, o **Histórico** mostra o que aconteceu com ela, do mais recente para o mais antigo, com quem fez e quando: *Criou a tarefa*, *Editou* com os campos mudados, *Concluiu a tarefa*, *Reabriu a tarefa*, *Trocou o responsável*, de quem para quem, *Excluiu a tarefa (foi para a lixeira)* e *Restaurou a tarefa da lixeira*. O compartilhamento feito por uma menção com **@** aparece como *Compartilhou a tarefa com Ana ao mencionar num comentário* ou *… ao mencionar na descrição*. Na tarefa que nasceu de uma repetição, a primeira linha é *Criada pela repetição da tarefa* com o número da tarefa anterior.
+No fim da janela da tarefa, o **Histórico** mostra o que aconteceu com ela, do mais recente para o mais antigo, com quem fez e quando: *Criou a tarefa*, *Editou* com os campos mudados, *Concluiu a tarefa*, *Reabriu a tarefa*, *Trocou o responsável*, de quem para quem, *Excluiu a tarefa (foi para a lixeira)* e *Restaurou a tarefa da lixeira*. O tempo dedicado mexido pelo administrador ou pelo supervisor também entra: *Pausou o tempo de* uma pessoa, com a hora informada, *Ajustou o período de* uma pessoa, com o antes e o depois, e *Apagou o período de* uma pessoa, com o período apagado. O compartilhamento feito por uma menção com **@** aparece como *Compartilhou a tarefa com Ana ao mencionar num comentário* ou *… ao mencionar na descrição*. Na tarefa que nasceu de uma repetição, a primeira linha é *Criada pela repetição da tarefa* com o número da tarefa anterior.
 
 A tarefa criada antes de o **Histórico** existir mostra *"Nenhum registro ainda. As ações desta tarefa aparecem aqui a partir de agora."*
 
@@ -103,6 +115,12 @@ A tarefa criada antes de o **Histórico** existir mostra *"Nenhum registro ainda
 > **Todos podem editar qualquer tarefa?** Não. Abre e altera a tarefa quem a criou, quem é responsável, também entre os **Outros responsáveis**, quem recebeu a tarefa pelo **Compartilhar** ou por uma menção com **@**, e o supervisor e o administrador. Para as outras pessoas, a tarefa não abre, nem pelo link: a tela avisa *"Você não tem acesso a esta tarefa. Peça a quem criou para compartilhá-la com você."* A **Descrição** é a exceção: só quem criou a tarefa muda.
 >
 > **Fechei a janela da tarefa sem salvar. Perdi o que mudei?** A janela avisa antes de fechar: *"Descartar as alterações?"*. Clique em **Cancelar** para voltar ao que você digitou e depois em **Atualizar**.
+>
+> **Mudei só o título da tarefa e apareceu "Conflito de agenda detectado". Por quê?** O horário da tarefa continua batendo com outro compromisso do responsável. Clique em **Salvar mesmo assim** para gravar o título, ou em **Revisar horário** para trocar o horário.
+>
+> **Ao editar a tarefa, onde vejo a agenda do responsável naquele dia?** Abaixo de **Horários**, na **Agenda do dia de quem é responsável**, que já deixa a própria tarefa de fora. Ao mudar o horário, o compromisso que bate ganha **No mesmo horário** ou **Intervalo curto**.
+>
+> **Quem recebe o lembrete da tarefa?** Os responsáveis, em **Atribuir para** e em **Outros responsáveis**. Quem criou a tarefa só recebe quando também é responsável, ou quando ela não tem responsável.
 >
 > **Criei a tarefa sem tipo. Consigo classificar depois?** Sim: abra **Editar**, escolha o **Tipo** e clique em **Atualizar**. O caminho inverso também vale — **Nenhum** tira o tipo.
 >

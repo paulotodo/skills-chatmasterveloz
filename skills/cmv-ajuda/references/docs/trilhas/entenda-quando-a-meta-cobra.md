@@ -42,7 +42,7 @@ A janela decide **o que** pode ser enviado, não **se** a mensagem é paga: a re
 
 ## Onde acompanhar na plataforma
 
-🔘 **Custo Meta:** no topo de cada atendimento da conexão Oficial, o custo estimado das mensagens daquele atendimento, separado por categoria. Quem vê é definido no menu **Configurações  ›  Opções**, seção **Atendimento**, na opção **Quem vê o Custo Meta no atendimento**.
+🔘 **Custo Meta:** no topo de cada atendimento da conexão Oficial, o custo estimado das mensagens daquele atendimento, separado por categoria. Quando a Meta não cobrou nenhuma das mensagens do atendimento, o **Custo Meta** diz isso e explica o motivo. Quem vê é definido no menu **Configurações  ›  Opções**, seção **Atendimento**, na opção **Quem vê o Custo Meta no atendimento**.
 
 🔘 **Dashboard:** o bloco **API Oficial: envios e custo** soma as mensagens e os templates enviados pela API Oficial no período. Sem os preços cadastrados na plataforma, o bloco mostra só as contagens.
 

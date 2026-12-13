@@ -50,6 +50,8 @@ O botão **Ver histórico**, no alto da tela, mostra as mudanças de degrau.
 
 ⚠️ Chegar ao limite não é bloqueio. Os envios para clientes novos param até as 24 horas andarem, e o número continua respondendo quem escreveu.
 
+📌 O **Limitador de Mensagens**, no card da conexão oficial em **Conexões**, não é este limite: ele conta as mensagens do ciclo contra a cota do seu plano na plataforma, e só informa.
+
 ## Como o limite sobe
 
 🔘 **Para sair dos 250:** basta um destes caminhos: a **verificação da empresa** no portfólio, a verificação feita pelo parceiro que conectou o seu número, ou **2.000 mensagens entregues** fora da janela de atendimento, para clientes diferentes, em 30 dias, com templates de qualidade alta. Cumprido um deles, a Meta analisa a qualidade e libera, ou não, o degrau de 2.000.
@@ -72,7 +74,7 @@ Cada template também tem a sua qualidade, que aparece na lista de **Gerenciar m
 
 🔘 **Pare o template que gerou as reclamações:** continuar enviando o mesmo texto aprofunda a queda.
 
-🔘 **Confira a categoria dos templates:** oferta em template de Utilidade é motivo de recusa e de mudança de categoria pela Meta.
+🔘 **Confira a categoria dos templates:** oferta em template de Utilidade não é recusada, mas a Meta muda o template para Marketing.
 
 🔘 **Dê tempo:** como a nota olha os últimos 7 dias, ela melhora sozinha à medida que os dias com envio corrigido entram na conta.
 

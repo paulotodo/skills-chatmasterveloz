@@ -40,7 +40,7 @@ Bearer {seutokenaqui}
 
 ◽ `fuso`: o fuso da empresa, como `America/Sao_Paulo`. As datas e as horas das Reservas seguem esse fuso.
 
-◽ `passoMinutos`: de quantos em quantos minutos a agenda oferece os horários, como `15`.
+◽ `passoMinutos`: de quantos em quantos minutos a agenda oferece os horários, como `15`. Com `0`, os horários seguem a duração de cada oferta, um depois do outro: uma oferta de 50 minutos com 5 de folga é oferecida às 07:00, 07:55, 08:50 e assim por diante.
 
 ◽ `paginaNoAr`: `true` quando a página de reservas está no ar.
 

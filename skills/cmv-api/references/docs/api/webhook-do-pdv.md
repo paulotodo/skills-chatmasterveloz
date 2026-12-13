@@ -26,7 +26,7 @@ O endereço precisa começar com http:// ou https://, sem espaços, e não pode 
 
 ## O campo que separa um aviso do outro
 
-Tudo chega no mesmo endereço, e é o **`acao`** que diz o que aconteceu no PDV:                                                                                  
+Tudo chega no mesmo endereço, e é o **`acao`** que diz o que aconteceu no PDV:                                                                                      
 
 | `acao` | O que aconteceu |
 |---|---|
@@ -44,6 +44,7 @@ Tudo chega no mesmo endereço, e é o **`acao`** que diz o que aconteceu no PDV:
 | `repasse-da-plataforma` | a parte da plataforma numa cobrança do Asaas mudou de situação |
 | `caixa-aberto` · `caixa-movimentado` · `caixa-fechado` | um caixa abriu, recebeu um movimento ou fechou |
 | `estoque-movimentado` · `estoque-baixo` | o estoque de um produto mudou, ou chegou ao mínimo |
+| `estoque-cadastrado` · `estoque-alterado` · `estoque-removido` · `estoque-transferido` | uma loja de **Estoques por loja** foi cadastrada, mudou ou foi apagada, ou uma transferência entre lojas foi registrada |
 | `taxa-de-entrega-criada` · `taxa-de-entrega-alterada` · `taxa-de-entrega-removida` | a tabela de taxas por bairro mudou |
 | `faixa-de-cep-criada` · `faixa-de-cep-alterada` · `faixa-de-cep-removida` | a tabela de frete por faixa de CEP mudou |
 | `categoria-criada` · `categoria-alterada` · `categoria-removida` | uma categoria de produto foi criada, mudou ou foi apagada |

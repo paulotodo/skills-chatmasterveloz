@@ -36,7 +36,15 @@
 
 ## As regras de tempo
 
-🔘 **Horários de quanto em quanto tempo:** de 5 minutos a 24 horas, na lista: 5, 10, 15, 20 e 30 minutos, 1h, 1h 30min, 2h, 3h, 4h, 6h, 8h, 12h e 24h. De 15 em 15, a página oferece 9:00, 9:15, 9:30 e assim por diante.
+🔘 **Horários de quanto em quanto tempo:** de quanto em quanto tempo a página e a **Nova reserva** da **Agenda de reservas** oferecem um horário. A escolha vale para todas as ofertas, menos as de turma, que seguem os horários da turma.
+
+◽ **Pela duração da oferta (horários seguidos):** um horário logo depois do outro, contando a duração, o preparo e a folga de cada oferta. Nas palavras da tela: *"Um horário atrás do outro, desde o início de cada intervalo da grade: a duração com o preparo e a folga (ex.: aula de 50 min + 5 de folga: 07:00, 07:55, 08:50...)."* Depois da pausa, a sequência recomeça: se o recurso volta às 13:30, a tarde dessa aula tem 13:30, 14:25, 15:20.
+
+◽ **Um intervalo da lista:** 5, 10, 15, 20 e 30 minutos, 1h, 1h 30min, 2h, 3h, 4h, 6h, 8h, 12h e 24h. De 15 em 15, a página oferece 9:00, 9:15, 9:30 e assim por diante.
+
+◽ **Outro valor (minutos):** abre o campo **De quanto em quanto tempo (minutos)**, para digitar de 5 a 1.440 minutos. Fora dessa faixa, ou em branco, o campo fica vermelho e o **Salvar** recusa o valor.
+
+Trocar os **Horários de quanto em quanto tempo** não mexe nas reservas já marcadas: elas continuam no horário delas.
 
 🔘 **Antecedência mínima (minutos):** nas palavras da tela, *"Ninguém reserva com menos tempo que isso."* Vai de 0 a 43.200 minutos (30 dias).
 
@@ -44,7 +52,7 @@
 
 🔘 **Cancelar até quantas horas antes:** até essa hora o cliente cancela sozinho, pela **Minha reserva**. Depois disso, só a equipe cancela. Vai de 0 a 720 horas; com **0**, o cliente cancela até a hora da reserva.
 
-🔘 **Cancelamento pelo cliente:** **O cliente cancela pela página** — nas palavras da tela, *"Dentro do prazo, a reserva é cancelada na hora."* — ou **O cliente só pede o cancelamento** — *"A reserva continua valendo; a equipe recebe o aviso e decide."* No segundo modo, a **Minha reserva** oferece **Pedir o cancelamento**, e o pedido aparece no **Gestor** da **Agenda de reservas**, na aba **Pedidos de cancelamento**.
+🔘 **Cancelamento pelo cliente:** **O cliente cancela pela página** ou **O cliente só pede o cancelamento**. Nas palavras da tela, no primeiro modo, *"Dentro do prazo, a reserva é cancelada na hora."*; no segundo, *"A reserva continua valendo; a equipe recebe o aviso e decide."* No segundo modo, a **Minha reserva** oferece **Pedir o cancelamento**, e o pedido aparece no **Gestor** da **Agenda de reservas**, na aba **Pedidos de cancelamento**.
 
 ## Página no ar e confirmação
 
@@ -88,6 +96,8 @@ As outras páginas seguem as regras de tempo e de confirmação desta aba. Nas p
 
 ➡️ *"O endereço da página aceita de 3 a 60 letras minúsculas, números e hífen."*
 
+➡️ *"Escolha o intervalo dos horários na lista (de 5 minutos a 24 horas)."* Aparece quando o **Outro valor (minutos)** fica fora de 5 a 1.440 ou em branco.
+
 ➡️ *"A antecedência mínima vai de 0 a 43200 minutos (30 dias)."*
 
 ➡️ *"Os dias à frente para reservar vão de 1 a 730."*
@@ -101,6 +111,10 @@ As outras páginas seguem as regras de tempo e de confirmação desta aba. Nas p
 > #### Dúvidas Comuns
 >
 > **Mandei o link e o cliente lê "Esta página de reservas não está disponível".** A página está fora do ar. No menu **Reservas**, aba **Página**, ligue **Página no ar** e clique em **Salvar**.
+>
+> **Minha aula dura 50 minutos. Como ofereço um horário logo depois do outro na página de reservas?** Na aba **Página**, em **Horários de quanto em quanto tempo**, escolha **Pela duração da oferta (horários seguidos)** e clique em **Salvar**. Com 5 minutos de folga na oferta, os horários ficam 07:00, 07:55, 08:50 e assim por diante.
+>
+> **Digitei 90 em Outro valor (minutos) e, ao reabrir a aba Página, aparece 1h 30min. Mudou alguma coisa?** Não. O número que também existe na lista de **Horários de quanto em quanto tempo** volta como a opção da lista: 90 minutos aparece como **1h 30min**, 5 como **5 min** e 1.440 como **24h**, e os horários continuam os mesmos.
 >
 > **Quero que a equipe confira cada reserva feita pela página antes de confirmar.** Desligue **Confirmar sozinho as reservas feitas pela página**. A reserva chega como **Pendente**, e a equipe clica em **Confirmar** no detalhe dela, na **Agenda de reservas**.
 >

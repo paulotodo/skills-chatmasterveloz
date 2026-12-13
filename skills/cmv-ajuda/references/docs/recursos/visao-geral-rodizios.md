@@ -88,7 +88,7 @@ A janela *"Logs do rodízio — últimas 24 horas"* mostra cada atendimento que 
 
 🔘 **Atualizar:** recarrega os registros.
 
-Cada linha dos Logs (24h) traz **Quando**, **Tipo**, **Rodízio**, **Atendimento** e **Motivo**. O motivo do transbordo diz por que ninguém recebeu: *"O rodízio está desativado."*, *"O rodízio não tem participantes."* ou *"Ninguém do rodízio podia receber naquela hora."* No último caso, a linha mostra cada participante com o motivo dele: *offline*, *ausente*, *no limite de atendimentos*, *em chamada*, *desativado neste rodízio* ou *usuário inativo*.
+Cada linha dos Logs (24h) traz **Quando**, **Tipo**, **Rodízio**, **Atendimento** e **Motivo**. O motivo do transbordo diz por que ninguém recebeu: *"O rodízio está desativado."*, *"O rodízio não tem participantes."* ou *"Ninguém do rodízio podia receber naquela hora."* No último caso, a linha mostra cada participante com o motivo dele: *offline*, *ausente*, *no limite de atendimentos*, *em chamada*, *desativado neste rodízio*, *usuário inativo* ou *afastado (férias, licença ou folga)*.
 
 A linha também diz para onde o atendimento foi — *"O atendimento foi para a fila …"* ou *"Sem fila de transbordo: ficou onde estava."* — e se ele veio de um rodízio cadastrado, de um *Bloco configurado no fluxo* ou da integração (*pela API*).
 

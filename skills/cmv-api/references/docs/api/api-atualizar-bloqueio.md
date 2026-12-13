@@ -6,7 +6,7 @@
 
 ---
 
-🧩 Atualiza **um bloqueio** da Blacklist: o nome, o motivo, as observações ou a validade.
+🧩 Atualiza **um bloqueio** da Blacklist: o nome, o motivo, o tipo, as observações ou a validade.
 
 **API:** Todas
 
@@ -33,8 +33,10 @@ Bearer {seutokenaqui}
 ```javascript
 {
     "nome": "Carlos Pereira",
-    "motivo": "Mensagens ofensivas repetidas",
-    "observacoes": "Voltou a escrever por outra conexão.",
+    "motivo": "Só não quer receber promoções",
+    "tipo": "personalizado",
+    "itens": ["campanhas"],
+    "observacoes": "Pedido confirmado por telefone.",
     "validoAte": "2027-12-31",
     "userId": 4
 }
@@ -43,6 +45,18 @@ Bearer {seutokenaqui}
 ➡️ **“nome”:** de quem é o número, com até 120 caracteres.
 
 ➡️ **“motivo”:** por que o número foi bloqueado, com até 200 caracteres.
+
+➡️ **“tipo”:** o que o bloqueio barra. Sem o `tipo` e os `itens`, ele não muda.
+
+◽ `total`: o número não fala com a empresa, e nada é enviado a ele.
+
+◽ `disparos`: a pessoa continua sendo atendida, mas não recebe campanhas, remarketing, mensagens agendadas nem automações que iniciam conversa.
+
+◽ `personalizado`: a pessoa continua sendo atendida e só não recebe o que estiver em `itens`.
+
+➡️ **“itens”:** o que o número deixa de receber no `personalizado`: `campanhas` (campanhas e disparos em massa), `remarketing`, `agendadas` (mensagens agendadas) e `automacoes` (automações que iniciam conversa, como a de aniversário). **Obrigatório** quando o `tipo` enviado é `personalizado`, mesmo que o bloqueio já seja desse tipo.
+
+◽ Escreva os nomes exatamente como estão aqui. No `personalizado`, item que não existe, como `sms`, é recusado, a resposta lista os aceitos e o bloqueio fica como estava. Com os `itens` e sem o `tipo`, o bloqueio passa a `personalizado`.
 
 ➡️ **“observacoes”:** observações, com até 2.000 caracteres.
 
@@ -82,8 +96,10 @@ curl_setopt_array($curl, array(
   CURLOPT_CUSTOMREQUEST => 'PUT',
   CURLOPT_POSTFIELDS =>'{
     "nome": "Carlos Pereira",
-    "motivo": "Mensagens ofensivas repetidas",
-    "observacoes": "Voltou a escrever por outra conexão.",
+    "motivo": "Só não quer receber promoções",
+    "tipo": "personalizado",
+    "itens": ["campanhas"],
+    "observacoes": "Pedido confirmado por telefone.",
     "validoAte": "2027-12-31",
     "userId": 4
 }',
@@ -102,5 +118,5 @@ echo $response;
 cURL:
 
 ```bash
-curl -X PUT 'https://api2.chatmasterveloz.com/api/blacklist/{bloqueioId}' -H 'Authorization: Bearer {seutokenaqui}' -H 'Content-Type: application/json' --data '{"nome":"Carlos Pereira","motivo":"Mensagens ofensivas repetidas","observacoes":"Voltou a escrever por outra conexão.","validoAte":"2027-12-31","userId":4}'
+curl -X PUT 'https://api2.chatmasterveloz.com/api/blacklist/{bloqueioId}' -H 'Authorization: Bearer {seutokenaqui}' -H 'Content-Type: application/json' --data '{"nome":"Carlos Pereira","motivo":"Só não quer receber promoções","tipo":"personalizado","itens":["campanhas"],"observacoes":"Pedido confirmado por telefone.","validoAte":"2027-12-31","userId":4}'
 ```

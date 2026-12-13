@@ -90,7 +90,7 @@ Quando há valor em aberto, a linha da conta mostra o botão **Pagar agora**.
 
 ## O que acontece sem forma de pagamento
 
-◽ **Template:** não é enviado. Template é sempre cobrado, então ele depende do cartão desde o primeiro envio.
+◽ **Template:** não é enviado. Template é cobrado desde o primeiro envio — salvo na janela grátis da conversa que nasce de anúncio de clique para o WhatsApp —, então ele depende do cartão.
 
 ◽ **Respostas dentro da conversa:** são entregues até acabar a franquia gratuita do mês. Depois disso, a Meta para de entregá-las até um cartão ser cadastrado.
 

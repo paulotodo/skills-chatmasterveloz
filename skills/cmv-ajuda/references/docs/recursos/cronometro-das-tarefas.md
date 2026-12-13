@@ -16,6 +16,8 @@ Ideal para:
 
 ☑️ **Acompanhamento da equipe:** Mostra no topo da tela as tarefas em que a equipe está trabalhando agora.
 
+☑️ **Correção do tempo:** Pausa o cronômetro que alguém esqueceu ligado, na hora em que o trabalho parou, e corrige ou apaga períodos.
+
 > **[RESUMO]**
 >
 > #### Resumo Prático
@@ -66,6 +68,26 @@ Clicando no ícone, o painel **Tarefas em execução** lista cada tarefa que est
 
 Sem nada rodando, o painel avisa *"Nenhuma tarefa em execução agora."* O painel mostra a tarefa de outra pessoa só para quem tem acesso a essa tarefa. Com mais de uma pessoa trabalhando ao mesmo tempo, o administrador e o supervisor têm o **Filtrar por pessoa**.
 
+## Pausar o tempo que alguém esqueceu rodando
+
+Quando alguém esquece o cronômetro ligado, o administrador e o supervisor pausam o tempo da pessoa e informam a hora em que o trabalho parou de verdade. No painel **Tarefas em execução**, a linha da tarefa que outra pessoa está rodando tem o botão de pausa **Pausar o tempo de** e o nome dela. O mesmo botão aparece na janela da tarefa, ao lado do selo *Em execução*.
+
+🔘 **Parou de trabalhar em:** a data e a hora em que o trabalho parou, que já vem com a hora de agora. Nas palavras da tela: *"Se a pessoa esqueceu de pausar, informe a hora em que o trabalho realmente parou."* A hora não pode ficar no futuro nem antes do início do período: a tela avisa *"O horário não pode ser no futuro."* ou *"O fim precisa ser depois do início."*, e o **PAUSAR** fica desativado.
+
+Ao clicar em **PAUSAR**, a tela confirma *"Tempo de Ana pausado."* O período termina na hora informada, e no **Tempo dedicado** a linha dele ganha *pausado por* e o nome de quem pausou.
+
+## Ajustar ou apagar um período do tempo dedicado
+
+No **Tempo dedicado** da janela da tarefa, o administrador e o supervisor têm um lápis em cada período. Ele abre a janela **Ajustar o período de** e o nome da pessoa, com **Início** e **Fim**.
+
+🔘 **SALVAR:** grava o período corrigido. A tela confirma *"Período ajustado."*, o total da tarefa é refeito, e a linha ganha *ajustado por* e o nome de quem ajustou. O período não pode cair em cima de outro período da mesma pessoa: a tela avisa *"Este horário cai em cima de outro período da mesma pessoa. Ajuste para não contar o tempo duas vezes."*, e nada muda.
+
+🔘 **APAGAR O PERÍODO:** tira o período do total, depois da confirmação *"Apagar este período de Ana (1min)? O tempo sai do total da tarefa."* A tela confirma *"Período apagado."*
+
+O atendente vê os mesmos períodos, sem o lápis, e não pausa o tempo de outra pessoa. O próprio tempo ele continua iniciando e pausando pelo cronômetro.
+
+O **Histórico** da tarefa registra cada mudança, com quem fez e quando: *Pausou o tempo de* uma pessoa, com a hora informada, *Ajustou o período de* uma pessoa, com o antes e o depois, e *Apagou o período de* uma pessoa, com o período apagado.
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
@@ -79,3 +101,7 @@ Sem nada rodando, o painel avisa *"Nenhuma tarefa em execução agora."* O paine
 > **Como sei em quais tarefas a equipe está trabalhando agora?** Clique no ícone **Tarefas em execução**, no topo da tela: o painel lista cada tarefa que está rodando, com quem está com ela e o tempo, e o **Somando agora** soma o tempo de todas.
 >
 > **Finalizei a tarefa pelo cronômetro sem querer. Como desfaço?** O **Finalizar** do cronômetro conclui a tarefa, e só o administrador reabre uma tarefa concluída: peça a ele para abrir a tarefa e clicar em **Reabrir**.
+>
+> **Alguém esqueceu o cronômetro da tarefa rodando. Como corrijo o tempo?** O administrador ou o supervisor clica em **Pausar o tempo de** e o nome da pessoa, no painel **Tarefas em execução** ou na janela da tarefa, e informa em **Parou de trabalhar em** a hora em que o trabalho parou. Um período já fechado se corrige pelo lápis da linha, no **Tempo dedicado**.
+>
+> **Dá para apagar um período do tempo dedicado da tarefa?** Dá, para o administrador e o supervisor: no **Tempo dedicado**, clique no lápis do período e em **APAGAR O PERÍODO**. O tempo do período deixa de contar no total da tarefa, e o **Histórico** registra quem apagou.

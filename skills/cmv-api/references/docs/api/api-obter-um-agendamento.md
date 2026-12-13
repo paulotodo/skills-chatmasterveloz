@@ -38,7 +38,9 @@ Bearer {seutokenaqui}
 
 ◽ O `agendamentoId` vai no próprio endereço: é o `id` que vem na lista de agendamentos e na resposta da criação. Agendamento que não existe é recusado.
 
-◽ O agendamento traz `id`, `texto`, `envioEm`, `enviadoEm`, `situacao` (`pendente`, `enviado` ou `erro`), `erroMotivo`, `repeticao`, `contato`, `conexaoId`, `usuario`, `setorId`, `abrirAtendimento` e `arquivo`.
+◽ O agendamento traz `id`, `texto`, `envioEm`, `enviadoEm`, `situacao` (`pendente`, `enviado`, `erro` ou `nao_enviado`), `status` (o mesmo estado em maiúsculas, como `ENVIADA`, `ERRO` ou `NAO_ENVIADA`), `erroMotivo`, `repeticao`, `contato`, `conexaoId`, `usuario`, `setorId`, `abrirAtendimento` e `arquivo`.
+
+◽ `nao_enviado` é o agendamento que não foi enviado porque o contato está na Blacklist: não é erro, e o motivo vem em `erroMotivo`.
 
 ◽ `repeticao` traz `repetir`, `repetirTodo` e `quantasVezes`, com os valores da criação.
 

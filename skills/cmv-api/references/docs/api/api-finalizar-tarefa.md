@@ -40,6 +40,12 @@ Bearer {seutokenaqui}
 
 ◽ A resposta traz a tarefa com quem criou e quem é o responsável.
 
+◽ Na tarefa que se repete, concluir cria a próxima ocorrência, que volta em `proximaTarefa`, com o `id` e o dia (`dueDate`).
+
+◽ Em `conflitosDeAgenda`, a resposta lista os compromissos de quem é responsável que a próxima ocorrência cobre (`sobreposicao`) ou deixa mais perto do que o **Intervalo mínimo entre compromissos** da empresa (`intervalo`). É só aviso: a próxima é criada mesmo assim. Sem próxima, ou com a agenda livre, vem `[]`.
+
+◽ Cada compromisso da lista traz a tarefa (`tarefaId` e `titulo`), o `tipo`, o dia e o horário (`data`, `inicio` e `fim`), de quem é (`userId` e `nome`) e o `motivo`.
+
 ◽ Tarefa que não existe, ou de outra empresa, responde **não encontrada**.
 
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.

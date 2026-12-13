@@ -20,11 +20,27 @@
 
 ## Verificar agora
 
-Consulta a Meta e atualiza o estado e os dados do número no card. Nas palavras da tela: *não pede nada ao cliente*. Nenhuma mensagem sai; nenhum cliente é acionado.
+Consulta a Meta e atualiza o estado e os dados do número no card. Nas palavras da tela: *não pede nada ao cliente*. Nenhuma mensagem é enviada; nenhum cliente é acionado.
+
+A resposta vem num aviso:
+
+◽ *"Conexão confirmada na Meta."* — está tudo certo.
+
+◽ *"A conexão estava ativa na Meta e voltou ao ar."* — o card estava errado e foi acertado.
+
+◽ *"A Meta informa que este número não está conectado."* — o problema está do lado da Meta.
+
+◽ *"Não deu para verificar agora — a Meta não respondeu. A conexão continua como estava."* — tente de novo mais tarde.
+
+◽ *"A autorização expirou. Use Reconectar para autorizar de novo."*
+
+◽ *"O número mudou na Meta. Esta conexão precisa de revisão manual."*
 
 ## Reconectar
 
 Abre o login do Facebook e refaz o vínculo **na mesma conexão**: mesmo cadastro, mesmos Setores, mesmo histórico. A plataforma só aceita o mesmo número; se o login trouxer outro, recusa.
+
+Quando o plano oferece os dois caminhos de conexão e a plataforma não sabe por qual esta foi cadastrada, ela pergunta *"Por qual caminho reconectar?"*: **App próprio (autoriza aqui)** ou **Portal (abre em nova janela)**. Escolha o mesmo caminho do cadastro: pelo outro, a Meta não autoriza.
 
 Os eventos que a Meta manda sobre o número, como restrição, mudança de qualidade ou permissão expirada, atualizam o card sozinhos. O botão serve para não esperar.
 

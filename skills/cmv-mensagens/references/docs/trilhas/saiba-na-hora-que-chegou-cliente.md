@@ -30,7 +30,9 @@ Acesse o menu **Setores & Chatbot  ›  editar o Setor  ›  aba Geral**
 
 🔘 **Notificar Operador no WhatsApp:** ligado, toda conversa que chega ao Setor e fica em **Aguardando** gera o aviso para as pessoas do Setor que têm **Telefone** — estejam on-line, ausentes ou off-line na plataforma.
 
-O aviso é enviado por uma Conexão de WhatsApp da empresa: a da própria conversa, quando ela chega pelo WhatsApp; nos outros canais, a Conexão padrão do usuário ou a da empresa.
+O **Notificar Operador no WhatsApp** avisa a chegada do cliente que escolheu o Setor no menu, do que entrou direto pela Conexão que tem um Setor só, da conversa que um colega transferiu para o Setor e do cliente que parou no menu e foi levado ao Setor pelo **Mover Após** da Conexão, como ensina o passo **Leve ao Setor Quem Parou no Menu**.
+
+O aviso é enviado por uma Conexão de WhatsApp da empresa: a da própria conversa, quando ela chega pelo WhatsApp; nos outros canais, a conexão de avisos do perfil do usuário, a Conexão padrão do usuário ou a da empresa.
 
 ## Escreva o aviso
 

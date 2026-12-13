@@ -16,7 +16,7 @@
 >
 > ➡️ Clique em **Nova reserva** e escolha **O que vai ser reservado**, o **Dia** e o **Horário**.
 >
-> ➡️ Preencha **Nome do cliente** e **Telefone** e clique em **Salvar**.
+> ➡️ Escolha o **Contato** do cliente, ou preencha **Nome do cliente** e **Telefone**, e clique em **Salvar**.
 
 ## A tela
 
@@ -70,7 +70,11 @@ Clicar na linha abre o detalhe da reserva, com os mesmos botões da agenda. O pe
 
 🔘 **Observação interna:** um texto só para a equipe. Nas palavras da tela: *"Só a equipe vê. O cliente não recebe este texto."*
 
+🔘 **Contato:** opcional, para o cliente que já é contato da empresa. Busque pelo nome, pelo número ou pelo CPF, com ao menos 2 letras ou números. O número é achado inteiro ou por uma parte, do jeito que você escrever: com máscara, com ou sem o DDD, com ou sem o 9, com zero ou com +55 na frente. Escolhido o contato, **Nome do cliente**, **Telefone** e **E-mail** são preenchidos. Para trocar de contato, digite o nome do outro por cima, ou limpe o campo no **X** e escolha outro: os três campos passam a ser os do contato novo, sem sobrar nada do anterior. Limpar o **Contato** sem escolher outro deixa **Nome do cliente**, **Telefone** e **E-mail** em branco, e o **Salvar** fica desativado até o **Nome do cliente** ser preenchido. O campo aparece também no **Editar**.
+
 🔘 **Nome do cliente**, **Telefone**, **E-mail** e **Observação:** os dados do cliente. O telefone liga a reserva ao contato que já tem esse número; sem telefone, a reserva é salva, mas o cliente não recebe os avisos.
+
+🔘 **Usar um pacote do cliente:** aparece quando o cliente tem um pacote ativo que cobre a oferta, com o saldo, como *"faltam 9 de 10"*. A reserva fica sem preço e gasta um crédito do pacote.
 
 🔘 **Confirmar só depois do sinal pago:** aparece na oferta com sinal. Nas palavras da tela, *"A reserva fica aguardando o sinal e segura o horário até o prazo. Paga, vira confirmada e o cliente recebe a confirmação; sem o pagamento, cai sozinha."* Enquanto espera, a visão **Lista** mostra a reserva como **Aguardando sinal**; sem o pagamento no prazo, ela fica **Cancelada**, com o motivo *"O sinal não foi pago no prazo"*.
 
@@ -98,6 +102,18 @@ Os botões mudam com a situação:
 
 🔘 **Editar:** abre a reserva para trocar o dia, o horário, o recurso ou os dados. O horário de agora vem marcado como **ATUAL**. Mudar o horário ou o recurso remarca a reserva, e o cliente recebe o aviso **Reserva remarcada**, quando ele está ligado na aba **Avisos**.
 
+## As reservas do cliente no atendimento
+
+Dá para ver e mudar as reservas do cliente sem sair da conversa. No menu **Chats**, abra o atendimento e clique no nome do contato: no painel **Informações**, a aba **Dados** tem a seção **Reservas**. Ela aparece também no atendimento que ainda está aguardando e no encerrado.
+
+🔘 **Próximas reservas:** as 5 próximas, com o dia, a hora, a oferta, o recurso e a situação. Sem nenhuma, a seção mostra *"Nenhuma reserva marcada"*. Com mais de 5, embaixo delas aparece o link **mais N reservas — ver na agenda**, que abre a visão **Lista** da **Agenda de reservas** com o telefone do cliente já na busca (ou o nome, quando ele não tem telefone), de hoje até o dia da última reserva dele. A lista abre em **Todas as situações**, então as canceladas aparecem junto.
+
+🔘 **Pacotes:** os pacotes do cliente com o saldo, como *"faltam 9 de 10"*.
+
+🔘 **Abrir**, **Remarcar** e **Cancelar:** os três ícones de cada reserva. **Abrir** mostra o detalhe, **Remarcar** abre a reserva para trocar o horário, e **Cancelar** abre o detalhe já no cancelamento. O cliente recebe os mesmos avisos da agenda, quando eles estão ligados na aba **Avisos**.
+
+🔘 **Nova reserva:** abre a janela com o **Contato**, o nome e o telefone do cliente já preenchidos.
+
 ## Quando a reserva é recusada
 
 ➡️ *"Este horário acabou de ser ocupado. Escolha outro horário."* — outra reserva pegou o horário antes.
@@ -115,6 +131,14 @@ Os botões mudam com a situação:
 > **Como acho uma reserva pelo código ou pelo telefone do cliente?** Na **Agenda de reservas**, abra a visão **Lista** e digite o código, o telefone ou o nome em **Buscar cliente, telefone ou código**. Se a reserva for de outro período, ajuste **De** e **Até**.
 >
 > **A Nova reserva não mostra nenhum horário.** Escolha antes **O que vai ser reservado** e o **Dia**. Se continuar vazio, o recurso não atende naquele dia, está bloqueado ou está todo ocupado.
+>
+> **O cliente já é meu contato. Preciso digitar os dados dele na Nova reserva?** Não. Busque o cliente no campo **Contato**, pelo nome, pelo número ou pelo CPF, e o nome, o telefone e o e-mail são preenchidos. Pelo atendimento é mais rápido: na seção **Reservas** do painel **Informações**, a **Nova reserva** já abre com o contato escolhido.
+>
+> **Como acho o contato pelo número na Nova reserva?** Digite o número no campo **Contato** do jeito que você tiver: com máscara, com ou sem o DDD, com ou sem o 9, com zero ou com +55 na frente. Um contato gravado sem o 9 é achado também quando você digita o número com o 9.
+>
+> **Escolhi o contato errado no campo Contato da Nova reserva. Como troco?** Clique no campo **Contato** e digite o nome do contato certo por cima: **Nome do cliente**, **Telefone** e **E-mail** passam a ser os dele. Também dá para limpar o campo no **X** e escolher o certo. Nos dois jeitos, nada do contato anterior fica na reserva.
+>
+> **Consigo remarcar ou cancelar a reserva sem sair da conversa com o cliente?** Sim. No atendimento, clique no nome do contato e, na aba **Dados**, use os ícones **Remarcar** e **Cancelar** da seção **Reservas**.
 >
 > **Onde registro a entrada e a saída do hóspede?** No **Gestor** da **Agenda de reservas**: na aba **Chegadas de hoje**, **Registrar entrada**; na aba **Hospedados**, **Registrar saída**.
 >

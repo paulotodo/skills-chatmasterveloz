@@ -28,7 +28,9 @@ Ideal para:
 
 ## Como abrir a Busca Global
 
-🔘 **Ctrl+K:** abre a janela da **Busca Global** de qualquer tela da plataforma. No Mac, o atalho é **⌘K**.
+🔘 **Ctrl+K:** abre a janela da **Busca Global** de qualquer tela da plataforma. No Mac, o atalho é **⌘K**, e o **Ctrl+K** também abre.
+
+⚠️ O **Ctrl+K** da **Busca Global** é fixo: não muda na janela **Atalhos de teclado**, do menu **Minha conta**, onde a linha *Buscar em tudo* diz *"Este atalho é fixo."*, e também não pode ser escolhido para outro atalho.
 
 🔘 **Caixa na barra de cima:** a caixa *"Buscar telas, contatos, tarefas…"*, com o atalho escrito ao lado, abre a mesma janela.
 
@@ -39,6 +41,8 @@ Ideal para:
 🔘 **Pela Busca no Menu:** no campo de busca do menu lateral, o botão **Ver todos os resultados** abre a janela da **Busca Global**, e o **Enter** também abre quando nenhum item do menu combina com o que foi digitado.
 
 ## O que a Busca Global encontra
+
+O campo da janela da **Busca Global** diz *"Buscar atendimentos, contatos, tarefas, oportunidades, projetos e telas…"*.
 
 A **Busca Global** procura pelo nome, pelo número de telefone, pelo protocolo e pelo número do atendimento. Com menos de 2 letras, a janela avisa *"Digite pelo menos 2 letras para buscar em tudo."*
 
@@ -60,7 +64,7 @@ Sem nenhum resultado, a janela avisa *Nada encontrado para* e repete o que foi d
 
 ## O teclado na Busca Global
 
-O rodapé da janela resume os atalhos: *"↑ ↓ para escolher · Enter para abrir · Esc para fechar · Ctrl+K abre de qualquer tela"*.
+O rodapé da janela resume os atalhos: *"↑ ↓ para escolher · Enter para abrir · Esc para fechar · Ctrl+K abre de qualquer tela"*. O rodapé escreve **Ctrl+K** também no Mac.
 
 🔘 **Setas ↑ e ↓:** escolhem o resultado. O primeiro já vem marcado.
 
@@ -70,11 +74,11 @@ O rodapé da janela resume os atalhos: *"↑ ↓ para escolher · Enter para abr
 
 ## O que cada pessoa encontra na Busca Global
 
-A **Busca Global** mostra só o que a pessoa já pode ver nas telas da plataforma. Nos atendimentos, ela segue o que cada pessoa vê nas listas de atendimentos.
+A **Busca Global** mostra só o que a pessoa já pode ver nas telas da plataforma.
 
 🔘 **Administrador:** encontra os registros de todos os grupos.
 
-🔘 **Atendente:** encontra os atendimentos que aguardam nos Setores dele, os mesmos da lista **Aguardando**. O atendimento que está com outra pessoa não aparece para ele, e o atendente sem nenhum Setor não encontra atendimentos pela **Busca Global**.
+🔘 **Atendente:** encontra os atendimentos que aguardam nos Setores dele, os mesmos da lista **Aguardando**, e os que ele mesmo encerrou, com a situação **Encerrado**. O atendimento que está com outra pessoa não aparece para ele, e o atendente sem nenhum Setor não encontra atendimentos aguardando pela **Busca Global**.
 
 🔘 **Contatos:** o grupo **Contatos** aparece só para quem pode abrir a tela Contatos. Com **Acesso a Contatos** em **NÃO**, ou com **Acesso Limitado** em **SIM**, no cadastro da pessoa, o grupo não aparece.
 
@@ -90,8 +94,10 @@ A **Busca Global** mostra só o que a pessoa já pode ver nas telas da plataform
 >
 > **Não vejo a caixa da Busca Global na barra de cima. Por quê?** A chave **Mostrar a busca na barra de cima** está desligada, ou você está no celular: nos dois casos, a barra mostra só a lupa, que abre a mesma janela. O **Ctrl+K** também abre a **Busca Global**.
 >
+> **Posso trocar o Ctrl+K da Busca Global por outra combinação?** Não. O **Ctrl+K** da **Busca Global** é fixo: na janela **Atalhos de teclado**, do menu **Minha conta**, a linha *Buscar em tudo* não tem o botão **GRAVAR**, e a janela não aceita o **Ctrl+K** para outro atalho.
+>
 > **Digitei o número do atendimento com # na Busca Global e não achou nada. Por quê?** A **Busca Global** procura o número sem o **#**. Digite só os números do atendimento, ou o protocolo.
 >
-> **Por que o atendente não encontra na Busca Global um atendimento que está com um colega?** A **Busca Global** segue o que cada pessoa vê nas listas de atendimentos. O atendente encontra os atendimentos que aguardam nos Setores dele, e o atendimento que já está com outra pessoa não aparece para ele.
+> **Por que o atendente não encontra na Busca Global um atendimento que está com um colega?** A **Busca Global** mostra só o que cada pessoa pode ver. O atendente encontra os atendimentos que aguardam nos Setores dele e os que ele mesmo encerrou; o atendimento que já está com outra pessoa não aparece para ele.
 >
 > **Por que não aparecem contatos na minha Busca Global?** O grupo **Contatos** aparece só para quem pode abrir a tela Contatos. Com **Acesso a Contatos** em **NÃO** ou com **Acesso Limitado** em **SIM**, no seu cadastro, a **Busca Global** não mostra contatos. Quem muda essas opções é o administrador da empresa, no menu **Equipe**.

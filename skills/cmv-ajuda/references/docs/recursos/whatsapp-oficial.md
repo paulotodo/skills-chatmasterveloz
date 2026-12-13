@@ -6,7 +6,7 @@
 
 ---
 
-🧩 Template recusado, nome de exibição em análise, número com limite de envio baixo: você já procurou na plataforma algo que só se resolve na Meta? O **WhatsApp Oficial** é a Conexão feita pela API da própria Meta: homologada, estável e com regras de envio que a Meta define.
+🧩 Template recusado, nome de exibição em análise, limite de envio baixo: você já procurou na plataforma algo que só se resolve na Meta? O **WhatsApp Oficial** é a Conexão feita pela API da própria Meta: homologada, estável e com regras de envio que a Meta define.
 
 O WhatsApp Oficial vive em dois lugares. Na plataforma ficam a Conexão, o Setor e o atendimento. Na **conta da sua empresa na Meta** ficam as regras do número e dos templates.
 
@@ -32,7 +32,7 @@ O WhatsApp Oficial vive em dois lugares. Na plataforma ficam a Conexão, o Setor
 >
 > #### Dúvidas Comuns
 >
-> **Como sei se um problema do WhatsApp Oficial é da plataforma ou da Meta?** A verificação da empresa, o nome de exibição, a aprovação dos templates, a qualidade e o limite de envio do número são decididos pela Meta, na conta da sua empresa, e é lá que se resolvem. A Conexão, o Setor e os botões do card são da plataforma.
+> **Como sei se um problema do WhatsApp Oficial é da plataforma ou da Meta?** A verificação da empresa, o nome de exibição, a aprovação dos templates, a qualidade do número e o limite de envio — que é do Portfólio Empresarial e se divide entre os números dele — são decididos pela Meta, na conta da sua empresa, e é lá que se resolvem. A Conexão, o Setor e os botões do card são da plataforma.
 >
 > **Já uso esse número no celular. Preciso de um número novo para o WhatsApp Oficial?** Não necessariamente. Na **Coexistência** o número continua no aplicativo WhatsApp Business do celular e atende pela plataforma ao mesmo tempo. Na **Cloud API** ele deixa o aplicativo e passa a funcionar só pela API.
 >

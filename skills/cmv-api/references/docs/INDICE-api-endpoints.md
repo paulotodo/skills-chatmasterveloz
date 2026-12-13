@@ -1,4 +1,4 @@
-# Endpoints da API (359)
+# Endpoints da API (367)
 
 Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos da categoria APIs que não estão aqui são conceituais (webhooks, autenticação, exemplos).
 
@@ -8,11 +8,14 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 | POST | `https://api2.chatmasterveloz.com/api/agendar-publico/{codigoDoLink}` | [API Marcar um Horário pelo Link de Agendamento](api/api-marcar-um-horario-pelo-link-de-agendamento.md) |
 | POST | `https://api2.chatmasterveloz.com/api/agendar-publico/{codigoDoLink}/codigo` | [API Enviar o Código de Confirmação pelo Link de Agendamento](api/api-enviar-o-codigo-de-confirmacao-pelo-link-de-agendamento.md) |
 | POST | `https://api2.chatmasterveloz.com/api/agendar-publico/{codigoDoLink}/confirmar` | [API Confirmar o Número do Cliente pelo Link de Agendamento](api/api-confirmar-o-numero-do-cliente-pelo-link-de-agendamento.md) |
+| POST | `https://api2.chatmasterveloz.com/api/anuncios/leads-de-formulario` | [API Criar Lead de Formulário](api/api-criar-lead-de-formulario.md) |
 | GET | `https://api2.chatmasterveloz.com/api/anuncios/leads?anuncioId={anuncioId}&dataInicio={dataInicio}&dataFim={dataFim}` | [API Listar Leads por Anúncio](api/api-listar-leads-por-anuncio.md) |
+| GET | `https://api2.chatmasterveloz.com/api/anuncios/recuperar` | [API Listar Leads para Recuperar](api/api-listar-leads-para-recuperar.md) |
+| POST | `https://api2.chatmasterveloz.com/api/anuncios/recuperar/lista` | [API Criar Lista de Leads para Recuperar](api/api-criar-lista-de-leads-para-recuperar.md) |
 | GET | `https://api2.chatmasterveloz.com/api/anuncios?dataInicio={dataInicio}&dataFim={dataFim}` | [API Relatório de Anúncios](api/api-relatorio-de-anuncios.md) |
 | GET | `https://api2.chatmasterveloz.com/api/blacklist` | [API Listar Números da Blacklist](api/api-listar-numeros-da-blacklist.md) |
 | POST | `https://api2.chatmasterveloz.com/api/blacklist` | [API Bloquear Número](api/api-bloquear-numero.md) |
-| GET | `https://api2.chatmasterveloz.com/api/blacklist/eventos` | [API Listar Auditoria da Blacklist](api/api-listar-auditoria-da-blacklist.md) |
+| GET | `https://api2.chatmasterveloz.com/api/blacklist/auditoria` | [API Listar Auditoria da Blacklist](api/api-listar-auditoria-da-blacklist.md) |
 | POST | `https://api2.chatmasterveloz.com/api/blacklist/lote` | [API Bloquear e Desbloquear Números em Massa](api/api-bloquear-e-desbloquear-numeros-em-massa.md) |
 | GET | `https://api2.chatmasterveloz.com/api/blacklist/numero/{number}` | [API Obter o Bloqueio de um Número](api/api-obter-o-bloqueio-de-um-numero.md) |
 | GET | `https://api2.chatmasterveloz.com/api/blacklist/resumo` | [API Obter o Resumo da Blacklist](api/api-obter-o-resumo-da-blacklist.md) |
@@ -79,6 +82,7 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 | GET | `https://api2.chatmasterveloz.com/api/email/messages/{emailId}` | [API Obter um E-mail](api/api-obter-um-e-mail.md) |
 | GET | `https://api2.chatmasterveloz.com/api/email/messages?tipo={tipoDoEmail}&accountId={accountId}&desde={desde}&page={pageNumber}&pageSize={pageSize}` | [API Listar E-mails](api/api-listar-e-mails.md) |
 | POST | `https://api2.chatmasterveloz.com/api/email/send` | [API Enviar E-mail](api/api-enviar-e-mail.md) |
+| GET | `https://api2.chatmasterveloz.com/api/estoques` | [API Listar as Lojas do Estoque](api/api-listar-as-lojas-do-estoque.md) |
 | GET | `https://api2.chatmasterveloz.com/api/figurinhas` | [API Listar Figurinhas](api/api-listar-figurinhas.md) |
 | POST | `https://api2.chatmasterveloz.com/api/figurinhas/enviar` | [API Enviar Figurinha](api/api-enviar-figurinha.md) |
 | GET | `https://api2.chatmasterveloz.com/api/flowbuilder` | [API Listar Fluxos](api/api-listar-fluxos.md) |
@@ -224,6 +228,7 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 | GET | `https://api2.chatmasterveloz.com/api/products/sku/{sku}` | [API Obter um Produto pelo SKU](api/api-obter-um-produto-pelo-sku.md) |
 | GET | `https://api2.chatmasterveloz.com/api/products/{produtoId}` | [API Obter um Produto](api/api-obter-um-produto.md) |
 | POST | `https://api2.chatmasterveloz.com/api/products/{produtoId}/estoque` | [API Lançar Movimentação no Estoque](api/api-lancar-movimentacao-no-estoque.md) |
+| POST | `https://api2.chatmasterveloz.com/api/products/{produtoId}/estoque/transferencias` | [API Transferir Estoque entre Lojas](api/api-transferir-estoque-entre-lojas.md) |
 | GET | `https://api2.chatmasterveloz.com/api/products/{produtoId}/estoque?tipo={tipoDoMovimento}&de={dataInicio}&ate={dataFim}&pageNumber={pageNumber}` | [API Listar Movimentações do Estoque](api/api-listar-movimentacoes-do-estoque.md) |
 | GET | `https://api2.chatmasterveloz.com/api/products?searchParam={searchParam}&pageNumber={pageNumber}&limit={limit}` | [API Listar Produtos](api/api-listar-produtos.md) |
 | GET | `https://api2.chatmasterveloz.com/api/projeto-modelos` | [API Listar Modelos de Projeto](api/api-listar-modelos-de-projeto.md) |
@@ -257,6 +262,8 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 | POST | `https://api2.chatmasterveloz.com/api/quick-messages` | [API Criar Resposta Rápida](api/api-criar-resposta-rapida.md) |
 | GET | `https://api2.chatmasterveloz.com/api/quick-messages?queueId={queueId}&userId={userId}&categoria={categoria}&searchParam={searchParam}&pageNumber={pageNumber}` | [API Listar Respostas Rápidas](api/api-listar-respostas-rapidas.md) |
 | GET | `https://api2.chatmasterveloz.com/api/ratings?dateStart={dateStart}&dateEnd={dateEnd}&pageNumber={pageNumber}&pageSize={pageSize}` | [API Listar Avaliações](api/api-listar-avaliacoes.md) |
+| GET | `https://api2.chatmasterveloz.com/api/recesso` | [API Obter o Recesso da Empresa](api/api-obter-o-recesso-da-empresa.md) |
+| PUT | `https://api2.chatmasterveloz.com/api/recesso` | [API Atualizar o Recesso da Empresa](api/api-atualizar-o-recesso-da-empresa.md) |
 | POST | `https://api2.chatmasterveloz.com/api/reservas` | [API Criar Reserva](api/api-criar-reserva.md) |
 | GET | `https://api2.chatmasterveloz.com/api/reservas/config` | [API Obter a Configuração das Reservas](api/api-obter-a-configuracao-das-reservas.md) |
 | GET | `https://api2.chatmasterveloz.com/api/reservas/diarias?ofertaId={ofertaId}&de={dataInicio}&ate={dataFim}` | [API Listar Noites Livres da Diária](api/api-listar-noites-livres-da-diaria.md) |
@@ -287,6 +294,7 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 | DELETE | `https://api2.chatmasterveloz.com/api/tags/{tagId}` | [API Deletar Tag](api/api-deletar-tag.md) |
 | GET | `https://api2.chatmasterveloz.com/api/tags/{tagId}/contacts?searchParam={searchParam}` | [API Listar Contatos de uma Tag](api/api-listar-contatos-de-uma-tag.md) |
 | GET | `https://api2.chatmasterveloz.com/api/tags?todas={todas}&tipo={tipoDaTag}` | [API Listar Tags da Empresa](api/api-listar-tags-da-empresa.md) |
+| POST | `https://api2.chatmasterveloz.com/api/tasks/conflitos` | [API Conferir Conflitos de Agenda](api/api-conferir-conflitos-de-agenda.md) |
 | POST | `https://api2.chatmasterveloz.com/api/tasks/create` | [API Criar Tarefa](api/api-criar-tarefa.md) |
 | GET | `https://api2.chatmasterveloz.com/api/tasks/list?status={statusDaTarefa}&priority={priorityDaTarefa}&userId={userId}` | [API Listar Tarefas](api/api-listar-tarefas.md) |
 | DELETE | `https://api2.chatmasterveloz.com/api/tasks/{tarefaId}` | [API Deletar Tarefa](api/api-deletar-tarefa.md) |

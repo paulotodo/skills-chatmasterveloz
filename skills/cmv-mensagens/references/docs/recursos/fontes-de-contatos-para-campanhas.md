@@ -38,6 +38,8 @@ Acesse o menu **Campanhas  ›  Criar Listas**
 
 🔘 **🚀 Criar campanha com esta lista:** nas listas Por Tag, Por Grupo, Por Aniversário e Por Conexão, marque a caixa para ir direto para a nova campanha depois de salvar.
 
+🔘 **Leads para recuperar:** quando o CRM faz parte do seu plano, a seção **Leads para recuperar**, no menu **CRM  ›  Leads de anúncio**, também cria uma lista, com quem veio de um anúncio e não seguiu a conversa. Ela aparece no campo **Lista de Contatos** da campanha, como as outras.
+
 ⚠️ A lista guarda os contatos do momento em que foi criada. O que muda depois não entra sozinho nela: numa lista Por Tag feita com uma tag de CRM, uma oportunidade nova não põe o contato na lista, e excluir uma oportunidade não o tira. Para atualizar, crie a lista de novo.
 
 ⚠️ A **Lista de Contatos** para campanhas não tem relação com os Contatos já cadastrados na empresa.

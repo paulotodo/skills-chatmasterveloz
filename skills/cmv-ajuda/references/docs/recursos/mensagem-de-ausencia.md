@@ -54,6 +54,8 @@ A partir deste momento, quando um cliente que está em seu atendimento enviar um
 >
 > #### Dúvidas Comuns
 >
+> **Vou sair de férias. A Mensagem de Ausência resolve?** Não é o melhor caminho: a **Mensagem de Ausência** é para saídas curtas e se repete a cada mensagem do cliente, até você voltar o status. Para férias, licença ou folga, peça ao administrador para marcar o período no seu card, no menu **Equipe  ›  Férias / afastamento**. Ali ele também transfere os seus atendimentos abertos para um Setor, para outra pessoa continuar.
+>
 > **Essa mensagem é enviada para clientes novos que acabaram de chamar no WhatsApp?** Não. A sua Mensagem de Ausência pessoal só é disparada dentro dos tickets em que **você já é o atendente responsável**.
 >
 > **A Mensagem de Ausência é enviada quando fico Offline?** Não. A **Mensagem de Ausência** só é enviada com o status em **Ausente**. Com o status em **Offline**, o cliente não recebe a ausência; para receber no seu WhatsApp as mensagens dos clientes dos seus atendimentos quando estiver **Offline**, ligue o **Ativar Siga-Me** no seu **Perfil**.

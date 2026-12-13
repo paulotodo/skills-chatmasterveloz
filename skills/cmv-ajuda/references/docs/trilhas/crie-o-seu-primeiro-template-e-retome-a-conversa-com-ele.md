@@ -34,6 +34,8 @@ A **Gestão de Templates** não tem item no menu: ela abre pelo botão **GESTÃO
 
 🔘 **Cabeçalho**, **Rodapé** e **Botões:** opcionais. A **Prévia do modelo**, ao lado, mostra como o cliente vai receber.
 
+📌 **Sugerir com IA:** se disponível no seu plano, o topo da etapa **Editar modelo** traz o bloco **Sugerir com IA**. Descreva a mensagem, como *"avisar o cliente que o pedido chegou, com o número do pedido"*, e clique em **SUGERIR TEMPLATE**: a IA preenche o nome, a categoria, o texto e os botões, e deixa em branco o número e o endereço dos botões de telefone e de site. Revise tudo antes de avançar; nada vai para a Meta até o **ENVIAR PARA APROVAÇÃO**.
+
 O **PRÓXIMO** só libera com o nome e o corpo preenchidos. Na etapa **Enviar para análise**, confira o resumo e clique em **ENVIAR PARA APROVAÇÃO**; a tela avisa quanto tempo a Meta pode levar para responder.
 
 Enquanto a Meta analisa, o template aparece como **Pendente** ou **Submetido**; depois, **Aprovado** ou **Rejeitado**. Template criado direto na Meta entra na lista pelo botão **SINCRONIZAR**.

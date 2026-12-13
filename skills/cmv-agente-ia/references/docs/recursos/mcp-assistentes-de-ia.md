@@ -8,7 +8,7 @@
 
 🧩 Você quer saber quantos clientes estão esperando em cada Setor, ou pedir o resumo da conversa mais antiga em aberto, sem abrir o painel? E deixar que um assistente de IA responda um cliente ou crie uma tarefa, mas com alguém da equipe conferindo antes de o cliente receber?
 
-O **MCP (assistentes de IA)** conecta o Claude, o ChatGPT ou um agente de IA próprio aos dados da empresa. O assistente consulta atendimentos, conversas, contatos e tarefas e, quando você permite, também age: responde clientes, transfere e encerra atendimentos, cria tarefas e monta fluxos em rascunho. Cada acesso age como uma pessoa da equipe, com as permissões dela.
+O **MCP (assistentes de IA)** conecta o Claude, o ChatGPT ou um agente de IA próprio aos dados da empresa. O assistente consulta atendimentos, conversas, contatos e tarefas e, quando você permite, também age: responde clientes, transfere e encerra atendimentos, cria tarefas e monta fluxos em rascunho. Os módulos do plano da empresa podem acrescentar ferramentas próprias. Cada acesso age como uma pessoa da equipe, com as permissões dela.
 
 O MCP também funciona no sentido contrário: a IA que responde os seus clientes pode consultar os sistemas da empresa, como um ERP, uma agenda ou um estoque, por um servidor MCP desses sistemas.
 
@@ -26,11 +26,11 @@ O MCP também funciona no sentido contrário: a IA que responde os seus clientes
 
 ## O que decidir antes de começar
 
-➡️ **Ler ou também agir.** O acesso que só lê consulta e não envia nem altera nada. O que pode agir responde clientes e mexe nos atendimentos, sempre com as permissões da pessoa.
+➡️ **Ler ou também agir.** O acesso que só lê consulta e não envia nem altera nada. O que pode agir responde clientes e mexe nos atendimentos, sempre com as permissões da pessoa. O do administrador que pode agir também muda cadastros, Setores, fluxos e Conexões.
 
 ➡️ **Login de cada pessoa ou token.** No claude.ai, no ChatGPT e no Claude Code cada pessoa entra com o próprio login e autoriza. Os outros clientes e os agentes próprios usam um token, que o administrador gera para um usuário.
 
-➡️ **Até onde o assistente vai.** Cada acesso pode ficar restrito a Setores e Conexões, a um número de mensagens ao cliente por dia e a dias e horários.
+➡️ **Até onde o assistente vai.** Cada acesso pode ficar restrito a Setores e Conexões (numa Conexão do Instagram, a restrição vale também para as automações dela), a um número de mensagens ao cliente por dia e a dias e horários.
 
 ➡️ **Quem confere antes de enviar.** Com a aprovação ligada, o que o assistente prepara para o cliente espera alguém da equipe aprovar.
 

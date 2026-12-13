@@ -17,6 +17,8 @@
 > ➡️ Busque pelo número, cliente ou telefone, ou use os filtros.
 >
 > ➡️ Clique em **Abrir pedido** na linha para ver, pagar, cancelar ou confirmar um rascunho.
+>
+> ➡️ Para parar por um tempo os pedidos do Cardápio digital ou da Loja digital, clique em **FECHAR A LOJA**.
 
 ## Os filtros
 
@@ -25,6 +27,8 @@
 🔘 **Situação:** **Rascunho**, **Confirmado**, **Em preparo**, **Pronto**, **Saiu para entrega**, **Entregue**, **Cancelado** ou todas.
 
 🔘 **Pagamento:** **Não pago**, **Pago em parte**, **Pago** ou todos.
+
+🔘 **Canal:** a origem do pedido, *Todos*, *iFood* ou *Venda própria*. Com *iFood*, a lista mostra só os pedidos que chegaram pelo iFood; com *Venda própria*, só os outros pedidos da empresa.
 
 🔘 **De** e **Até:** o período.
 
@@ -44,9 +48,25 @@ A lista mostra **Nº**, **Quando**, **Cliente**, **Vendido por**, **Total**, **S
 
 As ações da linha são **Abrir pedido**, **Reenviar nota** e **Abrir conversa**, que leva ao atendimento do pedido. O botão **Venda de balcão**, no topo, abre o Balcão.
 
+A janela do **Abrir pedido** mostra cada item com o preço, a quantidade e o total. No produto vendido a granel, o preço é o da medida e a quantidade é o peso, como *R$ 39,90 / kg · 25 g · R$ 1,00*. No produto em pack, a quantidade diz os packs e as unidades de cada um, como *R$ 18,00 · 2 packs (6 unidades cada) · R$ 36,00*, ou *1 pack (6 unidades)* com um pack só. O pedido guarda as unidades que o pack tinha no dia da venda: mudar depois as **Unidades no pack** do cadastro do produto não muda o pedido.
+
 No pedido cancelado, a janela do **Abrir pedido** mostra quem cancelou e o motivo, como *"Cancelado por Ana — Cliente desistiu"*. Quando o cancelamento precisou do código de outra pessoa da equipe, ela mostra também quem autorizou: *"Cancelado por Ana · Autorizado por Carla — Cliente desistiu"*.
 
 No pedido cancelado pela API, a janela mostra *Cancelado pela API*, a Conexão usada na chamada e o motivo, como *"Cancelado pela API · Matriz — Cliente desistiu"*.
+
+Na empresa que usa os **Estoques por loja**, a janela do **Abrir pedido** mostra, abaixo da **Observação**, de qual loja o estoque foi baixado, como *"Estoque baixado da loja Loja Centro"*. O cancelamento devolve o estoque a essa mesma loja.
+
+## Fechar a loja na hora
+
+O botão **FECHAR A LOJA**, no topo da tela **Pedidos**, fecha o Cardápio digital ou a Loja digital na hora, quando a cozinha lota ou falta entregador, e reabre, sem mexer nos horários da semana. Ele abre a janela **Fechar ou reabrir a loja**, com uma seção para cada loja da empresa.
+
+🔘 **Motivo (opcional):** aparece ao lado do aviso de loja fechada, na janela e na página do cliente.
+
+🔘 **Por quanto tempo:** *Até eu reabrir*, *Por 30 minutos*, *Por 60 minutos*, *Por 120 minutos* ou *Por 240 minutos*.
+
+➡️ **FECHAR AGORA** fecha a loja daquela seção. Com a loja fechada, a seção mostra até quando e o motivo, como *"A loja está fechada agora — até 09:27 · Cozinha lotada"*, e o botão **REABRIR AGORA**.
+
+◽ O **FECHAR A LOJA** aparece para o administrador e para quem tem **Pode fechar e reabrir a loja** em **Sim**, na aba **Permissões** do cadastro. A permissão não abre a configuração da loja.
 
 ## Importar os endereços dos clientes
 
@@ -68,6 +88,8 @@ Os endereços importados aparecem no pedido da conversa, na lista de endereços 
 >
 > #### Dúvidas Comuns
 >
+> **Mudei as Unidades no pack do produto. Os pedidos já feitos mudam?** Não. O **Abrir pedido** mostra o pack como foi vendido, com as unidades do dia da venda, como *2 packs (6 unidades cada)*, mesmo com o cadastro do produto mudado depois.
+>
 > **Como continuo um pedido salvo em rascunho?** Pela tela **Pedidos**: filtre por **Rascunho** e clique em **Abrir pedido**. O botão **Pedido** da conversa sempre começa um pedido novo.
 >
 > **O atendente não vê todos os pedidos.** É o esperado: o atendente vê só os pedidos que ele vendeu. Administrador e supervisor veem todos.
@@ -79,6 +101,10 @@ Os endereços importados aparecem no pedido da conversa, na lista de endereços 
 > **O pedido diz Cancelado pela API. Quem cancelou?** Um sistema integrado, pela API, e não uma pessoa da equipe. Ao lado vêm o nome da Conexão usada na chamada e o motivo do cancelamento.
 >
 > **O atendente não vê o botão Importar endereços na tela Pedidos.** É o esperado: **Modelo de endereços** e **Importar endereços** são do administrador e do supervisor.
+>
+> **Não vejo o botão FECHAR A LOJA.** Ele aparece só para o administrador e para quem tem **Pode fechar e reabrir a loja** em **Sim**, na aba **Permissões** do cadastro.
+>
+> **Fechei a loja por 30 minutos. Preciso reabrir?** Não precisa: passado o tempo, a loja volta sozinha a seguir os horários da semana. Para abrir antes, clique em **REABRIR AGORA** na seção da loja.
 
 > **[ERROS]**
 >

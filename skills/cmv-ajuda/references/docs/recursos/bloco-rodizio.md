@@ -95,6 +95,8 @@ A opção **Entregar em** de cada participante decide: **Atendendo**, **Aguardan
 >
 > #### Dúvidas Comuns
 >
+> **O Rodízio entrega atendimento a quem está de férias?** Não. Enquanto vale o período marcado no menu **Equipe  ›  Férias / afastamento**, o bloco **Rodízio** pula a pessoa, mesmo que ela esteja **Online**, e ela volta a receber sozinha no fim do período.
+>
 > **O que acontece se o atendente estiver offline no Rodízio?** Com **Status Online**, o rodízio pula esse atendente e entrega ao próximo disponível. Se ninguém estiver disponível, o cliente vai para o Setor de **Se não encontrar operador disponível** ou, com **Aguardar na mesma fila e redistribuir assim que um desocupa**, espera a vez no Setor em que está até alguém ficar disponível.
 >
 > **Dá para dividir o transbordo do Rodízio entre vários Setores?** Sim. Depois de escolher o Setor de transbordo, clique em **Dividir o transbordo entre mais filas** e dê um **Percentual (%)** a cada Setor. Com todos os percentuais em zero, a divisão fica igual.

@@ -54,6 +54,8 @@ Acesse o menu **Configurações  ›  Opções  ›  Atendimento**, seção **Di
 
 ![Opção Modo de Randomização de Atendimento em Configurações](https://clihelper.chatmasterveloz.com/docs-imagem/18291-rodizio-online-offline.jpg)
 
+Quem está num período marcado no menu **Equipe  ›  Férias / afastamento** fica fora do sorteio até o período terminar, mesmo que esteja on-line.
+
 ## Como criar o Setor de Rodízio
 
 ⚠️ Nenhum atendente deve ter acesso a este Setor.
@@ -77,6 +79,8 @@ Acesse o menu **Conexões  ›  editar a Conexão  ›  aba Setores & Tempos**
 🔘 **Setores:** marque o Setor de Rodízio junto com os outros Setores que aparecem no menu.
 
 Quando o cliente escolhe o Setor de Rodízio no menu, a conversa espera o **Tempo de Escala**. Depois, ela é sorteada entre os atendentes com acesso ao Setor de Atendimento Randomizado e chega ao escolhido já no status **Atendendo**.
+
+Quando várias conversas esperam ao mesmo tempo, cada atendente recebe uma por **Tempo de Escala**. Com menos gente no sorteio, a espera cresce: com um atendente só e o **Tempo de Escala** de 2 minutos, a quarta conversa é entregue depois de uns 8 minutos.
 
 ⚠️ Com um Setor só na Conexão não há menu, e o rodízio de Setores não acontece. Nesse caso a distribuição é feita pelo fluxo, com o bloco **Rodízio** no menu **FlowBuilder Nativo**.
 
@@ -108,10 +112,12 @@ O texto do aviso é a **Mensagem de Notificação Externa** — por exemplo, *"E
 >
 > **Quem está off-line entra no rodízio de atendimento?** Depende da opção **Modo de Randomização de Atendimento**, no menu **Configurações  ›  Opções  ›  Atendimento**, seção **Distribuição e rodízio**: em **Somente Usuários Online**, não; em **Usuários Online e Offline**, sim.
 >
-> **Quanto tempo a conversa espera antes do rodízio?** O **Tempo de Escala** do Setor de Rodízio — de 2 a 60 minutos.
+> **Quem está de férias entra no rodízio de atendimento?** Não. Quem está num período marcado no menu **Equipe  ›  Férias / afastamento** fica fora do sorteio, mesmo on-line, e volta a participar quando o período termina.
+>
+> **Quanto tempo a conversa espera antes do rodízio?** O **Tempo de Escala** do Setor de Rodízio, de 2 a 60 minutos. Com várias conversas esperando, cada atendente recebe uma por **Tempo de Escala**, e as últimas esperam mais.
 >
 > **Que mensagem o cliente recebe quando o rodízio passa a conversa para um atendente?** A **Mensagem de Encaminhamento**, ajustada no menu **Configurações  ›  Opções  ›  Automação**, seção **Mensagens automáticas**. A saudação do Setor de Atendimento Randomizado não é enviada.
 >
-> **O cliente escolheu o Setor de Rodízio no menu e a conversa não foi distribuída. O que conferir?** Se o Setor de Rodízio tem **Rodízio de Atendentes** ligado, um **Tempo de Escala** escolhido e o **Mover** apontando para o Setor de Atendimento Randomizado, e se algum atendente com acesso a esse Setor entra no sorteio — on-line, quando o **Modo de Randomização de Atendimento** está em **Somente Usuários Online**.
+> **O cliente escolheu o Setor de Rodízio no menu e a conversa não foi distribuída. O que conferir?** Se o Setor de Rodízio tem **Rodízio de Atendentes** ligado, um **Tempo de Escala** escolhido e o **Mover** apontando para o Setor de Atendimento Randomizado, e se algum atendente com acesso a esse Setor entra no sorteio: fora de **Férias / afastamento** e on-line, quando o **Modo de Randomização de Atendimento** está em **Somente Usuários Online**.
 >
 > **O atendente não recebeu o aviso no WhatsApp. O que conferir?** Se o **Notificar Operador no WhatsApp** está ligado no Setor de Atendimento Randomizado e se o telefone do usuário, em **Equipe**, está no padrão DDI + DDD + número.

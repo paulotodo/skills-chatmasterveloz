@@ -42,9 +42,9 @@ Bearer {seutokenaqui}
 
 ◽ **de** e **ate:** só as chamadas que começaram a partir de um dia e até um dia, no formato `AAAA-MM-DD`.
 
-◽ **origem:** `atendimento` (videochamada com o cliente) ou `chat` (chamada da equipe no Chat Interno).
+◽ **origem:** `atendimento` (videochamada com o cliente), `chat` (chamada da equipe no Chat Interno), `tarefa` (a reunião de uma tarefa) ou `sala` (a videochamada sem contato, do menu **Videochamadas e vídeos**).
 
-◽ **ticketId** e **chatId:** só as de um atendimento ou só as de uma conversa do Chat Interno. Use um ou outro: cada gravação é de um atendimento ou de uma conversa, e com os dois preenchidos a lista vem vazia.
+◽ **ticketId** e **chatId:** só as de um atendimento ou só as de uma conversa do Chat Interno. Use um ou outro: uma gravação não é das duas origens, e com os dois preenchidos a lista vem vazia.
 
 ◽ **estado:** `gravando`, `salvando`, `baixando`, `pronta` ou `falhou`. É o estado do vídeo, não o da IA: uma gravação `pronta` pode ter a IA com falha.
 
@@ -52,7 +52,7 @@ Bearer {seutokenaqui}
 
 ◽ Filtro deixado vazio, ou com um valor fora dos aceitos, é ignorado — a lista vem sem aquele filtro.
 
-◽ Cada gravação vem com o **id**, a duração em segundos, quem gravou, os participantes e a **origem**: com `tipo` `atendimento`, o `ticketId` e o contato; com `tipo` `chat`, o `chatId` e o título da conversa.
+◽ Cada gravação vem com o **id**, a duração em segundos, quem gravou, os participantes e a **origem**: com `tipo` `atendimento`, o `ticketId` e o contato; com `tipo` `chat`, o `chatId` e o título da conversa; com `tipo` `sala`, o `chamadaId` e o `titulo` da videochamada.
 
 ◽ A lista não traz a transcrição. Em **ia**, `temTranscricao` e `temAnalise` dizem se a gravação tem cada uma, e `estado` mostra em que ponto a IA está: `pendente`, `processando`, `pronta` ou `falhou`.
 

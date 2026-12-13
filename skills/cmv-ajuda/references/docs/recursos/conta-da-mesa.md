@@ -24,7 +24,7 @@ A conta da mesa abre quando a mesa livre é aberta na página **Mesas e Comandas
 
 ## O que a conta mostra
 
-Cada rodada aparece com o número do pedido e a situação, como *"#81 · Confirmado"* ou *"#84 · Em preparo"*, o valor e os itens. Embaixo das rodadas, a conta da mesa soma:
+Cada rodada aparece com o número do pedido e a situação, como *"#81 · Confirmado"* ou *"#84 · Em preparo"*, o valor e os itens. O produto vendido a granel aparece com o peso, como *250 g - Café em grão*, também na pré-conta do **Imprimir conta**. Embaixo das rodadas, a conta da mesa soma:
 
 🔘 **Consumo:** o que a mesa pediu em todas as rodadas.
 
@@ -88,7 +88,7 @@ Na rodada, o botão **Tirar** abre a janela *"Tirar X-Burguer da conta"*:
 
 🔘 **Quanto tirar:** quantas unidades saem. Vazio, saem todas daquela linha, como avisa o campo: *"Vazio: os 2 inteiros"*.
 
-🔘 **Quem não pode cancelar sozinho:** a opção **Pode cancelar pedidos do PDV**, na aba **Permissões** do cadastro da pessoa, vale também aqui. Pela ajuda da opção, ela vale para o pedido, o **Painel de pedidos** e o item da comanda, e, com **Não**, o cancelamento pede o código de um supervisor e o motivo.
+🔘 **Quem não pode cancelar sozinho:** a opção **Pode cancelar pedidos do PDV**, na aba **Permissões** do cadastro da pessoa, vale também aqui. Pela ajuda da opção, ela vale para o pedido, o **Painel de pedidos** e o item da comanda, e, com **Não**, o cancelamento pede o código de quem autoriza e o motivo.
 
 Em **Tirar da conta**, a tela confirma *"X-Burguer saiu da conta."* e a conta da mesa é refeita. O bloco **Itens tirados** guarda o que saiu, com a quantidade, o valor e o motivo, como *"1x X-Burguer · R$ 28,90 — cliente desistiu de um"*.
 

@@ -59,6 +59,7 @@ Bearer {seutokenaqui}
     "transferAsNewTicket": false,
     "respostaNaVoltaBot": "substitui",
     "bloquearForaDaJanela": false,
+    "abreTicketSemTemplate": false,
     "alternativeMode": false,
     "textoBotaoLink": "Abrir conversa",
     "mensagemBotaoLink": "Clique para falar com a gente:",
@@ -124,6 +125,8 @@ Bearer {seutokenaqui}
 
 ➡️ **“bloquearForaDaJanela”:** `true` barra a mensagem comum fora da janela de 24 horas, na API oficial.
 
+➡️ **“abreTicketSemTemplate”:** só nas conexões da API Oficial. `true` deixa a equipe abrir e direcionar o atendimento com a janela de 24 horas fechada, sem enviar template; nada é enviado ao cliente. Nas outras conexões, o campo não é gravado.
+
 ➡️ **“alternativeMode”:** `true` liga o Modo Alternativo (chat externo por link). **“textoBotaoLink”** e **“mensagemBotaoLink”:** o rótulo do botão e o texto que acompanha o link. **“chatExternoAutenticado”:** `true` pede os 4 últimos dígitos do telefone.
 
 ➡️ **“iframe”:** endereço do painel do contato. **“expandDrawer”:** abre esse painel junto com o atendimento. **“iframeFirst”:** abre o painel já nessa aba.
@@ -137,6 +140,8 @@ Bearer {seutokenaqui}
 ➡️ **“proxyAddress”, “proxyUsername” e “proxyPassword”:** o proxy da sessão.
 
 ⚠️ **A senha do proxy e a configuração SIP não voltam na resposta** — depois de gravadas, só dá para substituí-las.
+
+◽ Os campos de ligar e desligar (`isDefault`, `expandDrawer`, `iframeFirst`, `bloquearForaDaJanela`, `abreTicketSemTemplate`, `allowEcho`, `blockgroupatconnection`, `reopenAsNewTicket`, `transferAsNewTicket`, `alternativeMode` e `chatExternoAutenticado`) aceitam só `true` ou `false`, também como texto. Outro valor é recusado, com o nome do campo na resposta, e nada é gravado.
 
 ◽ Campo fora da lista não é gravado e volta na resposta como ignorado. A resposta também diz o que foi de fato alterado. Sem nenhum campo da lista, a chamada é recusada e a resposta traz os campos aceitos.
 
@@ -184,6 +189,7 @@ curl_setopt_array($curl, array(
     "transferAsNewTicket": false,
     "respostaNaVoltaBot": "substitui",
     "bloquearForaDaJanela": false,
+    "abreTicketSemTemplate": false,
     "alternativeMode": false,
     "textoBotaoLink": "Abrir conversa",
     "mensagemBotaoLink": "Clique para falar com a gente:",
@@ -218,5 +224,5 @@ echo $response;
 cURL:
 
 ```bash
-curl -X POST 'https://api2.chatmasterveloz.com/api/whatsapp/update' -H 'Authorization: Bearer {seutokenaqui}' -H 'Content-Type: application/json' --data '{"whatsappId":12,"name":"Comercial","isDefault":false,"greetingMessage":"Olá! Em que podemos ajudar?","complationMessage":"Atendimento concluído.","outOfHoursMessage":"Estamos fora do horário. Voltamos às 8h.","ratingMessage":"Como você avalia o atendimento?","closeMessage":"Atendimento encerrado.","newFollowerMessage":"Obrigado por seguir a gente!","queueIds":[3,16],"token":"meu-token-de-conexao","webhook":"https://minha-automacao.com.br/hook","webhookb":"https://minha-automacao.com.br/hook-2","ignoreNumbers":"5511999999999, 5511888888888","selectedMoveQueueId":16,"selectedInterval":30,"selectedCommentQueueId":3,"inatividade":60,"inatividadeNQ":30,"markasread":1,"importmessages":0,"allowEcho":false,"blockgroupatconnection":false,"reopenAsNewTicket":false,"transferAsNewTicket":false,"respostaNaVoltaBot":"substitui","bloquearForaDaJanela":false,"alternativeMode":false,"textoBotaoLink":"Abrir conversa","mensagemBotaoLink":"Clique para falar com a gente:","chatExternoAutenticado":false,"iframe":"https://seusistema.com.br/ficha-do-cliente","expandDrawer":false,"iframeFirst":false,"excluded":0,"excludedwpw":0,"ixcrandom":0,"telegram_token":"","whavoip_token":"","voipPrefix":"","proxyAddress":"","proxyUsername":"","proxyPassword":"","sipConfig":[],"coverImage":""}'
+curl -X POST 'https://api2.chatmasterveloz.com/api/whatsapp/update' -H 'Authorization: Bearer {seutokenaqui}' -H 'Content-Type: application/json' --data '{"whatsappId":12,"name":"Comercial","isDefault":false,"greetingMessage":"Olá! Em que podemos ajudar?","complationMessage":"Atendimento concluído.","outOfHoursMessage":"Estamos fora do horário. Voltamos às 8h.","ratingMessage":"Como você avalia o atendimento?","closeMessage":"Atendimento encerrado.","newFollowerMessage":"Obrigado por seguir a gente!","queueIds":[3,16],"token":"meu-token-de-conexao","webhook":"https://minha-automacao.com.br/hook","webhookb":"https://minha-automacao.com.br/hook-2","ignoreNumbers":"5511999999999, 5511888888888","selectedMoveQueueId":16,"selectedInterval":30,"selectedCommentQueueId":3,"inatividade":60,"inatividadeNQ":30,"markasread":1,"importmessages":0,"allowEcho":false,"blockgroupatconnection":false,"reopenAsNewTicket":false,"transferAsNewTicket":false,"respostaNaVoltaBot":"substitui","bloquearForaDaJanela":false,"abreTicketSemTemplate":false,"alternativeMode":false,"textoBotaoLink":"Abrir conversa","mensagemBotaoLink":"Clique para falar com a gente:","chatExternoAutenticado":false,"iframe":"https://seusistema.com.br/ficha-do-cliente","expandDrawer":false,"iframeFirst":false,"excluded":0,"excludedwpw":0,"ixcrandom":0,"telegram_token":"","whavoip_token":"","voipPrefix":"","proxyAddress":"","proxyUsername":"","proxyPassword":"","sipConfig":[],"coverImage":""}'
 ```

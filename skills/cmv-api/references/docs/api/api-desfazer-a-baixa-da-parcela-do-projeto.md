@@ -44,6 +44,8 @@ Bearer {seutokenaqui}
 
 ◽ É o mesmo que o botão **Desfazer o pagamento** da parcela, em **Parcelas a receber** do projeto.
 
+◽ O desfazer fica registrado no **Histórico** do projeto, com o nome da parcela e, no lugar de quem fez, **API (Token da Empresa)**.
+
 ◽ A parcela que não está paga é recusada.
 
 ◽ A parcela paga pelo link de pagamento não volta: o dinheiro já entrou na conta de pagamento.

@@ -55,6 +55,8 @@ Bearer {seutokenaqui}
 
 ◽ Para mexer numa variação, informe `variacaoId`. No produto com variação ativa, ele é obrigatório.
 
+◽ Na empresa que usa os **Estoques por loja**, informe `estoqueId` para lançar numa loja: o saldo antes e depois é o daquela loja, e o total do produto anda junto. Sem ele, o lançamento entra na loja padrão. Lançar numa loja desativada é recusado, e, na empresa sem lojas, a chamada com `estoqueId` é recusada.
+
 ◽ O produto precisa estar com o controle de estoque ligado; sem isso, a chamada é recusada.
 
 ◽ O webhook do PDV recebe o movimento, como no lançamento pela tela, e também o aviso de estoque baixo quando o saldo chega ao mínimo.

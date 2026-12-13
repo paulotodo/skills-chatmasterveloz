@@ -71,7 +71,9 @@ Bearer {seutokenaqui}
 
 ➡️ **“itens”:** os produtos do pedido. **Obrigatório.**
 
-◽ Cada item leva o produto pelo `productId` **ou** pelo `sku` do cadastro, e a `quantidade`.
+◽ Cada item leva o produto pelo `productId`, pelo `sku` **ou** pelo `codigoDeBarras` do cadastro, e a `quantidade`. O `codigoDeBarras` só vale quando o item não traz o `productId` nem o `sku`.
+
+◽ Produto, SKU ou código de barras que não existe na empresa é recusado.
 
 ◽ O preço é sempre o do cadastro do produto — não existe campo de preço.
 
@@ -82,6 +84,14 @@ Bearer {seutokenaqui}
 ➡️ **“descontoValor”:** o desconto — o valor em reais ou o percentual, conforme o `descontoTipo`.
 
 ➡️ **“acrescimo”:** acréscimo em reais.
+
+➡️ **“formaPrevista”:** opcional. A forma de pagamento combinada com o cliente: `dinheiro`, `pix`, `cartao`, `boleto` ou `outro`, em minúsculas. O total do pedido já sai com o desconto ou a taxa dessa forma.
+
+◽ São as regras do bloco *Desconto e taxa por forma de pagamento*, no menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**.
+
+◽ Forma fora da lista, ou em maiúsculas, como `PIX`, é recusada, e o pedido não é gravado.
+
+◽ Na resposta, a forma vem dentro de `ajusteDaForma`, com o `valor` do ajuste: o desconto vem negativo, como `-1.45`. Sem a forma, o pedido não traz o `ajusteDaForma`.
 
 ➡️ **“entrega”:** `retirada`, quando o cliente busca no local, ou `entrega`.
 

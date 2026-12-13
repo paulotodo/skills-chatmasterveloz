@@ -42,6 +42,8 @@ Clique em **Convidar operadores**, no topo da conversa. A janela explica: *"Conv
 
 O colega convidado encontra a conversa na aba **ATENDENDO** dele e escreve nela; a mensagem dele chega ao cliente com o nome dele. A conversa continua sua: para passar o atendimento a ele de vez, o caminho é transferir.
 
+Na transferência, o recado pode ir junto: na janela **Transferir Ticket**, o que você escreve na caixa **Observação (nota interna)** fica na conversa como **Comunicação Interna**, com o Setor e o colega para quem o atendimento foi. O cliente não recebe.
+
 ## Pronto quando
 
 ✅ Você deixou um recado interno e o cliente não recebeu.

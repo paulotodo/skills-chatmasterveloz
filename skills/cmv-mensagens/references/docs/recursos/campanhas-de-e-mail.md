@@ -6,7 +6,7 @@
 
 ---
 
-🧩 A campanha é o envio do **Mail Marketing**: junta o modelo do e-mail, uma ou mais listas e a conta de e-mail da empresa que envia, e manda na hora ou no dia e na hora marcados, no ritmo escolhido. É na campanha que se decide quem recebe, o que recebe, de quem e quando.
+🧩 A campanha é o envio do **Mail Marketing**: junta o modelo do e-mail, uma ou mais listas e a conta de e-mail ou o provedor de envio da empresa, e manda na hora ou no dia e na hora marcados, no ritmo escolhido. É na campanha que se decide quem recebe, o que recebe, de quem e quando.
 
 > **[RESUMO]**
 >
@@ -46,7 +46,7 @@ Acesse o menu **Mail Marketing  ›  Campanhas  ›  Nova campanha**
 
 🔘 **E-mails por minuto:** o ritmo do envio, de 1 a 600. A janela já abre com o ritmo definido nas configurações do **Mail Marketing**. Nas palavras da tela, *"O ritmo protege a reputação da sua conta de e-mail."*
 
-🔘 **Conta de e-mail que envia:** a conta de e-mail ativa da empresa que envia a campanha, mostrada com o nome e o endereço. O cliente vê esse endereço como remetente. As contas de e-mail são cadastradas no menu **Contas de E-mail**.
+🔘 **Conta de e-mail que envia:** por onde a campanha é enviada. Com um provedor de envio por API ativo, a lista se divide em **Contas de e-mail (SMTP)**, as contas de e-mail ativas da empresa, e **Provedores por API**; sem provedor ativo, mostra só as contas de e-mail, com o nome e o endereço. Na conta de e-mail, o cliente vê esse endereço como remetente. As contas de e-mail e os provedores são cadastrados no menu **Contas de E-mail**, e o provedor desligado some da lista.
 
 🔘 **Modelo:** o e-mail que vai ser enviado, escolhido entre os modelos da aba **Modelos**.
 
@@ -80,9 +80,9 @@ Na hora do envio, a campanha do **Mail Marketing** junta as listas, conta cada e
 
 ## O teste da campanha
 
-Digite um endereço em **Enviar o teste para** e clique em **Enviar teste**: a campanha é salva e o teste é enviado para esse endereço, com o **Nome do remetente** e o **Responder para** da campanha. O **Enviar teste** fica desativado sem um endereço e precisa do nome da campanha, do modelo e da conta de e-mail.
+Digite um endereço em **Enviar o teste para** e clique em **Enviar teste**: a campanha é salva e o teste é enviado para esse endereço, com o **Nome do remetente** e o **Responder para** da campanha. O **Enviar teste** fica desativado sem um endereço e precisa do nome da campanha, do modelo e da conta de e-mail ou do provedor.
 
-A cada teste, a tela confirma com *"Teste enviado para"* e o endereço. Depois do primeiro teste, a janela passa a se chamar **Editar campanha**: os testes seguintes e o **Salvar** atualizam a mesma campanha, sem criar outra.
+A cada teste, a tela confirma com *"Teste enviado para"* e o endereço. Com um provedor de envio por API, o teste é enviado por ele, e o teste recusado mostra o motivo que o provedor devolveu, como *"O teste não saiu: a chave do provedor foi recusada: …"*. Depois do primeiro teste, a janela passa a se chamar **Editar campanha**: os testes seguintes e o **Salvar** atualizam a mesma campanha, sem criar outra.
 
 O e-mail de teste chega com **[Teste]** na frente do assunto e com um exemplo no lugar das variáveis, como **Maria** no `{{primeiro_nome}}`.
 
@@ -106,7 +106,7 @@ O menu ⋮ de cada campanha muda com a situação:
 
 🔘 **Reenviar as falhas:** devolve para a fila os e-mails que falharam, e a tela confirma, por exemplo, *"3 e-mails voltaram para a fila."*
 
-🔘 **Duplicar:** cria uma cópia em **Rascunho**, com *"(cópia)"* no fim do nome, as mesmas listas e sem data.
+🔘 **Duplicar:** cria uma cópia em **Rascunho**, com *"(cópia)"* no fim do nome e sem data. A cópia vem com o mesmo modelo, o mesmo assunto, as mesmas listas e a mesma **Conta de e-mail que envia**, seja ela uma conta de e-mail ou um provedor de envio por API.
 
 🔘 **Cancelar campanha:** pede confirmação e avisa que quem ainda não recebeu não vai receber e que o que já foi enviado continua no relatório.
 
@@ -126,7 +126,9 @@ O menu ⋮ de cada campanha muda com a situação:
 >
 > **A campanha do Mail Marketing ficou em Rascunho. Por que não foi enviada?** O **Salvar** só guarda a campanha. Para enviar, abra **Editar campanha** no menu ⋮ e clique em **Enviar agora** ou em **Agendar**.
 >
-> **Posso reaproveitar uma campanha do Mail Marketing que já foi enviada?** Pode. No menu ⋮, clique em **Duplicar**: a cópia nasce em **Rascunho**, com as mesmas listas, para ajustar e enviar.
+> **Posso reaproveitar uma campanha do Mail Marketing que já foi enviada?** Pode. No menu ⋮, clique em **Duplicar**: a cópia nasce em **Rascunho**, com as mesmas listas e a mesma **Conta de e-mail que envia**, também quando é um provedor de envio por API, para ajustar e enviar.
+>
+> **Posso enviar a campanha do Mail Marketing por um provedor de envio por API?** Pode. Em **Conta de e-mail que envia**, escolha o provedor no grupo **Provedores por API**: o teste e o envio da campanha vão por ele. O provedor é cadastrado no menu **Contas de E-mail**, no painel **Provedores de envio por API**, e só aparece na campanha enquanto está ativo.
 >
 > **A campanha do Mail Marketing usa o assunto do modelo ou o da campanha?** O da campanha, quando o campo **Assunto** está preenchido. Em branco, vale o assunto do modelo.
 
@@ -134,6 +136,8 @@ O menu ⋮ de cada campanha muda com a situação:
 >
 > #### Erros Comuns
 >
-> **E-mails com falha na campanha:** o relatório mostra os e-mails como **Falhou**, com o motivo embaixo, e a campanha termina como **Concluída**. **Solução:** confira a conta de e-mail que envia no menu **Contas de E-mail** e, com o problema resolvido, use **Reenviar as falhas** no menu ⋮ da campanha.
+> **E-mails com falha na campanha:** o relatório mostra os e-mails como **Falhou**, com o motivo embaixo, e a campanha termina como **Concluída**. Na campanha enviada por um provedor de envio por API, o motivo é o que o provedor devolveu, como a chave recusada. **Solução:** confira a conta de e-mail ou o provedor que envia no menu **Contas de E-mail** e, com o problema resolvido, use **Reenviar as falhas** no menu ⋮ da campanha.
+>
+> **Provedor desligado:** a campanha que usava o provedor abre com a **Conta de e-mail que envia** em branco, e o **Enviar teste** e o **Enviar agora** avisam *"Escolha um provedor de e-mail ativo da empresa (Contas de e-mail → Provedores de envio por API)."* **Solução:** religue o provedor, marcando **Ativo** no painel **Provedores de envio por API** do menu **Contas de E-mail**, ou escolha outra opção em **Conta de e-mail que envia**.
 >
 > **Ritmo fora do limite:** a tela recusa com *"Escolha de 1 a 600 e-mails por minuto."* **Solução:** use um número de 1 a 600 em **E-mails por minuto**.

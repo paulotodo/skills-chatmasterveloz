@@ -6,7 +6,7 @@
 
 ---
 
-🧩 Desbloqueia **um número** da Blacklist: ele volta a falar com a empresa em todos os canais.
+🧩 Desbloqueia **um número** da Blacklist: ele volta a receber os envios da empresa e, no bloqueio total, também a falar com ela.
 
 **API:** Todas
 
@@ -30,21 +30,28 @@ Bearer {seutokenaqui}
 
 ##### Payload
 
-```
-// sem payload
+```javascript
+{
+    "motivo": "Quer voltar a receber as novidades",
+    "userId": 4
+}
 ```
 
-➡️ Esta chamada não tem payload.
+➡️ **“motivo”:** por que o número foi desbloqueado, com até 200 caracteres; mais que isso é recusado. É o mesmo **Motivo** que a tela pede ao desbloquear, e aparece na auditoria e no histórico do número. **Opcional.**
+
+➡️ **“userId”:** o usuário da empresa que aparece como autor na auditoria. Sem ele, o autor é a empresa. **Opcional.**
+
+➡️ **Sem payload, a chamada também desbloqueia.**
 
 ◽ O `bloqueioId` vai no próprio endereço: é o `id` que vem na lista da Blacklist e na resposta do bloqueio. Bloqueio que não existe na empresa é recusado.
 
-◽ Para registrar quem desbloqueou na auditoria, acrescente `?userId=` com o ID de um usuário da empresa. Sem ele, o autor é a empresa.
-
-◽ O registro do número e as tentativas de contato ficam guardados.
+◽ Nada é apagado: o registro do número, as tentativas de contato e a auditoria ficam guardados.
 
 ◽ Número já desbloqueado é recusado.
 
 ◽ A resposta traz o bloqueio, já desbloqueado.
+
+◽ O método **DELETE** em `/api/blacklist/{bloqueioId}` faz o mesmo, com os mesmos campos.
 
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.
 
@@ -62,6 +69,10 @@ curl_setopt_array($curl, array(
   CURLOPT_FOLLOWLOCATION => true,
   CURLOPT_HTTP_VERSION => CURL_HTTP_VERSION_1_1,
   CURLOPT_CUSTOMREQUEST => 'POST',
+  CURLOPT_POSTFIELDS =>'{
+    "motivo": "Quer voltar a receber as novidades",
+    "userId": 4
+}',
   CURLOPT_HTTPHEADER => array(
     'Content-Type: application/json',
     'Authorization: Bearer {seutokenaqui}' //Token cadastrado na conexão
@@ -77,5 +88,5 @@ echo $response;
 cURL:
 
 ```bash
-curl -X POST 'https://api2.chatmasterveloz.com/api/blacklist/{bloqueioId}/desbloquear' -H 'Authorization: Bearer {seutokenaqui}'
+curl -X POST 'https://api2.chatmasterveloz.com/api/blacklist/{bloqueioId}/desbloquear' -H 'Authorization: Bearer {seutokenaqui}' -H 'Content-Type: application/json' --data '{"motivo":"Quer voltar a receber as novidades","userId":4}'
 ```

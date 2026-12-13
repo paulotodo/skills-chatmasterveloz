@@ -15,3 +15,5 @@
 - [**API Deletar Produto**  [Todas]](../api/api-deletar-produto.md)
 - [**API Lançar Movimentação no Estoque**  [Todas]](../api/api-lancar-movimentacao-no-estoque.md)
 - [**API Listar Movimentações do Estoque**  [Todas]](../api/api-listar-movimentacoes-do-estoque.md)
+- [**API Transferir Estoque entre Lojas**  [Todas]](../api/api-transferir-estoque-entre-lojas.md)
+- [**API Listar as Lojas do Estoque**  [Todas]](../api/api-listar-as-lojas-do-estoque.md)

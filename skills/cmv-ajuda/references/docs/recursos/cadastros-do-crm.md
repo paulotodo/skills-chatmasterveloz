@@ -36,6 +36,8 @@ O motivo explica por que a oportunidade foi perdida. Ele é escolhido no **Por q
 
 ![Tela de cadastro de Origens de Venda e Motivos de Perda](https://clihelper.chatmasterveloz.com/docs-imagem/ed-6ad3b248541bd.png)
 
+⚠️ Nome repetido não entra. A tela avisa *"Já existe uma origem com esse nome."* ou *"Já existe um motivo de perda com esse nome."* — também com maiúsculas e minúsculas trocadas ou com espaços no fim. O motivo de perda repetido é recusado mesmo com outro **Vale em**.
+
 ## Renomear e desativar
 
 Cada item tem dois ícones:
@@ -59,5 +61,7 @@ Os cadastros são alterados por administrador e supervisor.
 > **Como apago uma origem criada por engano?** Não há como excluir. Desative a origem: ela some das novas escolhas e as vendas antigas não mudam.
 >
 > **Desativei uma origem. As vendas antigas perdem a informação?** Não. A origem continua gravada nelas, mesmo que o campo apareça em branco ao abrir a oportunidade.
+>
+> **Tentei adicionar uma origem e apareceu "Já existe uma origem com esse nome."** Já existe uma origem com esse nome, mesmo que escrita com maiúsculas e minúsculas diferentes. Use a origem que já está na lista ou dê outro nome.
 >
 > **Criei um motivo de perda e ele não aparece quando perco uma venda.** Confira o **Vale em**: o motivo de um funil só aparece nas perdas daquele funil.

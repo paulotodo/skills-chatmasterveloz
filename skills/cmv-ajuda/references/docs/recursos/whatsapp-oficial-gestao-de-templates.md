@@ -66,11 +66,11 @@ E os botões de ícone:
 
 🔲 **Trocar arquivo (edição local):** aparece só nos modelos com mídia.
 
-🔲 **Excluir:** apaga o modelo daqui **e da Meta**.
+🔲 **Excluir:** apaga o modelo daqui e pede à Meta que apague lá. Se a Meta recusar, a tela avisa com o motivo: *"Template excluído aqui, mas a Meta recusou excluir lá:"*.
 
 ⚠️ Editar um modelo aprovado **manda ele de volta para análise**. Programe a alteração para um momento em que ela não faça falta, e evite mexer no modelo que a operação usa todo dia.
 
-⚠️ A exclusão alcança os dois lados. Não é só tirar da nossa lista.
+⚠️ A exclusão alcança os dois lados e não tem volta — nas palavras da tela, *"Esta ação não pode ser desfeita."* Não é só tirar da nossa lista.
 
 ## Grupos de templates
 
@@ -94,7 +94,7 @@ Existe um tipo de modelo que leva o botão **Escolher preferências**, do própr
 >
 > #### Dúvidas Comuns
 >
-> **A equipe não vê os templates na conversa.** O Setor não tem grupo, ou tem um grupo vazio. Edite o Setor e preencha **Grupos de templates**, ou deixe o campo vazio para mostrar todos.
+> **A equipe não vê os templates na conversa.** O Setor está com um grupo vazio, ou com um grupo que não tem aqueles modelos. Edite o Setor e ajuste **Grupos de templates**; com o campo vazio, o Setor mostra todos os modelos da conexão.
 >
 > **O template foi aprovado e o envio falha.** Abra **Erros de Template** no card: a diferença entre o que foi enviado e o que está aprovado está lá, com o código do erro.
 >
@@ -104,4 +104,4 @@ Existe um tipo de modelo que leva o botão **Escolher preferências**, do própr
 >
 > **Qual a diferença entre BM e API no Criado por?** BM é o modelo que alguém criou no Gerenciador da Meta. API é o que entrou por integração.
 >
-> **Excluí um modelo aqui. Ele sumiu da Meta também?** Sim. A exclusão vale nos dois lados.
+> **Excluí um modelo aqui. Ele sumiu da Meta também?** Em geral, sim: a exclusão vale nos dois lados. Se a Meta recusar a exclusão lá, a tela avisa com o motivo, e o modelo continua na Meta.

@@ -18,7 +18,7 @@
 >
 > ➡️ Use os ícones da barra de cima para status, avisos, idioma, tema e tamanho da letra.
 >
-> ➡️ Abra **Minha conta** para ver o seu perfil, trocar a senha e sair.
+> ➡️ Abra **Minha conta** para ver o seu perfil, trocar a senha, ver os atalhos de teclado e sair.
 
 ## O menu da lateral
 
@@ -61,6 +61,8 @@ O ícone **Minha conta**, no canto da barra, abre o menu da sua conta:
 ➡️ **Perfil:** os seus dados — nome, telefone, e-mail, foto e mensagens próprias. A foto aparece só para a equipe, nunca para o cliente.
 
 ➡️ **Trocar Senha:** pede a **Senha Atual** e a **Nova Senha** duas vezes.
+
+➡️ **Atalhos de teclado:** mostra as combinações de teclas que levam às telas mais usadas e deixa você trocar cada uma. A mesma lista abre com a tecla **?**.
 
 ➡️ **Sair:** encerra a sua sessão.
 

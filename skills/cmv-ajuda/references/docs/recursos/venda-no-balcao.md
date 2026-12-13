@@ -18,23 +18,35 @@
 >
 > ➡️ Busque os produtos, ou toque na categoria e no produto, e lance os pagamentos até o **Falta** chegar a zero.
 >
+> ➡️ No produto vendido a granel, digite na linha o peso ou a medida, como 1,35 kg ou 25 g.
+>
 > ➡️ Clique em **Entregar agora** ou em **Enviar para o painel de pedidos**.
 >
 > ➡️ Com um meio de pagamento online conectado, dá para fechar sem lançar pagamento, em **Fechar com link de pagamento**: o cliente paga pelo link.
 
 ## Como montar a venda
 
-🔘 **Produto ou código:** digite o nome ou passe o leitor de código de barras e tecle Enter. O código lido é o **SKU** do cadastro do produto. Cada item mostra o estoque, como *"Em estoque: 7"*, e tem **Tirar do pedido**.
+🔘 **Produto ou código:** o campo já abre pronto para digitar. Digite o nome ou passe o leitor de código de barras e tecle Enter: o código lido é o **Código de barras** do cadastro do produto, e o item entra direto na venda, com a quantidade 1. O campo esvazia e fica pronto para o próximo item, e passar o mesmo código de novo soma na mesma linha, que vai para a quantidade 2. Cada item mostra o estoque, como *"Em estoque: 7"*, e tem **Tirar do pedido**.
+
+O campo **Produto ou código** também acha o produto pelo **SKU** e por um trecho do código que só um produto tem. Quando um produto tem exatamente o código digitado e outro o contém, entra o do código exato. Quando o trecho está em mais de um produto, a busca lista os produtos para você escolher. Quando nenhum produto tem o código, a tela avisa *"Nenhum produto com esse nome ou código"*.
 
 🔘 **Categorias:** os botões de categoria ficam logo abaixo da busca. Tocar numa categoria mostra os produtos dela com o preço, mais **Todos de** e as subcategorias para filtrar, e tocar no produto põe o item na venda.
 
 🔘 **Produto com opções:** o produto com variações ou adicionais abre uma janela com o nome dele. Em **Opção**, escolha a variação, cada uma com o preço, como *"Grande · R$ 45,00"*. Em cada grupo de adicionais, marque as opções dentro da regra do grupo, como *"Escolha de 1 a 2"*, cada uma com o preço, como *"Catupiry · + R$ 5,00"*. O **Preço de cada unidade** soma a variação e os adicionais, e **Adicionar** põe o item na venda. A opção ou o sabor com **Ativa** desligada no cadastro do produto não aparece na janela.
+
+🔘 **Produto a granel:** o produto vendido por quilo, litro ou metro entra direto na venda, sem janela, com o preço da medida, como *"R$ 39,90 / kg"*, o estoque na medida, como *"Em estoque: 10 kg"*, e a quantidade em branco. Pelo leitor de código de barras é igual: o item entra com a quantidade em branco, à espera do peso. Digite o peso e escolha ao lado **g** ou **kg**: o seletor começa em **g**. No produto por litro, a quantidade vai em ml ou em L; no produto por metro, em cm ou em m. Com o quilo a R$ 39,90, 1,35 kg dão R$ 53,87, e 25 g, R$ 1,00.
+
+🔘 **Produto em pack:** entra como qualquer produto, com o preço do pack inteiro, e a **Quantidade** conta packs.
 
 🔘 **Desconto em** **R$** ou **%**, e **Acréscimo**.
 
 🔘 **Cliente (opcional):** sem cliente, a venda fica como Consumidor. Com ele, entra no histórico do contato.
 
 🔘 **Observação:** o recado da venda.
+
+🔘 **Loja (estoque):** aparece na empresa que usa os **Estoques por loja**, quando as Opções pedem *Da loja escolhida no pedido*. A ajuda diz: *"De qual loja a venda baixa o estoque."* A lista mostra só as lojas que você vê. Quem tem loja no cadastro começa em **A minha loja (ou a padrão)**, e a venda baixa da loja dele sem precisar escolher a cada venda; quem não tem começa em **A loja padrão**.
+
+Com os **Estoques por loja**, o *Em estoque* de cada item é o da loja de onde a venda baixa: a loja escolhida no campo **Loja (estoque)** ou, sem o campo, a loja de quem vende, ou a padrão para quem não tem loja no cadastro. Com a loja zerada, o item mostra *"Só 0 em estoque"* e, se a empresa não vende sem estoque, **Entregar agora** fica desativado.
 
 O **Total** e o **Subtotal** aparecem ao lado, com a parte de **Pagamento**.
 
@@ -72,6 +84,8 @@ Fechada a venda pelo link, a janela mostra o **Link de pagamento**, com **Copiar
 
 Depois de fechar, **Imprimir comprovante** imprime a venda com as formas de pagamento e o troco, e **Nova venda** limpa a tela para o próximo cliente.
 
+No comprovante, cada item traz a quantidade, o total e, embaixo, o preço da unidade e o SKU, como *"R$ 7,50 cada"*. O item a granel traz o peso e o preço da medida, como *"250 g - Café em grão R$ 9,98"* e, embaixo, *"R$ 39,90 / kg"*.
+
 ⚠️ A venda de balcão precisa do caixa aberto de quem vende: os pagamentos entram nele.
 
 > **[DUVIDAS]**
@@ -98,7 +112,15 @@ Depois de fechar, **Imprimir comprovante** imprime a venda com as formas de paga
 >
 > **O botão Fechar com link de pagamento não aparece no Balcão. Por quê?** O **Fechar com link de pagamento** só aparece quando a empresa tem um meio de pagamento online conectado, no menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**. Sem nenhum, a venda fecha com os pagamentos lançados, em **Entregar agora** ou **Enviar para o painel de pedidos**.
 >
-> **O leitor de código de barras não achou o produto.** O leitor procura o **SKU** do produto. Confira se o código do produto está preenchido no cadastro, no menu **PDV  ›  Produtos**.
+> **Como vendo um produto a granel no Balcão?** Busque ou toque no produto: ele entra direto na venda, com a quantidade em branco. Digite o peso e escolha **g** ou **kg** ao lado. Com o quilo a R$ 39,90, 1,35 kg dão R$ 53,87, e 25 g, R$ 1,00.
+>
+> **O produto é vendido em pack. O Balcão cobra o pack ou a unidade?** O pack. O produto com **Unidades no pack** no cadastro entra no Balcão como qualquer outro, com o preço do pack inteiro, e cada item é um pack.
+>
+> **O leitor de código de barras não achou o produto no Balcão. O que confiro?** Quando nenhum produto tem o código lido, a tela avisa *"Nenhum produto com esse nome ou código"*. Confira o campo **Código de barras** do produto, no menu **PDV  ›  Produtos**: ele precisa ter o mesmo código da embalagem ou da etiqueta. O campo **Produto ou código** também acha pelo **SKU**.
+>
+> **A venda no Balcão baixou o estoque de qual loja?** Na empresa que usa os **Estoques por loja**, da loja que as Opções definem em **De qual loja a venda baixa o estoque**: a loja escolhida no campo **Loja (estoque)**, a loja de quem vende ou a loja padrão. O campo **Loja (estoque)** só aparece quando a regra é *Da loja escolhida no pedido*.
+>
+> **Passei o mesmo produto duas vezes no leitor de código de barras. Virou duas linhas na venda?** Não. O mesmo código lido de novo soma na linha que já existe: a quantidade vai para 2, e assim por diante.
 
 > **[ERROS]**
 >

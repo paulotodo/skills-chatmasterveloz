@@ -38,11 +38,17 @@ Bearer {seutokenaqui}
 
 ◽ São as regras do bloco *Desconto e taxa por forma de pagamento*, no menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**.
 
-◽ Em `formas` vem uma chave por forma: `dinheiro`, `pix`, `cartao`, `boleto` e `outro`. A forma sem regra não vem.
+◽ Em `formas` vêm sempre as cinco formas, uma chave para cada: `dinheiro`, `pix`, `cartao`, `boleto` e `outro`. A `lista` traz as mesmas formas em sequência, com a chave em `forma`.
 
-◽ Cada forma traz o `desconto` e a `taxa`. Cada um tem o `tipo` — `valor`, em reais, ou `percentual`, em % — e o `valor`. Sem desconto, ou sem taxa, vem `null`.
+◽ `temRegra`: `true` na forma que tem desconto ou taxa. A forma sem regra vem com `false`, e o `desconto` e a `taxa` dela vêm `null`.
 
-◽ Exemplo: `"pix": { "desconto": { "tipo": "percentual", "valor": 5 }, "taxa": null }` é 5% de desconto no Pix, sem taxa.
+◽ `desconto` e `taxa`: cada um tem o `tipo` (`valor`, em reais, ou `percentual`, em %) e o `valor`. Sem desconto, ou sem taxa, vem `null`.
+
+◽ `canais`: onde a regra vale. `balcao` são as mesas, as comandas e o balcão; `delivery` é o pedido da loja online e o de entrega. Na forma sem regra, vêm os dois.
+
+◽ Exemplo: `"pix": { "nome": "Pix", "temRegra": true, "desconto": { "tipo": "percentual", "valor": 5 }, "taxa": null, "canais": ["delivery"] }` é 5% de desconto no Pix, sem taxa, só no delivery.
+
+◽ São as formas que a equipe usa para registrar o pagamento. Na sacola da loja online, o cliente escolhe entre Dinheiro, Cartão e Pix.
 
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.
 

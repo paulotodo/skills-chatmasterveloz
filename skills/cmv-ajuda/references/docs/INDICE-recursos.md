@@ -1,4 +1,4 @@
-# Índice — Recursos (591 artigos)
+# Índice — Recursos (594 artigos)
 
 Na ordem e na hierarquia do menu do site.
 
@@ -452,6 +452,7 @@ Na ordem e na hierarquia do menu do site.
   - [Produtos e Estoque do PDV](recursos/produtos-e-estoque-do-pdv.md)
     - [Categorias do PDV](recursos/categorias-do-pdv.md)
     - [Setores de Produção do PDV](recursos/setores-de-producao-do-pdv.md)
+  - [Estoques por loja](recursos/estoques-por-loja.md)
   - [Cardápio digital](recursos/cardapio-digital.md)
     - [Vitrine do Cardápio digital](recursos/vitrine-do-cardapio-digital.md)
     - [Pedido pelo Cardápio digital](recursos/pedido-pelo-cardapio-digital.md)
@@ -537,6 +538,8 @@ Na ordem e na hierarquia do menu do site.
 - [Vídeos](videos.md)
 - [Atualizações](recursos/atualizacoes.md)
   - [Atualizações 12/2026](recursos/atualizacoes-2026-12.md)
+    - [Atualizações 12/12/2026](recursos/atualizacoes-2026-12-12.md)
+    - [Atualizações 11/12/2026](recursos/atualizacoes-2026-12-11.md)
     - [Atualizações 10/12/2026](recursos/atualizacoes-2026-12-10.md)
     - [Atualizações 09/12/2026](recursos/atualizacoes-2026-12-09.md)
     - [Atualizações 08/12/2026](recursos/atualizacoes-2026-12-08.md)

@@ -38,7 +38,7 @@ Clique em **MAIS AÇÕES** e em **Baixar modelo**. A planilha tem a aba **Produt
 
 Depois, clique em **MAIS AÇÕES** e em **Importar planilha** e escolha o arquivo (.xlsx, .xls ou .csv). A tela mostra o **Resultado da importação**: **Criados**, **Atualizados** e **Com problema**, com a linha, o SKU e o motivo de cada uma que não entrou — por exemplo, *"Preço em branco"*.
 
-Corrija as linhas com problema na planilha e importe de novo: o que já entrou é atualizado pelo SKU, sem duplicar.
+Corrija as linhas com problema na planilha e importe de novo: o que já entrou é atualizado pelo ID ou pelo SKU, sem duplicar.
 
 ## Pronto quando
 

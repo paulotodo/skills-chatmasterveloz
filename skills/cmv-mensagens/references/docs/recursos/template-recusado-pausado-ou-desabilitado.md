@@ -28,7 +28,7 @@ Ideal para:
 
 ## Onde ver a situação
 
-🔘 **Na plataforma:** em **Gestão de Templates**, cada template mostra a situação na Meta em destaque no card, e o filtro **Status** mostra só os de uma situação. No mesmo card da conexão, **Erros de Template** lista os envios que a Meta recusou, com o código e a mensagem do erro.
+🔘 **Na plataforma:** em **Gestão de Templates**, cada template mostra a situação na Meta em destaque no card, e o filtro **Status** separa **Pendente**, **Submetido**, **Aprovado** e **Rejeitado**; pausa e desativação se acompanham na Meta. No mesmo card da conexão, **Erros de Template** lista os envios que a Meta recusou, com o código e a mensagem do erro.
 
 🔘 **Na Meta:** no **Gerenciador do WhatsApp**, abra **Modelos de mensagens** e **Gerenciar modelos**. A lista traz a situação, as mensagens entregues e a taxa de leitura de cada template, e o filtro de situação separa todas elas.
 
@@ -70,7 +70,7 @@ Ideal para:
 
 ◽ Repete outro template, com o mesmo corpo e o mesmo rodapé.
 
-**Categoria:** o template foi enviado numa categoria que não combina com o texto, como uma oferta em **Utilidade**.
+**Categoria:** a Meta recusa o template de Marketing ou de Utilidade que deveria ser de **Autenticação**. Uma oferta enviada em **Utilidade** não é recusada: a Meta aprova o template já como **Marketing**.
 
 ## O que fazer com o template recusado
 

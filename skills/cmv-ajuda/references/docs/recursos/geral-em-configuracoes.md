@@ -6,9 +6,9 @@
 
 ---
 
-🧩 Sua operação fica fora do horário de Brasília, os valores em dinheiro aparecem no formato de outra moeda, ou a equipe não ouve quando chega mensagem nova? O ajuste está na aba **Geral**.
+🧩 Sua operação fica fora do horário de Brasília, os valores em dinheiro aparecem no formato de outra moeda, a empresa vai parar nas férias coletivas ou a equipe não ouve quando chega mensagem nova? O ajuste está na aba **Geral**.
 
-A aba **Geral** reúne o básico da empresa: a região em que ela opera, o controle do horário de expediente e os sons que avisam a equipe. A aba é dividida em seções por assunto, e esta parte da documentação segue a mesma divisão.
+A aba **Geral** reúne o básico da empresa: a região em que ela opera, o controle do horário de expediente, o recesso da empresa e os sons que avisam a equipe. A aba é dividida em seções por assunto, e esta parte da documentação segue a mesma divisão.
 
 Acesse o menu **Configurações  ›  Opções  ›  Geral**.
 
@@ -17,6 +17,8 @@ Acesse o menu **Configurações  ›  Opções  ›  Geral**.
 ➡️ **Onde a operação acontece.** O fuso horário e a moeda valem para a empresa inteira.
 
 ➡️ **Se o expediente é controlado.** Com o expediente por Setor, cada Setor ganha os próprios horários de atendimento.
+
+➡️ **Se a empresa vai parar.** No recesso (férias coletivas, fim de ano, feriado prolongado), quem escreve recebe uma mensagem automática com o dia da volta.
 
 ➡️ **Como a equipe é avisada.** O som de cada tipo de aviso e o alerta de instabilidade de rede.
 

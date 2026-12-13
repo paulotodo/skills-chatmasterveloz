@@ -47,6 +47,8 @@ Com a caixa **Interpretar imagens e arquivos** marcada, a IA responde ao que est
 
 Quando o cliente manda a foto ou o arquivo e a pergunta sobre ele, uma logo depois da outra, a IA responde uma vez só, às duas juntas, já com o arquivo lido.
 
+A leitura vale também no Chat Externo: a foto e o PDF que o visitante envia pela página do chat chegam à IA do prompt, como no WebChat.
+
 Na janela **Adicionar Prompt**, a caixa já abre marcada. Nos prompts que você já tinha, confira a caixa ao editar: ela pode estar desmarcada.
 
 #### Modelo da IA
@@ -145,7 +147,7 @@ Com a opção **Ativar Transcrição de Áudio** ligada no cadastro do Setor, o 
 
 ## Responder com os produtos do PDV
 
-Quando o **PDV** faz parte do seu plano, o prompt também pode responder com os produtos cadastrados ali. Com a opção **A IA do atendimento vende pelo catálogo do PDV** ligada, no menu **Configurações  ›  Opções  ›  Automação**, seção **IA que vende pelo PDV**, a IA responde o preço e o estoque com o cadastro do produto e envia a foto na conversa, com o nome e o preço na legenda. Na mesma seção ficam o pedido que a IA monta, quem o confirma e o link de pagamento.
+Quando o **PDV** faz parte do seu plano, o prompt também pode responder com os produtos cadastrados ali. Com a opção **A IA do atendimento vende pelo catálogo do PDV** ligada, no menu **Configurações  ›  Opções  ›  Vendas**, seção **IA que vende pelo PDV**, a IA responde o preço e o estoque com o cadastro do produto e envia a foto na conversa, com o nome e o preço na legenda. Na mesma seção ficam o pedido que a IA monta, quem o confirma e o link de pagamento.
 
 ## Consultar os sistemas da empresa
 

@@ -26,7 +26,7 @@ A janela **Novo Agendamento** já abre com o contato da conversa preenchido.
 
 🔘 **Setor:** o Setor ligado ao agendamento.
 
-🔘 **Mensagem:** o texto que o cliente vai receber.
+🔘 **Mensagem:** o texto que o cliente vai receber. Para usar uma resposta rápida, digite **/** no começo do campo e escolha na lista: as variáveis dela, como `{{firstName}}`, são trocadas pelos dados do cliente no envio. O arquivo da resposta rápida não entra: anexe-o em **ANEXAR ARQUIVO**.
 
 🔘 **Data e Horário do Envio:** a janela já sugere um horário uma hora à frente; troque pelo que você combinou com o cliente.
 
@@ -38,7 +38,7 @@ Clique em **ADICIONAR**: aparece *"Agendamento salvo com sucesso."*.
 
 ## Acompanhe o que está agendado
 
-Acesse o menu **Agendamentos**: o calendário mostra o mês ou o dia, e **HISTÓRICO** separa as mensagens em **ENVIADAS**, **PENDENTES** e **COM ERRO**, cada uma com quem a criou. A mensagem fica em **PENDENTES** até o horário e passa para **ENVIADAS** quando é enviada.
+Acesse o menu **Agendamentos**: o calendário mostra o mês ou o dia, e **HISTÓRICO** separa as mensagens nos filtros **TODOS**, **ENVIADAS**, **AGENDADAS**, **PENDENTES**, **COM ERRO** e **NÃO ENVIADAS**, cada mensagem com quem a criou. A mensagem fica em **PENDENTES** até o horário e passa para **ENVIADAS** quando é enviada. A mensagem para um contato bloqueado pela empresa não é enviada: ela vai para **NÃO ENVIADAS**, com o motivo na linha, e não para **COM ERRO**.
 
 ## Pronto quando
 

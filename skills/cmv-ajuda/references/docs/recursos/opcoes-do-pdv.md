@@ -38,6 +38,10 @@ As **Opções do PDV** ficam juntas no menu **Configurações  ›  Opções  �
 
 O Mercado Pago, o PagSeguro e a PaggPix têm cada um o seu **Desconectar**. Sem as credenciais de um deles, o pedido oferece só os outros meios de pagamento, como os registrados à mão.
 
+🔘 **Enviar o link de pagamento ao confirmar o pedido:** aparece quando a empresa tem ao menos uma conta de pagamento salva nas opções acima. A lista traz *Não enviar (pelo botão Gerar link)* e as contas salvas, como *Asaas*. A tela explica: *"Confirmado o pedido (pela equipe, pela IA ou pelo fluxo), o link da conta escolhida vai sozinho para a conversa do cliente. Não vai quando o pedido prevê pagar na entrega ou já está pago."* A escolha é salva na hora.
+
+🔘 **Formas de pagamento aceitas no Asaas:** aparece com o token do Asaas salvo. As caixas **PIX**, **Cartão de crédito** e **Boleto** dizem quais formas o cliente vê na página de pagamento do Asaas. Cada clique é salvo na hora, e ao menos uma forma fica marcada.
+
 🔘 **Desconto e taxa por forma de pagamento:** a tela explica: *"Dê um desconto ou cobre uma taxa conforme a forma de pagamento, em valor ou em %. A janela do pagamento, o balcão e a loja online (dinheiro, cartão e Pix na entrega) já mostram quanto cobrar. Em branco: sem desconto nem taxa."* Cada forma — **Dinheiro**, **Pix**, **Cartão**, **Boleto** e **Outro** — tem um **Desconto** e uma **Taxa**, em **%** ou em **Valor**. O campo vazio mostra *Sem*. Clique em **Salvar**.
 
 ◽ Com a regra salva, a lista **Forma** do **Balcão** já mostra o ajuste de cada forma, como *Pix · 5% de desconto* ou *Cartão · taxa de R$ 2,00*. Escolhida a forma, a venda ganha a linha **Desconto da forma de pagamento** ou **Taxa da forma de pagamento**, o **Total** já vem ajustado, e a tela avisa, como *"Pix: R$ 1,45 de desconto já no valor"*.
@@ -135,6 +139,8 @@ Os textos aceitam as variáveis `{{numero}}` (o número do pedido), `{{total}}`,
 > **A taxa de entrega por bairro trava o valor no pedido?** Não. Escolher o bairro preenche a taxa, e o atendente pode mudar o valor naquele pedido. A tabela continua igual.
 >
 > **Posso deixar o Asaas, o Mercado Pago e o PagSeguro ligados ao mesmo tempo nas Opções do PDV?** Pode. Com os três salvos, o atendente escolhe na hora de cobrar qual link gerar.
+>
+> **Como o link de pagamento chega ao cliente sem clicar em Gerar link?** Em **Enviar o link de pagamento ao confirmar o pedido**, nas Opções do PDV, escolha a conta que gera o link, como *Asaas*. Confirmado o pedido, pela equipe, pela IA ou pelo fluxo, o link dessa conta é enviado à conversa do cliente. A opção aparece quando a empresa tem ao menos uma conta de pagamento salva.
 >
 > **Como volto ao nome padrão de uma etapa em Nomes das etapas?** Apague o nome do campo e clique no **Salvar** do **Painel de pedidos**: a etapa volta ao nome padrão.
 >

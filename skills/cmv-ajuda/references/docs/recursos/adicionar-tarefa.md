@@ -48,7 +48,13 @@ Acesse o menu **Tarefas**, clique em **+ Nova Tarefa** e preencha o formulário:
 
 🔘 **Horários:** início e fim da tarefa.
 
-🔘 **Notificar antes (minutos):** o lembrete — **Sem lembrete**, **5**, **15** ou **30 minutos antes**, **1 hora**, **2 horas** ou **1 dia antes**. Nas palavras da tela: *você receberá uma notificação antes da tarefa*.
+🔘 **Agenda do dia de quem é responsável:** com a **Data de Vencimento** e um responsável escolhidos, a caixa aparece logo abaixo de **Horários**, com os compromissos da pessoa naquele dia, um por linha, cada um com o horário e o título. Com **Outros responsáveis**, cada linha traz também o nome da pessoa. Dia sem compromisso mostra *"Nada marcado neste dia."*
+
+◽ Com os **Horários** preenchidos, o compromisso que bate ganha o selo **No mesmo horário** ou **Intervalo curto**, os mesmos motivos do aviso de conflito de agenda. A caixa acompanha cada troca de dia, de horário ou de responsável: para achar um horário livre, olhe a agenda e digite o horário em **Horários**.
+
+◽ O compromisso de uma tarefa que você não pode abrir aparece como *Compromisso*, com o horário e o selo, sem o título.
+
+🔘 **Notificar antes (minutos):** o lembrete — **Sem lembrete**, **5**, **15** ou **30 minutos antes**, **1 hora**, **2 horas** ou **1 dia antes**. O lembrete vai para os responsáveis pela tarefa, os de **Atribuir para** e os de **Outros responsáveis**. Quem criou a tarefa só recebe o lembrete quando também é responsável, ou quando a tarefa não tem responsável. Embaixo do campo, a tela diz para quem ele vai: com outra pessoa responsável, *"O lembrete vai para os responsáveis pela tarefa, não para quem a criou"*; sem responsável, ou só com você, *"Você receberá uma notificação antes da tarefa"*.
 
 🔘 **Repetir:** a frequência com que a tarefa se repete.
 
@@ -68,6 +74,20 @@ Ao clicar em **Criar Tarefa**, quem está em **Atribuir para** recebe na hora o 
 
 Clicar no aviso abre a tarefa na janela **Editar Tarefa**, e a notificação fica marcada como lida.
 
+## O aviso de conflito de agenda
+
+Ao clicar em **Criar Tarefa** numa tarefa com data e hora de início, a plataforma confere a agenda dos responsáveis. Se um deles já tem outro compromisso nesse horário, ou se o tempo entre os dois é menor que o mínimo da empresa, a janela *"Conflito de agenda detectado"* mostra cada compromisso, com o título, o horário, a pessoa e a indicação *no mesmo horário* ou *intervalo curto*.
+
+➡️ **Revisar horário:** volta à tarefa, com tudo o que você preencheu, sem gravar.
+
+➡️ **Salvar mesmo assim:** cria a tarefa nesse horário.
+
+Contam no conflito de agenda os compromissos pendentes, com data e horário, em que a pessoa é responsável, também entre os **Outros responsáveis**. O compromisso sem hora de término ocupa 1 hora. Não contam a tarefa concluída, a tarefa sem horário e a que a pessoa criou para um colega. A tarefa sem responsável é criada sem o aviso.
+
+A tarefa criada por integração, ou por um assistente de IA externo conectado à plataforma, também tem a agenda conferida: ela é criada sem a janela, e a resposta traz os compromissos que batem, com a indicação de mesmo horário ou de intervalo curto.
+
+O mínimo da empresa é a opção **Intervalo mínimo entre compromissos (minutos)**, no menu **Configurações  ›  Opções  ›  Geral**, seção **Gerenciamento de Expediente**.
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
@@ -85,6 +105,12 @@ Clicar no aviso abre a tarefa na janela **Editar Tarefa**, e a notificação fic
 > **Dá para dividir uma tarefa entre duas pessoas?** Sim: escolha uma em **Atribuir para** e as outras em **Outros responsáveis**. Todas recebem o aviso, veem a tarefa na lista e acompanham os comentários; a agenda fica com quem está em **Atribuir para**.
 >
 > **A pessoa precisa recarregar a tela para ver a tarefa que atribuí a ela?** Não. O aviso *📋 Nova tarefa para você* chega na hora, em qualquer tela, e clicar nele abre a tarefa na janela **Editar Tarefa**.
+>
+> **Criei uma tarefa para outra pessoa. Recebo o lembrete do Notificar antes (minutos)?** Não. O lembrete vai para os responsáveis pela tarefa. Para receber também, coloque o seu nome em **Outros responsáveis**.
+>
+> **Apareceu "Conflito de agenda detectado". Consigo criar a tarefa assim mesmo?** Consegue: clique em **Salvar mesmo assim**. Para trocar o horário, clique em **Revisar horário**, e a tarefa volta preenchida.
+>
+> **Como vejo se o responsável já tem compromisso antes de marcar a tarefa?** Escolha a **Data de Vencimento** e o responsável: a **Agenda do dia de quem é responsável** aparece abaixo de **Horários**, com os compromissos dele naquele dia. Ao preencher os **Horários**, o que bate ganha **No mesmo horário** ou **Intervalo curto**.
 >
 > **Como aviso o cliente pelo WhatsApp quando crio a tarefa?** Na **Nova Tarefa**, ligue **Avisar o cliente pelo WhatsApp**, escolha o cliente e marque **Avisar ao criar a tarefa**. Para o lembrete, preencha os **Horários** e marque **Avisar antes do horário**.
 >

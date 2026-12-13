@@ -77,7 +77,9 @@ Bearer {seutokenaqui}
 
 ➡️ **“equipe”:** quem participa da sessão, até 30 pessoas. Cada uma leva o **userId** e, se quiser, o **papelId**, o papel dela na sessão.
 
-◽ Os IDs dos papéis previstos no modelo do projeto vêm em `sessao.papeis`, na resposta do projeto.
+◽ Os papéis previstos no modelo vêm em `sessao.papeis`, na consulta do projeto, cada um com o `papelId` e o `nome`.
+
+◽ Na resposta, cada pessoa da equipe traz também o `papelNome`, o nome do papel dela.
 
 ◽ Usuário ou papel que não existe é recusado.
 

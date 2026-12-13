@@ -20,7 +20,7 @@
 
 ## Comece pelo que atrasou
 
-No menu **Meu dia**, **Minhas tarefas** traz as atividades das suas oportunidades, com o nome de cada oportunidade, separadas em **ATRASADAS**, **HOJE** e **PRÓXIMOS 7 DIAS**. Logo abaixo, **Minhas oportunidades** soma as abertas e as ganhas no mês.
+No menu **Meu dia**, **Minhas tarefas** traz as atividades das suas oportunidades, com o nome de cada oportunidade, separadas em **ATRASADAS**, **HOJE** e **PRÓXIMOS 7 DIAS**. O botão **CALENDÁRIO**, no mesmo bloco, mostra a sua semana com cada tarefa no horário dela. No calendário, o botão com a quantidade de atrasadas, como **2 ATRASADA(S) — VER NA LISTA**, leva direto às **ATRASADAS**, e o Meu dia continua abrindo no calendário da próxima vez. Logo abaixo, **Minhas oportunidades** soma as abertas e as ganhas no mês.
 
 ## Leia o Board
 

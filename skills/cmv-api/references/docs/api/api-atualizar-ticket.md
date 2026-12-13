@@ -36,6 +36,7 @@ Bearer {seutokenaqui}
     "status": "pending",
     "userId": "13",
     "queueId": "34",
+    "notaDeTransferencia": "Cliente precisa de retorno sobre o boleto.",
     "typebot_sessionId": "CAMPO LIVRE LETRAS E NÚMEROS",
     "customA": "CAMPO LIVRE LETRAS E NÚMEROS",
     "customB": "CAMPO LIVRE LETRAS E NÚMEROS",
@@ -61,6 +62,14 @@ Bearer {seutokenaqui}
 ➡️ **“queueId”:** ID do Setor, ou `null`.
 
 ◽ A troca de Setor é avisada no webhook da Conexão, com `origemDoEvento: "api"`, e no webhook do Setor novo.
+
+➡️ **“notaDeTransferencia”:** observação para quem recebe o ticket, com até 1000 caracteres. Fica gravada no atendimento como **mensagem interna**, visível só para a equipe; o cliente não recebe.
+
+◽ Só vale quando a chamada transfere, com `queueId` ou `userId`. Sem eles, ou no encerramento, é ignorada.
+
+◽ Na conversa, o texto vem depois de *Nota de transferência (para Financeiro):*, ou de *(para Financeiro · Ana):* quando vai para um atendente.
+
+◽ Texto com mais de 1000 caracteres, ou valor que não seja texto, é recusado, e o ticket não é transferido. Vazio, só com espaços ou `null`: transfere sem nota.
 
 ➡️ **“typebot_sessionId”:** ID da sessão do Typebot. Campo livre, letras e números.
 
@@ -103,6 +112,7 @@ curl_setopt_array($curl, array(
     "status": "pending",
     "userId": "13",
     "queueId": "34",
+    "notaDeTransferencia": "Cliente precisa de retorno sobre o boleto.",
     "typebot_sessionId": "",
     "customA": "",
     "customB": "",
@@ -125,5 +135,5 @@ echo $response;
 cURL:
 
 ```bash
-curl -X POST 'https://api2.chatmasterveloz.com/api/tickets/updateAPI' -H 'Authorization: Bearer {seutokenaqui}' -H 'Content-Type: application/json' --data '{"ticketId":"1067","status":"pending","userId":"13","queueId":"34","typebot_sessionId":"CAMPO LIVRE LETRAS E NÚMEROS","customA":"CAMPO LIVRE LETRAS E NÚMEROS","customB":"CAMPO LIVRE LETRAS E NÚMEROS","customC":{"origem":"site"},"customD":{"pedido":4471}}'
+curl -X POST 'https://api2.chatmasterveloz.com/api/tickets/updateAPI' -H 'Authorization: Bearer {seutokenaqui}' -H 'Content-Type: application/json' --data '{"ticketId":"1067","status":"pending","userId":"13","queueId":"34","notaDeTransferencia":"Cliente precisa de retorno sobre o boleto.","typebot_sessionId":"CAMPO LIVRE LETRAS E NÚMEROS","customA":"CAMPO LIVRE LETRAS E NÚMEROS","customB":"CAMPO LIVRE LETRAS E NÚMEROS","customC":{"origem":"site"},"customD":{"pedido":4471}}'
 ```

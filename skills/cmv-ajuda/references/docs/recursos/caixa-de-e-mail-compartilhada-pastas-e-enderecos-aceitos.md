@@ -66,6 +66,8 @@ Só o administrador que cadastrou a conta de e-mail altera as pastas e os endere
 >
 > **Criei uma pasta pelas Pastas sincronizadas. Ela existe na minha caixa de e-mail?** Existe. **Criar** cria a pasta no servidor de e-mail, a mesma que aparece no programa ou no site do provedor.
 >
+> **Arquivei um e-mail direto no provedor. Onde ele fica na plataforma?** Na aba da pasta de arquivo, quando ela está marcada em **Pastas sincronizadas**: na sincronização automática seguinte, a mensagem sai da **Caixa de entrada** e aparece nessa aba.
+>
 > **Não acho as Pastas sincronizadas na janela da conta de e-mail.** Elas aparecem só ao editar uma conta de e-mail já cadastrada. Salve a conta e clique em **Editar** no menu **Contas de E-mail**.
 
 > **[ERROS]**

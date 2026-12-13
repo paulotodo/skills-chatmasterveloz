@@ -38,7 +38,7 @@ Três detalhes mudam a sua conta:
 
 As mensagens que **você recebe** continua sem custo, antes e depois da mudança.
 
-Continua gratuita também a janela de setenta e duas horas que abre quando o cliente chega por um anúncio de clique para o WhatsApp.
+Continua gratuita também a conversa que começa quando o cliente chega por um anúncio de clique para o WhatsApp: ela abre uma janela grátis que pode ficar aberta até sete dias.
 
 E trocar gente por robô não resolve: a cobrança é por mensagem enviada e não muda conforme quem escreveu. Atendente, chatbot e inteligência artificial pagam igual. O que reduz a conta é o **número de mensagens**.
 

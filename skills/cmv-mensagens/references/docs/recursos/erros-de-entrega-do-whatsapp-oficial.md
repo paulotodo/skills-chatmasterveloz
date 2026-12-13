@@ -10,6 +10,8 @@
 
 No card da conexão oficial, o botão **Erros de template** lista os templates que a Meta recusou no envio, com o código e a mensagem da Meta. Este artigo traduz os códigos mais comuns.
 
+A tela **Erros de template** tem duas vistas: **OCORRÊNCIAS**, um envio recusado por linha, com o detalhe do que o template pedia e o envio não levou, e **RESUMO**, que agrupa por template e por código e mostra quantas vezes cada erro aconteceu. Quando a empresa tem conexão oficial, a mesma tela fica também no menu **Erros de Template**, para administradores e supervisores.
+
 ⚠️ Quando a Meta não entrega um template enviado pela API de mensagens, a plataforma pode enviar o mesmo template de novo, sozinha. É a opção **Reenvio automático do template enviado pela API**, no menu **Configurações  ›  Opções  ›  Automação**, que vem **Habilitada**. Nas palavras da tela: *"…até 2 vezes, em 30 segundos e em 3 minutos. Desabilitado: a falha fica registrada no atendimento e nada é reenviado."*
 
 Ideal para:
@@ -41,6 +43,10 @@ Ideal para:
 🔘 **131026 · Não deu para entregar:** o número pode não ter WhatsApp, o cliente pode não ter aceitado os termos novos do WhatsApp, ou o aplicativo dele está desatualizado. **O que fazer:** por outro canal, peça que o cliente confirme que consegue enviar mensagem ao seu número e atualize o aplicativo.
 
 ## Template
+
+🔘 **131008 · Variável enviada vazia:** um parâmetro de texto do template foi enviado sem valor — a Meta escreve *Parameter of type text is missing text value*. **O que fazer:** confira se a integração ou o fluxo preenche todas as variáveis com um texto.
+
+🔘 **132005 · Texto acima do limite:** com os valores das variáveis, o texto passou do tamanho que a Meta aceita; no cabeçalho, por exemplo, o limite é de 60 caracteres. **O que fazer:** encurte o valor enviado na variável ou o texto do template.
 
 🔘 **132000 · Quantidade de variáveis errada:** o envio trouxe menos ou mais valores do que as variáveis do template. **O que fazer:** preencha todas as variáveis.
 
@@ -76,7 +82,7 @@ Ideal para:
 >
 > #### Dúvidas Comuns
 >
-> **O template foi aprovado e o envio falha. Por quê?** Quase sempre o envio não bate com o template aprovado: falta uma variável (132000), o idioma é outro (132001) ou o formato do valor está errado (132012). O código em **Erros de template** diz qual.
+> **O template foi aprovado e o envio falha. Por quê?** Quase sempre o envio não bate com o template aprovado: falta uma variável (132000) ou ela foi enviada vazia (131008), o idioma é outro (132001) ou o formato do valor está errado (132012). O código em **Erros de template** diz qual.
 >
 > **Mensagem que a Meta não entregou é cobrada?** A cobrança é por mensagem entregue. No experimento de marketing (130472) e no template pausado (132015), a Meta diz expressamente que não cobra.
 >

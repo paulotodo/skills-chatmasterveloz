@@ -38,6 +38,8 @@ Bearer {seutokenaqui}
 
 ◽ O `bloqueioId` vai no próprio endereço: é o `id` que vem na lista da Blacklist e na resposta do bloqueio. Bloqueio que não existe na empresa é recusado.
 
+◽ Só o bloqueio do tipo `total` gera tentativas: nos outros tipos, a pessoa continua sendo atendida.
+
 ◽ **pagina:** acrescente `?pagina=2` para a página seguinte. Vêm 50 tentativas por página.
 
 ◽ A resposta traz o `bloqueio`, `conexoesAcionadas` (quantas conexões o número procurou), as `tentativas`, `total`, `pagina` e `temMais`.

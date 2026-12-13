@@ -36,7 +36,9 @@ Bearer {seutokenaqui}
 
 ➡️ Esta chamada não tem payload. Os filtros são informados como **query** na URL, e todos são opcionais.
 
-◽ **situacao:** `pendente`, `enviado` ou `erro`. O `pendente` inclui o que vai ser enviado nos próximos 30 segundos.
+◽ **situacao:** `pendente`, `enviado`, `erro` ou `nao_enviado`; outro valor é recusado. O `pendente` inclui o que vai ser enviado nos próximos 30 segundos.
+
+◽ `nao_enviado` é o agendamento que não foi enviado porque o contato está na Blacklist: não conta como `erro`, e o motivo vem em `erroMotivo`.
 
 ◽ **contactId:** só os agendamentos deste contato.
 

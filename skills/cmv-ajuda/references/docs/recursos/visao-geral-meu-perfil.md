@@ -8,7 +8,7 @@
 
 🧩 O **Meu Perfil** começa no canto direito da barra de cima da plataforma: o botão **Minha conta**, com a sua foto (ou um ícone de pessoa, quando você ainda não tem foto), e logo ao lado a bolinha do seu status. Os dois ficam nesse mesmo lugar em qualquer formato de menu da empresa: lateral, no topo ou suspenso.
 
-O botão **Minha conta** abre o menu com o que é da sua conta, e a bolinha muda o seu status de atendimento. Três personalizações são de cada pessoa: os **Favoritos** e a **Busca no Menu**, no menu lateral, e a chave **Mostrar a busca na barra de cima**.
+O botão **Minha conta** abre o menu com o que é da sua conta, e a bolinha muda o seu status de atendimento. Também são de cada pessoa os **Favoritos** e a **Busca no Menu**, no menu lateral, a chave **Mostrar a busca na barra de cima** e os **Atalhos de teclado**.
 
 > **[RESUMO]**
 >
@@ -16,7 +16,7 @@ O botão **Minha conta** abre o menu com o que é da sua conta, e a bolinha muda
 >
 > ➡️ Clique no botão **Minha conta**, na barra de cima, para abrir o menu da sua conta.
 >
-> ➡️ Escolha **Perfil** para mudar os seus dados, **Trocar Senha** para trocar a senha ou **Sair** para sair da plataforma.
+> ➡️ Escolha **Perfil** para mudar os seus dados, **Trocar Senha** para trocar a senha, **Atalhos de teclado** para ver e mudar os seus atalhos ou **Sair** para sair da plataforma.
 >
 > ➡️ Clique na bolinha ao lado para mudar o seu status para **Online**, **Ausente** ou **Offline**.
 
@@ -27,6 +27,8 @@ O botão **Minha conta** abre o menu com o que é da sua conta, e a bolinha muda
 🔘 **Trocar Senha:** abre a janela **Trocar Minha Senha**, que pede a senha atual e a senha nova duas vezes.
 
 🔘 **2FA:** aparece quando a empresa libera a autenticação em dois fatores. Abre a janela em que você liga o código de 6 dígitos de um aplicativo autenticador no celular, que passa a ser pedido no login, ou desliga esse código.
+
+🔘 **Atalhos de teclado:** abre a janela **Atalhos de teclado**, já pronta para personalizar, com as combinações de teclas que levam às telas mais usadas e abrem os cadastros mais usados. Cada atalho pode ganhar outra combinação, ser desligado ou voltar ao padrão, e a escolha fica guardada na sua conta. A mesma lista abre com a tecla **?**, em qualquer tela.
 
 🔘 **Sair:** encerra a sua sessão e volta para a tela de login. Ao sair, o seu status passa para **Offline**.
 

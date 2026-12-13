@@ -40,7 +40,7 @@ Cada linha mostra o vencimento, a descrição, o valor e a situação: **A receb
 
 🔘 **Editar parcela** e **Apagar parcela:** apagar pergunta antes: *"Apagar esta parcela? O link de pagamento dela deixa de valer."*
 
-🔘 **Desfazer o pagamento:** na parcela paga, volta a parcela para a situação de antes.
+🔘 **Desfazer o pagamento:** na parcela paga, volta a parcela para a situação de antes, depois de uma confirmação.
 
 ## Como gerar as parcelas
 
@@ -74,7 +74,17 @@ Clique em **Marcar como paga** e confira:
 
 🔘 **Pago em:** vem com a data de hoje.
 
-Clique em **Confirmar**. A tela confirma *"Parcela marcada como paga."* Para voltar atrás, **Desfazer o pagamento**.
+Clique em **Confirmar**. A tela confirma *"Parcela marcada como paga."*
+
+Para voltar atrás, clique em **Desfazer o pagamento** na parcela paga. A janela **Desfazer o pagamento** pergunta antes, com o nome da parcela, como *"Desfazer a baixa da parcela Sinal? Ela volta a ficar a receber, e o projeto passa a ter esse valor em aberto."* Clique em **OK** e a tela confirma *"Pagamento desfeito."*; com **CANCELAR**, a parcela continua paga.
+
+## As baixas no histórico do projeto
+
+A baixa e o desfazer de cada parcela entram no **Histórico** do projeto, no painel **Sobre o projeto**: com a tela larga, na seção **Histórico**, ao lado da descrição e dos comentários; com a tela estreita, na aba **Histórico**.
+
+Cada baixa e cada desfazer viram uma linha, com quando e quem fez, como *"Deu baixa na parcela Sinal"* e *"Desfez a baixa da parcela Sinal"*. A linha não traz o valor nem a forma do pagamento.
+
+Quando a baixa ou o desfazer vêm de uma integração, a linha mostra **API (Token da Empresa)** no lugar do nome de quem fez.
 
 ## Os avisos ao cliente das parcelas
 
@@ -105,6 +115,10 @@ O bloco **Parcelas a receber** aparece para quem vê o valor do projeto. Quem n�
 > **De onde vem o Total do Gerar parcelas do projeto?** Do valor da venda, quando o projeto tem venda vinculada. Sem venda, do **Preço** do modelo do projeto, o que o modelo tem na hora: mudar o preço no modelo muda o **Total** sugerido também nos projetos que já nasceram dele. Sem preço no modelo, o **Total** vem vazio.
 >
 > **Gerei as parcelas de novo. As antigas somem?** Só com **Substituir as parcelas pendentes (as pagas ficam)** marcado, e só as que ainda não foram pagas. Sem marcar, as parcelas novas se somam às que já existem.
+>
+> **Desfazer o pagamento de uma parcela pede confirmação?** Pede. A janela **Desfazer o pagamento** avisa que a parcela volta a ficar a receber, e só o **OK** desfaz a baixa. **CANCELAR** deixa a parcela paga.
+>
+> **Onde vejo quem deu baixa ou desfez o pagamento de uma parcela do projeto?** No **Histórico** do projeto, no painel **Sobre o projeto**. Cada baixa e cada desfazer viram uma linha, com quando e quem fez; o que vem de uma integração aparece como **API (Token da Empresa)**.
 >
 > **Os avisos ao cliente das parcelas valem só para um projeto?** Não. São um ajuste da empresa e valem para as parcelas de todos os projetos.
 >

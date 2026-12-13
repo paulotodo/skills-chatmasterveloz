@@ -59,7 +59,9 @@ Não é preciso um bloco **Variável** depois do **HTTP Request**. Nas palavras 
 
 Os campos próprios do formulário inicial do **Web Chat** também chegam ao fluxo sem um bloco **Variável**: cada campo vira uma variável com o nome dele sem acento, em minúsculas e com `_` no lugar do espaço. O campo **ID do cliente** entra como `%id_do_cliente%`, e a linha do campo, na conexão, mostra a variável em *No fluxo: %id_do_cliente%*.
 
-As **Informações a coletar** do bloco **Agente de IA** também chegam ao fluxo sem um bloco **Variável**: quando a etapa conclui, o fluxo segue pela saída **Concluído** com cada informação gravada com o nome escrito no campo **Variável** do bloco, e os blocos seguintes a usam entre `%`, como `%produto%`.
+As **Informações a coletar** do bloco **Agente de IA** também chegam ao fluxo sem um bloco **Variável**: quando o fluxo deixa a etapa pela saída **Concluído**, pela **Não concluído** ou pela de uma categoria, cada informação chega com o nome escrito no campo **Variável** do bloco, e os blocos seguintes a usam entre `%`, como `%produto%`. A informação que o cliente não deu chega vazia.
+
+O bloco **Menu** também guarda a escolha do cliente sem um bloco **Variável**, pelo campo **Guardar a opção escolhida na variável (opcional)**. Com o nome `var_plano`, por exemplo, quem escolhe a 2ª opção deixa guardado `2`, e os blocos seguintes usam o valor como `%var_plano%`. Fica guardado o número da opção, não o texto dela.
 
 ## Como usar o valor em outros blocos
 
@@ -70,6 +72,8 @@ Quando a variável guarda um JSON, cada campo se lê com um ponto depois do nome
 No bloco **HTTP Request**, a variável também entra na **URL** e no **Corpo da Requisição**, no mesmo formato entre `%`, como no exemplo da própria janela do bloco: `https://api.com/users/%number%`.
 
 Um bloco **Condição** logo depois da **Variável**, no tipo **Resposta da Pergunta**, compara o valor que essa **Variável** guardou, venha ele de onde vier: de uma **Pergunta**, ou de uma **Execução de Código JS** num fluxo sem nenhuma pergunta. É assim que o fluxo escolhe o caminho pelo valor.
+
+Para comparar uma variável em qualquer ponto do fluxo, e não só logo depois do bloco que a guardou, use a **Condição** do tipo **Variável**: ela compara a variável, pelo nome, com um texto, em **Igual a**, **Diferente de**, **Contém** ou **Não contém**, e segue por **Verdadeiro** ou **Falso**.
 
 > **[DUVIDAS]**
 >
@@ -91,7 +95,9 @@ Um bloco **Condição** logo depois da **Variável**, no tipo **Resposta da Perg
 >
 > **Como guardo um JSON inteiro numa variável pela Execução de Código JS?** Devolva o JSON como texto, com `return JSON.stringify(dados);`, e ponha uma **Variável** logo depois. Um objeto devolvido sem o `JSON.stringify` aparece como *[object Object]* no texto. A resposta de um **HTTP Request** em **Variável Única** já fica guardada como texto e pode ser lida da mesma forma, com `JSON.parse('%http_retorno%')`.
 >
-> **Preciso de um bloco Variável depois do Agente de IA para guardar o que ele coletou?** Não. O próprio bloco **Agente de IA** grava as **Informações a coletar** como variáveis quando a etapa conclui, e o fluxo segue pela saída **Concluído** com elas prontas para usar, como `%produto%`.
+> **Preciso de um bloco Variável depois do Agente de IA para guardar o que ele coletou?** Não. O próprio bloco **Agente de IA** grava as **Informações a coletar** como variáveis, e o fluxo segue pela saída **Concluído**, pela **Não concluído** ou pela de uma categoria com elas prontas para usar, como `%produto%`. A que o cliente não deu fica vazia.
+>
+> **Preciso de um bloco Variável depois do Menu para guardar a opção escolhida?** Não, quando o campo **Guardar a opção escolhida na variável (opcional)** do **Menu** está preenchido: ele guarda o número da opção escolhida, como `2`, com o nome escrito ali. Nos blocos seguintes, use o nome entre `%`, como `%var_plano%`.
 
 > **[ERROS]**
 >

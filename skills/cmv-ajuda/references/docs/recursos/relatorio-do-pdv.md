@@ -14,9 +14,13 @@
 >
 > ➡️ Acesse o menu **PDV  ›  Relatório do PDV**.
 >
-> ➡️ Escolha o período em **De** e **Até** e, se quiser, um **Atendente**.
+> ➡️ Escolha o período em **De** e **Até** e, se quiser, um **Atendente** e o **Canal**.
 >
 > ➡️ Para levar os números para uma planilha, clique em **Exportar CSV**.
+
+## O filtro Canal
+
+Ao lado de **De**, **Até** e **Atendente**, o filtro **Canal** separa as vendas pela origem do pedido: *Todos*, *iFood* ou *Venda própria*. Com *iFood*, o resumo e as tabelas contam só os pedidos que chegaram pelo iFood; com *Venda própria*, só os outros pedidos da empresa; com *Todos*, os dois juntos. Sem pedido no canal escolhido, as tabelas mostram *"Nada no período."*
 
 ## O resumo
 
@@ -38,7 +42,7 @@ Quando o período tem venda de item sem custo cadastrado, outra linha diz quanto
 
 ## As tabelas
 
-🔘 **Por produto:** a quantidade, o total, o **Custo**, o **Lucro** e a **Margem (%)** de cada produto. O produto com variações aparece uma vez por variação, com o nome dela entre parênteses, como *Pizza (Grande)*. O produto sem custo cadastrado aparece com custo e lucro zerados e a margem em branco.
+🔘 **Por produto:** a quantidade, o total, o **Custo**, o **Lucro** e a **Margem (%)** de cada produto. O produto com variações aparece uma vez por variação, com o nome dela entre parênteses, como *Pizza (Grande)*. O produto sem custo cadastrado aparece com custo e lucro zerados e a margem em branco. O produto vendido a granel soma a quantidade na medida dele, como *1,625 kg · R$ 64,85*, e o vendido em pack conta os packs.
 
 🔘 **Por categoria:** a quantidade, o total e a participação de cada categoria nas vendas, com o caminho da subcategoria, como *Bebidas › Cafés*. A tabela aparece quando o período tem venda de produto com categoria, e as vendas sem categoria ficam em *Sem categoria*.
 
@@ -47,6 +51,8 @@ Quando o período tem venda de item sem custo cadastrado, outra linha diz quanto
 🔘 **Comissão do garçom:** a regra da comissão, como *"Regra: 50% da taxa de serviço + 5% do consumo de cada rodada lançada."*, e a tabela com **Garçom**, **Mesas**, **Rodadas**, **Consumo**, **Taxa de serviço** e **Comissão** de cada pessoa que lançou rodadas nas mesas no período. A regra vem da **Comissão do garçom**, no menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**. Nas palavras da tela: *"A comissão de cada garçom é somada rodada a rodada e arredondada uma vez, no total. O pedido pelo QR não tem garçom, então não tem comissão. Cada rodada usa a regra que valia quando foi confirmada."* O pedido que o cliente faz pelo QR da mesa aparece na linha **Pedido pelo QR (sem garçom)**, com o consumo e a taxa de serviço, sem comissão.
 
 🔘 **Por forma de pagamento:** recebido, estornado e líquido de cada forma, inclusive os links do **Asaas**, do **Mercado Pago** e do **PagSeguro** e o **Pix (PaggPix)**.
+
+🔘 **Por canal:** aparece quando o período tem pedido do iFood e compara as vendas do iFood com as da venda própria.
 
 🔘 **Por dia:** os pedidos e o total de cada dia, do mais recente para o mais antigo. Sem período escolhido, o relatório mostra os últimos 30 dias, começando por hoje.
 
@@ -63,6 +69,8 @@ O **Exportar CSV** baixa o relatório do período, com as colunas separadas por 
 > #### Dúvidas Comuns
 >
 > **Quem vê o Relatório do PDV?** Administrador e supervisor. O atendente que abre a tela lê *"Só administradores e supervisores veem o relatório do PDV."*
+>
+> **Como vejo só as vendas do iFood no Relatório do PDV?** No filtro **Canal**, escolha *iFood*: o resumo e as tabelas passam a contar só os pedidos que chegaram pelo iFood. *Venda própria* mostra os outros pedidos, e *Todos*, os dois juntos.
 >
 > **Por que o Vendido é maior que o Recebido?** O **Vendido** conta os pedidos do período; o **Recebido (líquido)** conta só o que já foi pago, menos os estornos. A diferença está em **A receber**.
 >

@@ -24,7 +24,7 @@
 
 ## O roteiro
 
-➡️ Feche o dia de hoje num Setor (**00:00** nos dois campos da aba **Horários**) e peça ao colega para escrever e escolher esse Setor: ele recebe a **Mensagem de fora de expediente**. Devolva o horário do Setor.
+➡️ Feche o dia de hoje num Setor (**00:00** nos dois campos da aba **Horários**) e peça ao colega para escrever e escolher esse Setor: ele recebe a **Mensagem de fora de expediente** do Setor ou, sem ela, a da Conexão. Devolva o horário do Setor.
 
 ➡️ Peça ao colega para escrever e não responder ao menu: passado o tempo do **Após**, a conversa aparece no Setor de destino.
 
@@ -34,7 +34,7 @@
 
 ➡️ Responda ao colega e peça que ele não escreva mais: passado o tempo da **Inatividade**, ele recebe a despedida.
 
-## Quando algo não sai como esperado                                                          
+## Quando algo não sai como esperado                                                      
 
 | O que aconteceu | Volte ao passo |
 |---|---|
@@ -47,9 +47,10 @@
 | O WhatsApp de quem atende não recebeu o aviso | Saiba na Hora que Chegou Cliente |
 | O aviso chegou de madrugada | Saiba na Hora que Chegou Cliente |
 | O cliente escreveu para o atendente ausente e não recebeu nada | Responda por Quem Saiu um Instante |
-| O cliente que esperava o atendente ausente foi encerrado | Responda por Quem Saiu um Instante |
 | O cliente que sumiu continua aberto na lista | Encerre com Despedida Quem Parou de Responder |
 | O atendimento foi encerrado sem despedida | Encerre com Despedida Quem Parou de Responder |
+
+O cliente não recebe a mensagem de fora do horário quando nem o Setor nem a Conexão têm a **Mensagem de fora de expediente**: com **Abrir Atendimentos Fora do Expediente?** em **Não**, o atendimento ainda é encerrado na hora, sem mensagem nenhuma. Escreva ao menos uma das duas, no passo **Avise Quem Escreve Fora do Horário**.
 
 ## Pronto quando
 

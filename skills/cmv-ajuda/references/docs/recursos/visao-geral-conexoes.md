@@ -102,9 +102,13 @@ Além de um item para cada canal que pode ser adicionado, o menu de ações tem 
 
 🔘 **Cliente sem mandar mensagem há:** o corte por tempo parado, com a unidade ao lado. Em branco, não importa há quanto tempo, e quem falou por último também não importa.
 
-Depois de escolher, use **Ver quantos serão encerrados**. A tela responde com o número e lista os primeiros, dos clientes parados há mais tempo, mostrando contato, situação, setor, operador, conexão e a data da última mensagem do cliente. O botão de confirmar passa a exibir a quantidade.
+🔘 **Operador sem mandar mensagem há:** o corte pelo tempo desde a última mensagem enviada ao cliente, com a unidade ao lado, em **minutos** ou **horas**. A ajuda do campo resume: *"Conta a última mensagem enviada ao cliente (pelo operador, bot ou automação); comentário interno não conta. Em branco, não importa."*
 
-⚠️ **Sem nenhum filtro marcado, ele alcança tudo.** E a contagem só aparece **depois** de pedir a prévia: quem pula esse passo vê apenas **Encerrar**, sem número na frente. Filtre, peça a prévia, confira a lista, e só então encerre.
+⚠️ A mensagem automática da conexão, como a saudação de quem entra, também conta como mensagem enviada: o atendimento em que o operador ainda não escreveu entra pelo horário dessa mensagem.
+
+Depois de escolher, use **Ver quantos serão encerrados**. A tela responde com o número e lista os primeiros, dos clientes parados há mais tempo, mostrando contato, situação, setor, operador, conexão, a **Última mensagem do cliente** e a **Última mensagem enviada**. O botão de confirmar passa a exibir a quantidade, e ao confirmar a plataforma avisa quantos foram encerrados, como *"2 ticket(s) encerrado(s)."*
+
+⚠️ **Sem nenhum filtro marcado, ele alcança tudo.** E a contagem só aparece **depois** de pedir a prévia: quem pula esse passo vê apenas **Encerrar**, sem número na frente. Mudou um filtro depois da prévia? O botão volta a **Encerrar**, desativado, até você pedir a prévia de novo. Filtre, peça a prévia, confira a lista, e só então encerre.
 
 > **[DUVIDAS]**
 >
@@ -115,5 +119,7 @@ Depois de escolher, use **Ver quantos serão encerrados**. A tela responde com o
 > **Não encontro o botão para adicionar o canal que eu quero.** Os canais oferecidos no menu **Ações** dependem do plano da empresa. Se o que você procura não está lá, fale com nossa equipe.
 >
 > **Por que o card de uma conexão tem botões que o de outra não tem?** Porque os botões seguem o tipo do canal e o estado da conexão. O que cada um faz está no artigo do canal correspondente.
+>
+> **Como encerro só os atendimentos em que o operador parou de responder?** No menu **Ações**, abra **Encerrar Tickets com Filtros** e preencha **Operador sem mandar mensagem há** com o tempo e a unidade. Entram os atendimentos cuja última mensagem enviada ao cliente, pelo operador, por um bot ou por uma automação, é mais antiga que esse tempo; peça a prévia e confira a coluna **Última mensagem enviada** antes de encerrar.
 >
 > **Pausei a conexão. As mensagens desse período chegam quando eu retomar?** Não. O que chega durante a pausa é descartado, e não há recuperação depois.

@@ -48,13 +48,15 @@
 
 ## Aba Aparência
 
-🔘 **Foto, nome e frase do topo:** nas palavras da tela, *a foto, o nome e a frase que aparecem no topo do WebChat*.
+🔘 **Foto e nome do atendimento:** nas palavras da tela, *a foto, o nome e a frase que aparecem no topo do WebChat*.
 
 ◽ **Enviar foto:** JPG, PNG ou WEBP. A foto é recortada em quadrado e salva na hora.
 
 ◽ **Nome no topo:** em branco, usa o nome da empresa.
 
 ◽ **Frase abaixo do nome:** em branco, mostra "online" ou o nome do cliente.
+
+🔘 **Cor inicial do cabeçalho:** nas palavras da tela, *o cabeçalho do chat é um degradê desta cor até a cor secundária*. Sem cor escolhida, vale a **Cor Primária**. A cor muda só o cabeçalho: o botão que abre o chat, o **Iniciar Conversa** e o botão de enviar seguem no degradê da **Cor Primária** para a **Cor Secundária**.
 
 🔘 **Cor Primária** e **Cor Secundária:** as cores do chat, para combinar com o site.
 

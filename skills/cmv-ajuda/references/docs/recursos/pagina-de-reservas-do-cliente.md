@@ -32,7 +32,7 @@ Ideal para:
 
 ➡️ **Horário** — só os horários livres do dia escolhido. Na turma, cada horário mostra quantas vagas sobram.
 
-➡️ **Seus dados** — **Seu nome**, **WhatsApp ou telefone**, **E-mail (opcional)** e **Alguma observação? (opcional)**.
+➡️ **Seus dados** — **Seu nome**, **WhatsApp ou telefone**, **E-mail (opcional)** e **Alguma observação? (opcional)**. O número com DDD é reconhecido com ou sem o 9 e o 55, e o cliente que já é contato da empresa não vira um contato repetido.
 
 ➡️ **Reservar** — o último passo.
 
@@ -93,6 +93,8 @@ Cada visita à página de reservas conta no Pixel como *PageView* e no Google An
 > **Dá para mandar ao cliente uma página de reservas só de um profissional?** Dá. No menu **Reservas**, aba **Recursos**, clique em **Copiar o link só deste (só a agenda dele)** na linha do profissional. Quem abre esse link vê e marca só a agenda dele.
 >
 > **O cliente perdeu o código da reserva.** A equipe encontra a reserva na **Agenda de reservas**: o detalhe mostra o **Código da reserva**.
+>
+> **O cliente tem um pacote e reservou pela página. O crédito do pacote é usado?** Não sozinho: a reserva da página entra com o preço da oferta. Para usar o crédito, a equipe abre a reserva na **Agenda de reservas**, clica em **Editar**, escolhe o pacote em **Usar um pacote do cliente** e salva.
 >
 > **O cliente não fala português. Como mando a página de reservas em outro idioma?** Acrescente o idioma ao fim do link antes de mandar: `?lang=en` para inglês ou `?lang=es` para espanhol. Vale também para o link da **Minha reserva**.
 >

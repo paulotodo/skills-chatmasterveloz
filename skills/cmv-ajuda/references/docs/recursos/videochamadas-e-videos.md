@@ -26,7 +26,7 @@ Ideal para:
 >
 > ➡️ Para uma videochamada, clique em **NOVA VIDEOCHAMADA**, preencha o **Nome** e clique em **ABRIR A SALA**.
 >
-> ➡️ Mande o link da sala a quem você quiser e, quando a pessoa pedir para entrar, clique em **ACEITAR**.
+> ➡️ Copie o link da sala em **COPIAR O LINK DA SALA**, mande a quem você quiser e, quando a pessoa pedir para entrar, clique em **ACEITAR**.
 >
 > ➡️ Para gravar um vídeo, clique em **GRAVAR UM VÍDEO**, preencha o **Nome** e clique em **COMEÇAR A GRAVAR**.
 >
@@ -48,21 +48,27 @@ Sem nenhum vídeo, a lista **Meus vídeos** avisa: *"Nenhum vídeo ainda. Use "G
 
 🔘 **NOVA VIDEOCHAMADA:** abre a janela **Nova videochamada**. Nas palavras da tela: *"Dê um nome e mande o link a quem você quiser: cada pessoa digita o nome e pede para entrar."* Preencha o **Nome** e clique em **ABRIR A SALA**: você entra na chamada, e a sala aparece em **Salas abertas**.
 
-🔘 **O link da sala:** copie pelo ícone **Copiar o link**, na linha da sala em **Salas abertas**, e mande a quem você quiser, pelo caminho que preferir. A videochamada não tem contato nem Conexão: o link não é enviado por nenhuma conversa.
+🔘 **O link da sala:** copie pelo botão **COPIAR O LINK DA SALA**, dentro da janela da chamada, ou pelo ícone **Copiar o link**, na linha da sala em **Salas abertas**, e mande a quem você quiser, pelo caminho que preferir. O **COPIAR O LINK DA SALA** mostra o aviso *"Link copiado"*. A videochamada não tem contato nem Conexão: o link não é enviado por nenhuma conversa.
 
 🔘 **Quem recebe o link:** abre a página **Videochamada** no navegador, digita o nome em **Seu nome** e clica em **ENTRAR COM VÍDEO** ou **ENTRAR SÓ COM ÁUDIO**. Os dois botões só ficam disponíveis depois do nome. Então a pessoa espera, com o aviso *"Aguardando [quem abriu a sala] liberar a sua entrada… Você entra sozinho assim que for liberado."*
 
+🔘 **A autorização da gravação:** quando a empresa pede a autorização do cliente antes de gravar, no menu **Configurações  ›  Opções  ›  Chamadas**, a página do convidado também mostra o texto da autorização, como *"Esta chamada pode ser gravada. Você autoriza a gravação da sua imagem e da sua voz?"*, e as opções **Autorizo a gravação** e **Não autorizo**. **ENTRAR COM VÍDEO** e **ENTRAR SÓ COM ÁUDIO** só ficam disponíveis depois da resposta. Na videochamada sem atendimento, a pergunta aparece mesmo com a gravação das videochamadas em **Não gravar**. O texto vem no idioma do navegador do convidado, ou é o que a empresa escreveu em **Texto da autorização (opcional)**.
+
+🔘 **Quando o convidado não autoriza:** com **Seguir a chamada sem gravar**, ele lê *"Tudo bem: a chamada segue sem gravação."* e entra. Quem abriu a sala recebe *"[nome] não autorizou a gravação. Esta chamada segue sem gravar."*, a janela da chamada mostra o selo **Cliente não autorizou a gravação** e o botão **Gravar a chamada** fica bloqueado até o fim da chamada, mesmo que outro convidado autorize depois. Com **O cliente não entra na chamada**, ele lê *"Para entrar nesta chamada é preciso autorizar a gravação."* e só entra se trocar a resposta para **Autorizo a gravação**.
+
 🔘 **ACEITAR ou RECUSAR:** quando alguém pede para entrar, quem abriu a sala recebe o aviso *"[nome] pediu para entrar na chamada"*, e a janela da chamada mostra *"[nome] quer entrar"*, com **ACEITAR** e **RECUSAR**. Aceita, a pessoa entra sozinha na chamada.
 
-🔘 **O convidado na chamada:** tem os botões de microfone, câmera, supressão de ruído, compartilhar a tela, efeitos, escolha de câmera, microfone e alto-falante, tela cheia e sair. Ao sair, ele lê *"Você saiu da videochamada. Pode fechar esta página."*
+🔘 **O convidado na chamada:** tem os botões de microfone, câmera, supressão de ruído, compartilhar a tela, efeitos, escolha de câmera, microfone e alto-falante, tela cheia, chat e sair. Ao sair, ele lê *"Você saiu da videochamada. Pode fechar esta página."*
+
+🔘 **Chat da chamada:** o botão **Abrir o chat**, na barra da chamada, abre a conversa por escrito entre quem está na sala, com o mesmo botão na página do convidado. Na janela da chamada, o painel do chat abre embaixo do vídeo no tamanho padrão e ao lado do vídeo na janela ampliada e na maximizada, sem cobrir os botões da chamada. Com o chat aberto, o pedido de entrada continua à vista, com **ACEITAR** e **RECUSAR**. Cada mensagem tem até 1.000 caracteres e leva só texto, e o link que começa com `https://` fica clicável. Com o chat fechado, o botão mostra quantas mensagens chegaram.
 
 ### Convidar mais pessoas para a videochamada
 
-Na janela da chamada, o botão **CONVIDAR** abre **Convidar para a videochamada**:
+Na janela da chamada, ao lado do **COPIAR O LINK DA SALA**, o botão **CONVIDAR** abre **Convidar para a videochamada**:
 
-🔘 **Alguém de fora:** informe o nome da pessoa, e ela ganha um link só dela, copiado para você enviar.
+🔘 **Alguém de fora:** nas palavras da tela, *"Cada pessoa recebe um link só dela, para você copiar e enviar."* Informe o **Nome** da pessoa e clique em **CRIAR LINK**.
 
-🔘 **Criar link aberto:** um link só, para mandar a várias pessoas. Quem abre digita o próprio nome e pede para entrar.
+🔘 **CRIAR LINK ABERTO:** nas palavras da tela, *"Um link só, para mandar a quantas pessoas quiser: quem abrir digita o próprio nome e pede para entrar."*
 
 🔘 **Colegas:** escolha quem da equipe chamar e clique em **CHAMAR**.
 
@@ -71,6 +77,8 @@ Na janela da chamada, o botão **CONVIDAR** abre **Convidar para a videochamada*
 ### Gravar a videochamada
 
 Na janela da chamada, o botão **Gravar a chamada** começa a gravação, e quem abriu a sala passa a ver **Gravando** e o botão **Parar a gravação**. Quem está na chamada vê o aviso *"Esta chamada está sendo gravada"*. A gravação da videochamada vai para **Meus vídeos** de quem gravou.
+
+Se alguém de fora na chamada ainda não respondeu à pergunta da gravação, o **Gravar a chamada** pede a autorização primeiro: a tela avisa *"Pedimos a autorização de [nomes]. A gravação começa assim que autorizar."*, o topo da janela mostra *"Aguardando a autorização de [nomes]"* e o botão vira **Desistir de gravar**. Cada convidado recebe na chamada a janela **Posso gravar a chamada?**, com **NÃO AUTORIZO** e **AUTORIZO A GRAVAÇÃO**. Quando todos autorizam, a gravação começa sozinha.
 
 ## Como gravar um vídeo
 
@@ -102,6 +110,8 @@ Com a opção **IA nas gravações das chamadas** ligada, no menu **Configuraç�
 >
 > **A pessoa que eu chamei para a videochamada sem atendimento precisa ter conta na plataforma?** Não. Ela abre o link no navegador, digita o nome em **Seu nome** e pede para entrar. Quando você clica em **ACEITAR**, ela entra na chamada.
 >
+> **Dá para mandar um link por escrito ao convidado durante a videochamada sem atendimento?** Dá. Clique em **Abrir o chat**, na barra da chamada, e escreva: todos na chamada leem. O convidado tem o mesmo botão na página dele.
+>
 > **Um colega vê os vídeos que eu gravei em Meus vídeos?** Não. A lista **Meus vídeos** mostra a cada pessoa só os vídeos dela. Para mostrar um vídeo a alguém, use **Baixar** ou gere o **Link público**. O administrador encontra as gravações das salas na página **Gravações**, com a **Origem** **Sala livre**.
 >
 > **Onde vejo a transcrição e a análise do vídeo que gravei em Videochamadas e vídeos?** O **Assistir** de **Meus vídeos** mostra só o vídeo. A transcrição e a análise da IA ficam no **Assistir** da página **Gravações**, e o **Link público** pode mostrá-las a quem é de fora, com **Mostrar a transcrição** e **Mostrar o resumo da IA**.
@@ -109,9 +119,13 @@ Com a opção **IA nas gravações das chamadas** ligada, no menu **Configuraç�
 > **Como mostro a minha tela no vídeo que estou gravando em Videochamadas e vídeos?** Na janela da chamada, clique em **Compartilhar a tela** e escolha o que mostrar. A gravação já está rodando desde que a sala abriu.
 >
 > **Dá para receber os avisos das videochamadas sem atendimento num sistema meu?** Sim, pelo campo **Webhook das videochamadas sem contato**, no menu **Configurações  ›  Opções  ›  Integrações e segurança**, seção **Webhooks e integrações**, que o administrador preenche. Nas palavras da tela, ele *"Recebe a sala aberta e encerrada, a gravação concluída com o endereço do vídeo, a transcrição e o link público."*
+>
+> **O convidado da videochamada sem atendimento precisa autorizar a gravação para entrar?** Quando a empresa pede a autorização do cliente antes de gravar, ele responde antes de entrar, em **Autorizo a gravação** ou **Não autorizo**, mesmo que a sala não esteja gravando. Com **Não autorizo**, ele entra ou não conforme a opção **Se o cliente não autorizar**, no menu **Configurações  ›  Opções  ›  Chamadas**.
 
 > **[ERROS]**
 >
 > #### Erros Comuns
 >
 > **O convidado da videochamada sem atendimento ficou esperando:** a página dele mostra *"Aguardando [quem abriu a sala] liberar a sua entrada…"*. **Solução:** quem abriu a sala clica em **ACEITAR** no aviso da janela da chamada, onde aparece *"[nome] quer entrar"*.
+>
+> **Os botões ENTRAR COM VÍDEO e ENTRAR SÓ COM ÁUDIO ficam desativados para o convidado:** a página espera o nome em **Seu nome** e, quando a empresa pede a autorização da gravação, a resposta **Autorizo a gravação** ou **Não autorizo**. **Solução:** o convidado preenche o nome e responde à pergunta. Com **O cliente não entra na chamada**, só **Autorizo a gravação** libera a entrada.

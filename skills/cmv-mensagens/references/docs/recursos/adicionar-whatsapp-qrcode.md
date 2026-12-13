@@ -68,7 +68,7 @@ São os textos automáticos enviados por esta conexão e a regra da despedida. O
 
 🔘 **Mensagem de conclusão:** quando o atendimento é encerrado com mensagem de encerramento e nem o atendente nem o Setor têm uma despedida própria.
 
-🔘 **Mensagem de fora de expediente:** quando o cliente escreve fora do horário.
+🔘 **Mensagem de fora de expediente:** quando o cliente escreve com o Setor fechado e o Setor não tem a mensagem dele. Quando o Setor tem a dele, vale a do Setor. Sem esta e sem a do Setor, o Setor fechado não manda a mensagem de fora do horário e segue só a regra **Abrir Atendimentos Fora do Expediente?**, no menu **Configurações  ›  Opções  ›  Geral**: com **Não**, o atendimento é encerrado na hora, sem mensagem nenhuma; com **Sim**, fica em **Aguardando** no Setor.
 
 🔘 **Mensagem de avaliação:** o convite para o cliente avaliar o atendimento.
 
@@ -76,7 +76,7 @@ São os textos automáticos enviados por esta conexão e a regra da despedida. O
 
 ⚠️ A saudação da Conexão e a saudação do Setor **somam**: se as duas estiverem preenchidas, o cliente recebe as duas. Preencha uma ou outra, conforme onde a conversa entra.
 
-⚠️ A mensagem de fora de expediente só dispara se o expediente estiver configurado. Escrever o texto aqui não liga o controle de horário sozinho.
+⚠️ A mensagem de fora de expediente só dispara com o horário por Setor ligado, no menu **Configurações  ›  Opções  ›  Geral**, **Gerenciamento de Expediente** em **Gerenciamento Por Setor**. Escrever o texto aqui não liga o controle de horário sozinho, e a conexão não tem horário próprio: vale o horário de cada Setor.
 
 ### ⚡ Setores & Tempos
 

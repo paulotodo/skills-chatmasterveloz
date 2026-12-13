@@ -48,16 +48,19 @@ Ideal para:
 
 🔘 **Limite:** até 120 chamadas por minuto por token. Passou disso, a resposta é HTTP 429: espere o minuto virar e tente de novo.
 
-## Os erros do MCP                                         
+## Os erros do MCP                                              
 
 | HTTP | Código | Quando acontece |
 |---|---|---|
 | 401 | -32001 | Sem token, ou token inválido, revogado ou de usuário desativado. O cabeçalho `WWW-Authenticate` aponta a descoberta do login (OAuth). |
 | 403 | -32002 | O MCP não está no plano da empresa. |
 | 429 | -32003 | Chamadas demais no minuto, para o mesmo token. |
+| 400 | -32700 | O corpo não é um JSON válido (*Parse error*): o pedido nem chegou à ferramenta. |
 | 200 | -32601 | Método que o servidor não atende. |
-| 200 | -32602 | Ferramenta ou atalho que não existe para o acesso, ou argumento obrigatório faltando. |
-| 200 | `isError: true` | A ferramenta respondeu com erro e o motivo no texto: o agente lê, corrige e tenta de novo. |
+| 200 | -32602 | Ferramenta ou atalho que não existe para o acesso, ou argumento que falta num atalho (`prompts/get`). |
+| 200 | `isError: true` | A ferramenta respondeu com erro e o motivo no texto, inclusive o argumento obrigatório que falta e o valor fora do que ela aceita (*"Pedido inválido — …"*): o agente lê, corrige e tenta de novo. |
+
+O **Pedido inválido** diz o campo e o que vale, como *"Pedido inválido — filtros.status: open, pending, closed ou ativos."* ou *"Pedido inválido — limite: no máximo 500."* Valor fora da lista, campo desconhecido, número acima do máximo, data que não existe (como `2026-02-30`) e `arguments` enviado como texto em vez de objeto são recusados assim.
 
 ## Exemplos de chamada ao MCP
 
@@ -124,6 +127,8 @@ Troque `SEU_TOKEN` pelo token gerado para o usuário. O endereço é o **Endere�
 >
 > **Preciso abrir uma sessão antes de chamar o MCP?** Não. O servidor não guarda sessão: cada chamada traz o token no cabeçalho `Authorization` e se resolve sozinha.
 >
-> **O meu sistema recebeu o erro -32602 do MCP. O que é?** A ferramenta ou o atalho pedido não existe para esse acesso, ou falta um argumento obrigatório. Confira com `tools/list` as ferramentas que o token tem.
+> **O meu sistema recebeu o erro -32602 do MCP. O que é?** A ferramenta ou o atalho pedido não existe para esse acesso, ou falta um argumento num atalho (`prompts/get`). Confira com `tools/list` as ferramentas que o token tem. O argumento que falta numa ferramenta não volta como -32602: volta na resposta com `isError: true` e o texto *"Pedido inválido — …"*.
+>
+> **O MCP respondeu HTTP 400 com o código -32700. O que houve?** O corpo enviado não é um JSON válido, como um JSON cortado no meio: o servidor responde *Parse error* e o pedido nem chega à ferramenta. Confira o corpo antes de enviar de novo.
 >
 > **O n8n consegue usar o MCP?** Sim, pelo token: o manual técnico do **Guia do MCP** é para ligar um agente próprio, o n8n ou outro sistema direto no servidor.

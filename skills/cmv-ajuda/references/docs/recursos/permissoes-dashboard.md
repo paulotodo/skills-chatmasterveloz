@@ -52,7 +52,7 @@ Com a restrição ligada, contam só os atendimentos dos Setores do supervisor:
 
 ➡️ Os indicadores de **Estatísticas e Informações** e a **Linha do Tempo de Tickets**.
 
-➡️ Em **Equipe & Canais**, os alertas **SLA Próximo do Vencimento** e **Tickets Sem Atendente**, os **Resolvidos** do **Ranking de Agentes** e os atendimentos de cada canal.
+➡️ Em **Equipe & Canais**, os alertas **SLA Próximo do Vencimento** e **Tickets Sem Atendente**, os números do **Ranking de Agentes**, o **Desempenho por Setor** (só as linhas dos Setores dele, sem a linha **Sem Setor**) e os atendimentos de cada canal.
 
 ➡️ Em **Relatórios Detalhados**, o **Relatório por Período** e o **Relatório por Operador** — o de qualquer pessoa conta só o que ela atendeu nesses Setores.
 
@@ -107,6 +107,8 @@ Sem escolha, em **Padrão (Chats)**, o login abre os Chats para todos os perfis.
 > **O supervisor com a restrição de setores vê só os contatos dos Setores dele no Dashboard?** Não. O **Total de Contatos** e os **Novos Contatos** contam os contatos da empresa inteira; o que se restringe aos Setores dele são os atendimentos e as pessoas.
 >
 > **O supervisor com a restrição de setores vê toda a equipe em Selecionar Operador?** Não. A lista **Selecionar Operador** e o **Ranking de Agentes** trazem só as pessoas dos Setores dele, e o **Relatório por Operador** de cada uma conta só o que ela atendeu nesses Setores.
+>
+> **O supervisor com a restrição de setores vê todos os Setores no Desempenho por Setor do Dashboard?** Não. O quadro **Desempenho por Setor**, em **Equipe & Canais**, mostra só as linhas dos Setores dele, sem a linha **Sem Setor**.
 >
 > **A restrição de setores vale também no Dashboard (legado)?** Vale: com **Restringir acesso apenas aos setores específicos** em **SIM**, o **Dashboard (legado)** do supervisor mostra só os atendimentos e as pessoas dos Setores dele. O card **Contatos** segue com a empresa inteira.
 >

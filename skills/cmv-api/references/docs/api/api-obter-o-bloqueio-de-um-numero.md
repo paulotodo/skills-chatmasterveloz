@@ -38,11 +38,13 @@ Bearer {seutokenaqui}
 
 ◽ O número vai no próprio endereço, com DDD: com ou sem o 55 e com ou sem o nono dígito.
 
-◽ A resposta traz `bloqueado`, que é `true` só quando o bloqueio vale agora, e `bloqueio`.
+◽ A resposta traz `bloqueado`, que é `true` só quando o bloqueio vale agora, seja qual for o tipo, e `bloqueio`.
 
-◽ Em `bloqueio` vem o registro do número, também quando ele está vencido ou desbloqueado: o `id` do bloqueio, o `numero` (só os dígitos, com o código do país), `nome`, `motivo`, `observacoes`, `validoAte`, a `situacao` — `bloqueado` (vale agora), `vencido` ou `desbloqueado` —, as `tentativas` de contato e as `mensagens` ignoradas, a última tentativa em `ultimoContatoEm`, e quando e por quem o número entrou na lista (`criadoEm`, `criadoPorId`) e foi desbloqueado (`desbloqueadoEm`, `desbloqueadoPorId`). Número que nunca entrou na lista vem com `null`.
+◽ Em `bloqueio` vem o registro do número, também quando ele está vencido ou desbloqueado: o `id` do bloqueio, o `numero` (só os dígitos, com o código do país), `nome`, `motivo`, o `tipo`, os `itens`, `observacoes`, `validoAte`, a `situacao` — `bloqueado` (vale agora), `vencido` ou `desbloqueado` —, as `tentativas` de contato e as `mensagens` ignoradas, a última tentativa em `ultimoContatoEm`, e quando e por quem o número entrou na lista (`criadoEm`, `criadoPorId`) e foi desbloqueado (`desbloqueadoEm`, `desbloqueadoPorId`). Número que nunca entrou na lista vem com `null`.
 
-◽ Serve para conferir antes de enviar: nada é enviado a um número bloqueado.
+◽ O `tipo` diz o que está barrado: `total` (o número não fala com a empresa e nada é enviado a ele), `disparos` (a pessoa continua sendo atendida, mas não recebe nenhum envio automático) ou `personalizado` (ela continua sendo atendida e só não recebe o que está em `itens`: `campanhas`, `remarketing`, `agendadas` ou `automacoes`).
+
+◽ Para decidir um envio, olhe o `tipo` e os `itens`, e não só o `bloqueado`: no `disparos` e no `personalizado`, a pessoa continua sendo atendida.
 
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.
 

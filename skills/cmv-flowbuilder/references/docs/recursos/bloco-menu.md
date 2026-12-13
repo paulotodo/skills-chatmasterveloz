@@ -6,6 +6,8 @@
 
 ---
 
+[Vídeo Voomly — id G0ATSxICAwQHbBMkokJGWrM8CkCtchyn8ldTMrhKWew_SG8qy, tipo v]  
+
 🧩 O bloco **Menu** oferece opções ao cliente e leva o fluxo pelo caminho que ele escolher. É a principal forma de guiar a conversa: *Vendas*, *Suporte*, *Financeiro*, e cada escolha segue para um lado.
 
 O mesmo bloco envia as opções de três jeitos: em texto numerado, em lista ou em botões. O fluxo espera a resposta do cliente antes de seguir.
@@ -29,10 +31,6 @@ Ideal para:
 > ➡️ Escolha o **Tipo de Menu**, escreva a mensagem, crie as opções e clique em **Adicionar**.
 >
 > ➡️ Ligue cada saída do bloco ao próximo passo.
-
-## Vídeo Tutorial
-
-[Vídeo Voomly — id G0ATSxICAwQHbBMkokJGWrM8CkCtchyn8ldTMrhKWew_SG8qy, tipo v]  
 
 ## Os três tipos de menu
 
@@ -86,6 +84,8 @@ Para todos os tipos:
 
 🔘 **Adicionar Opção:** cria uma opção do menu, com o **Título** e, na lista, a **Descrição** opcional, de até 72 caracteres.
 
+🔘 **Guardar a opção escolhida na variável (opcional):** um nome, como `var_plano`, que guarda o número da opção que o cliente escolher, para os blocos seguintes usarem como `%var_plano%`. É um campo só para o bloco inteiro, e o caminho do fluxo não muda: cada opção continua seguindo pela sua saída.
+
 🔘 **Caminho alternativo (ELSE):** marcado, cria uma saída a mais para a resposta que não corresponde a nenhuma opção.
 
 🔘 **Sem resposta: seguir pela saída depois de (minutos):** com minutos preenchidos, o bloco ganha a saída **Sem resposta**, para quem não responder nesse tempo. Vazio ou 0 desliga.
@@ -95,6 +95,8 @@ Para todos os tipos:
 ⚠️ No **Menu em Botões**, a janela para na 3ª opção: o **Adicionar Opção** desliga, e aparece *"O Menu em Botões vai até 3 opções. Para mais, use o Menu em Lista."* Um bloco que já tenha mais de 3 opções, vindo de um fluxo importado ou antigo, mostra o aviso em vermelho. Esse menu não chega ao cliente: a conversa ganha a nota interna *Máximo de 3 botões permitido* e o fluxo fica parado no bloco, até o prazo do **Sem resposta**, se houver.
 
 ⚠️ O **Rodapé da Lista** pode não aparecer para o cliente, conforme o canal. Não coloque nele uma informação de que a pessoa precise para escolher.
+
+⚠️ O nome em **Guardar a opção escolhida na variável** aceita só letras, números, `_`, `-` e `.`, sem espaço, até 60 caracteres, como a própria janela avisa. Use `_` para separar palavras, como `opcao_escolhida`, e confira, antes de salvar, que a janela mostra *Use %opcao_escolhida% nos próximos blocos*.
 
 ## Dados e variáveis no texto do menu
 
@@ -120,7 +122,13 @@ No desenho, o bloco mostra a mensagem e as opções numeradas, como *[1] Vendas*
 
 ## Como usar a escolha do cliente depois do Menu
 
-Para guardar a escolha, ponha um bloco **Variável** logo depois do **Menu**: ela guarda a opção que o cliente escolheu. Uma **Condição** logo depois do **Menu** compara a opção escolhida.
+O jeito mais direto de guardar a escolha é o campo **Guardar a opção escolhida na variável (opcional)** do próprio **Menu**. Com o nome `var_plano`, por exemplo, quem escolhe a 2ª opção deixa guardado `2`, e os blocos seguintes usam o valor como `%var_plano%`.
+
+Fica guardado o **número da opção**, nunca o texto dela, mesmo quando o cliente toca no botão e a conversa mostra o nome da opção. Para escolher o caminho por essa escolha mais adiante no fluxo, use uma **Condição** do tipo **Variável** comparando com o número, como `var_plano` **Igual a** `2`.
+
+Escreva a variável do **Menu** entre porcentagens, como `%var_plano%`. Entre chaves, como `{{var_plano}}`, o lugar da variável fica em branco na mensagem.
+
+Um bloco **Variável** logo depois do **Menu** também guarda a opção que o cliente escolheu, e uma **Condição** logo depois do **Menu** compara a opção escolhida.
 
 > **[DUVIDAS]**
 >
@@ -134,7 +142,9 @@ Para guardar a escolha, ponha um bloco **Variável** logo depois do **Menu**: el
 >
 > **Posso usar o nome do cliente no bloco Menu?** Pode, com `{{firstName}}`: na mensagem, no cabeçalho, no rodapé, no botão da lista e nas opções do **Menu em Lista**. As variáveis do fluxo, como `%nome%`, também funcionam nas opções.
 >
-> **Como guardo a opção que o cliente escolheu no Menu?** Com um bloco **Variável** logo depois do **Menu**. Ela guarda a opção que o cliente escolheu, para usar adiante no fluxo.
+> **Como guardo a opção que o cliente escolheu no Menu?** Pelo campo **Guardar a opção escolhida na variável (opcional)** do próprio **Menu**: escreva um nome, como `var_plano`, e o número da opção escolhida fica guardado nele, para usar adiante no fluxo como `%var_plano%`. Um bloco **Variável** logo depois do **Menu** também guarda a opção.
+>
+> **A variável do Menu guarda o texto da opção ou o número?** O número. Com as opções *Plano Ouro* e *Plano Prata*, quem escolhe *Plano Prata* deixa guardado `2`, mesmo tocando no botão com o nome. Na **Condição** do tipo **Variável**, compare com o número.
 >
 > **O cliente respondeu a um menu antigo, depois que o fluxo já tinha seguido. O que vale?** A resposta vale para o bloco em que o fluxo está agora. Se o fluxo já seguiu pelo **Sem resposta** e voltou ao menu principal, por exemplo, é o menu principal que recebe a resposta. No **WebChat**, só a última mensagem com opções aceita o toque: as opções das mensagens anteriores ficam desativadas no chat do site, e o toque numa delas é recusado.
 >

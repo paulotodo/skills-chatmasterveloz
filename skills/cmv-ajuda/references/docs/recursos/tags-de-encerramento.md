@@ -44,7 +44,7 @@ Com o tipo **Encerramento**, o formulário mostra a seção **Venda**:
 
 🔘 **Valor obrigatório:** não deixa encerrar com R$ 0,00. Só pode ser marcado junto com a opção anterior.
 
-🔘 **Contar como venda no ranking:** soma o valor no Ranking de Vendas, na opção **Encerramento de atendimentos**, e no total da pesquisa de atendimentos.
+🔘 **Contar como venda no ranking:** soma o valor no total da pesquisa de atendimentos. Quando o Ranking de Vendas e o Relatório de vendas fazem parte do seu plano, a venda entra também neles: no Ranking de Vendas, no total de todos os funis e na opção **Encerramento de atendimentos**; no Relatório de vendas, com o selo **Sem oportunidade vinculada** quando o atendimento não tem oportunidade no funil.
 
 🔘 **Registrar como venda perdida:** nas palavras da tela, *"O encerramento com esta tag registra que a venda não aconteceu e pede o motivo da perda. Não soma no ranking de vendas."* Serve para a tag de quem não fechou negócio, como *Preço alto* ou *Comprou do concorrente*.
 

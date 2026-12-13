@@ -30,6 +30,8 @@ O **Mover Após** vale para quem ainda está com o robô: o cliente que recebeu 
 
 Ao ser levado, o cliente recebe a **Mensagem de Encaminhamento**, do menu **Configurações  ›  Opções  ›  Automação**, seção **Mensagens automáticas**. Ela aceita as variáveis das Respostas Rápidas, como `{{name}}`, o nome do cliente.
 
+Quando o Setor de destino tem o **Notificar Operador no WhatsApp** ligado, a equipe dele recebe o aviso no WhatsApp assim que o **Mover Após** leva o cliente para lá, como ensina o passo **Saiba na Hora que Chegou Cliente**.
+
 ⚠️ Ao ligar o **Mover Após**, os clientes que já estavam parados no robô há mais tempo que o **Após** são levados logo em seguida, e cada um recebe a **Mensagem de Encaminhamento**.
 
 ## Escolha bem o destino

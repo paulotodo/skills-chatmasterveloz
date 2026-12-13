@@ -10,6 +10,8 @@
 
 A página mostra o nome da loja, se ela está aberta, o tempo de preparo, as categorias e os produtos com o preço — o **Preço Delivery**, no produto que tem um no cadastro. O cliente pode pedir pela própria página, com o celular confirmado por um código no WhatsApp, ou mandar o pedido pelo WhatsApp da loja — a empresa escolhe.
 
+O produto vendido por quilo, litro ou metro aparece com o preço da medida, como *"R$ 80,00 / kg"*, e o cliente escolhe uma porção pronta ou digita quanto quer. O produto em pack aparece com o preço de cada unidade, como *"R$ 3,00 / unidade"*, e a sacola cobra o pack inteiro. As regras ficam no cadastro de cada produto, no menu **PDV  ›  Produtos**.
+
 Ideal para:
 
 ☑️ **Pedido sem atendente:** o pedido chega confirmado no PDV sem passar por ninguém da equipe.
@@ -27,6 +29,8 @@ Ideal para:
 > ➡️ Ligue o interruptor até ele mostrar **Loja no ar** e clique em **Salvar**.
 >
 > ➡️ Clique em **Abrir a loja** para ver a página e copiar o link.
+>
+> ➡️ Para interromper os pedidos da página na hora, numa pausa fora do planejado, use **Fechar a loja agora**, no bloco **Horários**, ou o botão **FECHAR A LOJA**, no menu **PDV  ›  Pedidos** e no **Painel de pedidos**.
 
 ## Os dados da loja
 
@@ -61,6 +65,34 @@ Os interruptores da tela trocam o próprio texto quando mudam, e o texto diz com
 🔘 **Reserva só pelo salão (painel)** × **O cliente pode reservar pelo cardápio:** no bloco **Reserva de mesa**, que decide se o cliente reserva mesa pela página da loja.
 
 ⚠️ Leia o texto do interruptor antes de salvar: *Loja fora do ar* com o interruptor desligado quer dizer que a loja está fora do ar. Para publicar, o texto tem de mostrar **Loja no ar**.
+
+## O horário que passa da meia-noite
+
+A loja que fecha de madrugada cadastra o turno numa linha só, com o **Horário Final** menor que o **Horário Inicial**: para abrir na sexta às 18:00 e fechar às 02:00, a sexta fica das 18:00 às 02:00, e a loja continua aberta até as 02:00 do sábado. Em **Informações**, o cliente vê o horário como foi cadastrado, como *"Sexta 18:00 às 02:00"*.
+
+## A loja aberta o dia inteiro
+
+O dia com o **Horário Inicial** igual ao **Horário Final**, como das 10:00 às 10:00, é recusado ao salvar, e nada é gravado. A tela avisa, com o nome do dia: *"Segunda-feira: o início é igual ao fim, e isso fecha o dia. Para abrir o dia inteiro, use 00:00 a 23:59; para não abrir, marque o dia como fechado."* O mesmo vale para a grade do **Horário da mesa**.
+
+Para a loja abrir o dia inteiro, o dia fica das 00:00 às 23:59. Para a loja não abrir naquele dia, desligue o **Aberto** do dia.
+
+## Fechar a loja agora
+
+O **Fechar a loja agora** interrompe na hora os pedidos feitos pela página da loja, numa pausa fora do planejado, como a cozinha lotada. Ele fica no bloco **Horários**, e a tela explica: *"Fora do horário: a loja deixa de receber pedidos na hora, até você reabrir ou pelo tempo escolhido. Os horários da semana continuam como estão."*
+
+O mesmo fechamento fica no botão **FECHAR A LOJA**, no menu **PDV  ›  Pedidos** e no **Painel de pedidos**. Ele abre a janela **Fechar ou reabrir a loja**, com uma seção para cada loja da empresa e os mesmos campos, e fecha e reabre sem passar pela configuração da loja. O botão aparece para o administrador e para quem tem **Pode fechar e reabrir a loja** em **Sim**, na aba **Permissões** do cadastro, no menu **Equipe**.
+
+🔘 **Motivo (opcional):** até 120 letras. Aparece ao lado do aviso de loja fechada, nesta tela, e na página do cliente.
+
+🔘 **Por quanto tempo:** **Até eu reabrir**, **Por 30 minutos**, **Por 60 minutos**, **Por 120 minutos** ou **Por 240 minutos**.
+
+🔘 **Fechar agora:** vale no clique, sem o **Salvar** da tela. A tela avisa *"Loja fechada agora."* e passa a mostrar até quando, como *"A loja está fechada agora — até 08:45"*.
+
+🔘 **Reabrir agora:** aparece no lugar dos campos enquanto a loja está fechada e abre a loja antes do fim do tempo. Com um tempo escolhido, ela reabre sozinha no fim dele.
+
+Com a loja fechada na hora, o selo do topo da página diz até quando e por quê, como *"Fechada até 09:34 · Cozinha lotada"*. Sem tempo escolhido, o selo mostra *"Fechada · Cozinha lotada"*; sem motivo, *"Fechada até 09:35"*. Cada produto mostra o mesmo aviso, e a sacola mostra **Loja fechada** no lugar do botão de pedir. Vale para o pedido online e para o pedido da mesa, pelo QR Code. Quem já estava com a página aberta lê o mesmo aviso ao enviar o pedido.
+
+A equipe continua vendendo no **Balcão**, em **Lançar na mesa** e no pedido da conversa. Depois de reabrir, a loja volta a seguir os horários da semana: fora do horário, ela continua fechada.
 
 ## Dias fechados
 
@@ -118,6 +150,14 @@ Com o **Webhook do PDV** preenchido no menu **Configurações  ›  Opções  �
 >
 > **Como deixo o Cardápio digital fechado em um dia da semana, como todo domingo?** Com **A loja abre só nos horários abaixo**, desligue o interruptor **Aberto** do dia, clique em **Guardar horários** e em **Salvar**.
 >
+> **A cozinha lotou. Como paro os pedidos do Cardápio digital por meia hora?** No bloco **Horários**, em **Fechar a loja agora**, escolha **Por 30 minutos** e clique em **Fechar agora**. O mesmo vale pelo botão **FECHAR A LOJA**, no menu **PDV  ›  Pedidos**. A loja reabre sozinha depois desse tempo, e os horários da semana não mudam.
+>
+> **O cliente vê por que o Cardápio digital está fechado?** Vê, quando a loja foi fechada na hora com um motivo: o selo do topo da página mostra até quando e o motivo, como *"Fechada até 09:34 · Cozinha lotada"*. Sem motivo, mostra só até quando.
+>
+> **Minha loja fecha às 2 da manhã. Como cadastro o horário no Cardápio digital?** Numa linha só: no dia em que ela abre, o **Horário Inicial**, como 18:00, e o **Horário Final** 02:00. A loja fica aberta até as 02:00 do dia seguinte. Depois, clique em **Guardar horários** e em **Salvar**.
+>
+> **Como deixo o Cardápio digital aberto o dia inteiro em um dia da semana?** Com **A loja abre só nos horários abaixo**, cadastre o dia das 00:00 às 23:59, clique em **Guardar horários** e em **Salvar**. O dia com o **Horário Inicial** igual ao **Horário Final**, como das 10:00 às 10:00, é recusado ao salvar: ele fecharia o dia.
+>
 > **A mesa do Cardápio digital pode ter um horário diferente da loja?** Sim. No bloco **Horário da mesa**, ligue até o texto mostrar **A mesa tem horário próprio** e preencha a grade. Desligado, a mesa segue o horário da loja, e os **Dias fechados** valem para as duas.
 >
 > **Como deixo o cliente reservar mesa pelo Cardápio digital?** No bloco **Reserva de mesa**, ligue até o texto mostrar **O cliente pode reservar pelo cardápio** e clique em **Salvar**. A página da loja ganha o botão **Reservar mesa**, e a reserva do cliente entra na aba **Reservas**, no menu **PDV  ›  Mesas e Comandas**.
@@ -126,4 +166,4 @@ Com o **Webhook do PDV** preenchido no menu **Configurações  ›  Opções  �
 >
 > **Como meço as visitas do Cardápio digital no Pixel da Meta ou no Google Analytics?** No menu **Configurações  ›  Opções  ›  Integrações e segurança**, preencha o **ID do pixel**, na seção **Pixel da Meta**, e clique em **Salvar pixel**, ou o **ID de métricas**, na seção **Google Analytics nas páginas externas**, e clique em **Salvar Google Analytics**, com o **Cardápio digital** marcado na lista de páginas.
 >
-> **Quem monta o Cardápio digital?** O administrador da empresa. Para os outros perfis, a tela avisa *"Só o administrador da empresa edita a loja."*
+> **Quem monta o Cardápio digital e quem pode fechar a loja na hora?** Montar o Cardápio digital é do administrador da empresa: para os outros perfis, a tela avisa *"Só o administrador da empresa edita a loja."* Fechar e reabrir na hora, pelo **FECHAR A LOJA**, é do administrador e de quem tem **Pode fechar e reabrir a loja** em **Sim**, na aba **Permissões** do cadastro, no menu **Equipe**.

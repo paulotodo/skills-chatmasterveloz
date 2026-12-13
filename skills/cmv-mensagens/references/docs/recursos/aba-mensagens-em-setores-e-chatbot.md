@@ -36,6 +36,10 @@ Para usar o nome do cliente, escreva `{{name}}` no ponto do texto em que o nome 
 
 🔘 **Mensagem de fora de expediente:** o texto que o cliente recebe quando escreve com o Setor fechado. O campo só aparece nesta aba quando a empresa usa o expediente por Setor — no menu **Configurações  ›  Opções  ›  Geral**, **Gerenciamento de Expediente** em **Gerenciamento Por Setor**. O horário de cada Setor fica na aba **Horários**.
 
+Com a **Mensagem de fora de expediente** do Setor em branco, o cliente recebe a mensagem de fora do expediente da Conexão por onde escreveu, na aba **Mensagens** da Conexão. Quando as duas estão escritas, vale a do Setor. Nas palavras da tela, logo abaixo do campo: *"Vazia, vale a Mensagem de fora do expediente da conexão. Sem nenhuma das duas, o Setor fechado segue a regra "Abrir Atendimentos Fora do Expediente?" sem mandar mensagem."*
+
+Sem a **Mensagem de fora de expediente** do Setor e sem a da Conexão, o cliente que escreve com o Setor fechado não recebe a mensagem de fora do horário nem a da posição na fila. O atendimento segue só a regra **Abrir Atendimentos Fora do Expediente?**, no menu **Configurações  ›  Opções  ›  Geral**: com **Não**, é encerrado na hora, sem entrar no Setor e sem mensagem nenhuma; com **Sim**, fica em **Aguardando** no Setor.
+
 🔘 **Palavras-Chave e Gatilhos:** palavras ligadas ao assunto deste Setor, separadas por vírgula, como `boleto,fatura`. Quando a Conexão tem o menu de Setores e o cliente escreve uma delas — já na primeira mensagem ou no lugar de escolher uma opção do menu —, a conversa vai direto para este Setor e o cliente recebe a **Mensagem de saudação** dele. Basta a palavra aparecer no meio da frase, sem diferença de maiúsculas, minúsculas e acento.
 
 Quando a Conexão do Instagram encaminha comentários de publicações para o Setor, é a mesma lista que decide se o fluxo do Setor responde ao comentário: basta a palavra aparecer no meio da frase, sem diferença entre maiúsculas e minúsculas. Comentário sem nenhuma das palavras não recebe resposta.
@@ -62,6 +66,8 @@ Quando a Conexão do Instagram encaminha comentários de publicações para o Se
 >
 > **Onde fica a Mensagem de fora de expediente?** Nesta aba **Mensagens**. O campo só aparece quando a empresa usa o expediente por Setor: no menu **Configurações  ›  Opções  ›  Geral**, **Gerenciamento de Expediente** em **Gerenciamento Por Setor**. Os horários ficam na aba **Horários** do Setor.
 >
+> **Deixei a Mensagem de fora de expediente do Setor em branco. O cliente recebe alguma mensagem com o Setor fechado?** Recebe a mensagem de fora do expediente da Conexão por onde escreveu, na aba **Mensagens** da Conexão. Quando o Setor tem a dele, vale a do Setor. Com as duas em branco, não recebe a mensagem de fora do horário, e o atendimento segue a regra **Abrir Atendimentos Fora do Expediente?**: com **Não**, é encerrado na hora, sem mensagem nenhuma; com **Sim**, fica em **Aguardando** no Setor.
+>
 > **Onde as Palavras-Chave e Gatilhos fazem efeito?** Em dois lugares. Na Conexão com o menu de Setores: o cliente que escreve uma das palavras, na primeira mensagem ou no lugar de escolher uma opção, vai direto para este Setor e recebe a saudação dele. E nos comentários de publicações do Instagram encaminhados para este Setor: o fluxo do Setor responde ao comentário que tem uma das palavras e ignora o que não tem.
 >
 > **O cliente precisa escrever a Palavra-Chave do Setor igualzinho ao cadastro?** Não. A palavra vale no meio da frase, com ou sem acento e com qualquer mistura de maiúsculas e minúsculas: com `boleto` na lista, *Quero a segunda via do BOLETO* leva o cliente ao Setor.
@@ -77,5 +83,7 @@ Quando a Conexão do Instagram encaminha comentários de publicações para o Se
 > **Setor sem saudação:** o cliente escolhe o Setor no menu, a conversa entra na lista de aguardando e ele não recebe nada. Do lado dele, parece que a mensagem se perdeu. **Solução:** escreva uma saudação curta em todo Setor que recebe cliente direto.
 >
 > **Saudação que promete o que o Setor não cumpre:** dizer *"responderemos em instantes"* num Setor que só tem atendente à tarde cria frustração. **Solução:** se o Setor tem horário, diga o horário na saudação e escreva a **Mensagem de fora de expediente**.
+>
+> **Setor fechado sem nenhuma mensagem de fora do expediente:** o cliente escreve fora do horário e não fica sabendo que o Setor está fechado. Com **Abrir Atendimentos Fora do Expediente?** em **Não**, o atendimento ainda é encerrado na hora, sem mensagem nenhuma, e para o cliente a empresa simplesmente não respondeu. **Solução:** escreva a **Mensagem de fora de expediente** nesta aba ou a mensagem de fora do expediente da Conexão.
 >
 > **Saudação longa demais:** três parágrafos de boas-vindas fazem o cliente rolar a tela antes de conseguir escrever. **Solução:** duas ou três linhas bastam.

@@ -16,7 +16,7 @@
 >
 > ➡️ No menu **Setores & Chatbot  ›  editar o Setor**, ajuste a aba **Horários**.
 >
-> ➡️ Na aba **Mensagens** do mesmo Setor, escreva a **Mensagem de fora de expediente** e clique em **SALVAR**.
+> ➡️ Na aba **Mensagens** do mesmo Setor, escreva a **Mensagem de fora de expediente** — ou deixe em branco para valer a da Conexão — e clique em **SALVAR**.
 >
 > ➡️ De volta ao menu **Configurações  ›  Opções  ›  Geral**, escolha o que acontece com a conversa em **Abrir Atendimentos Fora do Expediente?**.
 
@@ -40,7 +40,9 @@ Acesse o menu **Setores & Chatbot  ›  editar o Setor**
 
 A mensagem aceita as variáveis das Respostas Rápidas: `{{name}}` vira o nome do cliente.
 
-⚠️ Escreva a **Mensagem de fora de expediente** em todo Setor que tem horário: é ela que o cliente recebe com o Setor fechado.
+Com a **Mensagem de fora de expediente** do Setor em branco, o cliente recebe a mensagem de fora do expediente da Conexão por onde escreveu, no menu **Conexões  ›  editar a Conexão  ›  aba Mensagens**. A da Conexão serve a todos os Setores que chegam por ela; a do Setor, quando ele tem um horário ou um recado próprio.
+
+⚠️ Deixe escrita ao menos uma das duas, a do Setor ou a da Conexão: é ela que o cliente recebe com o Setor fechado. Sem nenhuma das duas, o cliente não fica sabendo que o Setor está fechado: o atendimento segue só a escolha de **Abrir Atendimentos Fora do Expediente?**, logo abaixo, e com **Não** é encerrado na hora, sem mensagem nenhuma.
 
 ## Escolha o que acontece com a conversa
 

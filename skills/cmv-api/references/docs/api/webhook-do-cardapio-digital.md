@@ -28,11 +28,12 @@ O endereço precisa começar com http:// ou https://, sem espaços, e não pode 
 
 ## O campo que separa um aviso do outro
 
-Tudo chega no mesmo endereço, e é o **`acao`** que diz o que aconteceu no Cardápio digital:                                                                  
+Tudo chega no mesmo endereço, e é o **`acao`** que diz o que aconteceu no Cardápio digital:                                                                      
 
 | `acao` | O que aconteceu |
 |---|---|
 | `cardapio-alterado` | a loja do Cardápio digital foi salva, a cada **Salvar**, mesmo quando nada mudou |
+| `cardapio-pausado` · `cardapio-reaberto` | a loja foi fechada na hora, pelo **Fechar a loja agora** ou pela integração, ou foi reaberta |
 | `cardapio-cliente-entrou` | o cliente entrou na loja com o código do WhatsApp |
 | `cardapio-endereco-salvo` · `cardapio-endereco-removido` | um endereço de entrega do cliente foi guardado, alterado ou removido — na loja, no pedido do painel, pela integração ou pela planilha |
 | `mesa-criada` · `mesa-alterada` · `mesa-removida` | uma mesa do salão foi criada, mudou (também quando o QR Code é trocado) ou foi removida |
@@ -105,6 +106,8 @@ O mesmo cupom, quando é removido, chega só com o `id` e o `codigo`:
 ## O que cada aviso traz a mais
 
 ◽ **Loja** (`cardapio-alterado`): `cardapio`, com a configuração da loja como está na tela: o `slug` e o `link` da loja, `ativo` (se ela está no ar), os dados do topo, a entrega e a retirada, os `horarios`, os `horariosDaMesa`, os `diasFechados`, `pedidoOnline` (pedido pela sacola ou pelo WhatsApp), o pagamento online, o cashback e o `exemploDaObservacao`. O código do front não vai no aviso; `frontProprio` diz se a loja usa um front próprio.
+
+◽ **Loja fechada na hora** (`cardapio-pausado` e `cardapio-reaberto`): `loja`, com `id`, `slug` e `tipo`, e `situacao`. No `cardapio-pausado`, a `situacao` traz a `pausa`, com até quando a loja fica fechada e o motivo.
 
 ◽ **Cliente que entrou** (`cardapio-cliente-entrou`): `cliente`, com `contactId`, `numero` e `nome`.
 

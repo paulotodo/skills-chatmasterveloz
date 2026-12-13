@@ -56,4 +56,6 @@ Ideal para:
 >
 > **Coloquei o limite de atendimentos e a pessoa continua aceitando acima dele.** A opção **Bloquear aceitar acima do limite de atendimentos** está em **Não**: assim o limite só tira a pessoa do rodízio. Escolha **Sim** para barrar também o aceitar, a transferência e a conversa nova.
 >
+> **O rodízio entrega atendimento a quem está de férias?** Não. O rodízio do Setor e o bloco **Rodízio** do FlowBuilder Nativo pulam quem está num período marcado no menu **Equipe  ›  Férias / afastamento**, e a pessoa volta a receber quando o período termina.
+>
 > **Quem está numa chamada continua recebendo atendimentos do rodízio?** Com **Sim** em **Tirar do rodízio quem está em chamada**, não: a pessoa volta a receber atendimentos do rodízio quando sai da chamada.

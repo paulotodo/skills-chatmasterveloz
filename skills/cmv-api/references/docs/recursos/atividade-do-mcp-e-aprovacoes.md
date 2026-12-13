@@ -34,7 +34,7 @@ Cada linha é uma ação feita por um assistente, da mais nova para a mais antig
 
 🔘 **Resultado:** **Deu certo** ou **Recusado**.
 
-Os filtros **Token**, **Ferramenta**, **De** e **Até** se somam. As consultas do assistente, como ler uma conversa ou contar atendimentos, não entram na lista: ela mostra o que foi feito. Sem nada no período, a tela diz *"Nenhuma atividade no período."*
+Os filtros **Token**, **Ferramenta**, **De** e **Até** se somam. As consultas do assistente, como ler uma conversa ou contar atendimentos, não entram na lista: ela mostra o que foi feito. Nas ações que pedem confirmação, como excluir um Setor ou desativar um fluxo, o primeiro pedido também não entra: a linha aparece quando a ação é confirmada e feita. Sem nada no período, a tela diz *"Nenhuma atividade no período."*
 
 ## A aba Aguardando aprovação
 
@@ -65,6 +65,8 @@ O que o assistente faz também entra no **Registro de Atividades**, ao lado do q
 > **Aprovei uma mensagem na Atividade do MCP. Em nome de quem o cliente recebe?** Do assistente, com as permissões do usuário dono do token, como se o assistente tivesse enviado sem a aprovação.
 >
 > **A leitura de uma conversa pelo assistente aparece na Atividade do MCP?** Não. A Atividade mostra as ações; as consultas do assistente não entram na lista.
+>
+> **Pedi ao assistente para excluir um Setor e a Atividade do MCP não mostra nada. Por quê?** Porque a exclusão ainda espera o seu sim. Excluir um Setor pede confirmação, e a **Atividade do MCP** só mostra a ação depois de confirmada e feita.
 >
 > **O assistente repete o pedido quando a aprovação demora?** Não deveria. Com a aprovação ligada, o assistente recebe o aviso de que o pedido espera alguém da equipe e de que não deve repetir.
 

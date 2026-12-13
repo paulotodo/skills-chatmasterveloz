@@ -18,3 +18,4 @@
 - [**API Anexar Arquivo na Tarefa**  [Todas]](../api/api-anexar-arquivo-na-tarefa.md)
 - [**API Listar Anexos da Tarefa**  [Todas]](../api/api-listar-anexos-da-tarefa.md)
 - [**API Deletar Anexo da Tarefa**  [Todas]](../api/api-deletar-anexo-da-tarefa.md)
+- [**API Conferir Conflitos de Agenda**  [Todas]](../api/api-conferir-conflitos-de-agenda.md)

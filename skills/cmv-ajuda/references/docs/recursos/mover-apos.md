@@ -8,7 +8,7 @@
 
 🧩 **O recurso "Mover Após"** é uma regra de segurança para quem ficou parado no robô. Ele funciona como um cronômetro: se o cliente não escolher um **Setor** no menu, ou parar num bloco do fluxo esperando uma resposta, e o tempo definido passar, o sistema transfere a conversa para o **Setor** escolhido, onde a equipe continua o atendimento.
 
-☑️ **Resgate Humano:** Direciona um ticket que travou no meio de uma automação direto para um setor de "Transbordo" ou "Recepção", onde um atendente real possa dar continuidade.
+☑️ **Resgate Humano:** Direciona um atendimento que travou no meio de uma automação direto para um setor de "Transbordo" ou "Recepção", onde um atendente real possa dar continuidade.
 
 ☑️ **Menu sem resposta:** Leva para um Setor o cliente que recebeu o menu de Setores e não escolheu nenhum, em vez de deixar a conversa sem Setor.
 
@@ -18,7 +18,7 @@
 >
 > #### Resumo Prático
 >
-> ➡️ Acesse o menu **Conexões  ›  editar a Conexão  ›  aba Setores & Tempos**.
+> ➡️ Acesse o menu **Conexões  ›  editar a Conexão  ›  aba Setores & Tempos** (em alguns canais, a aba se chama **Comportamento**).
 >
 > ➡️ Escolha o tempo em **Após** e o Setor de destino em **Mover**.
 
@@ -71,6 +71,8 @@ Ao ser transferido pelo **Mover Após**, o cliente recebe a **Mensagem de Encami
 >
 > **Definir um tempo muito curto:** Colocar o campo "Após" com 2 ou 3 minutos. O cliente recebe o menu do robô, para para ler as opções e, antes mesmo de conseguir digitar o número desejado, o sistema tira ele do robô e joga para o setor humano.
 >
-> **Mover para um setor sem atendentes:** Configurar a regra perfeitamente, mas apontar o destino ("Mover") para um setor que não tem nenhum usuário vinculado a ele. O ticket será transferido, mas continuará parado na aba "Aguardando" do novo Setor, pois ninguém tem acesso para puxá-lo.
+> **Mover para um setor sem atendentes:** Configurar a regra perfeitamente, mas apontar o destino ("Mover") para um setor que não tem nenhum usuário vinculado a ele. O atendimento será transferido, mas continuará parado na aba "Aguardando" do novo Setor, pois ninguém tem acesso para puxá-lo.
+>
+> **Mover para um Setor fora do horário:** com o horário por Setor ligado, o cliente levado de madrugada para um Setor fechado recebe a **Mensagem de Encaminhamento** e fica em **Aguardando** até o Setor abrir. **Solução:** aponte o **Mover** para um Setor que atende nesse horário e escreva a **Mensagem de Encaminhamento** sem prometer prazo.
 >
 > **Contar com a saudação do Setor de destino:** o cliente transferido pelo **Mover Após** não recebe a **Mensagem de saudação** do Setor de destino, e sim a **Mensagem de Encaminhamento**. **Solução:** ajuste o texto da **Mensagem de Encaminhamento** no menu **Configurações  ›  Opções  ›  Automação**, seção **Mensagens automáticas**, para que ele sirva a qualquer transferência.

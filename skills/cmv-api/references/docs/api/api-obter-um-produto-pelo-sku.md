@@ -40,7 +40,7 @@ Bearer {seutokenaqui}
 
 ◽ SKU que não existe é recusado.
 
-◽ O produto vem no mesmo formato da lista: `id`, `name`, `sku`, `marca`, `description`, `details`, `price`, `imageUrl`, a cobrança padrão em `recorrencia` e o `ativo`.
+◽ O produto vem no mesmo formato da lista: `id`, `name`, `sku`, `codigoDeBarras`, `marca`, `description`, `details`, `price`, `imageUrl`, a cobrança padrão em `recorrencia` e o `ativo`.
 
 ◽ **Só no PDV:** `custo`, `precoDelivery`, `categoriaId`, `tipo` (`produto` ou `servico`), as `variacoes`, os `adicionais`, a ficha de `insumos`, a galeria em `imagens`, o peso e as medidas, e o estoque — `controlaEstoque` e `estoqueResumo`, com o saldo, o mínimo e se está baixo.
 

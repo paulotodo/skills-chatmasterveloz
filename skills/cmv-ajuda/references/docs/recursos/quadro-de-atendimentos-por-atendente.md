@@ -40,6 +40,8 @@ Ideal para:
 
 ➡️ **Online agora**, **Ausente** ou **Fora do ar:** o ponto no avatar, ao lado do nome, mostra o status da pessoa, e o texto de ajuda, ao passar o mouse sobre o avatar, diz qual é. Quem está ausente aparece com um estado próprio, que a tela explica assim: *"Ausente: não recebe pelo rodízio"*.
 
+➡️ **De férias ou afastado:** a coluna de quem está num período de férias, licença, folga ou afastamento leva um ícone no cabeçalho, e o texto de ajuda dele diz até quando, como *de férias até 16/12*.
+
 As colunas que aparecem dependem do perfil de quem olha: administrador e supervisor veem as colunas da equipe; o atendente vê **Pendentes** e só a própria coluna.
 
 O quadro lembra, neste navegador, se você o deixou em **Colunas**, em **Tags** ou em **Atendentes** — cada quadro do seu jeito.

@@ -52,6 +52,16 @@ Quando o administrador liga o **Status automático pelo expediente**, no menu **
 
 ➡️ **No começo do horário**, o status volta a **Online** sozinho, se você estiver com o painel aberto. Com o painel fechado, ele continua **Offline**.
 
+## Offline por falta de ação
+
+Quando o administrador liga **Passar para Offline quem fica sem ação**, no menu **Configurações  ›  Opções  ›  Atendimento**, seção **Conversa**, o atendente que passa o tempo escolhido em **Minutos sem ação para considerar o operador inativo** sem clicar, digitar, tocar ou rolar a tela vira **Offline** sozinho e, nas palavras da tela, *"sai da distribuição de atendimentos"*.
+
+➡️ **Ao passar para Offline**, aparece o aviso *"Você ficou um tempo sem ação na plataforma e passou para Offline. Na próxima ação, seu status volta para Online."* Quem estava **Ausente** também passa para **Offline**, e a **Mensagem de Ausência** deixa de ser enviada.
+
+➡️ **Na próxima ação**, o status volta para **Online**, com o aviso *"Bem-vindo de volta: seu status voltou para Online."* Quem estava **Ausente** antes volta como **Online**, não como **Ausente**.
+
+O Offline por falta de ação vale só para o perfil **Usuário**, o de quem atende: supervisor e administrador continuam no status em que estão. E quem escolheu ficar **Offline** continua **Offline** depois de qualquer ação.
+
 ## Quando o administrador encerra a sua sessão
 
 O administrador também pode encerrar a sua sessão pela tela de **Equipe**. Você sai do painel na hora, em todas as abas e aparelhos, o seu status vira **Offline**, e a tela de login mostra *"Sua sessão foi encerrada por um administrador. Entre de novo para continuar."*
@@ -64,11 +74,11 @@ Para voltar, entre de novo com a sua senha e escolha o status em **Entrar como**
 >
 > **Posso atender clientes estando Ausente ou Offline?** Sim. O status só tira você da distribuição de atendimentos novos; as conversas que já estão com você continuam abertas para resposta.
 >
-> **Meu status mudou sozinho. O que aconteceu?** Um administrador pode ter mudado pela tela de **Equipe**. Nesse caso aparece na sua tela o aviso *"Seu status foi alterado para"*, com o novo status e o nome de quem mudou. Com o **Status automático pelo expediente** ligado, o status também muda sozinho no fim e no começo do seu horário de trabalho, sem aviso.
+> **Meu status mudou sozinho. O que aconteceu?** Um administrador pode ter mudado pela tela de **Equipe**. Nesse caso aparece na sua tela o aviso *"Seu status foi alterado para"*, com o novo status e o nome de quem mudou. Com o **Status automático pelo expediente** ligado, o status também muda sozinho no fim e no começo do seu horário de trabalho, sem aviso. Com **Passar para Offline quem fica sem ação** ligado, o atendente parado passa para **Offline** com o aviso *"Você ficou um tempo sem ação na plataforma e passou para Offline…"* e volta para **Online** na próxima ação.
 >
 > **Fui desconectado com a mensagem "Sua sessão foi encerrada por um administrador".** Um administrador encerrou a sua sessão pela tela de **Equipe**. Entre de novo com a sua senha; se não conseguir, fale com ele.
 >
-> **O sistema me coloca Offline automaticamente?** Só com o **Status automático pelo expediente** ligado pela empresa: aí o status vira **Offline** no fim do seu horário de trabalho. Fora isso, o status vira **Offline** quando você usa **Sair**, no menu **Minha conta**, ou quando um administrador encerra a sua sessão.
+> **O sistema me coloca Offline automaticamente?** Em dois casos, os dois ligados pela empresa. Com o **Status automático pelo expediente**, o status vira **Offline** no fim do seu horário de trabalho. Com **Passar para Offline quem fica sem ação**, o atendente vira **Offline** depois do tempo sem ação que a empresa escolheu e volta para **Online** na próxima ação. Fora isso, o status vira **Offline** quando você usa **Sair**, no menu **Minha conta**, ou quando um administrador encerra a sua sessão.
 >
 > **Fechei o navegador sem clicar em Sair. Continuo Online?** Sim. Fechar o navegador ou a aba não muda o seu status, e você continua aparecendo como **Online**. Para ficar Offline, use **Sair** ou mude o status antes de fechar. Com o **Status automático pelo expediente** ligado, o status vira **Offline** no fim do seu horário mesmo com o navegador fechado, e só volta a **Online** sozinho no começo do horário se o painel estiver aberto.
 >

@@ -36,6 +36,8 @@
 
 🔘 **Sincronizar agora:** o ícone ao lado de **Nova mensagem** busca no servidor de e-mail, na hora, as mensagens novas da pasta aberta. A conta de e-mail também busca as mensagens novas sozinha, de tempos em tempos, mesmo quando chegam muitas de uma vez; o **Sincronizar agora** serve para não esperar. Quando o servidor de e-mail não responde, a tela avisa *"Não foi possível concluir no servidor de e-mail:"*, seguido do motivo.
 
+🔘 **O que muda no provedor:** a busca automática também acompanha o que é tirado da caixa direto no provedor de e-mail, sem precisar do **Sincronizar agora**. A mensagem excluída no provedor, apagada de vez ou levada para a lixeira, some da **Caixa de entrada** da plataforma. A arquivada no provedor sai da **Caixa de entrada** e aparece na pasta de arquivo, quando essa pasta está entre as pastas escolhidas na conta de e-mail.
+
 🔘 **Sincronização desligada:** com a **Sincronização ativa** desligada no cadastro da conta de e-mail, o **Sincronizar agora** fica desativado, com a dica *"A sincronização desta conta está desligada: ligue "Sincronização ativa" em Contas de E-mail."* A **Nova mensagem** continua disponível.
 
 🔘 **Conta desativada:** com a **Conta ativa** desligada, **Nova mensagem** e **Sincronizar agora** ficam desativados, com a dica *"Esta conta está desativada: reative-a em Contas de E-mail para enviar e sincronizar."*
@@ -105,6 +107,8 @@
 > **O Sincronizar agora mostra "Não foi possível concluir no servidor de e-mail".** O que vem depois dos dois-pontos é o motivo que o servidor de e-mail devolveu, como um endereço de servidor que não existe ou um acesso recusado. Peça ao administrador para conferir os dados da conta no menu **Contas de E-mail** e usar o **Testar conexão**.
 >
 > **Excluí uma mensagem do E-mails sem querer. Dá para recuperar?** A mensagem excluída vai para a lixeira da caixa de e-mail, de onde pode ser recuperada pelo programa ou pelo site do seu provedor de e-mail.
+>
+> **Apaguei um e-mail direto no meu provedor. Ele continua na tela E-mails?** Não: na busca automática seguinte, ele some da **Caixa de entrada** da plataforma, sem ninguém clicar em **Sincronizar agora**. O e-mail arquivado no provedor também sai da **Caixa de entrada** e passa para a pasta de arquivo, quando ela está entre as pastas escolhidas na conta de e-mail.
 >
 > **Abri uma mensagem no E-mails. Ela aparece como lida no meu programa de e-mail?** Aparece. Abrir a mensagem na plataforma marca como lida no servidor de e-mail, e **Marcar como não lida** desfaz nos dois lugares.
 >

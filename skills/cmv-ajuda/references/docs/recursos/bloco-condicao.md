@@ -32,7 +32,9 @@
 
 Acesse o menu **FlowBuilder Nativo  ›  editar fluxo  ›  +  ›  Condição**
 
-![FlowBuilder Formulário Bloco Condição](https://clihelper.chatmasterveloz.com/docs-imagem/14336-bloco-condicao-formulario.jpg)É preciso configurar a lógica de validação. Na maioria dos tipos, a estrutura é composta por três pilares:
+![FlowBuilder Formulário Bloco Condição](https://clihelper.chatmasterveloz.com/docs-imagem/14336-bloco-condicao-formulario.jpg)
+
+É preciso configurar a lógica de validação. Na maioria dos tipos, a estrutura é composta por três pilares:
 
 **🔘 Tipo:** O que vamos analisar? (Resposta da Pergunta, Horário, Tag...)
 
@@ -48,7 +50,9 @@ Abaixo, detalhamos cada **tipo de condicional**:
 
 ### ⚡ **RESPOSTA DA PERGUNTA**
 
-![FlowBuilder Formulário Bloco Condição de Texto](https://clihelper.chatmasterveloz.com/docs-imagem/14336-condicao-1-texto-768x341.jpg)✅ Verifica o **conteúdo** de uma variável, uma resposta anterior ou mensagem do cliente.
+![FlowBuilder Formulário Bloco Condição de Texto](https://clihelper.chatmasterveloz.com/docs-imagem/14336-condicao-1-texto-768x341.jpg)
+
+✅ Verifica o **conteúdo** de uma variável, uma resposta anterior ou mensagem do cliente.
 
 🔘 **Condição:** escolha entre "**Igual**", "**Diferente**", "**Contém**" ou "**Expressão Regular**" (para regras avançadas).
 
@@ -74,7 +78,9 @@ Abaixo, detalhamos cada **tipo de condicional**:
 
 ### ⚡ **TAG**
 
-![FlowBuilder Formulário Bloco Condição de Tag](https://clihelper.chatmasterveloz.com/docs-imagem/14336-condicao-2-tag-768x343.jpg)✅ Verifica se o cliente possui (ou não) **etiquetas** específicas.
+![FlowBuilder Formulário Bloco Condição de Tag](https://clihelper.chatmasterveloz.com/docs-imagem/14336-condicao-2-tag-768x343.jpg)
+
+✅ Verifica se o cliente possui (ou não) **etiquetas** específicas.
 
 *Atenção às regras de preenchimento deste campo:*
 
@@ -88,7 +94,9 @@ Abaixo, detalhamos cada **tipo de condicional**:
 
 ### ⚡ **HORÁRIO**
 
-![FlowBuilder Formulário Bloco Condição de Horário](https://clihelper.chatmasterveloz.com/docs-imagem/14336-condicao-3-horario-768x340.jpg)✅ Verifica a **hora** exata em que o cliente passou pelo bloco.
+![FlowBuilder Formulário Bloco Condição de Horário](https://clihelper.chatmasterveloz.com/docs-imagem/14336-condicao-3-horario-768x340.jpg)
+
+✅ Verifica a **hora** exata em que o cliente passou pelo bloco.
 
 🔘 **Condição:** utilize "**Antes das**" ou "**Depois das**".
 
@@ -98,7 +106,9 @@ Abaixo, detalhamos cada **tipo de condicional**:
 
 ### ⚡ **É DIA ÚTIL?**
 
-![FlowBuilder Formulário Bloco Condição de Dia Útil](https://clihelper.chatmasterveloz.com/docs-imagem/14336-condicao-4-dia-util-768x343.jpg)✅ Verifica se **hoje é dia útil**: de segunda a sexta, fora dos feriados do lugar escolhido no próprio bloco.
+![FlowBuilder Formulário Bloco Condição de Dia Útil](https://clihelper.chatmasterveloz.com/docs-imagem/14336-condicao-4-dia-util-768x343.jpg)
+
+✅ Verifica se **hoje é dia útil**: de segunda a sexta, fora dos feriados do lugar escolhido no próprio bloco.
 
 🔘 **Condição:** não precisa escolher; o bloco funciona sem ela.
 
@@ -124,7 +134,9 @@ Abaixo, detalhamos cada **tipo de condicional**:
 
 ### ⚡ **QUAL DIA DA SEMANA?**
 
-![FlowBuilder Formulário Bloco Condição de Dia da Semana](https://clihelper.chatmasterveloz.com/docs-imagem/14336-condicao-5-dia-semana-768x340.jpg)✅ Verifica o **dia da semana** em que o cliente passou pelo bloco.
+![FlowBuilder Formulário Bloco Condição de Dia da Semana](https://clihelper.chatmasterveloz.com/docs-imagem/14336-condicao-5-dia-semana-768x340.jpg)
+
+✅ Verifica o **dia da semana** em que o cliente passou pelo bloco.
 
 🔘 **Em quais dias o bloco segue pelo "Verdadeiro"?** Marque os dias, de **Segunda-feira** a **Domingo**. Nos dias desmarcados, o bloco segue pelo **Falso**.
 
@@ -136,7 +148,9 @@ Abaixo, detalhamos cada **tipo de condicional**:
 
 ### ⚡ **ID DA CONEXÃO**
 
-![FlowBuilder Formulário Bloco Condição de ID da Conexão](https://clihelper.chatmasterveloz.com/docs-imagem/14336-condicao-6-id-conexao-768x340.jpg)✅ Verifica por qual Conexão o cliente entrou em contato. Útil para quem usa mais de uma conexão na plataforma.
+![FlowBuilder Formulário Bloco Condição de ID da Conexão](https://clihelper.chatmasterveloz.com/docs-imagem/14336-condicao-6-id-conexao-768x340.jpg)
+
+✅ Verifica por qual Conexão o cliente entrou em contato. Útil para quem usa mais de uma conexão na plataforma.
 
 *Atenção às regras de preenchimento deste campo:*
 
@@ -178,6 +192,40 @@ O ID da Conexão você encontra no menu **Conexões**.
 
 ◽ Sem anúncio, o bloco segue pelo **Falso**.
 
+### ⚡ **VARIÁVEL**
+
+✅ Compara o valor de uma **variável do fluxo** com um texto, em qualquer ponto do fluxo: não precisa vir logo depois do bloco que guardou o valor.
+
+🔘 **Variável:** o nome da variável, com ou sem `%`, como `%botaoOk%`.
+
+🔘 **Comparação:** **Igual a**, **Diferente de**, **Contém** ou **Não contém**.
+
+🔘 **Texto:** o texto da comparação. Maiúsculas e espaços nas pontas não contam: `Sim` é igual a *SIM*. No **Contém** e no **Não contém**, separe as alternativas por vírgula, como `Ouro, Prata`. O **Texto** aceita variáveis do fluxo, como `%plano_escolhido%`, para comparar uma variável com outra.
+
+◽ A variável que o fluxo ainda não guardou conta como vazia: comparada com um **Texto** vazio no **Igual a**, segue pelo **Verdadeiro**.
+
+◽ Sem o nome da variável, a janela avisa *"Informe o nome da variável."* e não fecha.
+
+◽ Este tipo não usa os campos **Condição** e **Valor**: no lugar deles entram **Variável**, **Comparação** e **Texto**.
+
+◽ A variável guardada por um **Menu** tem o número da opção, não o texto: compare com o número, como `2`.
+
+◽ Com a opção **Registrar as decisões no atendimento** ligada no fluxo, cada vez que o fluxo passa por uma **Condição** do tipo **Variável** a conversa ganha uma linha logo antes da mensagem da saída escolhida, com a regra, a saída e o valor da variável naquela hora, como *Condição: %confirmou% igual a "sim" → Verdadeiro (valor: "SIM")*. A linha é uma mensagem interna: a equipe a vê no atendimento, e o cliente não recebe. Com a opção desligada, a **Condição** decide do mesmo jeito, sem deixar linha na conversa.
+
+◽ A opção **Registrar as decisões no atendimento** é do fluxo, não do bloco **Condição**: fica na janela do fluxo, na seção **INFORMAÇÕES DO FLUXO**, abaixo de **Nome do Fluxo** e **Categoria**. No fluxo novo, a janela abre pelo botão **Adicionar Fluxo** do menu **FlowBuilder Nativo**; no fluxo que já existe, pelo botão **Mais opções** (três pontos) do card do fluxo, em **Editar nome e opções**, ou, com o fluxo aberto no editor, pelo botão **Opções do fluxo**, na barra de cima. Os dois abrem a janela **Editar Fluxo**. A opção começa desligada no fluxo novo, e os fluxos criados antes dela também ficaram com ela desligada. A própria tela orienta: *"Ligue para montar e testar o fluxo; desligue quando ele estiver pronto."*
+
+### ⚡ **CONTATO ESTÁ NA BLACKLIST?**
+
+✅ Verifica se o número do contato está na **Blacklist** da empresa na hora em que ele passa pelo bloco.
+
+🔘 **Tipo de bloqueio:** **Qualquer tipo**, para saber só se o contato está na lista, ou **Bloqueio total**, **Só disparos** ou **Personalizado**, para conferir um tipo específico. Com **Só disparos** escolhido, o contato que está em **Personalizado** segue pelo **Falso**.
+
+◽ O contato fora da lista e o contato sem número de telefone, como o visitante do Chat Externo que não informou o telefone, seguem pelo **Falso**.
+
+◽ A mensagem de quem está em **Bloqueio total** é ignorada e não aciona o fluxo.
+
+◽ Este tipo não usa os campos **Condição** e **Valor**.
+
 ### ⚡ **POSTAGEM**
 
 ✅ Para comentários do **Instagram**: verifica se o comentário veio de uma **publicação específica**.
@@ -208,6 +256,12 @@ O ID da Conexão você encontra no menu **Conexões**.
 >
 > **Preciso digitar o nome do dia da semana?** Não. No tipo **Qual Dia da Semana?** os dias são marcados nas caixas do próprio bloco; não há campo para digitar.
 >
+> **Como faço o fluxo decidir pelo que o cliente respondeu vários blocos antes?** Use a **Condição** do tipo **Variável**. Ela compara, pelo nome, a variável guardada antes, como a resposta de uma **Pergunta** guardada por uma **Variável** ou a opção guardada pelo **Menu**, com o **Texto**, em qualquer ponto do fluxo.
+>
+> **Como vejo no atendimento por que o fluxo seguiu por um caminho na Condição do tipo Variável?** Ligue no fluxo a opção **Registrar as decisões no atendimento**, no menu **FlowBuilder Nativo  ›  Mais opções  ›  Editar nome e opções** (o **Mais opções** é o botão de três pontos do card do fluxo), ou no botão **Opções do fluxo** do editor, e salve. Com a opção ligada, cada **Condição** do tipo **Variável** deixa na conversa uma linha interna com a regra, a saída e o valor da variável naquela hora, como *Condição: %confirmou% igual a "sim" → Verdadeiro (valor: "SIM")*. A equipe lê a linha no atendimento; o cliente não a recebe. Quando o fluxo estiver pronto, desligue a opção.
+>
+> **Como faço o fluxo tratar de outro jeito quem pediu para não receber mais os envios da empresa?** Use a **Condição** do tipo **Contato está na blacklist?** com **Só disparos** no **Tipo de bloqueio**. Quem está na lista com esse tipo segue pelo **Verdadeiro**, e ali você pode, por exemplo, oferecer a volta aos envios.
+>
 > **Como dar um tratamento diferente para quem voltou logo depois de um atendimento encerrado?** Use o tipo **Protocolo fechado** com **há menos de** e o tempo que faz sentido para você — por exemplo, 24 horas. Quem voltou dentro desse tempo segue pelo **Verdadeiro**.
 >
 > **Como funciona a "Expressão Regular"?** É um recurso para programadores. Permite validar formatos complexos, como verificar se o cliente digitou um CPF ou um e-mail no formato certo — por exemplo, `^\d{5}-?\d{3}$` aceita um CEP como *80000-000*. Sem o `^` no começo e o `$` no fim, basta a resposta conter o padrão: `Realizei` aceita *Realizei operações agora*.
@@ -229,3 +283,5 @@ O ID da Conexão você encontra no menu **Conexões**.
 > **Expressão Regular escrita errada:** com um `(` sem o `)` que o fecha, por exemplo, a janela avisa *"Expressão regular inválida: confira os parênteses e os colchetes."*, e um bloco que já esteja com a expressão errada segue sempre pelo **Falso**, qualquer que seja a resposta. **Solução:** corrija a expressão: todo parêntese aberto precisa ser fechado, e os caracteres `.` `?` `(` `)` que fazem parte da resposta precisam de `\` antes.
 >
 > **Lista separada por vírgula no Igual:** o cliente responde uma das opções e o bloco segue pelo **Falso**. O **Igual** compara a resposta com o **Valor** inteiro, e nem a vírgula nem o ponto e vírgula separam opções. **Solução:** use o **Contém** com as opções separadas por vírgula ou a **Expressão Regular** `^(opção 1|opção 2)$`.
+>
+> **A linha da Condição do tipo Variável não aparece no atendimento:** o fluxo passa pela **Condição** e segue o caminho certo, mas a conversa não mostra a linha com a regra e o valor da variável. A opção **Registrar as decisões no atendimento** está desligada nesse fluxo: ela começa desligada no fluxo novo, e os fluxos criados antes dela também ficaram com ela desligada. **Solução:** ligue a opção no menu **FlowBuilder Nativo  ›  Mais opções  ›  Editar nome e opções**, ou no botão **Opções do fluxo** do editor, e salve. A linha aparece nas próximas vezes que o fluxo passar pela **Condição**.

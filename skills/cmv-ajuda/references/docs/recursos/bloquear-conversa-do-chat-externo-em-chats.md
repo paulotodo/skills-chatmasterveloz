@@ -61,6 +61,8 @@ Na página do Chat Externo, o campo de mensagem do cliente destrava sozinho, sem
 > **O Desbloquear conversa pede confirmação?** Não. O clique já libera a conversa, e o campo do cliente destrava sem ele recarregar a página.
 >
 > **Por que não encontro o Bloquear conversa num atendimento?** O **Bloquear conversa** só aparece nas conversas que chegaram pelo **Chat Externo**. Nos outros canais, o item não existe.
+>
+> **O visitante do Chat Externo sem telefone pode entrar na Blacklist?** Não. A Blacklist guarda números de telefone e recusa o visitante que não informou telefone: nas palavras da tela, *"Isso não é um telefone. O visitante do Chat Externo sem telefone se bloqueia pelo "Bloquear conversa" do próprio atendimento."* Para ele, o caminho é o **Bloquear conversa**.
 
 > **[ERROS]**
 >

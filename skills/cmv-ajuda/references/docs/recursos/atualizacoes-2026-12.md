@@ -6,6 +6,8 @@
 
 ---
 
+- [**Atualizações 12/12/2026** Ver conteúdo](../recursos/atualizacoes-2026-12-12.md)
+- [**Atualizações 11/12/2026** Ver conteúdo](../recursos/atualizacoes-2026-12-11.md)
 - [**Atualizações 10/12/2026** Ver conteúdo](../recursos/atualizacoes-2026-12-10.md)
 - [**Atualizações 09/12/2026** Ver conteúdo](../recursos/atualizacoes-2026-12-09.md)
 - [**Atualizações 08/12/2026** Ver conteúdo](../recursos/atualizacoes-2026-12-08.md)

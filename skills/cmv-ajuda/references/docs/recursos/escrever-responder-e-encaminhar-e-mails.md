@@ -6,7 +6,7 @@
 
 ---
 
-🧩 A janela de escrever do menu **E-mails** é onde a equipe manda e-mail pela conta de e-mail da empresa: uma mensagem nova, a resposta a quem escreveu ou o encaminhamento de uma mensagem para outra pessoa. O e-mail é enviado pela conta selecionada na coluna **Contas**, com a assinatura dela, e fica guardado em **Enviadas**.
+🧩 A janela de escrever do menu **E-mails** é onde a equipe manda e-mail pela conta de e-mail da empresa: uma mensagem nova, a resposta a quem escreveu ou o encaminhamento de uma mensagem para outra pessoa. O e-mail é enviado pela conta selecionada na coluna **Contas** e fica guardado em **Enviadas**.
 
 A mesma janela serve para os três casos. O que muda é o que já vem preenchido: na mensagem nova, nada; na resposta, quem enviou e a mensagem original; no encaminhamento, a mensagem original e os anexos dela.
 
@@ -38,7 +38,7 @@ Acesse o menu **E-mails  ›  Nova mensagem**
 
 🔘 **Anexar arquivo:** o clipe embaixo da mensagem escolhe um ou vários arquivos de uma vez, até **10** por e-mail. Cada arquivo aparece embaixo, com o nome e o tamanho.
 
-🔘 **Assinatura:** a assinatura cadastrada na conta de e-mail entra sozinha no fim do e-mail enviado; ela não aparece na janela.
+🔘 **Incluir a assinatura desta conta:** a caixa fica embaixo da mensagem, com a prévia da assinatura cadastrada na conta de e-mail. Marcada, a assinatura entra no fim do e-mail, separada do texto e com a formatação dela; desmarcada, a prévia some e o e-mail é enviado sem assinatura. A assinatura não entra no campo **Mensagem**.
 
 ⚠️ Escolhendo mais de 10 arquivos, só os 10 primeiros ficam no e-mail. Confira os anexos embaixo da mensagem antes de clicar em **Enviar**.
 
@@ -64,7 +64,9 @@ A resposta e o encaminhamento também levam a assinatura da conta de e-mail e fi
 >
 > **Posso mandar o mesmo e-mail para várias pessoas?** Sim. Separe os endereços por vírgula no **Para**, ou clique em **Adicionar Cc / Bcc** e use **Cc** e **Bcc**. Quem está em **Bcc** recebe sem que os outros vejam.
 >
-> **A assinatura da conta de e-mail vai nas respostas e nos encaminhamentos?** Vai. A assinatura cadastrada na conta de e-mail entra no fim de todo e-mail enviado por ela: novo, resposta ou encaminhamento.
+> **A assinatura da conta de e-mail vai nas respostas e nos encaminhamentos?** Vai. A assinatura cadastrada na conta de e-mail entra no fim da resposta e do encaminhamento, como no e-mail novo com **Incluir a assinatura desta conta** marcada.
+>
+> **Dá para enviar um e-mail sem a assinatura da conta?** Dá. Na janela **Nova mensagem**, desmarque **Incluir a assinatura desta conta**: a prévia some e o e-mail é enviado sem assinatura.
 >
 > **Quantos anexos posso mandar num e-mail?** Até 10 arquivos por e-mail, escolhidos de uma vez ou aos poucos pelo clipe **Anexar arquivo**.
 >

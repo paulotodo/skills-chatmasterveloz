@@ -36,6 +36,12 @@ A seção **PDV** é a maior da aba **Vendas**. As primeiras opções vêm antes
 
 Vários blocos do **PDV** têm o próprio botão, como **SALVAR**, **SALVAR COMISSÃO** e **SALVAR AVISOS**: preencha o bloco e clique no botão dele.
 
+Na empresa que tem ao menos uma loja cadastrada em **Estoques por loja**, a seção mostra duas opções a mais, logo depois da opção de vender sem estoque:
+
+🔘 **De qual loja a venda baixa o estoque:** *Da loja de quem fez o pedido*, *Da loja da conexão por onde o pedido entrou* ou *Da loja escolhida no pedido*. Sem a loja que a opção pede, a venda baixa da loja de quem vendeu e, sem ela, do estoque padrão.
+
+🔘 **Quem não tem loja no cadastro vê:** *Todas as lojas* ou *Nenhuma loja*. Vale para os usuários sem loja marcada no cadastro; o administrador vê todas.
+
 ## A seção IA que vende pelo PDV
 
 Logo depois da seção **PDV**, a seção **IA que vende pelo PDV** liga a venda pela IA do atendimento: com **A IA do atendimento vende pelo catálogo do PDV** em **Sim**, a IA responde os preços, envia as fotos e monta o pedido com os produtos do PDV. A seção ficava antes na aba **Automação**.
