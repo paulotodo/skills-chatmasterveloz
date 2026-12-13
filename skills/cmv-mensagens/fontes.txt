@@ -35,16 +35,23 @@ plataforma:trilhas/leve-ao-setor-quem-parou-no-menu.md
 plataforma:trilhas/saiba-na-hora-que-chegou-cliente.md
 plataforma:trilhas/responda-por-quem-saiu-um-instante.md
 plataforma:trilhas/encerre-com-despedida-quem-parou-de-responder.md
-plataforma:trilhas/deixe-uma-mensagem-pronta-para-enviar-depois.md   # agendar pela conversa: botão ADICIONAR, HISTÓRICO
-plataforma:recursos/blacklist.md   # número bloqueado pela empresa: nada é enviado a ele; agendamento fica com erro
+plataforma:trilhas/deixe-uma-mensagem-pronta-para-enviar-depois.md   # agendar pela conversa: botão ADICIONAR, HISTÓRICO com NÃO ENVIADAS; a barra / traz a resposta rápida com as variáveis
+plataforma:recursos/blacklist.md   # número bloqueado pela empresa: descreve só o Bloqueio total (nada é enviado) e o agendamento com erro; Só disparos e Personalizado estão nas notas de 07 e 08/12 e no bloco
+plataforma:recursos/bloco-blacklist.md   # bloco Blacklist do fluxo: o cliente pede para sair dos disparos; o que Só disparos, Personalizado e Bloqueio total barram
+plataforma:recursos/encerrar-ticket.md   # Bloqueio total: encerrar com despedida ou avaliação não envia nada
 plataforma:trilhas/responda-em-segundos-o-que-todo-cliente-pergunta.md   # resposta rápida na conversa: a barra sozinha não abre a lista; a caixa mostra {{name}} como foi escrita
 plataforma:recursos/estatisticas-e-informacoes-do-dashboard.md   # bloco API Oficial: envios e custo; sem os preços cadastrados pela plataforma, só as contagens
 # pedidos pelo autor da skill: variáveis {{...}} e mensagens de setor/conexão
 plataforma:recursos/mustaches.md
 plataforma:recursos/mensagem-de-ausencia.md
+plataforma:recursos/status-do-perfil.md   # Passar para Offline quem fica sem ação: o Ausente vira Offline e a ausência para
+plataforma:recursos/atendente-afastado-em-configuracoes.md   # Atendente afastado: Texto ao cliente e as variáveis {{nome}}, {{atendente}}, {{volta}}, {{setor}}
+plataforma:recursos/ferias-e-afastamento-de-atendente.md   # texto de cada período; diferença para a Mensagem de Ausência
+plataforma:recursos/recesso-da-empresa-em-configuracoes.md   # Mensagem do recesso: {{nome}}, {{volta}}, {{inicio}}; uma vez por recesso; Depois da mensagem
 plataforma:recursos/mensagem-de-encerramento.md
 plataforma:recursos/chatbot-e-menu-de-setores-na-conexao.md
 plataforma:recursos/aba-horarios-em-setores-e-chatbot.md
+plataforma:recursos/bot-e-flowbuilder-em-configuracoes.md   # saudação no máximo uma vez por dia; não se repete antes de alguém assumir; saudação do setor único
 plataforma:recursos/gerenciamento-de-expediente-em-configuracoes.md
 plataforma:recursos/adicionar-whatsapp-qrcode.md
 plataforma:recursos/avaliacoes.md
@@ -52,6 +59,7 @@ plataforma:recursos/concatenador-de-mensagens.md
 plataforma:recursos/whatsapp-modo-hibrido-oficial-e-qrcode.md
 plataforma:recursos/adicionar-whatsapp-oficial.md
 plataforma:recursos/avaliacoes-em-configuracoes.md
+plataforma:recursos/chamadas-em-configuracoes.md   # Texto da autorização da gravação e Mensagem de Recusa de Chamada
 plataforma:recursos/remarketing-em-tags.md   # remarketing da tag: fluxo ou template aprovado
 plataforma:recursos/editar-mensagem-enviada-ao-cliente.md   # corrigir a mensagem já enviada
 plataforma:recursos/atualizacoes-2026-11-21.md   # Mensagem a todos os atendimentos (a nota em que chegou)
@@ -70,8 +78,15 @@ plataforma:recursos/atualizacoes-2026-11-27.md   # resposta rápida com fluxo se
 plataforma:recursos/atualizacoes-2026-11-29.md   # Custo Meta no atendimento; aviso do Setor em todos os canais; resposta rápida com fluxo salva sem mensagem; Instagram: botões do Direct; Projetos: avisos das sessões e das parcelas
 plataforma:recursos/atualizacoes-2026-11-30.md   # Reservas: aviso Pedido de cancelamento recusado; Instagram: botão de link só https; Projetos: variáveis das perguntas; Serviços: petshop e balanças
 plataforma:recursos/atualizacoes-2026-12-01.md   # Custo Meta abaixo do nome do atendente; NOVO TEMPLATE com os campos vazios (o artigo já traz)
-plataforma:recursos/atualizacoes-2026-12-04.md   # template de Autenticação com formulário próprio (só nesta nota); campanha entra no atendimento aberto; agendamento sem canal fica com Erro
+plataforma:recursos/atualizacoes-2026-12-04.md   # template de Autenticação com formulário próprio (o artigo já traz); campanha entra no atendimento aberto; agendamento sem canal fica com Erro
 plataforma:recursos/atualizacoes-2026-12-05.md   # Setor fechado sem mensagem envia a da conexão; Mensagem de Ausência sem Telefone e fora da Inatividade; Blacklist; campanhas pelo assistente de IA
+plataforma:recursos/atualizacoes-2026-12-06.md   # Setor fechado sem nenhuma mensagem segue Abrir Atendimentos Fora do Expediente? sem mandar nada; aviso do Mover Após; texto do Chat Externo bloqueado
+plataforma:recursos/atualizacoes-2026-12-07.md   # Atendente afastado; tipos de bloqueio da Blacklist; encerrar em lote no Quadro sem despedida (só nesta nota)
+plataforma:recursos/atualizacoes-2026-12-08.md   # Recesso da empresa; bloco Blacklist; template com botão de formulário (só nesta nota)
+plataforma:recursos/atualizacoes-2026-12-09.md   # agendada no minuto marcado, nunca antes; agendada barrada pela Blacklist em Não enviadas; Mail Marketing por provedor
+plataforma:recursos/atualizacoes-2026-12-10.md   # Sugerir com IA; Abrir sem template; barra / nos Agendamentos; saudação não se repete; Bloqueio total sem despedida
+plataforma:recursos/atualizacoes-2026-12-11.md   # saudação uma vez por dia no Chat Externo; Observação da transferência (só nesta nota); autorização da gravação
+plataforma:recursos/atualizacoes-2026-12-12.md   # resposta fora das opções do menu recebe só as opções, sem a saudação (só nesta nota)
 plataforma:recursos/atualizacoes-2026-11-20.md   # bloco API Oficial: envios e custo, no Dashboard (Custo estimado)
 # Mail Marketing: campanhas de e-mail (modelo, variáveis, listas, descadastro, teste); o webhook fica com a cmv-api
 subarvore:Mail Marketing

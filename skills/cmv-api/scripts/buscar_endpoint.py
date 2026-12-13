@@ -5,6 +5,7 @@ Lê references/docs/INDICE-api-endpoints.md e, para cada artigo, a linha **API:*
 (o índice não traz o tipo de conexão; é isso que este script acrescenta a um grep).
 Lê também references/docs/revendedor/INDICE-api-endpoints.md, as APIs administrativas do
 revendedor: aparecem marcadas como "Super Admin" e só entram num filtro por conexão com --conexao admin.
+As chamadas que o artigo dá como públicas (sem token) saem com ", pública: sem token" ao lado do selo.
 Não faz nenhuma chamada de rede.
 
 Uso:
@@ -57,15 +58,18 @@ def carregar():
                 continue
             metodo, endereco, titulo, artigo = m.groups()
             artigo = pasta + artigo
-            api = ""
+            api, publica = "", False
             caminho = DOCS / artigo
             if caminho.exists():
-                achado = re.search(r"^\*\*API:\*\*\s*(.+)$", caminho.read_text(encoding="utf-8"), re.M)
+                texto = caminho.read_text(encoding="utf-8")
+                achado = re.search(r"^\*\*API:\*\*\s*(.+)$", texto, re.M)
                 api = achado.group(1).strip() if achado else ""
+                # o selo dessas é "Todas", mas elas vão sem token (Links de Agendamento)
+                publica = "Esta chamada é **pública**" in texto
             if pasta and api:
                 api = f"Super Admin ({api})"   # o selo "Todas" delas não quer dizer "qualquer token"
             itens.append({"metodo": metodo, "endereco": endereco, "titulo": titulo,
-                          "artigo": artigo, "api": api or "?"})
+                          "artigo": artigo, "api": api or "?", "publica": publica})
     return itens
 
 
@@ -122,6 +126,9 @@ def autoteste():
     assert criar_empresa not in arquivos(conexao="todas")
     assert "revendedor/api/api-admin-contar-empresas.md" not in arquivos(conexao="empresa")
     assert filtrar(itens, palavras=["palavraquenaoexiste"]) == []
+    publicas = {it["artigo"] for it in itens if it["publica"]}
+    assert "api/api-marcar-um-horario-pelo-link-de-agendamento.md" in publicas, "a chamada pública de marcar horário perdeu a marca"
+    assert "api/api-criar-ticket.md" not in publicas
     print(f"Autoteste OK: {len(itens) - len(admin)} endpoints do cliente e {len(admin)} administrativos, todos com artigo e linha API.")
 
 
@@ -149,7 +156,8 @@ def main():
         return
     achados = filtrar(itens, args.palavras, args.metodo, args.conexao, args.exato)
     for it in achados:
-        print(f"{it['metodo']:6} [{it['api']}] {it['endereco'].replace(BASE, '')}\n"
+        selo = it["api"] + (", pública: sem token" if it["publica"] else "")
+        print(f"{it['metodo']:6} [{selo}] {it['endereco'].replace(BASE, '')}\n"
               f"       {it['titulo']} -> references/docs/{it['artigo']}")
     if achados:
         print(f"\n{len(achados)} endpoint(s). Abra o artigo e confira o selo **API:** antes de montar o pedido.")

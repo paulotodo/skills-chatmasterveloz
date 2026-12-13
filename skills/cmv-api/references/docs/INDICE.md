@@ -1,4 +1,4 @@
-# Artigos incluídos nesta skill (529)
+# Artigos incluídos nesta skill (536)
 
 - [Endpoints da API (367)](INDICE-api-endpoints.md)
 - [Índice — APIs (420 artigos)](INDICE-api.md)
@@ -432,6 +432,13 @@
 - [Atualizações 02/12/2026](recursos/atualizacoes-2026-12-02.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-02>
 - [Atualizações 04/12/2026](recursos/atualizacoes-2026-12-04.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-04>
 - [Atualizações 05/12/2026](recursos/atualizacoes-2026-12-05.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-05>
+- [Atualizações 06/12/2026](recursos/atualizacoes-2026-12-06.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-06>
+- [Atualizações 07/12/2026](recursos/atualizacoes-2026-12-07.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-07>
+- [Atualizações 08/12/2026](recursos/atualizacoes-2026-12-08.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-08>
+- [Atualizações 09/12/2026](recursos/atualizacoes-2026-12-09.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-09>
+- [Atualizações 10/12/2026](recursos/atualizacoes-2026-12-10.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-10>
+- [Atualizações 11/12/2026](recursos/atualizacoes-2026-12-11.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-11>
+- [Atualizações 12/12/2026](recursos/atualizacoes-2026-12-12.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-12>
 - [Blacklist](recursos/blacklist.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/blacklist>
 - [Chave Google Maps](recursos/chave-google-maps.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/chave-google-maps>
 - [- Conectar um Assistente ao MCP](recursos/conectar-um-assistente-ao-mcp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/conectar-um-assistente-ao-mcp>

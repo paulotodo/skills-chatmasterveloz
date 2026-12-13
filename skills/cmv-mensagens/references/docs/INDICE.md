@@ -1,4 +1,4 @@
-# Artigos incluídos nesta skill (122)
+# Artigos incluídos nesta skill (137)
 
 - [API Enviar Mensagem a Todos os Atendimentos de um Atendente](api/api-enviar-mensagem-a-todos-os-atendimentos-de-um-atendente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-mensagem-a-todos-os-atendimentos-de-um-atendente>
 - [Aba Avisos em Reservas](recursos/aba-avisos-em-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-reservas>
@@ -13,6 +13,7 @@
 - [Agenda de reservas](recursos/agenda-de-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/agenda-de-reservas>
 - [Agenda dos Serviços](recursos/agenda-dos-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/agenda-dos-servicos>
 - [Agendamentos](recursos/agendamentos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/agendamentos>
+- [Atendente afastado em Configurações](recursos/atendente-afastado-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atendente-afastado-em-configuracoes>
 - [Atualizações 01/11/2026](recursos/atualizacoes-2026-11-01.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-01>
 - [Atualizações 05/11/2026](recursos/atualizacoes-2026-11-05.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-05>
 - [Atualizações 17/11/2026](recursos/atualizacoes-2026-11-17.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-11-17>
@@ -28,17 +29,27 @@
 - [Atualizações 01/12/2026](recursos/atualizacoes-2026-12-01.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-01>
 - [Atualizações 04/12/2026](recursos/atualizacoes-2026-12-04.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-04>
 - [Atualizações 05/12/2026](recursos/atualizacoes-2026-12-05.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-05>
+- [Atualizações 06/12/2026](recursos/atualizacoes-2026-12-06.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-06>
+- [Atualizações 07/12/2026](recursos/atualizacoes-2026-12-07.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-07>
+- [Atualizações 08/12/2026](recursos/atualizacoes-2026-12-08.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-08>
+- [Atualizações 09/12/2026](recursos/atualizacoes-2026-12-09.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-09>
+- [Atualizações 10/12/2026](recursos/atualizacoes-2026-12-10.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-10>
+- [Atualizações 11/12/2026](recursos/atualizacoes-2026-12-11.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-11>
+- [Atualizações 12/12/2026](recursos/atualizacoes-2026-12-12.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-12>
 - [Automações do Instagram](recursos/automacoes-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/automacoes-do-instagram>
 - [Avaliações em Configurações](recursos/avaliacoes-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avaliacoes-em-configuracoes>
 - [Avaliações](recursos/avaliacoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avaliacoes>
 - [Avisos ao Cliente em Projetos](recursos/avisos-ao-cliente-em-projetos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avisos-ao-cliente-em-projetos>
 - [Avisos ao Cliente em Tarefas](recursos/avisos-ao-cliente-em-tarefas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avisos-ao-cliente-em-tarefas>
 - [Blacklist](recursos/blacklist.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/blacklist>
+- [Blacklist](recursos/bloco-blacklist.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-blacklist>
 - [Template](recursos/bloco-template.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-template>
 - [Board de Oportunidades](recursos/board-de-oportunidades.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/board-de-oportunidades>
+- [Bot e FlowBuilder Nativo em Configurações](recursos/bot-e-flowbuilder-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bot-e-flowbuilder-em-configuracoes>
 - [Calculadora da API Oficial](recursos/calculadora-meta.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/calculadora-meta>
 - [Campanhas de E-mail](recursos/campanhas-de-e-mail.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/campanhas-de-e-mail>
 - [Campanhas](recursos/campanhas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/campanhas>
+- [Chamadas em Configurações](recursos/chamadas-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/chamadas-em-configuracoes>
 - [Chatbot e Menu de Setores na Conexão](recursos/chatbot-e-menu-de-setores-na-conexao.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/chatbot-e-menu-de-setores-na-conexao>
 - [Concatenador de Mensagens](recursos/concatenador-de-mensagens.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/concatenador-de-mensagens>
 - [Configurações do Mail Marketing](recursos/configuracoes-do-mail-marketing.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/configuracoes-do-mail-marketing>
@@ -50,11 +61,13 @@
 - [Editar Mensagem Enviada ao Cliente](recursos/editar-mensagem-enviada-ao-cliente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/editar-mensagem-enviada-ao-cliente>
 - [Editar Resposta Rápida](recursos/editar-resposta-rapida.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/editar-resposta-rapida>
 - [Empresa e região em Configurações](recursos/empresa-e-regiao-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/empresa-e-regiao-em-configuracoes>
+- [– Encerrar Ticket](recursos/encerrar-ticket.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/encerrar-ticket>
 - [Entenda a API Oficial](recursos/entenda-a-api-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/entenda-a-api-oficial>
 - [Erros de Entrega do WhatsApp Oficial](recursos/erros-de-entrega-do-whatsapp-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/erros-de-entrega-do-whatsapp-oficial>
 - [Estatísticas e Informações do Dashboard](recursos/estatisticas-e-informacoes-do-dashboard.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/estatisticas-e-informacoes-do-dashboard>
 - [Excluir Agendamento](recursos/excluir-agendamento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/excluir-agendamento>
 - [Excluir Resposta Rápida](recursos/excluir-resposta-rapida.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/excluir-resposta-rapida>
+- [Férias e Afastamento de Atendente](recursos/ferias-e-afastamento-de-atendente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/ferias-e-afastamento-de-atendente>
 - [Fontes de Contatos para Campanhas](recursos/fontes-de-contatos-para-campanhas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/fontes-de-contatos-para-campanhas>
 - [Forma de Pagamento do WhatsApp Oficial](recursos/forma-de-pagamento-do-whatsapp-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/forma-de-pagamento-do-whatsapp-oficial>
 - [Gatilho via Campanha](recursos/gatilho-via-campanha.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/gatilho-via-campanha>
@@ -85,6 +98,7 @@
 - [Prova da Arte nos Serviços](recursos/prova-da-arte-nos-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/prova-da-arte-nos-servicos>
 - [Quadro de atendimentos por Atendente](recursos/quadro-de-atendimentos-por-atendente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/quadro-de-atendimentos-por-atendente>
 - [Qualidade do Número e Limite de Envio](recursos/qualidade-do-numero-e-limite-de-envio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/qualidade-do-numero-e-limite-de-envio>
+- [Recesso da empresa em Configurações](recursos/recesso-da-empresa-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/recesso-da-empresa-em-configuracoes>
 - [Relatório da Campanha de E-mail](recursos/relatorio-da-campanha-de-e-mail.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/relatorio-da-campanha-de-e-mail>
 - [Remarketing em Tags](recursos/remarketing-em-tags.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/remarketing-em-tags>
 - [Resposta Rápida de Fluxo](recursos/resposta-rapida-de-fluxo.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/resposta-rapida-de-fluxo>
@@ -94,6 +108,7 @@
 - [Resposta Rápida Envio de Texto](recursos/resposta-rapida-envio-de-texto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/resposta-rapida-envio-de-texto>
 - [Respostas Rápidas](recursos/respostas-rapidas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/respostas-rapidas>
 - [Serviços no Petshop](recursos/servicos-no-petshop.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/servicos-no-petshop>
+- [Status do Perfil](recursos/status-do-perfil.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/status-do-perfil>
 - [Template Recusado, Pausado ou Desabilitado](recursos/template-recusado-pausado-ou-desabilitado.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/template-recusado-pausado-ou-desabilitado>
 - [Visão Geral Agendamentos](recursos/visao-geral-agendamentos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-agendamentos>
 - [Visão Geral Mail Marketing](recursos/visao-geral-mail-marketing.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-mail-marketing>

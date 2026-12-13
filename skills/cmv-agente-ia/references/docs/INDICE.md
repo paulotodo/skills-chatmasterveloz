@@ -1,4 +1,4 @@
-# Artigos incluídos nesta skill (98)
+# Artigos incluídos nesta skill (100)
 
 - [API Listar Setores da Empresa](api/api-listar-setores-da-empresa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-setores-da-empresa>
 - [Aba Evolução da Avaliação pela IA](recursos/aba-evolucao-da-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-evolucao-da-avaliacao-pela-ia>
@@ -36,6 +36,8 @@
 - [Atualizações 02/12/2026](recursos/atualizacoes-2026-12-02.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-02>
 - [Atualizações 04/12/2026](recursos/atualizacoes-2026-12-04.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-04>
 - [Atualizações 05/12/2026](recursos/atualizacoes-2026-12-05.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-05>
+- [Atualizações 08/12/2026](recursos/atualizacoes-2026-12-08.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-08>
+- [Atualizações 12/12/2026](recursos/atualizacoes-2026-12-12.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-12>
 - [Aulas da Avaliação pela IA](recursos/aulas-da-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aulas-da-avaliacao-pela-ia>
 - [Automações do Instagram](recursos/automacoes-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/automacoes-do-instagram>
 - [Avaliação pela IA](recursos/avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avaliacao-pela-ia>

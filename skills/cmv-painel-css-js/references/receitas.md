@@ -1,6 +1,6 @@
 # Receitas prontas de CSS e JS do painel
 
-Todos os seletores, atributos e variáveis destas receitas foram conferidos com `scripts/conferir_seletores.py` contra o catálogo WS-30.388.0 (`references/docs/`): os nomes existem, e os valores de atributo estão entre os que o `06` e o `12` listam (o script deixa um aviso só para `data-menu="contacts"`, porque o catálogo não lista os valores de `data-menu`). O que **não** foi feito: testar o resultado visual num painel de verdade. Por isso, ao entregar uma receita, peça para a pessoa olhar o resultado depois de salvar e avisar se algo não mudou (o motivo mais comum é faltar `!important` para vencer o Material-UI). Parte dos seletores foi vista num painel na WS-30.215.0 em 25/11/2026, só por leitura (o elemento existe; o efeito visual continua sem teste): as receitas 4, 5, 8, 12, 14 e 20 dizem o que foi visto.
+Todos os seletores, atributos e variáveis destas receitas foram conferidos com `scripts/conferir_seletores.py` contra o catálogo WS-30.406.0 (`references/docs/`): os nomes existem, e os valores de atributo estão entre os que o `06` e o `12` listam (o script deixa um aviso só para `data-menu="contacts"`, porque o catálogo não lista os valores de `data-menu`). O que **não** foi feito: testar o resultado visual num painel de verdade. Por isso, ao entregar uma receita, peça para a pessoa olhar o resultado depois de salvar e avisar se algo não mudou (o motivo mais comum é faltar `!important` para vencer o Material-UI). Parte dos seletores foi vista num painel na WS-30.215.0 em 25/11/2026, só por leitura (o elemento existe; o efeito visual continua sem teste): as receitas 4, 5, 8, 12, 14 e 20 dizem o que foi visto.
 
 Cores, tamanhos e textos são exemplos: troque pelos da pessoa. Se mudar ou acrescentar um seletor, rode o script de novo.
 
@@ -368,7 +368,7 @@ Toda página tem um `#custom-css-<página>` (é **id**, com `#`; as outras ânco
 
 Ids de página vistos num painel na WS-30.215.0 em 25/11/2026: `#custom-css-instagram-posts`, `#custom-css-ig-automacoes`, `#custom-css-guia-do-mcp`, `#custom-css-links-de-agendamento` e `#custom-css-quadro-de-atendimentos`.
 
-Para uma seção só de Configurações → Opções, a âncora é `.custom-css-settings-secao[data-settings-secao="…"]`, com a faixa `.custom-css-section-header` dentro (`06-atributos-data.md` lista os valores). Vistos no mesmo painel: `empresa`, `expediente`, `permissoes`, `rodizio`, `transferencias`, `bot`, `avaliacoes`, `chamadas`, `grupos`, `contatos-campos`, `mensagens`, `sons-notificacoes`, `carteiras`, `webhooks`, `pixel-meta`, `google-analytics-paginas`, `mcp`, `crm`, `armazenamento`, `seguranca`, `logs`, `sistema` e os nomes antigos `aniversario` e `2fa`; não apareceram `ia-pdv` nem `pdv` (o `06` diz que `pdv` só existe com o PDV). As seções de todas as abas ficam no HTML ao mesmo tempo, e só as da aba aberta ficam à vista; a seção `mcp` está no HTML e fica escondida quando o recurso não está liberado. Existir no HTML não quer dizer estar à vista.
+Para uma seção só de Configurações → Opções, a âncora é `.custom-css-settings-secao[data-settings-secao="…"]`, com a faixa `.custom-css-section-header` dentro (`06-atributos-data.md` lista os valores). Vistos no mesmo painel: `empresa`, `expediente`, `permissoes`, `rodizio`, `transferencias`, `bot`, `avaliacoes`, `chamadas`, `grupos`, `contatos-campos`, `mensagens`, `sons-notificacoes`, `carteiras`, `webhooks`, `pixel-meta`, `google-analytics-paginas`, `mcp`, `crm`, `armazenamento`, `seguranca`, `logs`, `sistema` e os nomes antigos `aniversario` e `2fa`; não apareceram `ia-pdv` nem `pdv` (o `06` diz que `pdv` só existe com o PDV). O `atendente-afastado` (a seção **Atendente afastado**, que a nota de atualização de 07/12/2026 põe em Opções → Automação) só aparece a partir da cópia WS-30.406.0 do catálogo e não foi visto num painel. As seções de todas as abas ficam no HTML ao mesmo tempo, e só as da aba aberta ficam à vista; a seção `mcp` está no HTML e fica escondida quando o recurso não está liberado. Existir no HTML não quer dizer estar à vista.
 
 ## 13. Regra por estado, com `data-*`
 
@@ -394,7 +394,7 @@ As duas primeiras regras valem na lista de atendimentos e na de grupos (as duas 
 ## 14. Kanban e Quadro com a cor da etapa
 
 **Pedido típico:** "quero a coluna do Kanban com a cor da etapa", "muda as cores do tempo no Quadro."
-**Campo:** CSS pós-login. **Fonte:** `03-propriedades-css.md` (`--lane-color`, `--quadro-tempo-*`).
+**Campo:** CSS pós-login. **Fonte:** `03-propriedades-css.md` (`--lane-color`, `--quadro-tempo-*`), `06-atributos-data.md` (`data-selecionado`, `data-tipo`).
 
 ```css
 /* CMV-INICIO Kanban e Quadro de Atendimentos */
@@ -412,6 +412,16 @@ As duas primeiras regras valem na lista de atendimentos e na de grupos (as duas 
 Os outros Kanbans têm coluna própria: `.custom-css-kanban-team-col`, `.custom-css-kanban-filas-col`, `.custom-css-kanban-grupos-col`. As cores do tempo valem nos dois temas: escolha tons legíveis nos dois, ou redefina as três dentro de uma regra `body[data-theme="dark"] .custom-css-quadro-card`.
 
 Na visão **Atendentes** do Quadro (o botão com `data-visao="atendentes"`), o avatar do cabeçalho de cada coluna é `.custom-css-quadro-coluna-atendente`, com `data-online="true"` (online agora) ou `"false"` (fora do ar) e, a partir do catálogo WS-30.215.0, `data-ausente="true"` (online, mas com o status **Ausente**: o ponto fica amarelo e ele não recebe pelo rodízio) ou `"false"` (`06-atributos-data.md`). O catálogo não diz com todas as letras quanto vale o `data-online` de quem está Ausente: confirme pelo Inspecionar antes de combinar os dois. Visto num painel na WS-30.215.0 em 25/11/2026: os botões de visão com `data-visao` `colunas`, `tags` e `atendentes` e, na visão Atendentes, cada `.custom-css-quadro-coluna-atendente` com `data-online`, `data-ausente` e `data-user-id` (o id do atendente, pelo `06`). O `data-online` só foi visto como `"true"`; os valores dos outros dois não foram anotados.
+
+Com a seleção de vários atendimentos ligada (catálogo WS-30.406.0), o cartão marcado leva `data-selecionado="true"` (`"false"` no que não está), e a barra das ações em massa (`.custom-css-quadro-acoes-em-massa`) diz em `data-selecionados` quantos estão marcados (`06-atributos-data.md`). Para destacar o marcado:
+
+```css
+/* CMV-INICIO cartão marcado no Quadro */
+.custom-css-quadro-card[data-selecionado="true"] { outline: 3px solid var(--app-primary) !important; outline-offset: 2px; }
+/* CMV-FIM */
+```
+
+O selo de quem está de férias ou afastado (`.custom-css-selo-afastamento`) aparece, pelo `06`, também na coluna do Quadro, com o tipo em `data-tipo` (`ferias` · `afastado` · `licenca` · `folga`) e o fim em `data-volta`. Sem escopo, uma regra nele vale também em Usuários e no cabeçalho do atendimento; para só o do Quadro, prenda a regra a `#custom-css-quadro-de-atendimentos`. A seleção e o selo não foram vistos num painel.
 
 ## 15. Trocar o texto de um botão
 

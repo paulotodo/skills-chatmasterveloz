@@ -25,11 +25,12 @@ Modelos prontos por objetivo, para adaptar ao negócio do usuário. Não entregu
 - **Mensagem de saudação do Setor:** `{{name}}`, confirmada no artigo do campo.
 - **Template da API Oficial:** `{{1}}`, `{{2}}`… em sequência. Cada modelo traz o que cada número significa e em qual campo extra da lista de campanha ele vai (o **extra2** é a `{{1}}`). Para campanha, no máximo cinco variáveis no corpo. Pelo artigo Template Recusado, Pausado ou Desabilitado, a Meta recusa variável no começo ou no fim do texto, fora de ordem, "com caracteres especiais, como #, $ ou %" ou "em número demais para o tamanho do texto"; o artigo não diz se o sinal conta quando está colado à variável (`#{{2}}`) ou no valor de exemplo (`R$ 189,90`), nem a proporção entre texto e variáveis.
 - **Aviso automático de agenda** (Links de agendamento, Consultório, Reservas): cada módulo tem a sua lista de variáveis, na seção 12 de `references/regras-por-tipo-de-mensagem.md`. As de um módulo não valem no outro, nem em resposta rápida, campanha ou template.
-- **Campos sem variável documentada** (mensagem simples de campanha, agendamento, mensagem de aniversário, conclusão): os modelos vêm sem variável. Os de fora de expediente do Setor e de ausência também vêm sem variável, mas as trilhas confirmam `{{name}}` nesses dois campos e na despedida por inatividade da Conexão (seções 7 e 8 de `references/regras-por-tipo-de-mensagem.md`): use se o usuário quiser o nome do cliente.
+- **Campos sem variável documentada** (mensagem simples de campanha, agendamento, mensagem de aniversário, conclusão): os modelos vêm sem variável. No agendamento, a exceção documentada é a resposta rápida escolhida pela barra **/** no campo **Mensagem**, que leva as variáveis dela (seção 5 de `references/regras-por-tipo-de-mensagem.md`). Os de fora de expediente do Setor e de ausência também vêm sem variável, mas as trilhas confirmam `{{name}}` nesses dois campos e na despedida por inatividade da Conexão (seções 7 e 8 de `references/regras-por-tipo-de-mensagem.md`): use se o usuário quiser o nome do cliente.
 - **Nome do template:** os nomes são sugestões, já no formato que os artigos descrevem: só letras minúsculas, números e sublinhado (a tela converte enquanto se digita: maiúscula vira minúscula e espaço vira sublinhado; artigo Criar Template pela Plataforma). O tamanho máximo do nome não está documentado.
 - **Categoria do template:** é indicada a categoria coerente com o artigo Mensagem Template. Quem decide é a Meta, na análise.
 - **Sem emojis** nos modelos. Se a marca usa, acrescente no máximo um, e nunca em cobrança.
-- Em template de Marketing e em campanha, o modelo já traz a opção de saída ("responda PARAR"). Combine com o usuário o que a equipe faz quando alguém responde PARAR: o tratamento automático dessa resposta não está documentado. O recurso descrito para parar os envios a um número é a **Blacklist**, que também impede o número de abrir atendimento; o artigo cita pelo nome o envio pela API e o agendamento, não a campanha (seção 9 de `references/regras-por-tipo-de-mensagem.md`).
+- Em template de Marketing e em campanha, o modelo já traz a opção de saída ("responda PARAR"). Combine com o usuário o que a equipe faz quando alguém responde PARAR: a campanha não trata essa resposta sozinha, pelo que está documentado. O caminho para parar os envios a um número é a **Blacklist** no tipo **Só disparos**: a pessoa continua sendo atendida e deixa de receber campanhas, remarketing, mensagens agendadas e automações que iniciam conversa. Quem põe o número é a equipe ou um fluxo com o bloco **Blacklist** (`cmv-flowbuilder`); o **Bloqueio total** também impede o número de ser atendido (seção 9 de `references/regras-por-tipo-de-mensagem.md`).
+- **Atendente afastado** e **Mensagem do recesso:** cada um tem a sua lista (`{{nome}}`, `{{volta}}`…), na seção 8 de `references/regras-por-tipo-de-mensagem.md`. Não valem em outro campo, e os mustaches (`{{name}}`, `{{firstName}}`) não estão documentados neles.
 
 ---
 
@@ -83,9 +84,43 @@ Onde: menu **Minha conta › Perfil**, no canto direito da barra de cima › cam
 Olá! Estou fora do computador agora e volto às [14h]. Pode deixar sua mensagem aqui que eu respondo assim que voltar. Se for urgente, fale com [canal alternativo].
 ```
 
+### Atendente de férias, licença ou folga (Atendente afastado)
+
+Onde: **Configurações › Opções › Automação**, seção **Atendente afastado** › ligar **Responder o cliente** › campo **Texto ao cliente** › **SALVAR**. Vai uma vez por protocolo a quem escreve num atendimento que está com a pessoa afastada. `{{volta}}` vira a data e a hora, como *07/12 às 12:40*; `{{nome}}` vira *Visitante* quando o cliente não tem nome.
+
+Com **Transferir para um setor (Aguardando, sem atendente)** também ligado:
+
+```
+Olá, {{nome}}! {{atendente}} está fora e volta em {{volta}}. Passamos a sua conversa para a equipe de {{setor}}, e outra pessoa vai continuar o seu atendimento por aqui.
+```
+
+Só com **Responder o cliente** (o atendimento continua com quem está fora):
+
+```
+Olá, {{nome}}! {{atendente}} está fora e volta em {{volta}}. Sua mensagem fica guardada aqui e será respondida no retorno. Se for urgente, fale com [canal alternativo].
+```
+
+### Recesso da empresa
+
+Onde: **Configurações › Opções › Geral**, seção **Recesso da empresa** › **Mensagem do recesso** (só o administrador vê). Vai uma vez por recesso. `{{volta}}` vira o primeiro dia de atendimento normal, como *10/12/2026*; sem nome, `{{nome}}` some com a vírgula antes. O fim do texto depende do campo **Depois da mensagem**.
+
+Com **Não acionar o chatbot e levar para um setor** (o atendimento espera no Setor):
+
+```
+Olá, {{nome}}! A [Nome da Empresa] está em recesso e volta a atender em {{volta}}. Sua mensagem ficou registrada e vamos responder a partir dessa data.
+```
+
+Com **Encerrar o atendimento**:
+
+```
+Olá, {{nome}}! A [Nome da Empresa] está em recesso e volta a atender em {{volta}}. Por favor, escreva de novo a partir dessa data para falar com a equipe.
+```
+
+Com **Deixar o cliente seguir o fluxo normal**, o cliente recebe depois o que a Conexão e o Setor já enviam: deixe só a primeira frase.
+
 ### Mensagem de fora de expediente do Setor
 
-Onde: **Setores & Chatbot** › editar o Setor › aba **Mensagens** › campo **Mensagem de fora de expediente** (só aparece com o expediente por Setor ligado).
+Onde: **Setores & Chatbot** › editar o Setor › aba **Mensagens** › campo **Mensagem de fora de expediente** (só aparece com o expediente por Setor ligado). Em branco, vale a mensagem de fora do expediente da Conexão, que serve a todos os Setores dela: sem o nome do Setor no texto. Sem nenhuma das duas, o cliente não recebe nada (armadilha 14 do `SKILL.md`).
 
 Pergunte como está a opção **Abrir Atendimentos Fora do Expediente?** em **Configurações › Opções › Geral**, porque ela muda o que se pode prometer.
 

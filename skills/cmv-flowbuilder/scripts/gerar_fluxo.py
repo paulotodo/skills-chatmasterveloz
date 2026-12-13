@@ -34,6 +34,8 @@ HORARIO_NA_EMPRESA = [
     "O horário não vai no arquivo nem fica no bloco: vem da aba Horários do Setor escolhido no bloco (menu Setores & Chatbot › editar o Setor › aba Horários). Quem preenche é a pessoa, no painel: não ofereça arquivo “já com os horários” (no arquivo, horário só entra como texto de mensagem).",
     "A aba Horários só aparece com o Gerenciamento de Expediente em Gerenciamento Por Setor, no menu Configurações › Opções › Geral. Sem isso, não há horário para o bloco conferir.",
     "Ligar o Gerenciamento Por Setor vale para a empresa inteira: todos os Setores passam a seguir o horário que já está na aba Horários de cada um, inclusive os que ninguém nunca abriu. Mande conferir a aba de todos os Setores, não só a do Setor do bloco.",
+    # aba-mensagens-em-setores-e-chatbot.md e atualizacoes-2026-12-06.md; o efeito sobre o fluxo é dedução
+    "Setor fechado sem nenhuma Mensagem de fora de expediente (nem a do Setor, na aba Mensagens, nem a da Conexão) segue a regra Abrir Atendimentos Fora do Expediente? (Configurações › Opções › Geral) sem mandar nada ao cliente; em Não, o atendimento é encerrado na hora. Se o Setor de entrada do robô estiver fechado, a conversa pode nem chegar à saída Fora do Horário (dedução, não teste). Mande escrever uma das duas mensagens e conferir essa regra e o horário do Setor de entrada.",
 ]
 
 # tipo da descrição: (campos obrigatórios, campos opcionais)
@@ -122,7 +124,7 @@ def construir(b):
             variavel, operador, valor = str(b.get("variavel", "")).strip("%"), b.get("operador", "igual"), str(b["valor"])
             if not variavel or operador not in operadores:
                 raise ValueError("com compara “variavel”, informe variavel (o nome dela) e, se quiser, operador: igual (o padrão), diferente, contem ou naoContem")
-            nota = f"deve estar com Tipo Variável, Variável “{variavel}”, Comparação {operadores[operador]} e Texto “{valor}” (gravado pelo catálogo do servidor MCP, não observado em arquivo exportado); confira também se a saída Verdadeiro leva ao caminho certo"
+            nota = f"deve estar com Tipo Variável, Variável “{variavel}”, Comparação {operadores[operador]} e Texto “{valor}” (gravado pelo catálogo do servidor MCP, não observado em arquivo exportado); confira também se a saída Verdadeiro leva ao caminho certo: para ver na conversa de teste a linha interna de cada decisão, ligue Registrar as decisões no atendimento (Mais opções do card › Editar nome e opções, ou Opções do fluxo no editor), que vem desligada, e desligue depois do teste"
             dados = {"key": 13, "condition": 1, "value": f'%{variavel}% {operadores[operador].lower()} "{valor}"',  # value é só o resumo do cartão
                      "variavel": {"nome": variavel, "operador": operador, "valor": valor}}
             return "condition", dados, 198, 216, {"verdadeiro": "a", "falso": "b"}, nota

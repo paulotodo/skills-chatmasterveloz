@@ -39,7 +39,7 @@ Termine dizendo exatamente o que o cliente faz em seguida, e torne isso fácil.
 Em mensagem que a empresa inicia para muitas pessoas, diga como parar de receber. É respeito pelo cliente e protege a reputação do número: quem não encontra a saída tende a bloquear ou denunciar.
 
 - Texto simples e sem ironia: "Se não quiser mais receber nossas mensagens, responda PARAR."
-- Combine antes com o usuário o que a equipe fará quando alguém pedir para sair (por exemplo, marcar o contato e não incluí-lo nas próximas listas). Prometer a saída e continuar enviando é pior do que não oferecer.
+- Combine antes com o usuário o que a equipe fará quando alguém pedir para sair. O caminho documentado é pôr o número na **Blacklist** no tipo **Só disparos**, à mão ou por um fluxo com o bloco **Blacklist**: a pessoa segue sendo atendida e deixa de receber campanhas, remarketing, agendadas e automações (seção 9 da ficha). Prometer a saída e continuar enviando é pior do que não oferecer.
 - No e-mail do Mail Marketing não há palavra de saída: a saída é o link de descadastro, que a plataforma põe sozinha no rodapé. Não escreva "responda PARAR" no e-mail.
 - Prefira PARAR a SAIR como palavra de descadastramento. Este ponto vem da documentação: no menu de opções do chatbot do Setor, a plataforma acrescenta a linha "SAIR - Encerrar Atendimento", e quem responde SAIR encerra o atendimento (`references/docs/recursos/chatbot-e-menu-de-setores-na-conexao.md`).
 

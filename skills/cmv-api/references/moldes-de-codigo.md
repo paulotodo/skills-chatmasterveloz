@@ -1,6 +1,6 @@
 # Moldes de código para chamar a API do Chat Master Veloz
 
-Cada molde abaixo faz a **mesma chamada de exemplo**: `API Mensagem de Texto` (selo Básica, Pro), copiada de `references/docs/api/api-mensagem-de-texto.md`. A Básica (Baileys) foi descontinuada (`references/docs/revendedor/recursos/canais-e-e-mail-em-plataforma.md`): em integração nova, use o molde com uma conexão Pro. Para qualquer outra chamada, troque só três coisas, sempre pelo que o artigo dela diz: **o endereço**, **o método** e **o payload**. O resto (token fora do código, tempo limite, conferência do status, exibir o corpo do erro) fica igual.
+Cada molde abaixo faz a **mesma chamada de exemplo**: `API Mensagem de Texto` (selo Básica, Pro), copiada de `references/docs/api/api-mensagem-de-texto.md`. A Básica (Baileys) foi descontinuada (`references/docs/revendedor/recursos/canais-e-e-mail-em-plataforma.md`): em integração nova, use o molde com uma conexão Pro. Para qualquer outra chamada, troque só três coisas, sempre pelo que o artigo dela diz: **o endereço**, **o método** e **o payload**. O resto (token fora do código, tempo limite, conferência do status, exibir o corpo do erro) fica igual. A exceção são as chamadas públicas, que vão sem token (seção Variações).
 
 Caminhos escritos como `api/...` e `recursos/...` ficam dentro de `references/docs/`.
 
@@ -12,7 +12,7 @@ Caminhos escritos como `api/...` e `recursos/...` ficam dentro de `references/do
 4. Python
 5. PHP
 6. n8n: nó HTTP Request
-7. Variações (GET, Token da Empresa, arquivo anexado, GET com corpo, chamada administrativa)
+7. Variações (GET, Token da Empresa, arquivo anexado, GET com corpo, chamada administrativa, chamada pública sem token)
 8. Receita: receber a mensagem e responder (passo a passo, do aviso para o payload, mídia por biblioteca, sintoma → causa → artigo, esqueleto de receptor)
 
 ## O que os moldes têm em comum, e por quê
@@ -216,6 +216,17 @@ curl -sS --max-time 120 -w '\nHTTP %{http_code}\n' \
 **GET com corpo:** `api/api-listar-tickets-do-painel.md` avisa que é uma chamada GET com payload, e que há bibliotecas e servidores intermediários que descartam o corpo de um GET. O `fetch` do Node recusa esse formato; use cURL (`-X GET` com `--data`) ou um cliente que permita. Duas chamadas administrativas também são GET com corpo: `GET /api/companies`, com o `id` da empresa no corpo (`revendedor/api/api-admin-obter-uma-empresa-completa.md`, que manda enviar o corpo com `Content-Type: application/json`), e `GET /api/invoices/listar`, com `status` no corpo (`revendedor/api/api-admin-obter-faturas.md`).
 
 **Chamada administrativa (revendedor):** a forma é a mesma; o que muda é o token, que tem de ser da empresa do Super Admin, do tipo que o aviso do começo do artigo pedir, e o `companyId` quando a chamada age na empresa de um cliente. Leia `references/api-administrativa.md` antes: várias dessas chamadas valem para a instância inteira.
+
+**Chamada pública, sem token (link de agendamento):** as quatro chamadas de `api/api-links-de-agendamento.md` "não usam token nem a Conexão — basta o código do link". Vão sem o cabeçalho `Authorization` e sem conferir `CMV_TOKEN`; o resto do molde (tempo limite, status, corpo do erro, nenhuma repetição automática) fica igual. Marcar com o payload de exemplo de `api/api-marcar-um-horario-pelo-link-de-agendamento.md`:
+
+```bash
+curl -sS --max-time 30 -w '\nHTTP %{http_code}\n' \
+  -X POST 'https://api2.chatmasterveloz.com/api/agendar-publico/CODIGO-DO-LINK' \
+  -H 'Content-Type: application/json' \
+  --data '{"nome":"João da Silva","telefone":"5511955892164","email":"joao@exemplo.com.br","observacao":"Quero falar sobre o orçamento.","data":"2027-01-12","hora":"09:30"}'
+```
+
+A trocar: `CODIGO-DO-LINK` é o fim do link `/agendar/<código>` que o **Copiar o link** copia; `data` e `hora` têm de ser um dos horários livres, que saem do `GET` no mesmo endereço; no link com **Confirmar o número por código no WhatsApp** ligado, vai também a `prova`, que sai das chamadas de enviar o código e de confirmar o número. Não repita a marcação sozinho: cada telefone pode ter até 3 reuniões marcadas pelo link.
 
 ## Receita: receber a mensagem e responder (n8n ou receptor próprio)
 

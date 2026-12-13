@@ -5,6 +5,7 @@ plataforma:recursos/bot-e-flowbuilder-em-configuracoes.md  # menu de Setores, sa
 plataforma:recursos/gerenciamento-de-expediente-em-configuracoes.md
 plataforma:recursos/visao-geral-tags.md  # onde aparece o ID da tag (campo sec do bloco Tag no JSON)
 plataforma:recursos/transferir-ticket.md  # como o atendente transfere um atendimento (teste do robô)
+plataforma:recursos/gestao-de-atendimentos.md  # Transferir de setor em lote deixa em Aguardando sem operador (teste do robô)
 plataforma:recursos/atualizacoes-2026-11-22.md  # Minutos para o retorno vazio vale 30 minutos (teste do robô)
 plataforma:recursos/atualizacoes-2026-11-23.md  # rodízio desativado, pesquisa da avaliação no Chat Externo, assistente de IA monta fluxo como rascunho
 plataforma:recursos/atualizacoes-2026-11-25.md  # registro do rodízio, marca Enviado automaticamente (teste do robô), assistente de IA e rascunho
@@ -14,11 +15,18 @@ plataforma:recursos/atualizacoes-2026-11-28.md  # variáveis na Msg Interna, cam
 plataforma:recursos/atualizacoes-2026-11-29.md  # respostas rápidas das Automações do Instagram que iniciam fluxo, autenticação do Webhooks | Triggers
 plataforma:recursos/atualizacoes-2026-12-02.md  # bloco Agente de IA, Estatística das saídas do editor, legenda com variáveis no Conteúdo
 plataforma:recursos/atualizacoes-2026-12-04.md  # Condição do tipo Variável, variável da opção no Menu, código do botão do template como variável, Informações a coletar do Agente de IA nas outras saídas, link de pagamento ao confirmar o pedido do fluxo, Enviado automaticamente nas conexões que também atendem pelo celular
-plataforma:recursos/atualizacoes-2026-12-05.md  # linha interna da Condição do tipo Variável na conversa, número na Blacklist não abre atendimento
-plataforma:recursos/o-que-o-assistente-faz-pelo-mcp.md  # fluxos pelo MCP sempre em rascunho, confirmação por código, atalho criar_fluxo
-plataforma:recursos/permissoes-mcp-assistentes-de-ia.md  # só o acesso do administrador monta fluxos pelo MCP
+plataforma:recursos/atualizacoes-2026-12-05.md  # linha interna da Condição do tipo Variável (desde 06/12, só com Registrar as decisões no atendimento ligada), número na Blacklist não abre atendimento (desde 07/12, só no Bloqueio total)
+plataforma:recursos/atualizacoes-2026-12-06.md  # opção Registrar as decisões no atendimento, desligada; Setor fechado sem mensagem de fora do expediente segue Abrir Atendimentos Fora do Expediente? sem mandar nada
+plataforma:recursos/atualizacoes-2026-12-07.md  # Editar nome e opções no card do fluxo, tipos de bloqueio da Blacklist, Transferir de setor em lote no Quadro de atendimentos
+plataforma:recursos/atualizacoes-2026-12-08.md  # bloco Blacklist, Condição Contato está na blacklist?, assistente de IA monta automações do Instagram
+plataforma:recursos/atualizacoes-2026-12-09.md  # assistente de IA reativa fluxo desativado, Bloqueio total no Chat Externo barra o fluxo, remarketing barrado pela Blacklist
+plataforma:recursos/atualizacoes-2026-12-10.md  # saudação não se repete enquanto ninguém assume o atendimento
+plataforma:recursos/atualizacoes-2026-12-11.md  # Ativar e Desativar no card do fluxo; o Setor ligado a fluxo desativado atende como Sem fluxo
+plataforma:recursos/atualizacoes-2026-12-12.md  # aviso a quem não pode ativar fluxo, assistente de IA desativa e reativa sem tirar do Setor, menu sem repetir a saudação, Dividir a resposta em várias mensagens no Agente de IA
+plataforma:recursos/o-que-o-assistente-faz-pelo-mcp.md  # fluxos pelo MCP sempre em rascunho, confirmação por código, atalho criar_fluxo, desativar e reativar fluxo, Setor com fluxo, automações do Instagram
+plataforma:recursos/permissoes-mcp-assistentes-de-ia.md  # só o acesso do administrador monta e desativa fluxos pelo MCP
 plataforma:recursos/automacoes-do-instagram.md  # a tela Automações do Instagram: modelos, os passos Quando, Faça e Ajustes, o fluxo que ela inicia e as variáveis dele
-plataforma:recursos/remarketing-em-tags.md  # aba Remarketing da tag: O que enviar (fluxo ou template aprovado)
+plataforma:recursos/remarketing-em-tags.md  # aba Remarketing da tag: O que enviar (fluxo ou template aprovado), motivo Contato na blacklist
 plataforma:api/api-criar-fluxo.md  # única descrição oficial da estrutura do arquivo: nodes e connections
 plataforma:recursos/aguardando-x-atendendo.md  # estados do atendimento; o fluxo atende no Aguardando
 # Documentação do revendedor (Super Admin): a opção FLOW do plano e os blocos que dependem de outras opções.

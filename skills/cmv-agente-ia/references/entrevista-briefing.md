@@ -139,7 +139,7 @@ Perguntas:
 - Pode encerrar o atendimento sozinha quando o cliente disser que não precisa de mais nada?
 - Para agendamento: a equipe confirma o horário ou a IA marca sozinha na agenda da plataforma? Nesse segundo caso, qual o tipo de compromisso (Reunião, Ligação, Visita, Lembrete ou Tarefa), a duração, e se a IA também desmarca?
 - Para que Setor (ou pessoa) vai cada transferência? Basta o nome: a janela **COMANDOS DA IA** escolhe pelo nome.
-- Para venda de produtos: a empresa usa o PDV do painel, com os produtos, os preços e as fotos cadastrados? Quem confirma o pedido que a IA monta: a equipe ou a própria IA (aí o estoque é baixado)? Se for a IA, ela envia o link de pagamento, e por qual conta?
+- Para venda de produtos: a empresa usa o PDV do painel, com os produtos, os preços e as fotos cadastrados? Quem confirma o pedido que a IA monta: a equipe ou a própria IA (aí o estoque é baixado)? Se for a IA, ela envia o link de pagamento, por qual conta, ou segue a mesma regra de link da equipe?
 
 Por que perguntar: só existem os seis comandos documentados (**Transferir para um setor**, **Transferir para um operador**, **Marcar com uma tag**, **Encerrar o atendimento**, **Registrar oportunidade no CRM** e **Marcar ou desmarcar na agenda**), e cada um pede os seus campos na janela **COMANDOS DA IA**. A venda pelo catálogo do PDV não é comando: é uma opção das Configurações, com a escolha de quem confirma o pedido (`references/comandos-e-capacidades.md`, seção 10).
 

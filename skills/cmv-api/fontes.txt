@@ -10,7 +10,7 @@ plataforma:recursos/webhook-do-funil.md
 plataforma:recursos/gatilho-via-api.md
 plataforma:recursos/gatilho-via-webhooks-trigger.md
 plataforma:recursos/incorporar-atendimento-em-outro-sistema.md
-plataforma:recursos/links-de-agendamento.md   # Webhook do agendamento
+plataforma:recursos/links-de-agendamento.md   # Webhook do agendamento; a Página pública chama a API pública (as chamadas sem token de api/api-links-de-agendamento.md)
 plataforma:recursos/link-na-bio.md            # Webhook do Link na Bio
 plataforma:recursos/web-chat.md               # URL de Webhook e URL de Webhook Secundário do WebChat
 plataforma:recursos/*mcp*.md                  # os dez artigos da seção MCP (assistentes de IA), com o manual técnico: references/mcp-assistentes-de-ia.md
@@ -19,9 +19,16 @@ plataforma:recursos/atualizacoes-2026-11-25.md  # Pedido por m², transcrição 
 plataforma:recursos/atualizacoes-2026-11-29.md  # Consulta dos produtos pelos assistentes do MCP: na nota, sem artigo
 plataforma:recursos/atualizacoes-2026-12-01.md  # Reenvio automático do template enviado pela API (a opção vem em Habilitado; o balão da falha reenvia) e estado do atendimento em Aguardando no webhook da conexão: este, na nota, sem artigo
 plataforma:recursos/atualizacoes-2026-12-02.md  # Opções de volta em abas, com a busca Pesquisar opção: a nota diverge do artigo do MCP, que fala em filtro
-plataforma:recursos/atualizacoes-2026-12-04.md  # Conversas de outro sistema no histórico (insertMessage), status das mensagens no webhook (message.update), link de pagamento ao confirmar o pedido e template de Autenticação: na nota, sem artigo de API
-plataforma:recursos/atualizacoes-2026-12-05.md  # Ferramentas de Instagram e de campanhas do MCP, campo codigoDeBarras no cadastro e na busca de produtos e seção do Webhook da Blacklist: na nota
-plataforma:recursos/blacklist.md               # Blacklist: o envio pela API é recusado, o agendamento fica com erro; o que o Webhook da Blacklist avisa
+plataforma:recursos/atualizacoes-2026-12-04.md  # insertMessage sem disparar webhook nem robô (o resto tem artigo), toque no botão do template no webhook, link de pagamento ao confirmar o pedido e template de Autenticação: na nota
+plataforma:recursos/atualizacoes-2026-12-05.md  # Ferramentas de Instagram e de campanhas do MCP: na nota
+plataforma:recursos/atualizacoes-2026-12-06.md  # Evento pagamento-recusado do Webhook do PDV: na nota, a tabela do artigo não o lista
+plataforma:recursos/atualizacoes-2026-12-07.md  # Tipos de bloqueio da Blacklist e o motivo "Não enviado – blacklist (só disparos)" do agendamento barrado
+plataforma:recursos/atualizacoes-2026-12-08.md  # Automações do Instagram pelo assistente do MCP: anúncio e versão (o artigo do MCP já as descreve)
+plataforma:recursos/atualizacoes-2026-12-09.md  # Agendamento barrado pela Blacklist como Não enviada; MCP: encerrados por atendente ou Setor, Mail Marketing, reativar fluxo, Conexão sem Setor
+plataforma:recursos/atualizacoes-2026-12-10.md  # Avisos automáticos no webhook da conexão com a origem Sistema: correção, na nota
+plataforma:recursos/atualizacoes-2026-12-11.md  # Webhook dos leads de anúncio: na nota, sem artigo
+plataforma:recursos/atualizacoes-2026-12-12.md  # Produto pelo SKU ou código de barras e saldo na atualização (diverge do artigo da API); assistente de fora desativa e reativa fluxo sem tirá-lo do Setor
+plataforma:recursos/blacklist.md               # Blacklist: no bloqueio total, o envio pela API é recusado (ainda diz que o agendamento fica com erro; a API diz nao_enviado); o que o Webhook da Blacklist avisa
 plataforma:recursos/permissoes-blacklist.md    # Webhook da Blacklist: onde fica e quem configura
 plataforma:recursos/mensagens-automaticas-em-configuracoes.md  # Reenvio automático do template enviado pela API
 plataforma:recursos/videochamadas-e-videos.md  # Webhook das videochamadas sem contato
@@ -36,4 +43,4 @@ revendedor:recursos/configuracoes-planos.md              # opções do plano (AP
 revendedor:recursos/como-habilitar-mcp-assistentes-de-ia.md  # o revendedor só liga o MCP no plano; o resto é do administrador da empresa (seção 10 do MCP)
 revendedor:recursos/configuracoes-editar-empresa.md      # campo API Não Oficial: a biblioteca do QR Code de cada empresa
 revendedor:recursos/canais-e-e-mail-em-plataforma.md     # a Baileys (Básica) foi descontinuada
-revendedor:recursos/marca-e-acesso-em-plataforma.md      # Permitir Login de Terceiros e o campo do webhook administrativo
+revendedor:recursos/marca-e-acesso-em-plataforma.md      # Permitir Login de Terceiros, o campo do webhook administrativo e o CAPTCHA, que não vale para a API
