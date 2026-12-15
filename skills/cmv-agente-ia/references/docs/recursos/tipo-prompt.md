@@ -39,21 +39,29 @@ Nesse campo, você define as **instruções, regras e direções** para o seu as
 
 O botão abre a janela que escreve, com os dados da sua empresa, a instrução de uma ação que a IA executa no atendimento, como transferir ou encerrar, e a acrescenta no fim do campo **Prompt**. A IA só executa a ação que o prompt manda.
 
+#### Modelo da IA
+
+Escolha o modelo de IA para o seu assistente, considerando desempenho e custo. A primeira opção, **Modelo do provedor**, mostra entre parênteses o modelo que vale para a empresa e segue esse modelo. Com a OpenAI, a lista traz também os modelos da conta dona da chave que a sua empresa usa, e uma ótima opção é o **“gpt-4o-mini”**, que oferece qualidade e agilidade com um custo baixíssimo.
+
 #### Interpretar imagens e arquivos
 
-A caixa **Interpretar imagens e arquivos**, logo abaixo do campo **Prompt**, deixa a IA ler o que o cliente envia além do texto. Nas palavras da tela: *"A IA lê as fotos, PDFs, documentos do Word, planilhas e textos que o cliente envia e responde sobre eles. Para as fotos, o modelo escolhido precisa aceitar imagens."*
+A opção **Interpretar imagens e arquivos**, logo abaixo de **Modelo da IA**, deixa a IA ler o que o cliente envia além do texto. Nas palavras da tela: *"A IA lê as fotos, PDFs, documentos do Word, planilhas e textos que o cliente envia e responde sobre eles. Para as fotos, o modelo escolhido precisa aceitar imagens."*
 
-Com a caixa **Interpretar imagens e arquivos** marcada, a IA responde ao que está na foto ou no arquivo, como o código de um pedido numa foto ou o valor de um orçamento em PDF, e lembra do arquivo nas respostas seguintes da conversa. Com a caixa desmarcada, a IA não lê o arquivo e responde que não tem acesso a ele.
+Com a opção **Interpretar imagens e arquivos** ligada, a IA responde ao que está na foto ou no arquivo, como o código de um pedido numa foto ou o valor de um orçamento em PDF, e lembra do arquivo nas respostas seguintes da conversa. Com a opção desligada, a IA não lê o arquivo e responde que não tem acesso a ele.
 
 Quando o cliente manda a foto ou o arquivo e a pergunta sobre ele, uma logo depois da outra, a IA responde uma vez só, às duas juntas, já com o arquivo lido.
 
 A leitura vale também no Chat Externo: a foto e o PDF que o visitante envia pela página do chat chegam à IA do prompt, como no WebChat.
 
-Na janela **Adicionar Prompt**, a caixa já abre marcada. Nos prompts que você já tinha, confira a caixa ao editar: ela pode estar desmarcada.
+Na janela **Adicionar Prompt**, a opção já abre ligada. Nos prompts que você já tinha, confira a opção ao editar: ela pode estar desligada.
 
-#### Modelo da IA
+#### Dividir a resposta em várias mensagens
 
-Escolha o modelo de IA para o seu assistente, considerando desempenho e custo. A primeira opção, **Modelo do provedor**, mostra entre parênteses o modelo que vale para a empresa e segue esse modelo. Com a OpenAI, a lista traz também os modelos da conta dona da chave que a sua empresa usa, e uma ótima opção é o **“gpt-4o-mini”**, que oferece qualidade e agilidade com um custo baixíssimo.
+Com a opção **Dividir a resposta em várias mensagens** ligada, a IA escreve a resposta em parágrafos curtos, e cada parágrafo é enviado ao cliente numa mensagem separada, com um pequeno intervalo entre uma e outra, como uma pessoa conversando. Com a opção desligada, a resposta chega numa mensagem só.
+
+A divisão acontece sempre entre parágrafos, sem cortar frase no meio, e uma lista com marcadores fica inteira numa mensagem, junto da frase que a apresenta. Cada resposta é enviada em até 6 mensagens: quando a IA escreve mais parágrafos, a última mensagem junta o restante.
+
+A opção vale por prompt: ligue **Dividir a resposta em várias mensagens** em cada prompt que deve responder assim.
 
 #### Setor para Atendimento Humano (Transbordo)
 
@@ -129,7 +137,7 @@ Mensagens enviadas antes da troca para o Setor do GPT não serão respondidas pe
 
 ## Como a resposta da IA aparece na conversa
 
-A resposta da IA chega em poucos segundos. Na conversa, a mensagem aparece assinada com o nome do prompt seguido de **(IA)**, por exemplo *"Assistente Virtual (IA)"*, e com o selo **IA**, para a equipe saber o que foi escrito pela IA. Quando o nome do prompt já termina em IA, como *"Bia IA"* ou *"Bia (IA)"*, a assinatura mostra o nome como está, sem repetir o **(IA)**.
+A resposta da IA chega em poucos segundos. Na conversa, a mensagem aparece assinada com o nome do prompt seguido de **(IA)**, por exemplo *"Assistente Virtual (IA)"*, e com o selo **IA**, para a equipe saber o que foi escrito pela IA. Quando o nome do prompt já termina em IA, como *"Bia IA"* ou *"Bia (IA)"*, a assinatura mostra o nome como está, sem repetir o **(IA)**. Com a opção **Dividir a resposta em várias mensagens** ligada, cada parte da resposta aparece na conversa como uma mensagem, com a mesma assinatura.
 
 Quando o cliente escreve aos pedaços, em várias mensagens curtas seguidas, a IA espera o cliente terminar e responde uma vez só, ao pedido inteiro. Se o cliente manda uma pergunta nova depois da resposta, a IA responde à pergunta nova.
 
@@ -157,7 +165,9 @@ Se disponível no seu plano, o prompt pode consultar um sistema da empresa — u
 >
 > #### Dúvidas Comuns
 >
-> **A IA do prompt entende a foto ou o PDF que o cliente manda?** Entende, com a caixa **Interpretar imagens e arquivos** marcada no prompt: ela lê fotos, PDFs, documentos do Word, planilhas e textos, e responde sobre o conteúdo. Para as fotos, o modelo escolhido em **Modelo da IA** precisa aceitar imagens. Se o cliente manda a foto e a pergunta uma logo depois da outra, a IA responde uma vez só, já com o arquivo lido.
+> **A IA do prompt entende a foto ou o PDF que o cliente manda?** Entende, com a opção **Interpretar imagens e arquivos** ligada no prompt: ela lê fotos, PDFs, documentos do Word, planilhas e textos, e responde sobre o conteúdo. Para as fotos, o modelo escolhido em **Modelo da IA** precisa aceitar imagens. Se o cliente manda a foto e a pergunta uma logo depois da outra, a IA responde uma vez só, já com o arquivo lido.
+>
+> **Como faço a IA do prompt responder em várias mensagens curtas, como uma pessoa?** Ligue a opção **Dividir a resposta em várias mensagens** no prompt: a IA escreve parágrafos curtos e cada um é enviado numa mensagem, até 6 por resposta, sem cortar frase no meio. A opção vale só para o prompt em que foi ligada; desligada, a resposta chega numa mensagem só.
 >
 > **Como sei por que a IA do prompt respondeu aquilo ao cliente?** No menu **Registro da IA**, que o administrador da empresa abre: clique na linha da resposta para ver as mensagens que a IA leu, as instruções que seguiu e as consultas que fez, e em **EXPLICAR O MOTIVO** para a IA explicar a resposta.
 >

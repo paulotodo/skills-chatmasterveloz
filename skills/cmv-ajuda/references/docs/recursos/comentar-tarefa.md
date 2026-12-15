@@ -24,7 +24,7 @@
 
 ## Como comentar uma Tarefa
 
-Acesse o menu **Tarefas** e clique no ícone **comentários** (💬) da tarefa. A janela **Comentários** abre com o histórico de mensagens daquela tarefa, cada uma com quem escreveu e a data. Na tarefa sem nenhum comentário, a janela mostra *"Nenhum comentário ainda. Seja o primeiro!"*
+Acesse o menu **Tarefas** e clique no ícone **comentários** (💬) da tarefa. A janela **Comentários** abre com o histórico de mensagens daquela tarefa, cada uma com quem escreveu, a data e a hora, como *13/12/2026 17:21*. Na tarefa sem nenhum comentário, a janela mostra *"Nenhum comentário ainda. Seja o primeiro!"*
 
 ![Como comentar em uma Tarefa](https://clihelper.chatmasterveloz.com/docs-imagem/26211-tarefas-comentarios.jpg)
 
@@ -64,7 +64,7 @@ Mencionar quem ainda não vê a tarefa **compartilha a tarefa** com a pessoa. Ao
 
 ## Aviso e notificação de comentário
 
-Cada comentário numa tarefa avisa na hora o responsável por ela, em qualquer tela da plataforma e sem recarregar a página: aparece o aviso *💬 Novo comentário na tarefa*, com quem comentou, o nome da tarefa e o texto do comentário, e o sino soma a notificação. Quem escreveu o comentário não recebe o aviso. Clicar no aviso ou na notificação do sino abre a janela **Comentários** daquela tarefa, já com o comentário, e a notificação fica marcada como lida. No alto da janela ficam o vencimento e o responsável da tarefa, como *Vence em 20/11/2026 · Responsável: Ana*, e o botão **Abrir tarefa**, que abre a janela da própria tarefa.
+Cada comentário numa tarefa avisa na hora o responsável por ela, em qualquer tela da plataforma e sem recarregar a página: aparece o aviso *💬 Novo comentário na tarefa*, com quem comentou, o nome da tarefa e o texto do comentário, e o sino soma a notificação. Quem escreveu o comentário não recebe o aviso. Clicar no aviso ou na notificação do sino abre a janela **Comentários** daquela tarefa, já com o comentário e a data e a hora em que ele foi escrito, e a notificação fica marcada como lida. No alto da janela ficam o vencimento e o responsável da tarefa, como *Vence em 20/11/2026 · Responsável: Ana*, e o botão **Abrir tarefa**, que abre a janela da própria tarefa.
 
 A tarefa atribuída a alguém chega na hora para essa pessoa, com o aviso *📋 Nova tarefa para você* e a notificação no sino. Clicar no aviso ou na notificação abre a tarefa na janela **Editar Tarefa**.
 

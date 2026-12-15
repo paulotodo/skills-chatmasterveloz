@@ -48,7 +48,7 @@ Os campos de estoque ficam no próprio cadastro do produto, junto do nome, do pr
 >
 > ➡️ Para vender em pack, como o fardo com 6 latas, preencha **Unidades no pack**, no mesmo cadastro.
 >
-> ➡️ Para o leitor de código de barras achar o produto na venda, preencha o **Código de barras**, no mesmo cadastro.
+> ➡️ Para o leitor de código de barras achar o produto na venda, preencha o **Código de barras** e, para a outra embalagem do mesmo produto, os **Outros códigos de barras**, no mesmo cadastro.
 
 ## Os campos de estoque
 
@@ -172,11 +172,21 @@ O prato com ficha fica com **Controlar estoque** desligado: o estoque dele é o 
 
 Na venda, cada insumo baixa do estoque: um Simples com o adicional Bacon e um Duplo baixam 3 carnes, 3 fatias de queijo e 1 bacon. Quando falta insumo, o prato fica sem estoque sozinho, e a variação que usa mais insumo esgota antes das outras: com 1 fatia de queijo, o Duplo esgota e o Simples continua. A entrada do insumo devolve o prato à venda.
 
+## O nome e o SKU do produto
+
+🔘 **Nome do Produto:** de 2 a 120 caracteres, o bastante para o nome completo de um medicamento, com a dosagem e a apresentação. O contador embaixo do campo mostra quantos caracteres já foram usados, como *42/120*. Na 121ª letra, o contador dá lugar ao aviso *"Pode ter até 120 caracteres (tem 121)."*, e o produto não salva até o nome ser encurtado.
+
+O nome longo não é cortado: o card da lista e a venda mostram o nome inteiro, quebrado em linhas.
+
+🔘 **SKU (código do produto):** a ajuda do campo diz *"Opcional e único na empresa. É por ele que a importação por planilha encontra o produto para atualizar."* O **SKU** aceita até 64 caracteres: o contador no fim da ajuda, como *· 12/64*, mostra quantos já foram usados, e o campo não deixa digitar além disso.
+
 ## O código de barras
 
-🔘 **Código de barras:** fica logo depois do **SKU (código do produto)** e antes da **Marca**. É o código da embalagem ou da etiqueta — o EAN, o GTIN ou um código interno —, opcional e único na empresa, e é por ele que o leitor de código de barras do Balcão acha o produto. O código aceita letras, números e os sinais - . / +, com até 64 caracteres, e os espaços saem ao salvar: *789 0064* fica *7890064*.
+🔘 **Código de barras:** fica logo depois do **SKU (código do produto)** e antes dos **Outros códigos de barras**. É o código da embalagem ou da etiqueta — o EAN, o GTIN ou um código interno —, opcional e único na empresa, e é por ele que o leitor de código de barras do Balcão acha o produto. O código aceita letras, números e os sinais - . / +, com até 64 caracteres, e os espaços saem ao salvar: *789 0064* fica *7890064*.
 
-Na lista de **Produtos**, o card mostra o código logo abaixo do SKU, como *Código de barras: 7891000100103*, e a busca **Pesquisar produtos** acha o produto pelo código.
+🔘 **Outros códigos de barras:** fica logo depois do **Código de barras** e antes da **Marca**, com a ajuda *"Um por linha: dá para bipar um atrás do outro. O leitor do Balcão acha o produto por qualquer um."* Serve para a outra embalagem ou o outro fabricante do mesmo produto: até 20 códigos, um por linha, com a mesma regra do **Código de barras**. Ao salvar, o cadastro tira os repetidos, o igual ao **Código de barras**, os espaços e as linhas vazias, e o ponto e vírgula e a vírgula também separam os códigos. Maiúscula e minúscula não diferenciam: *ABC-1* e *abc-1* são o mesmo código.
+
+Na lista de **Produtos**, o card mostra o código logo abaixo do SKU, como *Código de barras: 7891000100103*, com *(+2 outros)* ao lado quando o produto tem outros códigos, e a busca **Pesquisar produtos** acha o produto por qualquer um dos códigos.
 
 O **Código de barras** não salva quando:
 
@@ -184,13 +194,23 @@ O **Código de barras** não salva quando:
 
 ➡️ Passa de 64 caracteres: o campo avisa *"O código de barras pode ter até 64 caracteres."*
 
-➡️ Já está em outro produto: o campo fica vermelho, com o aviso *"Já existe um produto com este código de barras:"* seguido do nome do produto que tem o código, e a janela continua aberta, sem salvar.
+➡️ Já está em outro produto, como código principal ou entre os outros códigos dele: o campo fica vermelho, com o aviso *"Já existe um produto com este código de barras:"* seguido do nome do produto que tem o código, e a janela continua aberta, sem salvar.
+
+Os **Outros códigos de barras** não salvam quando:
+
+➡️ Passam de 20: o campo avisa *"O produto pode ter até 20 outros códigos de barras."*
+
+➡️ Um deles tem outro sinal ou acento, ou passa de 64 caracteres: o campo avisa *"Código de barras inválido: ABC#1 (use só letras, números e - . / +, até 64)."*, com o código no lugar de *ABC#1*.
+
+➡️ Um deles já está em outro produto, como código principal ou entre os outros códigos: o campo avisa *"O código 7891000100103 já é do produto Caneca."*, com o código e o nome do produto que já o tem, e a janela continua aberta, sem salvar.
 
 Na planilha, no botão **Mais ações** do topo da lista, a coluna **Código de barras** vem no **Baixar modelo** e no **Exportar planilha**, e o **Importar planilha** grava o código de cada linha. A aba **Instruções** do modelo avisa: *"Formate a coluna como Texto, para o Excel não tirar o zero à esquerda nem mostrar o número em notação científica."* A linha com código inválido, como *"Código de barras inválido"*, ou com código que já é de outro produto fica de fora, e o motivo diz qual produto já tem o código, com o ID e o nome. A janela **Resultado da importação** orienta a corrigir essas linhas na planilha e importar de novo: o que já entrou é atualizado pelo ID ou pelo SKU, sem duplicar.
 
+A última coluna da planilha, **Outros códigos de barras**, leva os outros códigos do produto separados por ponto e vírgula, como *7891234567888; 17891234567892*, até 20. Preenchida, a lista substitui a de antes; em branco, não mexe. A linha com mais de 20 códigos fica de fora, com o motivo *"Mais de 20 outros códigos de barras"*, e o código que já é de outro produto, principal ou não, também, como na coluna **Código de barras**. Quando o mesmo código aparece em duas linhas, a primeira entra e a outra fica de fora, com *"Código de barras repetido na planilha (já usado na linha 2)"*.
+
 ## A marca do produto
 
-🔘 **Marca:** fica logo depois do **Código de barras**, com a ajuda *"Opcional. A Loja digital organiza, busca e filtra pela marca."* Aceita até 60 caracteres, e a caixa sugere as marcas já usadas em outros produtos.
+🔘 **Marca:** fica logo depois dos **Outros códigos de barras**, com a ajuda *"Opcional. A Loja digital organiza, busca e filtra pela marca."* Aceita até 60 caracteres: o contador no fim da ajuda, como *· 4/60*, mostra quantos já foram usados, e o campo não deixa digitar além disso. A caixa sugere as marcas já usadas em outros produtos.
 
 Na lista de **Produtos**, o card mostra a marca, como *Marca: Acme*. Quando já existe produto com marca, o topo da lista ganha o filtro **Marca**, com **Todas**, **Sem marca** e cada marca, e a busca da lista também acha o produto pela marca.
 
@@ -240,9 +260,11 @@ Na lista de **Produtos**, cada produto mostra a categoria na cor dela, com o cam
 
 Em **Categorias**, no botão **Mais ações**, o **Editar categoria** tem o interruptor **Pedir observação nos produtos**, que decide se o cliente pode escrever uma observação no Cardápio digital. A tela avisa: *"Desligado, os produtos desta categoria (e das subcategorias) não mostram o campo "Alguma observação?" no Cardápio."* Vale a categoria de cima: com o interruptor desligado nela, a subcategoria também não mostra o campo, mesmo com o dela ligado.
 
+A categoria também pode chegar pela integração com o sistema de gestão: o produto enviado pela API com o nome de uma categoria que ainda não existe cria a categoria na hora, já ativa, e o card mostra o caminho dela, como o de qualquer outra.
+
 ## Duplicar um produto
 
-O botão **Duplicar**, na linha do produto, abre **Duplicar produto** já preenchido com o que o original tem — o preço, as variações, os adicionais e os sabores, com os preços — e o nome com *(cópia)* no fim. O **SKU** vem vazio. Ajuste o que muda e salve: a cópia entra na mesma categoria do original.
+O botão **Duplicar**, na linha do produto, abre **Duplicar produto** já preenchido com o que o original tem — o preço, as variações, os adicionais e os sabores, com os preços — e o nome com *(cópia)* no fim. Quando o nome com o *(cópia)* passaria de 120 caracteres, o nome do original é encurtado antes dele, e a cópia fica com 120. O **SKU**, o **Código de barras** e os **Outros códigos de barras** vêm vazios. Ajuste o que muda e salve: a cópia entra na mesma categoria do original.
 
 ## Onde e quando o produto aparece
 
@@ -270,11 +292,13 @@ O botão **Movimentar estoque**, na linha do produto, abre a janela **Estoque** 
 
 🔘 **Variação:** só no produto com variações. O movimento é de uma variação, escolhida aqui. A janela **Estoque** mostra o total do produto e o saldo de cada variação.
 
-🔘 **Motivo:** opcional, fica no histórico. Na **Transferência**, o motivo tem até 400 letras: acima disso, a tela avisa *"O motivo da transferência passa de 400 letras. Encurte o texto e tente de novo."*, e nada é gravado.
+🔘 **Motivo:** opcional, fica no histórico, com até 500 letras: o campo não deixa digitar além disso. Na **Transferência**, o motivo tem até 400 letras: acima disso, a tela avisa *"O motivo da transferência passa de 400 letras. Encurte o texto e tente de novo."*, e nada é gravado.
 
 🔘 **Registrar:** grava o movimento. O **Histórico** logo abaixo mostra data, movimento, quantidade, saldo, motivo e quem fez, e, no produto com variações, a variação de cada movimento. Com os **Estoques por loja**, o **Histórico** ganha a coluna **Loja** e o filtro **Ver a loja**, com *Todas as lojas* ou uma loja só.
 
 A **Transferência** registrada mostra o aviso *"Transferência registrada."* e não muda o total do produto: o **Histórico** ganha uma saída na loja de origem, com o motivo *"Transferência para Depósito — reposição"*, e uma entrada na loja de destino, com o motivo *"Transferência de Loja Centro — reposição"*. Sem saldo suficiente na loja de origem, a tela avisa *"Não há estoque suficiente para essa saída."*
+
+Os movimentos da integração com o sistema de gestão também entram no **Histórico**, como **Ajuste (contagem)**: com o motivo *Cadastro pela API*, quando o produto é criado com estoque, e *Sincronização pela API*, quando a atualização muda o saldo. A coluna de quem fez, **Por**, fica vazia nesses movimentos, e a atualização com o mesmo saldo não lança nada.
 
 As vendas entram no histórico sozinhas, cada uma com o número do pedido, o mesmo da página **Pedidos**: o pedido confirmado baixa o estoque, e o pedido cancelado devolve. No produto com variações, a venda baixa o estoque da variação vendida. No prato com **Ficha de insumos**, a venda baixa os insumos, cada um com o movimento de venda e o número do pedido, e o cancelamento devolve os insumos.
 
@@ -314,11 +338,17 @@ No Cardápio digital, com **Não**, o produto com estoque zero aparece como *Ind
 >
 > #### Dúvidas Comuns
 >
-> **O leitor de código de barras não acha o produto na venda. O que preencho no cadastro?** O campo **Código de barras**, no menu **PDV  ›  Produtos**, logo depois do **SKU**, com o mesmo código da embalagem ou da etiqueta. Ele é opcional e não se repete: dois produtos não podem ter o mesmo **Código de barras**.
+> **O leitor de código de barras não acha o produto na venda. O que preencho no cadastro?** O campo **Código de barras**, no menu **PDV  ›  Produtos**, logo depois do **SKU**, com o mesmo código da embalagem ou da etiqueta. Ele é opcional e não se repete: dois produtos não podem ter o mesmo código, nem no **Código de barras** nem nos **Outros códigos de barras**. Se o produto tem outra embalagem, com outro código, ponha esse código em **Outros códigos de barras**, um por linha.
 >
 > **O Excel tirou o zero da frente do código de barras na planilha. Como evito?** Formate a coluna **Código de barras** como **Texto** antes de digitar ou colar os códigos, como pede a aba **Instruções** do modelo. Assim o Excel não tira o zero à esquerda nem mostra o código em notação científica.
 >
 > **O campo Código de barras ficou vermelho e o produto não salva. O que corrijo?** O aviso do campo diz o motivo: o código tem sinal ou acento (só valem letras, números e - . / +), passa de 64 caracteres ou já está em outro produto, que o aviso mostra pelo nome. Corrija o **Código de barras** na mesma janela, que continua aberta, e salve de novo.
+>
+> **O campo Outros códigos de barras ficou vermelho e o produto não salva. O que corrijo?** O aviso do campo diz o motivo: são mais de 20 códigos, um deles tem sinal ou acento ou passa de 64 caracteres, ou um deles já está em outro produto, que o aviso mostra pelo nome. Corrija a lista na mesma janela e salve de novo.
+>
+> **O mesmo produto tem duas embalagens com códigos diferentes. Preciso cadastrar dois produtos?** Não. No cadastro do produto, deixe um código em **Código de barras** e o outro em **Outros códigos de barras**. O leitor do Balcão acha o produto pelos dois, e a venda soma na mesma linha.
+>
+> **O Nome do Produto ficou vermelho com o aviso "Pode ter até 120 caracteres". Como resolvo?** O nome passou de 120 caracteres, e o aviso diz quantos ele tem. Encurte o **Nome do Produto** até o contador embaixo do campo mostrar 120/120 ou menos, e salve de novo.
 >
 > **O serviço baixa estoque quando é vendido?** Não. O **Tipo** **Serviço** não tem estoque e pode ser vendido sem limite de quantidade.
 >

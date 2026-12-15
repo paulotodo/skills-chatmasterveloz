@@ -52,6 +52,8 @@ A janela **Adicionar bloco: Agente de IA** tem estes campos, de cima para baixo:
 
 🔘 **Limite de mensagens do cliente:** quantas mensagens o cliente pode mandar nesta etapa. Quando ele chega a esse número sem a etapa concluir, o fluxo segue pela saída **Não concluído**. No bloco novo, o campo vem com **10**.
 
+🔘 **Dividir a resposta em várias mensagens:** ligada, a IA escreve parágrafos curtos nesta etapa, e cada parágrafo é enviado ao cliente numa mensagem separada, com uma pausa entre uma e outra, sem o *digitando…* na conversa. A divisão acontece entre parágrafos, sem cortar frase no meio, e uma lista fica inteira numa mensagem. Nas palavras da janela, *"Se o cliente escrever no meio, as partes que faltam não são enviadas e a mensagem dele é respondida."* Desligada, cada resposta da IA chega numa mensagem só. A opção vale só para este bloco.
+
 🔘 **Sem resposta: seguir pela saída depois de (minutos):** com minutos preenchidos, o bloco ganha a saída **Sem resposta**, para quem parar de responder nesse tempo. Vazio ou 0 desliga.
 
 🔲 Para finalizar, clique em **Adicionar**.
@@ -86,7 +88,7 @@ Com **Informações a coletar** cadastradas, a IA pode perguntar o que falta ant
 
 Quem conversa com o cliente no bloco **Agente de IA** é a inteligência artificial configurada pela empresa no menu **Integrações**. Enquanto a etapa conversa, o atendimento fica em **Aguardando**, no Setor.
 
-Cada resposta da IA nesta etapa fica registrada no menu **Registro da IA**, com o tipo **Agente do fluxo** e o **Nome da etapa**. Na resposta que decidiu a saída, o motivo da decisão já vem escrito, como *"Concluiu a etapa: O cliente só queria tirar uma dúvida sobre um produto."*
+Cada resposta da IA nesta etapa fica registrada no menu **Registro da IA**, com o tipo **Agente do fluxo** e o **Nome da etapa**. Cada uma traz escrita a decisão da etapa: enquanto a conversa segue, como *"Continuou a conversa: Cliente perguntou sobre entrega em Curitiba."*, e, na resposta que decidiu a saída, o motivo, como *"Concluiu a etapa: O cliente só queria tirar uma dúvida sobre um produto."*
 
 > **[DUVIDAS]**
 >
@@ -100,9 +102,13 @@ Cada resposta da IA nesta etapa fica registrada no menu **Registro da IA**, com 
 >
 > **A Mensagem ao sair por uma categoria substitui a resposta da IA?** Substitui. Preenchida, ela é enviada quando o fluxo segue por uma categoria e a IA não responde. Vazia, a própria IA responde ao cliente.
 >
-> **Posso ver por que o Agente de IA escolheu uma saída?** Pode. No menu **Registro da IA**, que é do administrador, cada resposta da etapa aparece com o **Nome da etapa**, e a resposta que decidiu a saída traz o motivo escrito.
+> **Posso ver por que o Agente de IA escolheu uma saída?** Pode. No menu **Registro da IA**, que é do administrador, cada resposta da etapa aparece com o **Nome da etapa** e a decisão escrita, como *Continuou a conversa*, e a resposta que decidiu a saída traz o motivo.
 >
 > **Que inteligência artificial o bloco Agente de IA usa?** A configurada pela empresa no menu **Integrações**. O bloco não tem escolha própria de modelo: o que muda de uma etapa para outra é o **Mini prompt da etapa**.
+>
+> **Como faço o Agente de IA responder em várias mensagens curtas?** Ligue **Dividir a resposta em várias mensagens** na janela do bloco: a IA escreve parágrafos curtos e cada um é enviado numa mensagem, sem cortar frase no meio. A opção vale só para o bloco em que foi ligada; desligada, cada resposta chega numa mensagem só.
+>
+> **O cliente mandou outra pergunta enquanto o Agente de IA enviava as partes da resposta. O que acontece?** Com **Dividir a resposta em várias mensagens** ligada, as partes que faltavam não são enviadas, e a IA responde à mensagem nova do cliente.
 
 > **[ERROS]**
 >

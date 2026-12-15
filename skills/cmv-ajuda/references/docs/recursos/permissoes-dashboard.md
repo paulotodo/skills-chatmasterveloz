@@ -48,7 +48,7 @@ Com **Restringir acesso apenas aos setores específicos** em **SIM** no cadastro
 
 Com a restrição ligada, contam só os atendimentos dos Setores do supervisor:
 
-➡️ Os três cards do topo: **Atendendo**, **Aguardando** e **Fechados**.
+➡️ Os três cards do topo: **Atendendo**, **Aguardando** e **Encerrados hoje**.
 
 ➡️ Os indicadores de **Estatísticas e Informações** e a **Linha do Tempo de Tickets**.
 

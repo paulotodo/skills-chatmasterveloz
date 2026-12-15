@@ -49,7 +49,7 @@ Bearer {seutokenaqui}
 
 ◽ A saída que deixaria o saldo negativo é recusada.
 
-➡️ **“motivo”:** opcional. O porquê, com até 500 caracteres.
+➡️ **“motivo”:** opcional. O porquê, com até 500 caracteres. Mais que isso é recusado, e nada é lançado.
 
 ➡️ **“userId”:** opcional. Quem lança — o ID de um usuário da empresa. O lançamento leva o autor.
 

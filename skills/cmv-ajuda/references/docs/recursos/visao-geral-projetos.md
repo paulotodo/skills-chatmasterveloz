@@ -74,7 +74,7 @@ O **quadro por situação** mostra uma coluna para cada situação dos projetos,
 
 O quadro por situação organiza os projetos entre si. Dentro de cada projeto, o **Quadro** mostra as etapas e as tarefas daquele projeto, o painel **Sobre o projeto** reúne a descrição, os anexos, os comentários e o **Histórico** do que mudou no projeto, e a engrenagem **Ações do projeto** tem os **Convidados externos**, o link para alguém de fora da empresa acompanhar o projeto sem login.
 
-No **Sobre o projeto** ficam também as **Informações do projeto**, as respostas das perguntas do modelo, e o **Link de entrega**, onde o cliente recebe o trabalho pronto. Entre o **Sobre o projeto** e o **Quadro**, a página do projeto traz os blocos **Sessões**, **Parcelas a receber**, **Despesas e margem** e **Propostas e contratos**. Quem não vê o valor do projeto não vê as parcelas, as despesas nem as propostas e contratos.
+No **Sobre o projeto** ficam também as **Informações do projeto**, as respostas das perguntas do modelo, e o **Link de entrega**, onde o cliente recebe o trabalho pronto. Entre o **Sobre o projeto** e o **Quadro**, a página do projeto traz os blocos **Sessões**, **Parcelas a receber**, **Despesas e margem** e **Propostas e contratos** e, quando o plano tem a lista de convidados e o roteiro do evento, também os blocos **Roteiro do evento** e **Convidados**. Quem não vê o valor do projeto não vê as parcelas, as despesas nem as propostas e contratos.
 
 ## As situações dos projetos
 

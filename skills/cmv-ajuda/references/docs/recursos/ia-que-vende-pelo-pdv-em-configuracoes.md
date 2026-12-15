@@ -50,6 +50,8 @@ Com **A IA do atendimento vende pelo catálogo do PDV** em **Sim**, a IA respond
 
 A IA procura o produto pelo nome e pela descrição do cadastro, sem diferença de acento nem de maiúsculas: quem escreve *xicara pessego* ou *PRATO LIMAO* recebe a *Xícara Pêssego* ou o *Prato Limão*, e quem pergunta por *porcelana* acha o produto que tem essa palavra na descrição. As palavras podem vir em qualquer ordem e misturar o nome e a descrição: *limao prato* acha o *Prato Limão*, e *porcelana pessego* acha a *Xícara Pêssego*, que tem *porcelana* na descrição. Por isso vale escrever na descrição as palavras que o cliente usa para pedir o produto, como o material e a cor.
 
+Quando o cliente pede a lista de produtos sem dizer o que procura, a IA não lista o catálogo inteiro: mostra alguns produtos, cada um numa linha com o preço, e oferece as categorias do catálogo para o cliente escolher. Escolhida a categoria, a IA mostra os produtos dela.
+
 Quando o produto é vendido em pack, a IA diz o preço do pack e quanto sai cada unidade: um pack de 6 unidades por R$ 18,00 sai por R$ 3,00 a unidade.
 
 Quando o cliente pede a foto numa mensagem seguinte, depois de a IA responder sobre o produto, a IA envia a foto do produto que acabou de oferecer, também com o nome e o preço na legenda, e a resposta dela vem logo depois. Sem foto nenhuma no cadastro do produto, a IA avisa o cliente que não tem foto daquele produto.
@@ -59,6 +61,8 @@ Quando o produto não tem a foto principal, a IA envia uma das fotos da galeria 
 Quando o produto tem variações, como tamanhos, a IA responde o preço e o estoque de cada variação. Perguntada pelas opções do produto, a IA também lista os adicionais, com o preço de cada um.
 
 Antes de montar o pedido, a IA diz ao cliente o total, já com os adicionais escolhidos: dois produtos de R$ 30,00 com um adicional de R$ 6,00 em cada saem por R$ 72,00, o mesmo valor do pedido. Quando o produto tem um adicional obrigatório, a IA pergunta qual o cliente quer, com as opções e os preços, antes de montar o pedido, e pergunta de novo se o cliente disser que não quer nenhum.
+
+A IA que vende segue o prompt do Setor também no jeito de enviar a resposta. Com a opção **Dividir a resposta em várias mensagens** ligada no prompt, no menu **Prompts OPEN.AI**, a resposta chega ao cliente em várias mensagens curtas, como o preço dos produtos, o total e a pergunta de confirmação do pedido, cada um numa mensagem. Se o cliente escrever no meio, as mensagens que faltam não são enviadas, e a IA responde ao que ele escreveu. As que faltam também param quando alguém da equipe aceita o atendimento ou escreve nele. A seção **IA que vende pelo PDV** não tem opção própria para isso.
 
 ## O pedido que a equipe confere
 
@@ -86,7 +90,11 @@ Com a loja fechada, a IA não vende: ela avisa o cliente e não monta nem confir
 
 Na resposta, a IA diz o motivo e quando a loja volta, como *"estamos fora do horário de funcionamento. Retornamos às 18:00."* ou *"a loja está fechada hoje devido a um feriado municipal e voltará a funcionar em 12/12 às 00:00."* No fechamento na hora, o motivo é o que foi escrito ao fechar, como em *"a loja está fechada no momento devido à cozinha lotada e voltará a atender às 12:13."*
 
-O horário que a IA diz é o da loja, mesmo que o prompt traga outro. No fechamento na hora com **Até eu reabrir**, a IA não promete hora: diz que ainda não há previsão. E, no fechamento na hora sem motivo, a IA não inventa um.
+A IA avisa que a loja está fechada já na primeira resposta, antes de qualquer pedido, quando o cliente pergunta se a loja está aberta ou se pode comprar hoje ao procurar um produto, como em *"Boa tarde! A loja está aberta agora? Tem vaso verde?"*. A resposta traz o motivo e a hora da volta, como *"A loja está fechada agora, fora do horário de funcionamento. Voltamos às 18:00."*
+
+Com a loja fechada, o horário que a IA diz é o da loja, mesmo que o prompt traga outro. No fechamento na hora com **Até eu reabrir**, a IA não promete hora: diz que ainda não há previsão. E, no fechamento na hora sem motivo, a IA não inventa um.
+
+⚠️ Deixe o horário de funcionamento só no **Cardápio digital**. Quando o prompt ou a **Base de conhecimento** do prompt também traz um horário, a IA pode responder por esse texto sem consultar a loja e dizer que está fechada num horário em que a loja está aberta.
 
 > **[DUVIDAS]**
 >
@@ -112,11 +120,17 @@ O horário que a IA diz é o da loja, mesmo que o prompt traga outro. No fechame
 >
 > **A IA que vende pelo catálogo acha o produto se o cliente escrever sem acento?** Acha. A IA procura pelo nome e pela descrição do produto no cadastro, sem diferença de acento nem de maiúsculas: *pessego* acha o produto *Pêssego*, e *PRATO LIMAO* acha o *Prato Limão*.
 >
+> **A IA que vende pelo catálogo manda o catálogo inteiro quando o cliente pede a lista de produtos?** Não. Sem um produto procurado, a IA mostra alguns produtos com o preço e oferece as categorias; quando o cliente escolhe uma categoria, ela mostra os produtos dessa categoria.
+>
 > **A IA que vende pelo catálogo diz o preço de cada unidade do pack?** Diz. No produto vendido em pack, a IA responde o preço do pack e quanto sai cada unidade, como R$ 3,00 a unidade num pack de 6 por R$ 18,00.
 >
 > **A IA que vende pelo catálogo envia a foto se o cliente pedir depois?** Envia. Quando o cliente pede a foto numa mensagem seguinte, a IA envia a foto do produto que acabou de oferecer, com o nome e o preço na legenda.
 >
+> **A IA que vende pelo catálogo pode responder em várias mensagens curtas?** Pode. A IA que vende segue o prompt do Setor: com a opção **Dividir a resposta em várias mensagens** ligada no prompt, a resposta chega ao cliente em várias mensagens curtas. A seção **IA que vende pelo PDV** não tem opção própria para isso.
+>
 > **A IA que vende pelo catálogo vende com a loja fechada?** Não. Com a loja fechada na hora, fora do horário da semana ou num dia fechado, a IA avisa o cliente e não monta nem confirma pedido. Ela diz o motivo e quando a loja volta, pelo horário da loja; com **Até eu reabrir**, diz que ainda não há previsão.
+>
+> **O cliente pergunta se a loja está aberta, e ela está fechada. O que a IA que vende pelo catálogo responde?** Que a loja está fechada, com o motivo e a hora da volta, já na primeira resposta e sem montar pedido, quando o cliente pergunta se a loja está aberta ou se pode comprar hoje ao procurar um produto.
 >
 > **Como vejo o que a IA que vende pelo catálogo pesquisou nos produtos?** No menu **Registro da IA**, que o administrador da empresa abre: clique na linha da resposta, e o passo **3. Fez consultas aos sistemas** mostra cada pesquisa nos produtos, com o que a IA pediu e o que recebeu de volta.
 >

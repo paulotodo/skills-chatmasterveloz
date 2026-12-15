@@ -54,6 +54,12 @@ Bearer {seutokenaqui}
 
 ➡️ **A chamada vê todos os pedidos da empresa**, de qualquer vendedor.
 
+➡️ **Cada pedido traz o `erp`**, o retorno do seu sistema de gestão: `situacao` (`enviado`, `faturado` ou `erro`), `numero` (o da pré-venda), `mensagem` e `atualizadoEm`.
+
+◽ Sem retorno, o `erp` vem `null`.
+
+◽ A lista não tem filtro pela situação do `erp`.
+
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.
 
 ```php

@@ -1,0 +1,126 @@
+# API Atualizar ou Criar Produto pelo SKU
+
+- **Fonte:** https://clihelper.chatmasterveloz.com/docs/api-atualizar-ou-criar-produto-pelo-sku
+- **Categoria:** APIs
+- **Menu:** APIs › Produtos › API Atualizar ou Criar Produto pelo SKU
+
+---
+
+🧩 Atualiza ou cria **um produto pelo SKU**, sem precisar do ID: o produto com esse SKU é atualizado e, se ainda não existir, é criado.
+
+**API:** Todas
+
+##### Endpoint
+
+```
+https://api2.chatmasterveloz.com/api/products/sku/{sku}
+```
+
+##### Método
+
+```
+PUT
+```
+
+##### Autenticação
+
+```
+Bearer {seutokenaqui}
+```
+
+##### Payload
+
+```javascript
+{
+  "name": "Café Torrado e Moído 500 g",
+  "price": 24.90,
+  "description": "Café tradicional, torra média.",
+  "details": "Pacote a vácuo de 500 g."
+}
+```
+
+➡️ **“sku”:** o SKU do produto. Vai no próprio endereço, no lugar de `{sku}`, e é por ele que o produto é achado, sem diferenciar maiúscula: `cam-001` acha o produto `CAM-001`.
+
+◽ Achou o produto: só os campos enviados mudam, e a resposta traz o produto com `"criado": false`.
+
+◽ Não achou: o produto é criado com esse SKU, e a resposta traz o produto com `"criado": true`. Para criar, o `name` e o `price` são obrigatórios.
+
+◽ O corpo não precisa do `sku`; se mandar, mande o mesmo do endereço. Para trocar o SKU de um produto, atualize-o pelo `id`.
+
+◽ O `id` e o `productId` no corpo são ignorados: quem decide o produto é o SKU do endereço.
+
+➡️ **“name”:** nome do produto, com até 120 caracteres. **Obrigatório** para criar o produto.
+
+◽ Mais de 120 caracteres é recusado.
+
+➡️ **“price”:** preço em formato decimal, com os centavos depois do **ponto** — por exemplo, `24.90`. **Obrigatório** para criar o produto.
+
+➡️ **“description”:** descrição curta do produto.
+
+➡️ **“details”:** detalhes ou especificações do produto.
+
+➡️ **“codigoDeBarras”:** o código de barras da embalagem, com até 64 caracteres: letras, números e `-` `.` `/` `+`. Ele não se repete na empresa: o código que já está em uso em outro produto, como código de barras ou como um dos outros códigos, é recusado.
+
+➡️ **“outrosCodigosDeBarras”:** os outros códigos de barras do mesmo produto, como os de outra embalagem ou de outro fabricante, numa lista de até 20: `["7891234567888", "17891234567892"]`. Cada um segue a regra do `codigoDeBarras`.
+
+◽ No produto que já existe, a lista enviada fica no lugar da atual, e o código que não vier é tirado do produto. Sem o campo, a lista fica como está; `[]` ou `null` tira todos.
+
+◽ Na lista vão só os outros códigos, sem o do `codigoDeBarras`. O código que já está em uso em outro produto, como código de barras ou como um dos outros códigos, é recusado.
+
+➡️ **“categoria”:** a categoria pelo nome: `Bebidas` ou, com a subcategoria, `Bebidas › Cafés` (o `>` também vale). A categoria ou a subcategoria que não existe é criada na hora, ativa e com o nome como foi enviado.
+
+◽ Maiúsculas, acentos e espaços nas pontas não contam: `bebidas > cafes` acha a **Bebidas › Cafés** que já existe, sem criar outra. Até dois níveis, categoria e subcategoria.
+
+➡️ **“controlaEstoque”:** `true` liga o controle de estoque do produto.
+
+➡️ **“estoque”:** o saldo do produto como o seu sistema tem agora, com até três casas depois do ponto, como `12.5`. Diferente do saldo atual, ele entra no histórico do estoque como um ajuste, com o motivo *Sincronização pela API*; igual, nada é registrado.
+
+◽ O produto precisa estar com o controle de estoque ligado e não ter variações.
+
+➡️ **“estoqueId”:** na empresa que usa os **Estoques por loja**, a loja do `estoque` enviado. Sem ele, o `estoque` é o saldo da loja padrão, e não o total do produto: com várias lojas, mande o saldo de cada uma numa chamada, com o `estoqueId` dela.
+
+◽ O corpo aceita também os outros campos do cadastro do produto, com as mesmas regras: `imageUrl`, `marca`, `precoAnterior`, `custo`, `categoriaId`, `ativo`, `exibicaoVitrine`, `exibicaoCanal`, `tipo`, `estoqueMinimo`, `insumos`, `variacoes`, `adicionais` e os da venda a granel e em pack.
+
+◽ **Só no PDV:** `categoria`, `controlaEstoque`, `estoque`, `estoqueId`, `precoAnterior`, `custo`, `categoriaId`, `ativo`, `exibicaoVitrine`, `exibicaoCanal`, `tipo`, `estoqueMinimo`, `insumos`, `variacoes`, `adicionais` e a venda a granel e em pack.
+
+◽ Com um campo recusado, nada é gravado, e nenhum produto é criado.
+
+#### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.
+
+```php
+<?php
+
+$curl = curl_init();
+
+curl_setopt_array($curl, array(
+  CURLOPT_URL => 'https://api2.chatmasterveloz.com/api/products/sku/{sku}',
+  CURLOPT_RETURNTRANSFER => true,
+  CURLOPT_ENCODING => '',
+  CURLOPT_MAXREDIRS => 10,
+  CURLOPT_TIMEOUT => 0,
+  CURLOPT_FOLLOWLOCATION => true,
+  CURLOPT_HTTP_VERSION => CURL_HTTP_VERSION_1_1,
+  CURLOPT_CUSTOMREQUEST => 'PUT',
+  CURLOPT_POSTFIELDS =>'{
+  "name": "Café Torrado e Moído 500 g",
+  "price": 24.90,
+  "description": "Café tradicional, torra média.",
+  "details": "Pacote a vácuo de 500 g."
+}',
+  CURLOPT_HTTPHEADER => array(
+    'Content-Type: application/json',
+    'Authorization: Bearer {seutokenaqui}' //Token cadastrado na conexão
+  ),
+));
+
+$response = curl_exec($curl);
+
+curl_close($curl);
+echo $response;
+```
+
+cURL:
+
+```bash
+curl -X PUT 'https://api2.chatmasterveloz.com/api/products/sku/{sku}' -H 'Authorization: Bearer {seutokenaqui}' -H 'Content-Type: application/json' --data '{"name":"Café Torrado e Moído 500 g","price":24.9,"description":"Café tradicional, torra média.","details":"Pacote a vácuo de 500 g."}'
+```

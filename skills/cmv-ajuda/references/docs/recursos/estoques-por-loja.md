@@ -72,17 +72,19 @@ O pedido baixa o estoque quando é confirmado, e o pedido cancelado devolve o es
 
 🔘 **Lojas (estoques) que vê:** no cadastro da pessoa, no menu **Equipe**, aba **Permissões**. Marque uma ou mais lojas. A tela explica: *"Vazio: segue a opção da empresa (todas ou nenhuma)."* É a loja marcada aqui que vale na regra **Da loja de quem fez o pedido**.
 
-🔘 **Loja (estoque) desta conexão:** no cadastro da Conexão, no menu **Conexões**. Conforme o canal da Conexão, o campo fica na aba **Setores & Tempos** ou na primeira aba, logo abaixo de **Setores**. Escolha uma das lojas, ou *O estoque padrão*. Nas palavras da tela: *"O pedido que entra por esta conexão baixa desta loja, quando as Opções do PDV pedem a loja da conexão."*
+🔘 **Loja (estoque) desta conexão:** no cadastro da Conexão, no menu **Conexões**. Conforme o canal da Conexão, o campo fica na aba **Setores & Tempos** ou logo abaixo de **Setores**. Escolha uma das lojas, ou *O estoque padrão*. Nas palavras da tela: *"O pedido que entra por esta conexão baixa desta loja, quando as Opções do PDV pedem a loja da conexão."*
 
 ## A loja na venda
 
-Com a regra **Da loja escolhida no pedido**, a venda no **Balcão** e a janela **Novo pedido** da conversa ganham o campo **Loja (estoque)**, com a ajuda *"De qual loja a venda baixa o estoque."* A lista mostra só as lojas que a pessoa vê.
+Com a regra **Da loja escolhida no pedido**, a venda no **Balcão**, a janela **Novo pedido** da conversa e o rascunho reaberto pelo **Abrir pedido**, no menu **PDV  ›  Pedidos**, ganham o campo **Loja (estoque)**, com a ajuda *"De qual loja a venda baixa o estoque."* A lista mostra só as lojas que a pessoa vê.
 
 ➡️ Quem tem loja no cadastro começa em **A minha loja (ou a padrão)**: a venda baixa da loja do cadastro dela, sem precisar escolher a loja a cada venda.
 
 ➡️ Quem não tem loja no cadastro começa em **A loja padrão**: a venda baixa da loja padrão.
 
-O *Em estoque* de cada item segue a loja escolhida. Com a loja zerada, o item mostra *"Só 0 em estoque"* e, se a empresa não vende sem estoque, a venda não fecha até a quantidade ser ajustada ou outra loja ser escolhida.
+O *Em estoque* de cada item segue a loja escolhida, também em **A loja padrão**. Quando a quantidade passa do saldo da loja, o item mostra quanto há, como *"Só 3 em estoque"*, ou *"Só 0 em estoque"* com a loja zerada. Se a empresa não vende sem estoque, a venda não fecha até a quantidade ser ajustada ou outra loja ser escolhida: na janela do pedido, o aviso *"Há item com quantidade maior que o estoque. Ajuste a quantidade para confirmar."* aparece e **CONFIRMAR E ENVIAR** fica desativado.
+
+O rascunho guarda a loja escolhida: salvo com **SALVAR RASCUNHO**, ele volta pelo **Abrir pedido** com a mesma loja e o *Em estoque* dela.
 
 Com as outras duas regras, o campo **Loja (estoque)** não aparece no **Balcão**, e o *Em estoque* mostra o saldo da loja de quem vende, ou da loja padrão para quem não tem loja no cadastro.
 

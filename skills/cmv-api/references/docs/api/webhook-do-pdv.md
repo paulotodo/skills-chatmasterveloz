@@ -6,7 +6,7 @@
 
 ---
 
-🧩 Quer que o seu sistema saiba na hora que um pedido foi confirmado, pago, despachado ou entregue — ou que um produto chegou ao estoque mínimo? O **Webhook do PDV** avisa o seu sistema a cada evento de pedido, pagamento, caixa, estoque, entrega, taxa de entrega, categoria e setor de produção do PDV.
+🧩 Quer que o seu sistema saiba na hora que um pedido foi confirmado, pago, despachado ou entregue — ou que um produto chegou ao estoque mínimo? O **Webhook do PDV** avisa o seu sistema a cada evento de pedido, pagamento, forma de pagamento, caixa, estoque, entrega, taxa de entrega, categoria e setor de produção do PDV.
 
 O **Webhook do PDV** cobre só o PDV. As conversas com os clientes são avisadas pelos webhooks da Conexão e do Setor.
 
@@ -26,7 +26,7 @@ O endereço precisa começar com http:// ou https://, sem espaços, e não pode 
 
 ## O campo que separa um aviso do outro
 
-Tudo chega no mesmo endereço, e é o **`acao`** que diz o que aconteceu no PDV:                                                                                      
+Tudo chega no mesmo endereço, e é o **`acao`** que diz o que aconteceu no PDV:                                                                                              
 
 | `acao` | O que aconteceu |
 |---|---|
@@ -38,10 +38,12 @@ Tudo chega no mesmo endereço, e é o **`acao`** que diz o que aconteceu no PDV:
 | `pedido-impresso` | as vias do pedido foram enviadas para a impressora, pelo botão **Imprimir** |
 | `rastreio-enviado` · `entregador-posicao` | o link do rastreio foi enviado ao cliente; o entregador mandou a localização |
 | `pedido-entregue` · `pedido-nao-entregue` · `pedido-cancelado` | o pedido foi entregue, voltou da entrega ou foi cancelado |
+| `pedido-retorno-do-erp` | o seu sistema de gestão gravou no pedido o retorno dele: enviado, faturado ou erro |
 | `pagamento-registrado` · `pagamento-confirmado` · `pagamento-estornado` | um pagamento entrou, foi confirmado pelo Asaas ou foi estornado |
 | `pagamento-estorno-pendente` · `pagamento-estorno-cancelado` | o estorno pelo Asaas ficou aguardando autorização, ou a espera foi cancelada |
 | `link-de-pagamento-gerado` | o pedido gerou o link de pagamento do Asaas |
 | `repasse-da-plataforma` | a parte da plataforma numa cobrança do Asaas mudou de situação |
+| `formas-de-pagamento-alteradas` | o desconto ou a taxa das formas de pagamento foi salvo |
 | `caixa-aberto` · `caixa-movimentado` · `caixa-fechado` | um caixa abriu, recebeu um movimento ou fechou |
 | `estoque-movimentado` · `estoque-baixo` | o estoque de um produto mudou, ou chegou ao mínimo |
 | `estoque-cadastrado` · `estoque-alterado` · `estoque-removido` · `estoque-transferido` | uma loja de **Estoques por loja** foi cadastrada, mudou ou foi apagada, ou uma transferência entre lojas foi registrada |

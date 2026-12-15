@@ -70,9 +70,9 @@ As ações que mudam cadastros, fluxos e Conexões são do acesso do administrad
 
 ➡️ Publicar o rascunho e restaurar uma versão antiga pedem confirmação.
 
-➡️ Desativar um fluxo também pede confirmação. O resumo aponta os lugares em que o fluxo está, como um Setor, e explica: *"Ninguém novo entra no fluxo por esses lugares. Quem já está no meio dele termina o caminho. O desenho e as versões ficam guardados."*
+➡️ Desativar um fluxo também pede confirmação e tem o mesmo efeito do **Desativar** do **FlowBuilder Nativo**: o fluxo para de rodar e continua ligado aos lugares em que está, como um Setor. O resumo aponta esses lugares e explica: *"O Setor atende como Sem fluxo até você ativá-lo. Ninguém novo entra no fluxo; quem já está no meio dele termina o caminho. As ligações, o desenho e as versões ficam: ao ativar, ele volta a rodar nos mesmos lugares."*
 
-➡️ Para o fluxo desativado voltar, peça para publicá-lo: sem rascunho, publicar reativa o fluxo com o desenho de agora, também com confirmação. Depois, confira em quais Setores ele está ligado.
+➡️ Para o fluxo desativado voltar, peça para publicá-lo: sem rascunho, publicar reativa o fluxo com o desenho de agora, também com confirmação. Ele volta a rodar nos mesmos Setores em que estava ligado, sem ligar de novo. O fluxo desativado pelo assistente também volta pelo **Ativar** do **FlowBuilder Nativo**, e o desativado no **FlowBuilder Nativo** volta quando o assistente o publica.
 
 ## Conexões e QR Code
 
@@ -138,7 +138,9 @@ Na conversa, a mensagem enviada pelo assistente traz embaixo do balão o nome do
 >
 > **O assistente do MCP pode publicar um fluxo sozinho?** Não. Ele cria e ajusta só em rascunho, e publicar pede confirmação. O desenho do fluxo que atende os clientes só muda quando alguém salva o rascunho no editor ou confirma a publicação. Já escolher qual fluxo um Setor usa, pelo acesso do administrador que pode agir, vale na hora, sem essa confirmação, desde que o fluxo esteja ativo.
 >
-> **O assistente do MCP desativou um fluxo. Como ele volta a atender?** Peça ao assistente para publicar o fluxo: sem rascunho, publicar reativa o fluxo com o desenho de agora, depois do seu sim. Depois, confira em quais Setores ele está ligado.
+> **O assistente do MCP desativou um fluxo. Como ele volta a atender?** Peça ao assistente para publicar o fluxo: sem rascunho, publicar reativa o fluxo com o desenho de agora, depois do seu sim, e ele volta a rodar nos mesmos Setores, sem ligar de novo. O **Ativar** do card do fluxo, no **FlowBuilder Nativo**, também serve.
+>
+> **Desativar um fluxo pelo assistente do MCP tira o fluxo do Setor?** Não. O fluxo continua ligado ao Setor, e o Setor atende como **Sem fluxo** enquanto ele está desativado, com as mensagens do próprio Setor, como a posição na fila de atendimento. Ao reativar, o fluxo volta a rodar no mesmo Setor.
 >
 > **O assistente pode apagar uma Conexão sem me avisar?** Não. Excluir uma Conexão pede confirmação: o assistente recebe o resumo, com o aviso de que não tem volta, e só exclui com o código depois do sim.
 >

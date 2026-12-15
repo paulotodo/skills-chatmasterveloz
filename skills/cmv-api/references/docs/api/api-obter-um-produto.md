@@ -38,7 +38,7 @@ Bearer {seutokenaqui}
 
 ◽ O `produtoId` vai no próprio endereço: é o `id` que vem na lista de produtos e na resposta da criação. Produto que não existe é recusado.
 
-◽ O produto traz `id`, `name`, `sku`, `codigoDeBarras`, `marca`, `description`, `details`, `price`, `imageUrl`, a cobrança padrão em `recorrencia` e o `ativo`.
+◽ O produto traz `id`, `name`, `sku`, `codigoDeBarras`, a lista `outrosCodigosDeBarras` (vazia quando o produto não tem outros códigos), `marca`, `description`, `details`, `price`, `imageUrl`, a cobrança padrão em `recorrencia` e o `ativo`.
 
 ◽ O `price` vem como texto decimal, com ponto: `"35.90"`.
 

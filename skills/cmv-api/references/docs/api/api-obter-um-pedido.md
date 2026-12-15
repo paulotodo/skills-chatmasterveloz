@@ -6,7 +6,7 @@
 
 ---
 
-🧩 Obter **um pedido específico** do PDV, com os itens, os totais, os pagamentos e as datas.
+🧩 Obter **um pedido específico** do PDV, com os itens, os totais, os pagamentos, as datas e o retorno do seu sistema de gestão.
 
 **API:** Todas
 
@@ -37,6 +37,10 @@ Bearer {seutokenaqui}
 ➡️ Esta chamada não tem payload.
 
 ◽ O `pedidoId` vai no próprio endereço: é o ID do pedido, que vem na listagem dos pedidos e na resposta da criação.
+
+➡️ **O pedido traz o `erp`**, o retorno do seu sistema de gestão: `situacao` (`enviado`, `faturado` ou `erro`), `numero` (o da pré-venda), `mensagem` e `atualizadoEm`.
+
+◽ Sem retorno, o `erp` vem `null`.
 
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.
 

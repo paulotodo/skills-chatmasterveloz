@@ -62,7 +62,7 @@ O botão **Exportar para Excel**, embaixo das duas seções, baixa um arquivo co
 
 O arquivo tem seis abas: **Resumo**, **Ranking de Agentes**, **Desempenho por Setor**, **Estatísticas por Canal**, **Linha do Tempo de Tickets** e **Alertas Ativos**. Na aba **Estatísticas por Canal**, a coluna **Tipo** traz o nome do canal, como *WebChat* ou *Chat Externo*.
 
-A aba **Ranking de Agentes** leva todos os indicadores do ranking da tela, um por coluna: **Nome**, **Quantidade de Atendimentos**, **Resolvidos**, **Tempo Médio**, **1ª Resposta**, **% no SLA**, **Avaliação**, **Taxa**, **Mensagens Enviadas**, **Mensagens por Atendimento** e **Status**. Quem não tem avaliação no período aparece com um traço na coluna **Avaliação**, onde a tela mostra 0.0.
+A aba **Ranking de Agentes** leva todos os indicadores do ranking da tela, um por coluna: **Nome**, **Contatos**, **Quantidade de Atendimentos**, **Resolvidos**, **Tempo Médio**, **1ª Resposta**, **% no SLA**, **Avaliação**, **Taxa**, **Mensagens Enviadas**, **Mensagens por Atendimento** e **Status**. Quem não tem avaliação no período aparece com um traço na coluna **Avaliação**, onde a tela mostra 0.0.
 
 A aba **Desempenho por Setor** traz as colunas do quadro de mesmo nome, uma linha por Setor, também para o Setor já excluído, com o nome que aparece na tela.
 
@@ -70,7 +70,7 @@ A aba **Desempenho por Setor** traz as colunas do quadro de mesmo nome, uma linh
 
 O botão **Exportar para PDF**, ao lado do **Exportar para Excel**, baixa os números do Dashboard num PDF, com o período e a conexão escolhidos nos filtros, e mostra o aviso *Relatório exportado com sucesso!*. O nome do arquivo traz as datas do período, como `relatorio_dashboard_2026-12-03_2026-12-10.pdf`.
 
-O PDF vem em folha A4 deitada, com o nome da sua empresa e o período no cabeçalho. As seções vêm nesta ordem: **Indicadores Chave de Performance (KPIs)**, **Ranking de Agentes**, **Desempenho por Setor**, **Estatísticas por Canal**, **Linha do Tempo de Tickets**, em forma de tabela, e **Alertas Ativos**.
+O PDF vem em folha A4 deitada, com o nome da sua empresa e o período no cabeçalho. As seções vêm nesta ordem: **Indicadores Chave de Performance (KPIs)**, **Ranking de Agentes**, **Desempenho por Setor**, **Estatísticas por Canal**, **Linha do Tempo de Tickets**, em forma de tabela, e **Alertas Ativos**. Na tabela **Ranking de Agentes**, a coluna **Contatos** vem logo depois de **Nome**, como no Excel.
 
 As tabelas do PDF trazem todas as linhas da tela. Quando uma tabela passa de uma página, o cabeçalho dela se repete no alto da página seguinte, e o rodapé de cada página diz quando o arquivo foi gerado e o número da página.
 
@@ -94,7 +94,7 @@ As tabelas do PDF trazem todas as linhas da tela. Quando uma tabela passa de uma
 >
 > **O Excel exportado do Dashboard respeita a conexão escolhida?** Respeita: o arquivo é gerado com o período e o recorte de **Setores**, **Atendentes** e **Tags** dos **Filtros Avançados** e com a conexão do **Filtrar por Conexão**.
 >
-> **A aba Ranking de Agentes do Excel traz a 1ª resposta e o % no SLA?** Traz. A aba leva todos os indicadores do **Ranking de Agentes** da tela, inclusive **1ª Resposta**, **% no SLA**, **Quantidade de Atendimentos**, **Mensagens Enviadas** e **Mensagens por Atendimento**.
+> **A aba Ranking de Agentes do Excel traz a 1ª resposta e o % no SLA?** Traz. A aba leva todos os indicadores do **Ranking de Agentes** da tela, inclusive **Contatos**, **1ª Resposta**, **% no SLA**, **Quantidade de Atendimentos**, **Mensagens Enviadas** e **Mensagens por Atendimento**.
 >
 > **Dá para exportar o Desempenho por Setor para Excel?** Dá. O arquivo de **Exportar para Excel** tem a aba **Desempenho por Setor**. E a lista que abre ao clicar no número de **Atendimentos** ou de **Encerrados** do quadro tem o próprio botão **Exportar para Excel**.
 >

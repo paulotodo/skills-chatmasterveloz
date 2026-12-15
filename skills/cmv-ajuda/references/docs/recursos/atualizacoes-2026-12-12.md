@@ -14,7 +14,7 @@ Todas as novidades abaixo estão disponíveis a partir da versão **WS-30.488.0*
 
 ⚡️ A **IA do atendimento em várias mensagens**: com uma opção nova no Prompt, ela responde em mensagens curtas, em vez de um bloco de texto.
 
-◽ Ainda na automação, quem responde fora das opções do menu recebe só as opções, sem a saudação de novo.
+◽ Ainda na automação, com a saudação no máximo uma vez por dia, quem responde fora das opções do menu recebe só as opções, sem a saudação de novo.
 
 ⚡️ Na API, a integração com o sistema de gestão atualiza o produto pelo **SKU** ou pelo **código de barras**, cria o que ainda não existe e manda a categoria pelo nome.
 
@@ -36,7 +36,7 @@ Todas as novidades abaixo estão disponíveis a partir da versão **WS-30.488.0*
 
 ☑️ No PDV, o nome do produto vai até 120 caracteres, e as conexões de Instagram e Facebook escolhem a loja que baixa o estoque.
 
-◽ Ainda no PDV, a IA que vende avisa a loja fechada também a quem só pergunta se ela está aberta, e o pedido salvo mostra o estoque da loja escolhida.
+◽ Ainda no PDV, a IA que vende avisa a loja fechada já na primeira resposta, e o pedido salvo mostra o estoque da loja escolhida.
 
 ☑️ Na conexão oficial do WhatsApp, o detalhe do custo de cada atendimento mostra todas as categorias cobradas.
 
@@ -56,7 +56,7 @@ Todas as novidades abaixo estão disponíveis a partir da versão **WS-30.488.0*
 
 ## IA em várias mensagens
 
-A opção **Dividir a resposta em várias mensagens** fica na configuração do Prompt, no menu **Prompts OPEN.AI**, e também no bloco **Agente de IA** do FlowBuilder Nativo. Ela vem desligada.
+A opção **Dividir a resposta em várias mensagens** fica na configuração do Prompt, no menu **Prompts OPEN.AI**, e também no bloco **Agente de IA** do FlowBuilder Nativo.
 
 ➡️ **Ligada:** a IA escreve parágrafos curtos, e cada um é enviado numa mensagem, até seis, com um intervalo no ritmo de quem digita.
 
@@ -68,7 +68,7 @@ A opção **Dividir a resposta em várias mensagens** fica na configuração do 
 
 ## Menu sem repetir a saudação
 
-No menu de opções do atendimento, quem responde algo que não é uma das opções recebe só as opções de novo, sem a saudação.
+No menu de opções do atendimento, com **Enviar a saudação no máximo uma vez por dia para o contato?** em **Sim**, quem responde algo que não é uma das opções recebe só as opções de novo, sem a saudação. Em **Não**, a saudação volta junto com as opções.
 
 ## Produtos e conexões pela API
 
@@ -126,7 +126,7 @@ A **Restrição por IP (CIDR)** fica no menu **Equipe**, na janela do usuário, 
 
 ➡️ **Quem entra de fora da lista:** é barrado com o aviso *"Acesso negado. Seu IP não está autorizado para este usuário."*
 
-➡️ **Registro:** a tentativa fica nos **Logs de Auditoria**, como **LOGIN_BLOCKED**.
+➡️ **Registro:** a tentativa fica no Registro de Atividades, como **LOGIN_BLOCKED**.
 
 ## Nome e loja no PDV
 
@@ -134,7 +134,7 @@ A **Restrição por IP (CIDR)** fica no menu **Equipe**, na janela do usuário, 
 
 ➡️ **Instagram e Facebook:** as janelas **Editar Instagram Direct** e **Editar Facebook Messenger** ganharam o campo **Loja (estoque) desta conexão**, que escolhe a loja que baixa o estoque.
 
-➡️ **Loja fechada:** a IA que vende avisa o motivo e a hora da volta também a quem só pergunta se a loja está aberta.
+➡️ **Loja fechada:** a IA que vende avisa o motivo e a hora da volta já na primeira resposta a quem procura um produto, antes de qualquer pedido.
 
 ➡️ **Pedido salvo:** reaberto, mostra o estoque da loja escolhida e, quando a quantidade passa do saldo, avisa *"Há item com quantidade maior que o estoque. Ajuste a quantidade para confirmar."*
 

@@ -104,7 +104,13 @@ Os leads de formulário chegam pelas integrações da empresa, pela API, e viram
 
 🔘 **Nome da lista:** já vem preenchido com *Recuperar leads* e o período, como *Recuperar leads 12/11–11/12*, e aceita até 100 caracteres. Sem nome, o botão **Criar** fica apagado.
 
-Ao clicar em **Criar**, a tela confirma o nome da lista e quantos contatos entraram nela.
+Ao clicar em **Criar**, a tela confirma o nome da lista e quantos contatos entraram nela. Quando as **Campanhas** fazem parte do seu plano, o que vem depois depende da permissão **Acesso a Campanhas** de quem criou a lista:
+
+➡️ **Com a permissão:** a tela abre a lista criada.
+
+➡️ **Sem a permissão:** a lista é criada do mesmo jeito, mas a tela continua em **Leads de anúncio**, desmarca a escolha e completa o aviso com *"Para usá-la numa Campanha, peça ao administrador o Acesso a campanhas."*
+
+A permissão **Acesso a Campanhas** fica no menu **Equipe  ›  editar o usuário  ›  Permissões** e vale para todo perfil: o administrador sem ela lê o mesmo aviso.
 
 A lista nasce como uma **Lista de Contatos** comum, com uma cópia dos contatos: apagar um contato depois não o tira da lista. Nas palavras da janela: *"Depois, use a lista numa Campanha: com uma mensagem ou iniciando um fluxo."* Quando as **Campanhas** fazem parte do seu plano, a lista aparece no campo **Lista de Contatos** da nova campanha.
 
@@ -119,5 +125,7 @@ A lista nasce como uma **Lista de Contatos** comum, com uma cópia dos contatos:
 > **Em que horário chegam mais leads de anúncio?** O bloco **Chegada de leads por hora** mostra os leads por dia da semana e hora, com o **Horário de pico** em destaque — serve para planejar a escala da equipe de atendimento.
 >
 > **Por que uma venda de depois do período entrou na conta?** O período escolhe os leads pela data de chegada; as vendas desses leads contam mesmo quando fechadas depois.
+>
+> **Criei a lista em Leads para recuperar e a tela não abriu a lista. Ela foi criada?** Sim. A tela só abre a lista para quem tem a permissão **Acesso a Campanhas**. Sem ela, a tela continua na página e o aviso diz o que falta para usar a lista numa Campanha.
 >
 > **O mesmo contato chegou por dois anúncios. Ele aparece duas vezes em Leads para recuperar?** Não. Cada contato aparece uma vez, com os dados do lead mais recente dele.

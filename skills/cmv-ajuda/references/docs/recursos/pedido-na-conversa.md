@@ -50,6 +50,8 @@ O botão **Pedido**, no topo da conversa, e o **Novo pedido**, no card **Pedidos
 
 🔘 **Forma de pagamento:** como o cliente vai pagar: **A combinar**, que já vem escolhida, **Dinheiro**, **Pix**, **Cartão**, **Boleto** ou **Outro**. Quando a empresa dá desconto ou cobra taxa por forma de pagamento, no menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**, a forma com regra mostra o ajuste no nome, como *Pix · 5% de desconto* ou *Cartão · taxa de R$ 1,50*, e o total da janela muda com ela, numa linha própria, como *"Desconto da forma de pagamento (Pix): - R$ 1,45"* ou *"Taxa da forma de pagamento (Cartão): R$ 1,50"*. O pedido vai ao cliente já com o desconto ou a taxa da forma escolhida.
 
+🔘 **Loja (estoque):** aparece na empresa que usa os **Estoques por loja**, quando a opção **De qual loja a venda baixa o estoque** está em *Da loja escolhida no pedido*, no menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**. O campo traz a ajuda *"De qual loja a venda baixa o estoque."* A lista mostra só as lojas que você vê. Quem tem loja no cadastro começa em **A minha loja (ou a padrão)**; quem não tem, em **A loja padrão**. O *Em estoque* de cada item é o da loja escolhida, e o item acima do saldo dela mostra, por exemplo, *"Só 0 em estoque"*, com o aviso *"Há item com quantidade maior que o estoque. Ajuste a quantidade para confirmar."* O **Salvar rascunho** guarda a loja, e o rascunho reaberto volta com ela.
+
 O **Subtotal**, a **Taxa de entrega** e o **Total** aparecem no fim da janela, com a linha do desconto ou da taxa quando a **Forma de pagamento** escolhida tem regra.
 
 ### Os endereços do cliente
@@ -132,13 +134,13 @@ O painel do contato, no atendimento, mostra o card **Pedidos**: o resumo *"Pedid
 
 O cliente só quer saber quanto custa ou se tem? Ao lado do botão **Pedido**, no topo da conversa, o ícone **Consultar preço e estoque** abre a janela **Preço e estoque**, que mostra o preço e o estoque sem montar pedido e, com um clique, envia o nome e o preço ao cliente na conversa. Quando a barra não mostra o ícone, ele fica no botão ⋯ **Mais ações**. Com as **Ações do topo do ticket** em **Agrupadas**, o **Pedido** e o **Consultar preço e estoque** ficam no botão **Mais**, no grupo **ORGANIZAÇÃO**.
 
-🔘 **Procurar produto pelo nome, SKU ou código de barras:** a busca acha pelo nome, pelo SKU e pelo código de barras do cadastro, inteiro ou por um trecho, com letra maiúscula ou minúscula. Antes da busca, a janela orienta: *"Digite o nome, o SKU ou o código de barras para ver o preço, o estoque e a foto, sem montar pedido."* Sem resultado, avisa *"Nenhum produto encontrado."*
+🔘 **Procurar produto pelo nome, SKU ou código de barras:** a busca acha pelo nome, pelo SKU, pelo **Código de barras** e pelos **Outros códigos de barras** do cadastro, inteiro ou por um trecho, com letra maiúscula ou minúscula. Antes da busca, a janela orienta: *"Digite o nome, o SKU ou o código de barras para ver o preço, o estoque e a foto, sem montar pedido."* Sem resultado, avisa *"Nenhum produto encontrado."*
 
 🔘 **Enviar com a foto do produto:** a caixa logo abaixo da busca. Marcada, o **Enviar na conversa** de um produto com foto envia a foto, com o nome e o preço na legenda, e o botão passa a dizer *"Enviar na conversa, com a foto"*. No produto sem foto, vai só o texto: com a caixa marcada, a linha dele avisa, logo abaixo do nome, *"Sem foto: vai só o valor."* Quando a foto do produto não pode ser enviada, vai só o valor, e a janela diz o motivo, como *"A foto não foi enviada: o armazenamento não entregou a foto. Confira se ela abre no cadastro do produto. Foi enviado só o valor."* A escolha fica guardada no navegador para a próxima consulta.
 
 🔘 **Preço para enviar:** aparece quando a empresa dá desconto ou cobra taxa por forma de pagamento. Em **Preço normal**, que já vem escolhido, a janela mostra e envia o preço do cadastro, sem o nome de forma nenhuma. Escolhida uma forma, como *Pix · 5% de desconto*, cada linha mostra o preço naquela forma, como *R$ 27,45*, com *"Normal: R$ 28,90"* ao lado, e o **Enviar na conversa** envia esse preço com o nome da forma, como *"X-Burguer — R$ 27,45 (Pix)"*.
 
-🔘 **Foto**, **Produto**, **Preço** e **Estoque:** cada linha traz a miniatura da foto do produto, o produto, com o SKU, o código de barras e a categoria embaixo do nome, o preço e o estoque. O produto com variações ganha uma linha por variação, como *"Cheese (Simples)"* e *"Cheese (Duplo)"*, cada uma com o preço e o estoque dela.
+🔘 **Foto**, **Produto**, **Preço** e **Estoque:** cada linha traz a miniatura da foto do produto, o produto, com o SKU, o código de barras e a categoria embaixo do nome, o preço e o estoque. Embaixo do nome vai o **Código de barras** principal, também quando a busca achou o produto por um dos **Outros códigos de barras**. O produto com variações ganha uma linha por variação, como *"Cheese (Simples)"* e *"Cheese (Duplo)"*, cada uma com o preço e o estoque dela.
 
 🔘 **Estoque:** como *"10 em estoque"*; *"5 pela ficha"*, no prato com **Ficha de insumos**; *"Sem controle de estoque"*, no produto sem o controle ligado; ou *"Serviço"*. O produto inativo leva *"Inativo"* embaixo do nome.
 
@@ -158,7 +160,7 @@ Com o atendimento encerrado, o ícone **Consultar preço e estoque** continua no
 >
 > #### Dúvidas Comuns
 >
-> **Dá para achar o produto pelo código de barras no Consultar preço e estoque?** Dá. A busca **Procurar produto pelo nome, SKU ou código de barras** acha o produto pelo código de barras do cadastro, inteiro ou por um trecho, e mostra o código embaixo do nome.
+> **Dá para achar o produto pelo código de barras no Consultar preço e estoque?** Dá. A busca **Procurar produto pelo nome, SKU ou código de barras** acha o produto pelo **Código de barras** e pelos **Outros códigos de barras** do cadastro, inteiro ou por um trecho, e mostra embaixo do nome o **Código de barras** principal.
 >
 > **Qual foto vai na conversa pelo Consultar preço e estoque?** A primeira foto do cadastro do produto. A janela da foto mostra as outras e avisa *"Com "Enviar com a foto", vai a primeira foto. As outras ficam no cadastro."*
 >

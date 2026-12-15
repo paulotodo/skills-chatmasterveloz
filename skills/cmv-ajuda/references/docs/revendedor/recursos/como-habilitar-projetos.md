@@ -14,4 +14,6 @@
 >
 > ➡️ Habilite **Projetos** no menu **Configurações  ›  Planos**.
 >
+> ➡️ Para os projetos de evento, habilite também **Lista de Convidados** e **Roteiro do Evento**, no mesmo menu: cada um soma um card à página do projeto.
+>
 > ➡️ O restante é da própria empresa: o administrador dela monta os modelos e os projetos no menu **Projetos** e, se quiser receber os eventos dos projetos em outro sistema, cadastra o endereço em **Webhook de Projetos**, no menu **Configurações  ›  Opções  ›  Integrações e segurança**, seção **Webhooks e integrações**.

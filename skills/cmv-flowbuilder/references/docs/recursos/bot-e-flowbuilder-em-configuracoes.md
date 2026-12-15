@@ -38,6 +38,8 @@ Acesse o menu **Configurações  ›  Opções  ›  Automação**, seção **Bo
 
 Com essa opção em **Sim** ou em **Não**, o cliente que escreve de novo enquanto aguarda no Setor, antes de alguém assumir o atendimento, não recebe a saudação outra vez.
 
+Com **Enviar a saudação no máximo uma vez por dia para o contato?** em **Sim**, o cliente que responde ao menu de Setores com algo que não é uma das opções recebe o menu de novo só com as opções, sem repetir a saudação da Conexão. Com **Não**, o menu volta com a saudação da Conexão a cada resposta fora das opções.
+
 🔘 **Informar a Posição no Setor?** e **Mensagem de Posição no Setor:** com **Sim**, o cliente que entra num Setor e fica aguardando recebe, logo depois da saudação do Setor, a posição dele na espera — a contagem inclui todos os que aguardam naquele Setor, ele mesmo também. O texto vem de **Mensagem de Posição no Setor** e é seguido do número da posição. No texto, `{{ms}}` vira a saudação do horário (Bom dia, Boa tarde…) e `{{name}}`, o nome do cliente: com `{{ms}} *{{name}}*, sua posição na fila de atendimento é:`, a cliente Maria recebe pela manhã *"Bom dia Maria, sua posição na fila de atendimento é: 3"*. Quando o Setor escolhido tem **Opções do Chatbot**, a posição não é enviada enquanto o cliente escolhe a opção.
 
 ## Concatenação no FlowBuilder Nativo
@@ -69,6 +71,8 @@ Para retomar antes do prazo, o cadastro do contato mostra o aviso de que a autom
 > **Minha Conexão tem um Setor só. O cliente recebe a saudação do Setor?** Depende de **Mensagem de Saudação para setor único?**, nesta seção: com **Sim**, recebe assim que escreve; com **Não**, não recebe.
 >
 > **O cliente volta no mesmo dia e recebe a saudação de novo. Como evito?** Ligue **Enviar a saudação no máximo uma vez por dia para o contato?**, nesta seção: com **Sim**, quem já recebeu uma saudação no dia não recebe outra nos próximos atendimentos do mesmo dia, e o menu de Setores volta só com as opções.
+>
+> **O cliente respondeu fora das opções do menu e recebeu a saudação de novo.** Com **Enviar a saudação no máximo uma vez por dia para o contato?** em **Não**, o menu de Setores volta com a saudação da Conexão a cada resposta fora das opções. Com **Sim**, ele volta só com as opções.
 >
 > **O cliente deveria saber quantos estão na frente dele. Onde ligo isso?** Em **Informar a Posição no Setor?**, nesta seção: com **Sim**, quem entra num Setor e aguarda recebe a posição logo depois da saudação do Setor. O texto do aviso fica em **Mensagem de Posição no Setor**.
 >

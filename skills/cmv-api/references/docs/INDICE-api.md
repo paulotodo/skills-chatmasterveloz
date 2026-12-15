@@ -1,4 +1,4 @@
-# Índice — APIs (420 artigos)
+# Índice — APIs (428 artigos)
 
 Na ordem e na hierarquia do menu do site.
 
@@ -273,6 +273,8 @@ Na ordem e na hierarquia do menu do site.
     - [API Obter um Produto pelo SKU](api/api-obter-um-produto-pelo-sku.md)
     - [API Obter um Produto pelo Código de Barras](api/api-obter-um-produto-pelo-codigo-de-barras.md)
     - [API Atualizar Produto](api/api-atualizar-produto.md)
+    - [API Atualizar ou Criar Produto pelo SKU](api/api-atualizar-ou-criar-produto-pelo-sku.md)
+    - [API Atualizar ou Criar Produto pelo Código de Barras](api/api-atualizar-ou-criar-produto-pelo-codigo-de-barras.md)
     - [API Deletar Produto](api/api-deletar-produto.md)
     - [API Lançar Movimentação no Estoque](api/api-lancar-movimentacao-no-estoque.md)
     - [API Listar Movimentações do Estoque](api/api-listar-movimentacoes-do-estoque.md)
@@ -308,7 +310,10 @@ Na ordem e na hierarquia do menu do site.
     - [API Marcar Pedido como Entregue](api/api-marcar-pedido-como-entregue.md)
     - [API Cancelar Pedido](api/api-cancelar-pedido.md)
     - [API Registrar Pagamento do Pedido](api/api-registrar-pagamento-do-pedido.md)
+    - [API Registrar o Retorno do Sistema de Gestão no Pedido](api/api-registrar-o-retorno-do-sistema-de-gestao-no-pedido.md)
     - [API Listar Descontos e Taxas das Formas de Pagamento](api/api-listar-descontos-e-taxas-das-formas-de-pagamento.md)
+    - [API Atualizar o Desconto e a Taxa de uma Forma de Pagamento](api/api-atualizar-o-desconto-e-a-taxa-de-uma-forma-de-pagamento.md)
+    - [API Atualizar os Descontos e Taxas das Formas de Pagamento](api/api-atualizar-os-descontos-e-taxas-das-formas-de-pagamento.md)
     - [API Listar Lançamentos do PDV](api/api-listar-lancamentos-do-pdv.md)
     - [API Obter Relatório do PDV](api/api-obter-relatorio-do-pdv.md)
     - [API Listar Categorias de Produto](api/api-listar-categorias-de-produto.md)
@@ -422,3 +427,6 @@ Na ordem e na hierarquia do menu do site.
   - [Webhook do Mail Marketing](api/webhook-do-mail-marketing.md)
   - [Webhook dos Serviços](api/webhook-dos-servicos.md)
   - [Webhook do MCP](api/webhook-do-mcp.md)
+  - [Webhook dos Leads de anúncio](api/webhook-dos-leads-de-anuncio.md)
+  - [Webhook do Live Shopping](api/webhook-do-live-shopping.md)
+  - [Webhook do GPT Actions](api/webhook-do-gpt-actions.md)

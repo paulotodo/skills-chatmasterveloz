@@ -44,9 +44,11 @@ Bearer {seutokenaqui}
 
 ◽ `desconto` e `taxa`: cada um tem o `tipo` (`valor`, em reais, ou `percentual`, em %) e o `valor`. Sem desconto, ou sem taxa, vem `null`.
 
-◽ `canais`: onde a regra vale. `balcao` são as mesas, as comandas e o balcão; `delivery` é o pedido da loja online e o de entrega. Na forma sem regra, vêm os dois.
+◽ `canais`: onde a regra vale. `balcao` são as mesas, as comandas e o balcão; `delivery` é o pedido da loja online e o de entrega. No pedido criado pela API, a retirada segue a regra de `balcao`, e a entrega, a de `delivery`. Na forma sem regra, vêm os dois.
 
 ◽ Exemplo: `"pix": { "nome": "Pix", "temRegra": true, "desconto": { "tipo": "percentual", "valor": 5 }, "taxa": null, "canais": ["delivery"] }` é 5% de desconto no Pix, sem taxa, só no delivery.
+
+◽ O retorno, inteiro, serve de corpo para o `PUT` neste mesmo endereço, que substitui as regras de todas as formas: mandado sem mudança, nada muda. Dá para ler, mudar só o que precisa e mandar de volta.
 
 ◽ São as formas que a equipe usa para registrar o pagamento. Na sacola da loja online, o cliente escolhe entre Dinheiro, Cartão e Pix.
 

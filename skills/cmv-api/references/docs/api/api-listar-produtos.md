@@ -36,7 +36,7 @@ Bearer {seutokenaqui}
 
 ➡️ Esta chamada não tem payload. Os filtros são informados como **query** na URL, e todos são opcionais.
 
-◽ **searchParam:** busca no nome, no SKU, no código de barras, na descrição, nos detalhes e na marca, sem diferenciar maiúscula. Um trecho do código de barras também acha o produto.
+◽ **searchParam:** busca no nome, no SKU, no código de barras e nos outros códigos de barras do produto, na descrição, nos detalhes e na marca, sem diferenciar maiúscula. Um trecho do código de barras também acha o produto.
 
 ◽ **pageNumber:** a página. Padrão `1`.
 
@@ -50,7 +50,7 @@ Bearer {seutokenaqui}
 
 ➡️ **A resposta traz `produtos`, `total`, `pagina`, `porPagina` e `temMais`.**
 
-◽ Cada produto traz `id`, `name`, `sku`, `codigoDeBarras`, `marca`, `description`, `details`, `price`, `imageUrl`, a cobrança padrão em `recorrencia` e o `ativo`.
+◽ Cada produto traz `id`, `name`, `sku`, `codigoDeBarras`, a lista `outrosCodigosDeBarras` (vazia quando o produto não tem outros códigos), `marca`, `description`, `details`, `price`, `imageUrl`, a cobrança padrão em `recorrencia` e o `ativo`.
 
 ◽ O `price` vem como texto decimal, com ponto: `"35.90"`.
 

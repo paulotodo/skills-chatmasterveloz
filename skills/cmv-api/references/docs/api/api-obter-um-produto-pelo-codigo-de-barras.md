@@ -38,9 +38,11 @@ Bearer {seutokenaqui}
 
 ◽ O `codigoDeBarras` vai no próprio endereço: é o código que o leitor lê na embalagem, como `7891000100103`. Os espaços e a diferença entre maiúsculas e minúsculas não contam.
 
+◽ O código pode ser o `codigoDeBarras` do produto ou um dos `outrosCodigosDeBarras` dele: nos dois casos, vem o mesmo produto.
+
 ◽ Código que não existe na empresa é recusado.
 
-◽ O produto vem no mesmo formato da lista: `id`, `name`, `sku`, `codigoDeBarras`, `marca`, `description`, `details`, `price`, `imageUrl`, a cobrança padrão em `recorrencia` e o `ativo`.
+◽ O produto vem no mesmo formato da lista: `id`, `name`, `sku`, `codigoDeBarras`, a lista `outrosCodigosDeBarras` (vazia quando o produto não tem outros códigos), `marca`, `description`, `details`, `price`, `imageUrl`, a cobrança padrão em `recorrencia` e o `ativo`.
 
 ◽ O `price` vem como texto decimal, com ponto: `"35.90"`.
 

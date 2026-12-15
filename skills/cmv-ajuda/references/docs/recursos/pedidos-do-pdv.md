@@ -46,6 +46,8 @@ A lista mostra **Nº**, **Quando**, **Cliente**, **Vendido por**, **Total**, **S
 
 ◽ No **Pagamento**, o que falta receber, como *"Falta R$ 35,90"*.
 
+◽ No **Nº**, o pedido que já tem resposta do sistema de gestão da empresa traz, ao lado do número, o selo da situação: **Enviado**, **Faturado** ou **Erro**. No **Erro**, parar o mouse no selo mostra a mensagem do sistema de gestão.
+
 As ações da linha são **Abrir pedido**, **Reenviar nota** e **Abrir conversa**, que leva ao atendimento do pedido. O botão **Venda de balcão**, no topo, abre o Balcão.
 
 A janela do **Abrir pedido** mostra cada item com o preço, a quantidade e o total. No produto vendido a granel, o preço é o da medida e a quantidade é o peso, como *R$ 39,90 / kg · 25 g · R$ 1,00*. No produto em pack, a quantidade diz os packs e as unidades de cada um, como *R$ 18,00 · 2 packs (6 unidades cada) · R$ 36,00*, ou *1 pack (6 unidades)* com um pack só. O pedido guarda as unidades que o pack tinha no dia da venda: mudar depois as **Unidades no pack** do cadastro do produto não muda o pedido.
@@ -55,6 +57,22 @@ No pedido cancelado, a janela do **Abrir pedido** mostra quem cancelou e o motiv
 No pedido cancelado pela API, a janela mostra *Cancelado pela API*, a Conexão usada na chamada e o motivo, como *"Cancelado pela API · Matriz — Cliente desistiu"*.
 
 Na empresa que usa os **Estoques por loja**, a janela do **Abrir pedido** mostra, abaixo da **Observação**, de qual loja o estoque foi baixado, como *"Estoque baixado da loja Loja Centro"*. O cancelamento devolve o estoque a essa mesma loja.
+
+No rascunho reaberto pelo **Abrir pedido**, a janela traz o campo **Loja (estoque)** quando a opção **De qual loja a venda baixa o estoque** está em **Da loja escolhida no pedido**, no menu **Configurações  ›  Opções  ›  Vendas**, seção **PDV**. O campo vem com a loja guardada no **SALVAR RASCUNHO**, e o *Em estoque* de cada item mostra o saldo da loja escolhida: trocar a loja troca o saldo.
+
+Quando a quantidade passa do saldo da loja, o item mostra quanto há, como *"Só 3 em estoque"*. Se a empresa não vende sem estoque, a janela avisa *"Há item com quantidade maior que o estoque. Ajuste a quantidade para confirmar."* e **CONFIRMAR E ENVIAR** fica desativado até a quantidade ser ajustada ou outra loja ser escolhida.
+
+Na empresa que integra os pedidos com o sistema de gestão dela pela API, a janela do **Abrir pedido** mostra no fim, embaixo de **Pagamentos**, o bloco **Sistema de gestão**, com o que esse sistema respondeu sobre o pedido:
+
+◽ A situação: **Enviado**, **Faturado** ou **Erro**.
+
+◽ O número da pré-venda, como *"Pré-venda nº 48213"*, quando o sistema de gestão manda o número.
+
+◽ No **Erro**, a mensagem que o sistema de gestão mandou. Quando a resposta seguinte é **Faturado**, a mensagem do erro some e o número fica.
+
+◽ A data e a hora da resposta, como *"Retorno em 13/12/2026, 17:11"*.
+
+O pedido sem resposta do sistema de gestão não mostra o bloco. No pedido cancelado, o bloco continua, embaixo da linha de quem cancelou. O bloco e o selo aparecem para quem vê o pedido na lista: o administrador, o supervisor e o atendente que vendeu.
 
 ## Fechar a loja na hora
 
@@ -92,6 +110,8 @@ Os endereços importados aparecem no pedido da conversa, na lista de endereços 
 >
 > **Como continuo um pedido salvo em rascunho?** Pela tela **Pedidos**: filtre por **Rascunho** e clique em **Abrir pedido**. O botão **Pedido** da conversa sempre começa um pedido novo.
 >
+> **Reabri um rascunho na tela Pedidos e a janela avisa Há item com quantidade maior que o estoque. O que faço?** A quantidade de algum item passa do saldo da loja escolhida no campo **Loja (estoque)**, e o item mostra quanto há, como *Só 3 em estoque*. Ajuste a quantidade ou escolha uma loja com saldo, e o aviso some.
+>
 > **O atendente não vê todos os pedidos.** É o esperado: o atendente vê só os pedidos que ele vendeu. Administrador e supervisor veem todos.
 >
 > **Por que o pedido do fluxo diz Nota não enviada?** O pedido feito pelo cliente no fluxo de atendimento não envia a nota do pedido. Para mandar, abra o pedido e use **Reenviar nota**.
@@ -103,6 +123,10 @@ Os endereços importados aparecem no pedido da conversa, na lista de endereços 
 > **O atendente não vê o botão Importar endereços na tela Pedidos.** É o esperado: **Modelo de endereços** e **Importar endereços** são do administrador e do supervisor.
 >
 > **Não vejo o botão FECHAR A LOJA.** Ele aparece só para o administrador e para quem tem **Pode fechar e reabrir a loja** em **Sim**, na aba **Permissões** do cadastro.
+>
+> **O pedido aparece com o selo Erro na coluna Nº. O que aconteceu?** O sistema de gestão da empresa respondeu com erro sobre esse pedido. Pare o mouse no selo para ler a mensagem, ou clique em **Abrir pedido**: o bloco **Sistema de gestão** mostra a mensagem inteira e a hora do retorno. Depois que o sistema de gestão responde **Faturado**, o selo e o bloco passam a mostrar **Faturado**, sem a mensagem.
+>
+> **Onde vejo o número da pré-venda que o sistema de gestão criou?** Em **Abrir pedido**, no bloco **Sistema de gestão**, como *Pré-venda nº 48213*. Sem o número na resposta, o bloco mostra só a situação e a hora do retorno.
 >
 > **Fechei a loja por 30 minutos. Preciso reabrir?** Não precisa: passado o tempo, a loja volta sozinha a seguir os horários da semana. Para abrir antes, clique em **REABRIR AGORA** na seção da loja.
 

@@ -66,6 +66,10 @@ No cadastro do produto, no menu **PDV  ›  Produtos**, o campo **Categoria** li
 
 Na lista de **Produtos**, cada produto mostra a categoria na cor dela, com o caminho da subcategoria, como *Bebidas › Cafés*. O filtro **Categoria**, no topo, mostra os produtos de uma categoria, de uma subcategoria ou os **Sem categoria**.
 
+O produto cadastrado ou atualizado pela API pode trazer a categoria pelo nome. Quando nenhuma categoria tem esse nome, a categoria é criada na hora, ativa e como categoria principal, com o nome do jeito que foi enviado, e o produto entra nela. Quando a categoria já existe, o produto entra nela e nenhuma outra é criada: maiúscula, acento e espaço sobrando no começo ou no fim não contam, e *bebidas* ou *BEBIDAS* acham a categoria *Bebidas*.
+
+Na subcategoria, o nome vai com a categoria de cima na frente, como *Bebidas › Cafés*. O que ainda não existe é criado: a subcategoria nova entra na categoria que já existe, ou as duas nascem juntas, uma dentro da outra.
+
 ## Onde as categorias aparecem
 
 ➡️ **Balcão:** os botões de categoria ficam acima da venda. Tocar numa categoria mostra os produtos dela, com **Todos de** e as subcategorias para filtrar, e tocar no produto põe o item na venda.
@@ -99,3 +103,5 @@ Na lista de **Produtos**, cada produto mostra a categoria na cor dela, com o cam
 > **Apaguei uma categoria do PDV. O que acontece com os produtos?** Os produtos ficam sem categoria e continuam no cadastro.
 >
 > **Para que serve o Setor de produção no Editar categoria?** Ele diz quem prepara os produtos daquela categoria, como a cozinha ou o bar. Com o setor escolhido, a tela daquele setor no **Painel de pedidos** mostra só os itens dele. Os setores são criados no menu **PDV  ›  Produtos  ›  Mais ações  ›  Setores**.
+>
+> **Apareceu uma categoria do PDV que ninguém cadastrou. De onde ela veio?** De um produto cadastrado ou atualizado pela API com o nome de uma categoria que ainda não existia: a categoria é criada na hora, ativa, e o produto entra nela. Quando o nome já existe, mesmo com outra maiúscula, sem acento ou com espaço sobrando, o produto entra na categoria que existe e nenhuma outra é criada.

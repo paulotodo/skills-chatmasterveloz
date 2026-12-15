@@ -99,7 +99,7 @@ Bearer {seutokenaqui}
 
 ➡️ **“newFollowerMessage”:** mensagem para quem passa a seguir o perfil, no canal de Instagram.
 
-➡️ **“queueIds”:** IDs dos Setores da conexão. **Substitui a lista inteira** — o que não vier sai.
+➡️ **“queueIds”:** IDs dos Setores da conexão. **Substitui a lista inteira** — o que não vier sai. Um ID que não é Setor da empresa recusa a chamada, e a lista fica como estava.
 
 ➡️ **“selectedMoveQueueId” e “selectedInterval”:** o Setor para onde o atendimento é movido e depois de quantos minutos.
 
@@ -125,7 +125,7 @@ Bearer {seutokenaqui}
 
 ➡️ **“bloquearForaDaJanela”:** `true` barra a mensagem comum fora da janela de 24 horas, na API oficial.
 
-➡️ **“abreTicketSemTemplate”:** só nas conexões da API Oficial. `true` deixa a equipe abrir e direcionar o atendimento com a janela de 24 horas fechada, sem enviar template; nada é enviado ao cliente. Nas outras conexões, o campo não é gravado.
+➡️ **“abreTicketSemTemplate”:** só nas conexões da API Oficial. `true` deixa a equipe abrir e direcionar o atendimento com a janela de 24 horas fechada, sem enviar template; nada é enviado ao cliente. Nas outras conexões, o campo não é gravado: junto de outros campos, volta na resposta como ignorado; enviado sozinho, a chamada é recusada.
 
 ➡️ **“alternativeMode”:** `true` liga o Modo Alternativo (chat externo por link). **“textoBotaoLink”** e **“mensagemBotaoLink”:** o rótulo do botão e o texto que acompanha o link. **“chatExternoAutenticado”:** `true` pede os 4 últimos dígitos do telefone.
 
@@ -142,6 +142,8 @@ Bearer {seutokenaqui}
 ⚠️ **A senha do proxy e a configuração SIP não voltam na resposta** — depois de gravadas, só dá para substituí-las.
 
 ◽ Os campos de ligar e desligar (`isDefault`, `expandDrawer`, `iframeFirst`, `bloquearForaDaJanela`, `abreTicketSemTemplate`, `allowEcho`, `blockgroupatconnection`, `reopenAsNewTicket`, `transferAsNewTicket`, `alternativeMode` e `chatExternoAutenticado`) aceitam só `true` ou `false`, também como texto. Outro valor é recusado, com o nome do campo na resposta, e nada é gravado.
+
+◽ Os campos de número (`selectedInterval`, `inatividade` e `inatividadeNQ`) aceitam só número inteiro, de 0 para cima. `markasread`, `importmessages`, `excluded`, `excludedwpw` e `ixcrandom` aceitam só `0` ou `1`, e `respostaNaVoltaBot`, só `substitui` ou `antes`. `selectedMoveQueueId` e `selectedCommentQueueId` aceitam só o ID de um Setor da empresa. Fora disso, a chamada é recusada com o nome do campo e o que ele aceita, e nada é gravado, nem os outros campos que vieram certos.
 
 ◽ Campo fora da lista não é gravado e volta na resposta como ignorado. A resposta também diz o que foi de fato alterado. Sem nenhum campo da lista, a chamada é recusada e a resposta traz os campos aceitos.
 

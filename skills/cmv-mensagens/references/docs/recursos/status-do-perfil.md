@@ -54,7 +54,9 @@ Quando o administrador liga o **Status automático pelo expediente**, no menu **
 
 ## Offline por falta de ação
 
-Quando o administrador liga **Passar para Offline quem fica sem ação**, no menu **Configurações  ›  Opções  ›  Atendimento**, seção **Conversa**, o atendente que passa o tempo escolhido em **Minutos sem ação para considerar o operador inativo** sem clicar, digitar, tocar ou rolar a tela vira **Offline** sozinho e, nas palavras da tela, *"sai da distribuição de atendimentos"*.
+Quando o administrador liga **Passar para Offline quem fica sem ação**, no menu **Configurações  ›  Opções  ›  Atendimento**, seção **Conversa**, o atendente que passa o tempo escolhido em **Minutos sem ação para considerar o operador inativo** sem nenhuma ação na plataforma vira **Offline** sozinho e, nas palavras da tela, *"sai da distribuição de atendimentos"*.
+
+Conta como ação clicar, digitar, tocar, rolar a tela e também responder a um cliente, de qualquer tela em que a resposta é enviada. Quem está respondendo aos clientes não passa para **Offline**.
 
 ➡️ **Ao passar para Offline**, aparece o aviso *"Você ficou um tempo sem ação na plataforma e passou para Offline. Na próxima ação, seu status volta para Online."* Quem estava **Ausente** também passa para **Offline**, e a **Mensagem de Ausência** deixa de ser enviada.
 
@@ -79,6 +81,8 @@ Para voltar, entre de novo com a sua senha e escolha o status em **Entrar como**
 > **Fui desconectado com a mensagem "Sua sessão foi encerrada por um administrador".** Um administrador encerrou a sua sessão pela tela de **Equipe**. Entre de novo com a sua senha; se não conseguir, fale com ele.
 >
 > **O sistema me coloca Offline automaticamente?** Em dois casos, os dois ligados pela empresa. Com o **Status automático pelo expediente**, o status vira **Offline** no fim do seu horário de trabalho. Com **Passar para Offline quem fica sem ação**, o atendente vira **Offline** depois do tempo sem ação que a empresa escolheu e volta para **Online** na próxima ação. Fora isso, o status vira **Offline** quando você usa **Sair**, no menu **Minha conta**, ou quando um administrador encerra a sua sessão.
+>
+> **Só respondo clientes, sem mexer em outra coisa. Passo para Offline com Passar para Offline quem fica sem ação?** Não. Responder a um cliente conta como ação, de qualquer tela em que a resposta é enviada, e quem está respondendo não passa para **Offline**. Se você já tinha passado para **Offline** por falta de ação, a resposta conta como a próxima ação, e o status volta para **Online**.
 >
 > **Fechei o navegador sem clicar em Sair. Continuo Online?** Sim. Fechar o navegador ou a aba não muda o seu status, e você continua aparecendo como **Online**. Para ficar Offline, use **Sair** ou mude o status antes de fechar. Com o **Status automático pelo expediente** ligado, o status vira **Offline** no fim do seu horário mesmo com o navegador fechado, e só volta a **Online** sozinho no começo do horário se o painel estiver aberto.
 >

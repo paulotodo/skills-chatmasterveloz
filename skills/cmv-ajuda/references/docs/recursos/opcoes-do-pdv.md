@@ -26,6 +26,12 @@ As **Opções do PDV** ficam juntas no menu **Configurações  ›  Opções  �
 
 🔘 **Cardápio digital: mostrar "Indisponível" quando o estoque zerar:** aparece com **PDV: vender sem estoque** em **Sim**. A tela explica: *"Vale quando o PDV vende sem estoque. Sim: o produto aparece como Indisponível no Cardápio e não pode ser pedido por lá. Não: continua à venda."*
 
+Na empresa que tem ao menos uma loja cadastrada em **Estoques por loja**, a seção mostra duas opções a mais, logo depois da opção de vender sem estoque:
+
+🔘 **De qual loja a venda baixa o estoque:** *Da loja de quem fez o pedido*, *Da loja da conexão por onde o pedido entrou* ou *Da loja escolhida no pedido*. Sem a loja que a opção pede, a venda baixa da loja de quem vendeu e, sem ela, do estoque padrão.
+
+🔘 **Quem não tem loja no cadastro vê:** *Todas as lojas* ou *Nenhuma loja*. Vale para os usuários sem loja marcada no cadastro; o administrador vê todas.
+
 🔘 **Token do Asaas da empresa (links de pagamento do PDV):** a chave de API da conta Asaas da sua empresa. Com ela, o pedido do PDV gera o link de pagamento, e o dinheiro cai na sua conta. O botão ao lado mostra ou esconde o token.
 
 🔘 **Aviso do Asaas para o PDV (webhook):** o endereço que você cadastra nos webhooks da sua conta Asaas, para o pedido pago pelo link dar baixa sozinho.
@@ -42,9 +48,15 @@ O Mercado Pago, o PagSeguro e a PaggPix têm cada um o seu **Desconectar**. Sem 
 
 🔘 **Formas de pagamento aceitas no Asaas:** aparece com o token do Asaas salvo. As caixas **PIX**, **Cartão de crédito** e **Boleto** dizem quais formas o cliente vê na página de pagamento do Asaas. Cada clique é salvo na hora, e ao menos uma forma fica marcada.
 
-🔘 **Desconto e taxa por forma de pagamento:** a tela explica: *"Dê um desconto ou cobre uma taxa conforme a forma de pagamento, em valor ou em %. A janela do pagamento, o balcão e a loja online (dinheiro, cartão e Pix na entrega) já mostram quanto cobrar. Em branco: sem desconto nem taxa."* Cada forma — **Dinheiro**, **Pix**, **Cartão**, **Boleto** e **Outro** — tem um **Desconto** e uma **Taxa**, em **%** ou em **Valor**. O campo vazio mostra *Sem*. Clique em **Salvar**.
+🔘 **Desconto e taxa por forma de pagamento:** a tela explica: *"Dê um desconto ou cobre uma taxa conforme a forma de pagamento, em valor ou em %. A janela do pagamento, o balcão e a loja online (dinheiro, cartão e Pix na entrega) já mostram quanto cobrar. Em branco: sem desconto nem taxa."* Cada forma — **Dinheiro**, **Pix**, **Cartão**, **Boleto** e **Outro** — tem um **Desconto** e uma **Taxa**, em **%** ou em **Valor**, e as caixas *Balcão* e *Delivery*, que dizem onde a regra da forma vale: *"Marque onde cada regra vale. Balcão: Mesas, Comandas e Balcão. Delivery: pedidos online e entregas."* O campo vazio mostra *Sem*. Clique em **Salvar**.
 
 ◽ Com a regra salva, a lista **Forma** do **Balcão** já mostra o ajuste de cada forma, como *Pix · 5% de desconto* ou *Cartão · taxa de R$ 2,00*. Escolhida a forma, a venda ganha a linha **Desconto da forma de pagamento** ou **Taxa da forma de pagamento**, o **Total** já vem ajustado, e a tela avisa, como *"Pix: R$ 1,45 de desconto já no valor"*.
+
+◽ A forma com a regra marcada só em *Delivery* aparece sem o ajuste na lista **Forma** do **Balcão**, e a venda segue sem desconto nem taxa para ela.
+
+◽ O sistema de gestão da empresa também pode gravar essas regras, pela integração com a API. O **Desconto e taxa por forma de pagamento** mostra o que ele gravou, com o desconto, a taxa e as caixas *Balcão* e *Delivery* de cada forma, e a lista **Forma** do **Balcão** já mostra a regra ao lado da forma, como *Pix · 5% de desconto*. Mudar uma regra aqui e clicar em **Salvar** grava de novo as regras de todas as formas, e a integração passa a ler os valores salvos na tela.
+
+◽ Mudar uma regra depois não muda o total do pedido que já existe.
 
 ◽ No pedido que o próprio cliente faz, a escolha do pagamento na entrega mostra o ajuste ao lado de cada forma, e o total da sacola muda com a forma escolhida, como *Desconto (Pix) - R$ 1,77*.
 
@@ -135,6 +147,10 @@ Os textos aceitam as variáveis `{{numero}}` (o número do pedido), `{{total}}`,
 > **Liguei a opção Pronto para retirada e o cliente com entrega não recebeu o aviso.** É o esperado: o aviso **Pronto para retirada** vale só para o pedido de retirada no local. No pedido com entrega, o cliente recebe o aviso **Saiu para entrega**.
 >
 > **O aviso Pedido cancelado manda o motivo ao cliente?** Manda. O texto que vem na tela já traz `{{motivo}}`, que vira o motivo escolhido no **Painel de pedidos**, como *Cliente desistiu*, ou o que foi escrito em **Outro**.
+>
+> **O sistema de gestão gravou o desconto do Pix pela integração. Onde eu vejo a regra?** Em **Desconto e taxa por forma de pagamento**, nas Opções do PDV: a tela mostra o desconto, a taxa e as caixas *Balcão* e *Delivery* que a integração gravou. A lista **Forma** do **Balcão** também mostra a regra ao lado da forma, como *Pix · 5% de desconto*.
+>
+> **Marquei a regra do Dinheiro só em Delivery. Por que ela não aparece no Balcão?** Porque a regra vale só onde a caixa está marcada. Com *Balcão* desmarcada, a lista **Forma** do **Balcão** mostra o Dinheiro sem o ajuste. Para a regra valer também ali, marque *Balcão* na linha do Dinheiro e clique em **Salvar**.
 >
 > **A taxa de entrega por bairro trava o valor no pedido?** Não. Escolher o bairro preenche a taxa, e o atendente pode mudar o valor naquele pedido. A tabela continua igual.
 >

@@ -26,7 +26,7 @@
 
 ## Como montar a venda
 
-🔘 **Produto ou código:** o campo já abre pronto para digitar. Digite o nome ou passe o leitor de código de barras e tecle Enter: o código lido é o **Código de barras** do cadastro do produto, e o item entra direto na venda, com a quantidade 1. O campo esvazia e fica pronto para o próximo item, e passar o mesmo código de novo soma na mesma linha, que vai para a quantidade 2. Cada item mostra o estoque, como *"Em estoque: 7"*, e tem **Tirar do pedido**.
+🔘 **Produto ou código:** o campo já abre pronto para digitar. Digite o nome ou passe o leitor de código de barras e tecle Enter: o código lido pode ser o **Código de barras** ou um dos **Outros códigos de barras** do cadastro do produto, e o item entra direto na venda, com a quantidade 1. O campo esvazia e fica pronto para o próximo item, e passar de novo o mesmo código, ou outro código do mesmo produto, soma na mesma linha, que vai para a quantidade 2. Cada item mostra o estoque, como *"Em estoque: 7"*, e tem **Tirar do pedido**.
 
 O campo **Produto ou código** também acha o produto pelo **SKU** e por um trecho do código que só um produto tem. Quando um produto tem exatamente o código digitado e outro o contém, entra o do código exato. Quando o trecho está em mais de um produto, a busca lista os produtos para você escolher. Quando nenhum produto tem o código, a tela avisa *"Nenhum produto com esse nome ou código"*.
 
@@ -116,11 +116,13 @@ No comprovante, cada item traz a quantidade, o total e, embaixo, o preço da uni
 >
 > **O produto é vendido em pack. O Balcão cobra o pack ou a unidade?** O pack. O produto com **Unidades no pack** no cadastro entra no Balcão como qualquer outro, com o preço do pack inteiro, e cada item é um pack.
 >
-> **O leitor de código de barras não achou o produto no Balcão. O que confiro?** Quando nenhum produto tem o código lido, a tela avisa *"Nenhum produto com esse nome ou código"*. Confira o campo **Código de barras** do produto, no menu **PDV  ›  Produtos**: ele precisa ter o mesmo código da embalagem ou da etiqueta. O campo **Produto ou código** também acha pelo **SKU**.
+> **O leitor de código de barras não achou o produto no Balcão. O que confiro?** Quando nenhum produto tem o código lido, a tela avisa *"Nenhum produto com esse nome ou código"*. Confira o **Código de barras** e os **Outros códigos de barras** do produto, no menu **PDV  ›  Produtos**: um deles precisa ter o mesmo código da embalagem ou da etiqueta. O campo **Produto ou código** também acha pelo **SKU**.
+>
+> **O mesmo produto chega com outro código de barras, de outra embalagem ou de outro fabricante. O leitor do Balcão acha?** Acha, quando esse código está nos **Outros códigos de barras** do cadastro do produto, no menu **PDV  ›  Produtos**, um por linha. O item entra na venda como pelo **Código de barras** principal.
 >
 > **A venda no Balcão baixou o estoque de qual loja?** Na empresa que usa os **Estoques por loja**, da loja que as Opções definem em **De qual loja a venda baixa o estoque**: a loja escolhida no campo **Loja (estoque)**, a loja de quem vende ou a loja padrão. O campo **Loja (estoque)** só aparece quando a regra é *Da loja escolhida no pedido*.
 >
-> **Passei o mesmo produto duas vezes no leitor de código de barras. Virou duas linhas na venda?** Não. O mesmo código lido de novo soma na linha que já existe: a quantidade vai para 2, e assim por diante.
+> **Passei o mesmo produto duas vezes no leitor de código de barras. Virou duas linhas na venda?** Não. O mesmo código lido de novo soma na linha que já existe: a quantidade vai para 2, e assim por diante. Dois códigos diferentes do mesmo produto, como o **Código de barras** e um dos **Outros códigos de barras**, também somam na mesma linha.
 
 > **[ERROS]**
 >

@@ -43,7 +43,9 @@ Bearer {seutokenaqui}
 
 ➡️ **“id”:** ID do produto a ser atualizado. **Obrigatório.**
 
-➡️ **“name”:** novo nome do produto.
+➡️ **“name”:** novo nome do produto, com até 120 caracteres.
+
+◽ Mais de 120 caracteres é recusado, e nada do corpo é gravado.
 
 ➡️ **“price”:** novo preço em formato decimal, com os centavos depois do **ponto** — por exemplo, `1800.00`.
 
@@ -69,11 +71,21 @@ Bearer {seutokenaqui}
 
 ➡️ **“codigoDeBarras”:** novo código de barras da embalagem — EAN, GTIN ou o código da etiqueta —, com até 64 caracteres: letras, números e `-` `.` `/` `+`. Com ele, o leitor de código de barras do Balcão acha o produto. Vazio (`""`) deixa o produto sem código de barras.
 
-◽ Ele não se repete na empresa, nem com maiúsculas e minúsculas trocadas: o código de outro produto é recusado.
+◽ Ele não se repete na empresa, nem com maiúsculas e minúsculas trocadas: o código de outro produto, como código de barras ou como um dos outros códigos, é recusado, e a resposta diz qual produto já o usa.
 
 ◽ Os espaços são retirados: `789 1000 100103` é gravado como `7891000100103`.
 
 ◽ Outro caractere, ou mais de 64, é recusado.
+
+➡️ **“outrosCodigosDeBarras”:** a nova lista dos outros códigos de barras do mesmo produto, como os de outra embalagem ou de outro fabricante, com até 20: `["7891234567888", "17891234567892"]`. Cada um segue a regra do `codigoDeBarras`, e o leitor de código de barras do Balcão, a busca da lista de produtos e a consulta pelo código de barras acham o produto por qualquer um deles.
+
+◽ A lista enviada fica no lugar da atual, na ordem enviada, e o código que não vier é tirado do produto. Sem o campo, a lista fica como está; `[]` ou `null` tira todos.
+
+◽ Na lista vão só os outros códigos, sem o do `codigoDeBarras`. Os repetidos, mesmo com maiúsculas e minúsculas trocadas ou com espaços nas pontas, ficam uma vez só.
+
+◽ O código que já está em uso em outro produto, como código de barras ou como um dos outros códigos, é recusado, e nada do corpo é gravado.
+
+◽ Mais de 20 códigos é recusado, e a lista que estava fica.
 
 ➡️ **“marca”:** nova marca do produto, com até 60 caracteres. na Loja digital, os produtos são organizados, buscados e filtrados pela marca. Vazio (`""`) deixa o produto sem marca.
 
@@ -82,6 +94,14 @@ Bearer {seutokenaqui}
 ➡️ **“categoriaId”:** o ID da nova categoria de produto — a lista de categorias vem em `GET /api/pdv/categorias`. `null` deixa o produto sem categoria.
 
 ◽ Categoria que não existe na empresa é recusada.
+
+➡️ **“categoria”:** a categoria pelo nome, para quem não guarda o ID: `Bebidas` ou, com a subcategoria, `Bebidas › Cafés` (o `>` também vale). A categoria ou a subcategoria que não existe é criada na hora, ativa e com o nome como foi enviado.
+
+◽ Maiúsculas, acentos e espaços nas pontas não contam: `bebidas > cafes` acha a **Bebidas › Cafés** que já existe, sem criar outra.
+
+◽ Até dois níveis, categoria e subcategoria. Com três, ou com um valor que não é texto, a chamada é recusada, e nenhuma categoria é criada.
+
+◽ Com o `categoriaId` junto, vale o `categoriaId`, e a categoria do nome não é criada. Vazio (`""`) ou `null` deixa o produto sem categoria.
 
 ➡️ **“ativo”:** `false` deixa o produto **inativo**: ele sai do Cardápio digital e da Loja digital, mas continua no cadastro. `true` volta a mostrar.
 
@@ -97,7 +117,19 @@ Bearer {seutokenaqui}
 
 ◽ Outro valor é gravado como `produto`.
 
-➡️ **“controlaEstoque”:** `true` liga o controle de estoque do produto. O saldo não muda por aqui, nem com o `estoque` no corpo: para mexer nele, use a movimentação de estoque (`POST /api/products/{produtoId}/estoque`).
+➡️ **“controlaEstoque”:** `true` liga o controle de estoque do produto.
+
+➡️ **“estoque”:** o saldo do produto como o seu sistema tem agora, com até três casas depois do ponto, como `12.5`. Diferente do saldo atual, ele entra no histórico do estoque como um ajuste, com o motivo *Sincronização pela API*; igual, nada é registrado.
+
+◽ O produto precisa estar com o controle de estoque ligado e não ter variações: o saldo de cada variação muda pela movimentação de estoque (`POST /api/products/{produtoId}/estoque`).
+
+◽ Valor negativo, ou que não é número, é recusado, e nada do corpo é gravado.
+
+➡️ **“estoqueId”:** na empresa que usa os **Estoques por loja**, a loja do `estoque` enviado: o saldo e o ajuste são os daquela loja. Sem ele, o `estoque` é o saldo da loja padrão, e não o total do produto.
+
+◽ Com várias lojas, mande o saldo de cada uma numa chamada, com o `estoqueId` dela.
+
+◽ Loja que não existe na empresa é recusada, e nada do corpo é gravado.
 
 ➡️ **“estoqueMinimo”:** com o saldo no mínimo ou abaixo dele, o produto aparece como estoque baixo. `null` tira o mínimo.
 
@@ -137,7 +169,7 @@ Bearer {seutokenaqui}
 
 ◽ Número quebrado ou acima de `1000` é recusado.
 
-◽ **Só no PDV:** `precoAnterior`, `custo`, `categoriaId`, `ativo`, `exibicaoVitrine`, `exibicaoCanal`, `tipo`, `controlaEstoque`, `estoqueMinimo`, `insumos`, `variacoes`, `adicionais` e a venda a granel e em pack — `unidadeDeVenda`, `embalagemDeCompra`, `quantidadeMinima`, `multiploDaQuantidade`, `fracoesDaVitrine` e `unidadesDoPack`.
+◽ **Só no PDV:** `precoAnterior`, `custo`, `categoriaId`, `categoria`, `ativo`, `exibicaoVitrine`, `exibicaoCanal`, `tipo`, `controlaEstoque`, `estoque`, `estoqueId`, `estoqueMinimo`, `insumos`, `variacoes`, `adicionais` e a venda a granel e em pack — `unidadeDeVenda`, `embalagemDeCompra`, `quantidadeMinima`, `multiploDaQuantidade`, `fracoesDaVitrine` e `unidadesDoPack`.
 
 ◽ Os campos que você não enviar ficam como estão.
 

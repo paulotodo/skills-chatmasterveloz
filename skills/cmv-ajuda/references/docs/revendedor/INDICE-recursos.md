@@ -1,4 +1,4 @@
-# Índice — Recursos (84 artigos)
+# Índice — Recursos (88 artigos)
 
 Na ordem e na hierarquia do menu do site.
 
@@ -29,6 +29,7 @@ Na ordem e na hierarquia do menu do site.
   - [Facebook Nativo (Portal)](recursos/como-habilitar-facebook-nativo-portal.md)
   - [FlowBuilder Nativo](recursos/como-habilitar-flowbuilder.md)
   - [Gestão de Links](recursos/como-habilitar-gestao-de-links.md)
+  - [GPT Actions](recursos/como-habilitar-gpt-actions.md)
   - [GPT Análises](recursos/como-habilitar-gpt-analises.md)
   - [GPT Assistant](recursos/como-habilitar-gpt-assistant.md)
   - [GPT Assistant em Grupos](recursos/como-habilitar-gpt-assistant-em-grupos.md)
@@ -41,6 +42,8 @@ Na ordem e na hierarquia do menu do site.
   - [Inteligência Artificial](recursos/como-habilitar-inteligencia-rtificial.md)
   - [Kanban](recursos/como-habilitar-kanban.md)
   - [Ligações WhatsApp QR Code](recursos/como-habilitar-ligacoes-whatsapp-qr-code.md)
+  - [Lista de Convidados](recursos/como-habilitar-lista-de-convidados.md)
+  - [Live Shopping](recursos/como-habilitar-live-shopping.md)
   - [Loja digital](recursos/como-habilitar-loja-digital.md)
   - [Mail Marketing](recursos/como-habilitar-mail-marketing.md)
   - [MCP (assistentes de IA)](recursos/como-habilitar-mcp-assistentes-de-ia.md)
@@ -52,6 +55,7 @@ Na ordem e na hierarquia do menu do site.
   - [Quadro de atendimentos](recursos/como-habilitar-quadro-de-atendimentos.md)
   - [Recuperação de Senha](recursos/como-habilitar-recuperacao-de-senha.md)
   - [Reservas](recursos/como-habilitar-reservas.md)
+  - [Roteiro do Evento](recursos/como-habilitar-roteiro-do-evento.md)
   - [Serviços](recursos/como-habilitar-servicos.md)
   - [Sugestão de resposta IA](recursos/como-habilitar-sugestao-de-resposta-ia.md)
   - [Transcrição de Áudio](recursos/como-habilitar-transcricao-de-audio.md)

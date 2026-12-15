@@ -78,7 +78,11 @@ Na janela da chamada, ao lado do **COPIAR O LINK DA SALA**, o botão **CONVIDAR*
 
 Na janela da chamada, o botão **Gravar a chamada** começa a gravação, e quem abriu a sala passa a ver **Gravando** e o botão **Parar a gravação**. Quem está na chamada vê o aviso *"Esta chamada está sendo gravada"*. A gravação da videochamada vai para **Meus vídeos** de quem gravou.
 
-Se alguém de fora na chamada ainda não respondeu à pergunta da gravação, o **Gravar a chamada** pede a autorização primeiro: a tela avisa *"Pedimos a autorização de [nomes]. A gravação começa assim que autorizar."*, o topo da janela mostra *"Aguardando a autorização de [nomes]"* e o botão vira **Desistir de gravar**. Cada convidado recebe na chamada a janela **Posso gravar a chamada?**, com **NÃO AUTORIZO** e **AUTORIZO A GRAVAÇÃO**. Quando todos autorizam, a gravação começa sozinha.
+Se alguém de fora na chamada ainda não respondeu à pergunta da gravação, o **Gravar a chamada** pede a autorização primeiro: a tela avisa *"Pedimos a autorização de [nomes]. A gravação começa assim que autorizar."*, o topo da janela mostra *"Aguardando a autorização de [nomes]"* e o botão vira **Desistir de gravar**. Só quem ainda não autorizou recebe na chamada a janela **Posso gravar a chamada?**, com **NÃO AUTORIZO** e **AUTORIZO A GRAVAÇÃO**: quem já autorizou não é perguntado de novo. Quando todos autorizam, a gravação começa sozinha.
+
+Depois de **Parar a gravação**, o **Gravar a chamada** grava de novo na hora, sem perguntar outra vez a quem já autorizou nesta chamada.
+
+Quem abre o link com a gravação em andamento lê *"Esta chamada já está sendo gravada."* acima da pergunta da autorização. Ao autorizar, a pessoa entra, e a autorização dela já vale para a gravação em curso.
 
 ## Como gravar um vídeo
 
@@ -121,6 +125,8 @@ Com a opção **IA nas gravações das chamadas** ligada, no menu **Configuraç�
 > **Dá para receber os avisos das videochamadas sem atendimento num sistema meu?** Sim, pelo campo **Webhook das videochamadas sem contato**, no menu **Configurações  ›  Opções  ›  Integrações e segurança**, seção **Webhooks e integrações**, que o administrador preenche. Nas palavras da tela, ele *"Recebe a sala aberta e encerrada, a gravação concluída com o endereço do vídeo, a transcrição e o link público."*
 >
 > **O convidado da videochamada sem atendimento precisa autorizar a gravação para entrar?** Quando a empresa pede a autorização do cliente antes de gravar, ele responde antes de entrar, em **Autorizo a gravação** ou **Não autorizo**, mesmo que a sala não esteja gravando. Com **Não autorizo**, ele entra ou não conforme a opção **Se o cliente não autorizar**, no menu **Configurações  ›  Opções  ›  Chamadas**.
+>
+> **Parei a gravação da videochamada sem atendimento e quero gravar de novo. Os convidados são perguntados outra vez?** Não. Quem já autorizou nesta chamada não é perguntado de novo, e o **Gravar a chamada** grava na hora. Só quem ainda não autorizou recebe a janela **Posso gravar a chamada?**.
 
 > **[ERROS]**
 >

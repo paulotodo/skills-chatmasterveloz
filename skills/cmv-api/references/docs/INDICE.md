@@ -1,7 +1,7 @@
-# Artigos incluídos nesta skill (536)
+# Artigos incluídos nesta skill (544)
 
-- [Endpoints da API (367)](INDICE-api-endpoints.md)
-- [Índice — APIs (420 artigos)](INDICE-api.md)
+- [Endpoints da API (372)](INDICE-api-endpoints.md)
+- [Índice — APIs (428 artigos)](INDICE-api.md)
 - [API Adicionar Tags ao Ticket](api/api-adicionar-tags-ao-ticket.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-adicionar-tags-ao-ticket>
 - [Agendamentos](api/api-agendamentos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-agendamentos>
 - [API Anexar Arquivo na Tarefa](api/api-anexar-arquivo-na-tarefa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-anexar-arquivo-na-tarefa>
@@ -21,12 +21,16 @@
 - [API Atualizar Conversa do Chat Interno](api/api-atualizar-conversa-do-chat-interno.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-conversa-do-chat-interno>
 - [API Atualizar Cupom de Desconto](api/api-atualizar-cupom-de-desconto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-cupom-de-desconto>
 - [API Atualizar Endereço do Cliente](api/api-atualizar-endereco-do-cliente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-endereco-do-cliente>
+- [API Atualizar o Desconto e a Taxa de uma Forma de Pagamento](api/api-atualizar-o-desconto-e-a-taxa-de-uma-forma-de-pagamento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-o-desconto-e-a-taxa-de-uma-forma-de-pagamento>
 - [API Atualizar o Recesso da Empresa](api/api-atualizar-o-recesso-da-empresa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-o-recesso-da-empresa>
 - [API Atualizar o Status da Consulta](api/api-atualizar-o-status-da-consulta.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-o-status-da-consulta>
 - [API Atualizar o Status de um Usuário](api/api-atualizar-o-status-de-um-usuario.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-o-status-de-um-usuario>
 - [API Atualizar Oportunidade V1](api/api-atualizar-oportunidade-v1.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-oportunidade-v1>
 - [API Atualizar Oportunidade](api/api-atualizar-oportunidade.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-oportunidade>
+- [API Atualizar os Descontos e Taxas das Formas de Pagamento](api/api-atualizar-os-descontos-e-taxas-das-formas-de-pagamento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-os-descontos-e-taxas-das-formas-de-pagamento>
 - [API Atualizar os Quadros de um Usuário](api/api-atualizar-os-quadros-de-um-usuario.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-os-quadros-de-um-usuario>
+- [API Atualizar ou Criar Produto pelo Código de Barras](api/api-atualizar-ou-criar-produto-pelo-codigo-de-barras.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-ou-criar-produto-pelo-codigo-de-barras>
+- [API Atualizar ou Criar Produto pelo SKU](api/api-atualizar-ou-criar-produto-pelo-sku.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-ou-criar-produto-pelo-sku>
 - [API Atualizar Parcela do Projeto](api/api-atualizar-parcela-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-parcela-do-projeto>
 - [API Atualizar Pedido](api/api-atualizar-pedido.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-pedido>
 - [API Atualizar Produto](api/api-atualizar-produto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-produto>
@@ -370,6 +374,7 @@
 - [API Publicar Agora no Instagram](api/api-publicar-agora-no-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-publicar-agora-no-instagram>
 - [Quadro de atendimentos](api/api-quadro-de-atendimentos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-quadro-de-atendimentos>
 - [API RCS Mensagem Template](api/api-rcs-mensagem-template.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-rcs-mensagem-template>
+- [API Registrar o Retorno do Sistema de Gestão no Pedido](api/api-registrar-o-retorno-do-sistema-de-gestao-no-pedido.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-registrar-o-retorno-do-sistema-de-gestao-no-pedido>
 - [API Registrar Pagamento do Pedido](api/api-registrar-pagamento-do-pedido.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-registrar-pagamento-do-pedido>
 - [API Reiniciar Conexões](api/api-reiniciar-conexoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-reiniciar-conexoes>
 - [API Relatório de Anúncios](api/api-relatorio-de-anuncios.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-relatorio-de-anuncios>
@@ -414,9 +419,12 @@
 - [Webhook do Cardápio Digital](api/webhook-do-cardapio-digital.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-do-cardapio-digital>
 - [Webhook do Chat Interno](api/webhook-do-chat-interno.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-do-chat-interno>
 - [Webhook do Consultório](api/webhook-do-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-do-consultorio>
+- [Webhook do GPT Actions](api/webhook-do-gpt-actions.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-do-gpt-actions>
+- [Webhook do Live Shopping](api/webhook-do-live-shopping.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-do-live-shopping>
 - [Webhook do Mail Marketing](api/webhook-do-mail-marketing.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-do-mail-marketing>
 - [Webhook do MCP](api/webhook-do-mcp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-do-mcp>
 - [Webhook do PDV](api/webhook-do-pdv.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-do-pdv>
+- [Webhook dos Leads de anúncio](api/webhook-dos-leads-de-anuncio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-dos-leads-de-anuncio>
 - [Webhook dos Serviços](api/webhook-dos-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-dos-servicos>
 - [Webhook Eventos](api/webhook-eventos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-eventos>
 - [Webhook Triggers](api/webhook-triggers.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/webhook-triggers>

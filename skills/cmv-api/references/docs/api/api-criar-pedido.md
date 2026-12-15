@@ -61,7 +61,7 @@ Bearer {seutokenaqui}
 
 ➡️ **“number”:** telefone do cliente no formato ddi ddd numero (somente números).
 
-◽ O contato é achado — ou criado — e o atendimento é achado — ou aberto — na Conexão da chamada, como acontece quando chega uma mensagem.
+◽ Na Conexão da chamada, o contato é achado ou criado, e o atendimento é achado ou aberto, como acontece quando chega uma mensagem.
 
 ◽ Em vez do `number`, dá para mandar o **`ticketId`** de um atendimento da empresa: o pedido nasce nesse atendimento. Um dos dois é **obrigatório**.
 
@@ -71,13 +71,13 @@ Bearer {seutokenaqui}
 
 ➡️ **“itens”:** os produtos do pedido. **Obrigatório.**
 
-◽ Cada item leva o produto pelo `productId`, pelo `sku` **ou** pelo `codigoDeBarras` do cadastro, e a `quantidade`. O `codigoDeBarras` só vale quando o item não traz o `productId` nem o `sku`.
+◽ Cada item leva o produto pelo `productId`, pelo `sku` **ou** pelo `codigoDeBarras` do cadastro (o principal ou um dos outros códigos de barras do produto), e a `quantidade`. O `codigoDeBarras` só vale quando o item não traz o `productId` nem o `sku`.
 
 ◽ Produto, SKU ou código de barras que não existe na empresa é recusado.
 
 ◽ O preço é sempre o do cadastro do produto — não existe campo de preço.
 
-◽ O mesmo produto duas vezes vira um item só, com as quantidades somadas.
+◽ O mesmo produto duas vezes vira um item só, com as quantidades somadas, também quando um item vem pelo código de barras principal e o outro por um dos outros códigos.
 
 ➡️ **“descontoTipo”:** `valor` (em reais) ou `percentual`.
 
@@ -91,7 +91,11 @@ Bearer {seutokenaqui}
 
 ◽ Forma fora da lista, ou em maiúsculas, como `PIX`, é recusada, e o pedido não é gravado.
 
-◽ Na resposta, a forma vem dentro de `ajusteDaForma`, com o `valor` do ajuste: o desconto vem negativo, como `-1.45`. Sem a forma, o pedido não traz o `ajusteDaForma`.
+◽ Na resposta, a forma vem dentro de `ajusteDaForma`, com o `valor` do ajuste: o desconto vem negativo, como `-1.45`, e a taxa, positiva, como `1.5`. Sem a forma, o pedido não traz o `ajusteDaForma`.
+
+◽ A regra vale pelo canal: com `retirada`, o pedido segue a regra do canal `balcao` e, com `entrega`, a do `delivery`. Quando a regra da forma não vale no canal do pedido, o `ajusteDaForma` vem com `valor` `0`.
+
+◽ Mudar a regra depois não muda o pedido que já foi feito.
 
 ➡️ **“entrega”:** `retirada`, quando o cliente busca no local, ou `entrega`.
 

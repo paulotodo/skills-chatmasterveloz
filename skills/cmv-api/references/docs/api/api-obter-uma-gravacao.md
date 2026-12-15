@@ -48,6 +48,16 @@ Bearer {seutokenaqui}
 
 ◽ Quando a IA falhou, o motivo vem em **iaErro** — por exemplo, `transcrição vazia`, quando não houve fala na chamada.
 
+◽ Em **chat**, o que foi escrito no chat da chamada, da mensagem mais antiga para a mais nova: quem escreveu (`nome`), se é de fora da equipe (`convidado`), o `texto` e quando (`em`).
+
+◽ Em **autorizacoes**, quem de fora autorizou a gravação, uma pessoa por item: o `nome`, a `identidade` na chamada, `aceitou`, a data e a hora em `em`, o `texto` que a pessoa leu, `textoPadrao` e `idioma`. Vem vazia quando a empresa não pede a autorização ou só a equipe estava na chamada.
+
+◽ `textoPadrao` é `true` quando a pessoa leu o texto padrão da plataforma, e o `texto` vem no idioma em que ela leu; é `false` quando leu o texto escrito pela empresa, e o `texto` vem como foi escrito.
+
+◽ `idioma` é o idioma em que a pessoa leu o texto: `pt`, `pt-PT`, `en`, `es`, `fr` ou `de`. Nas autorizações mais antigas, vem `null`.
+
+◽ Entra em **autorizacoes** também quem autorizou ao entrar com a gravação em andamento, com a hora em que respondeu. Quando a mesma chamada foi gravada mais de uma vez, cada gravação traz as mesmas autorizações.
+
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.
 
 ```php

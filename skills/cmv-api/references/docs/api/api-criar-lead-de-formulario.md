@@ -55,7 +55,7 @@ Bearer {seutokenaqui}
 
 ➡️ **“externoId”:** o id do lead na Meta (`leadgen_id`). O mesmo `externoId` enviado de novo devolve o lead que já existe, sem gravar outro. Sem ele, cada envio grava um lead novo para o contato.
 
-➡️ **“origem”:** de onde veio o lead, como `facebook` ou `instagram`.
+➡️ **“origem”:** de onde veio o lead: `facebook` ou `instagram`. Maiúsculas valem e são gravadas em minúsculas. Vazio, ou sem o campo, o lead fica sem origem. Outro valor é recusado, e nada é gravado.
 
 ➡️ **“anuncioId”**, **“anuncio”**, **“campanha”** e **“formulario”:** de qual anúncio, campanha e formulário o lead veio. O nome em `anuncio` aparece na coluna **Anúncio** de **Leads para recuperar**.
 

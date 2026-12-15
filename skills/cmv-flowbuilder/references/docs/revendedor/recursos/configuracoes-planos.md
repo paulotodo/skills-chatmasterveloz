@@ -82,6 +82,12 @@ Define os canais que deseja habilitar ou desabilitar no Plano:
 
 🔘 **Serviços (assistência técnica):** a ordem de serviço das assistências técnicas e oficinas — o catálogo de peças e serviços com estoque, o orçamento que o cliente aprova pelo link, os pagamentos, os comprovantes, a agenda dos técnicos e os avisos ao cliente. Traz o menu **Serviços**, com as abas **Ordens de serviço**, **Agenda** e **Peças e serviços** para toda a equipe e **Configuração**, **Avisos** e **Webhook** para o administrador da empresa. Sem a opção **Serviços (assistência técnica)**, as telas dos Serviços avisam *"Os Serviços não fazem parte do plano da sua empresa. Fale com o suporte para liberar."*
 
+🔘 **Live Shopping:** as transmissões ao vivo com venda: a página da live, aberta por um link, com o vídeo, o chat, a oferta com o botão de compra e a gravação, e o estúdio de onde a equipe transmite e chama convidados para o palco. Traz o menu **Live Shopping** e, no menu **Configurações  ›  Opções  ›  Integrações e segurança**, o campo **Webhook do Live Shopping**. Sem a opção, a tela do Live Shopping avisa *"O Live Shopping não faz parte do plano da sua empresa. Fale com o suporte para liberar."*
+
+🔘 **Lista de Convidados:** a lista de convidados dos eventos, no card **Convidados** da página de cada projeto, aberta pelo menu **Projetos**: o convite enviado pelo WhatsApp, o link em que cada convidado responde se vai e o check-in na entrada.
+
+🔘 **Roteiro do Evento:** o cronograma do dia do evento, no card **Roteiro do evento** da página de cada projeto: os momentos com horário, local, responsável e fornecedor, e o link de leitura para quem trabalha no evento. Traz também o menu **Roteiro do Evento**, que reúne os roteiros de todos os eventos. Sem a opção, a tela do Roteiro do Evento avisa *"O Roteiro do Evento não faz parte do plano da sua empresa. Fale com o suporte para liberar."*
+
 🔘 **MCP (assistentes de IA):** a seção **MCP (assistentes de IA)** no menu **Configurações  ›  Opções  ›  Integrações e segurança**, para o administrador da empresa: os acessos que ligam o Claude, o ChatGPT ou um agente de IA próprio aos dados da empresa, com limites e aprovação antes de enviar ao cliente, a página **Atividade do MCP**, o **Webhook do MCP** e os **Servidores MCP da empresa**, que a IA do atendimento consulta. Sem a opção **MCP (assistentes de IA)**, as páginas do MCP avisam *"O plano da empresa não inclui o MCP. Fale com o suporte para liberar."*
 
 🔘 **E-mail:** o cliente de e-mail integrado.
@@ -144,6 +150,8 @@ Define os recursos de IA que deseja habilitar ou desabilitar no Plano. Fora dest
 
 🔘 **GPT Análises:** no atendimento, o botão **Analisar Atendimento com IA** e o **Resumo do período**; e o menu **GPT Análises**, onde a empresa ajusta o prompt e o modelo da análise.
 
+🔘 **GPT Actions:** uma palavra combinada na conversa aciona a IA, e o resultado vira ação: uma tarefa, um aviso no WhatsApp ou no chat interno, uma nota no atendimento ou um envio para outro sistema. Traz o menu **GPT Actions** para o administrador da empresa. Ao ligar o **GPT Actions**, o **GPT Assistant** fica ligado e travado no plano; nas palavras da tela, *"Ligado junto com o GPT Actions: é a IA que trabalha o conteúdo."*
+
 🔘 **Sugestão de resposta IA:** o **Copiloto de mensagens**, que sugere a resposta e melhora o texto no campo de mensagem, e o menu **Sugestão de resposta IA**, com o saldo em **Tokens de IA**.
 
 🔘 **CHAMA.AI**, **ZAIA.APP** e **DIFY:** as integrações com esses serviços externos de IA.
@@ -172,7 +180,9 @@ No plano já salvo, aberto pelo **lápis**, o bloco **Link de cadastro** mostra 
 
 ## A tabela de Planos Cadastrados
 
-🔘 Colunas **#**, **ID**, **Nome**, **Usuários**, **Conexões**, **Setores**, **Valor** e **Interno**.
+🔘 Colunas **#**, **ID**, **Nome**, **Usuários**, **Conexões**, **Setores**, **Valor**, **Interno** e **Clientes ativos**.
+
+🔘 **Clientes ativos:** quantas empresas ativas estão no plano. Ao passar o mouse sobre o número, a dica mostra quantas empresas do plano estão com o vencimento atrasado e quantas estão inativas. Plano sem nenhuma empresa mostra **0**.
 
 O **lápis** abre o plano para edição e exclusão do plano.
 
@@ -201,5 +211,9 @@ Na tela de **Planos** fica também o bloco **Monte seu plano**, a tabela de pre�
 > **Desmarquei o PDV no plano e ele não salva.** O **Cardápio digital** e a **Loja digital** só funcionam junto com o **PDV**. Desmarque os três e salve.
 >
 > **Marquei os Projetos no plano e ele não salva.** Os **Projetos** só funcionam junto com as **Tarefas**: marque também a opção **Tarefas** e salve.
+>
+> **Não consigo desligar o GPT Assistant no plano. Por quê?** Porque a opção **GPT Actions** está ligada no mesmo plano e mantém o **GPT Assistant** ligado e travado. Para desligar o **GPT Assistant**, desligue antes o **GPT Actions**.
+>
+> **Como vejo quantas empresas usam cada plano?** Na tabela de **Planos Cadastrados**, a coluna **Clientes ativos** mostra quantas empresas ativas estão em cada plano. Ao passar o mouse sobre o número, a dica mostra quantas empresas do plano estão com o vencimento atrasado e quantas estão inativas.
 >
 > **Devo criar um plano por cliente?** Não tem necessidade. O plano é o pacote; o que é de uma empresa (vencimento, recorrência, franquia de voz, bloqueios) fica no card dela.

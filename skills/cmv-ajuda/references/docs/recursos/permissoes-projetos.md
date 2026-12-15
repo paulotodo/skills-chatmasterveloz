@@ -72,6 +72,12 @@ Os blocos **Parcelas a receber**, **Despesas e margem** e **Propostas e contrato
 | **Página própria** do documento e do portal | sim | não | não |
 | **Portal do cliente** | sim | sim | não |
 
+## Quem vê os convidados e o roteiro do evento
+
+Quando o plano tem a lista de convidados e o roteiro do evento, os blocos **Convidados** e **Roteiro do evento** da página do projeto seguem quem vê o projeto: o administrador e o supervisor em todos os projetos, e o atendente nos projetos em que está na **Equipe**. Os três veem os mesmos botões dos dois blocos, sem a **Página própria** do convite e do roteiro, que é só do administrador.
+
+No menu **Roteiro do Evento**, vale a mesma regra: o administrador e o supervisor veem os eventos de todos os projetos, e o atendente, só os eventos dos projetos em que está na **Equipe**.
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
@@ -97,3 +103,5 @@ Os blocos **Parcelas a receber**, **Despesas e margem** e **Propostas e contrato
 > **O freelancer vê os projetos em que trabalha?** Não pelo menu **Projetos**, que ele não tem. Ele vê, na Minha agenda, as sessões em que está escalado, com as informações do projeto marcadas **Para o freelancer**.
 >
 > **Quem executa o projeto consegue desligar o Ocultar o valor da venda para quem executa?** Não. Só a gestão liga e desliga a opção **Ocultar o valor da venda para quem executa**.
+>
+> **O atendente não vê o evento no menu Roteiro do Evento.** Ele vê só os eventos dos projetos em que está na **Equipe**. Inclua a pessoa na **Equipe**, em **Editar**, na engrenagem **Ações do projeto** do quadro do projeto.

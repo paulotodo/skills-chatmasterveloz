@@ -1,4 +1,4 @@
-# Endpoints da API (367)
+# Endpoints da API (372)
 
 Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos da categoria APIs que não estão aqui são conceituais (webhooks, autenticação, exemplos).
 
@@ -193,6 +193,8 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 | PUT | `https://api2.chatmasterveloz.com/api/pdv/enderecos/{enderecoId}` | [API Atualizar Endereço do Cliente](api/api-atualizar-endereco-do-cliente.md) |
 | GET | `https://api2.chatmasterveloz.com/api/pdv/enderecos?number=5511955892164` | [API Listar Endereços do Cliente](api/api-listar-enderecos-do-cliente.md) |
 | GET | `https://api2.chatmasterveloz.com/api/pdv/formas-de-pagamento` | [API Listar Descontos e Taxas das Formas de Pagamento](api/api-listar-descontos-e-taxas-das-formas-de-pagamento.md) |
+| PUT | `https://api2.chatmasterveloz.com/api/pdv/formas-de-pagamento` | [API Atualizar os Descontos e Taxas das Formas de Pagamento](api/api-atualizar-os-descontos-e-taxas-das-formas-de-pagamento.md) |
+| PUT | `https://api2.chatmasterveloz.com/api/pdv/formas-de-pagamento/{formaDePagamento}` | [API Atualizar o Desconto e a Taxa de uma Forma de Pagamento](api/api-atualizar-o-desconto-e-a-taxa-de-uma-forma-de-pagamento.md) |
 | GET | `https://api2.chatmasterveloz.com/api/pdv/frete?cep={cep}&bairro={bairro}` | [API Cotar Frete](api/api-cotar-frete.md) |
 | GET | `https://api2.chatmasterveloz.com/api/pdv/loja` | [API Obter a Loja do PDV](api/api-obter-a-loja-do-pdv.md) |
 | PUT | `https://api2.chatmasterveloz.com/api/pdv/loja` | [API Atualizar a Loja do PDV](api/api-atualizar-a-loja-do-pdv.md) |
@@ -207,6 +209,7 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 | POST | `https://api2.chatmasterveloz.com/api/pdv/pedidos/{pedidoId}/cancelar` | [API Cancelar Pedido](api/api-cancelar-pedido.md) |
 | POST | `https://api2.chatmasterveloz.com/api/pdv/pedidos/{pedidoId}/confirmar` | [API Confirmar Pedido](api/api-confirmar-pedido.md) |
 | POST | `https://api2.chatmasterveloz.com/api/pdv/pedidos/{pedidoId}/entregue` | [API Marcar Pedido como Entregue](api/api-marcar-pedido-como-entregue.md) |
+| PUT | `https://api2.chatmasterveloz.com/api/pdv/pedidos/{pedidoId}/erp` | [API Registrar o Retorno do Sistema de Gestão no Pedido](api/api-registrar-o-retorno-do-sistema-de-gestao-no-pedido.md) |
 | POST | `https://api2.chatmasterveloz.com/api/pdv/pedidos/{pedidoId}/pagamentos` | [API Registrar Pagamento do Pedido](api/api-registrar-pagamento-do-pedido.md) |
 | POST | `https://api2.chatmasterveloz.com/api/pdv/pedidos/{pedidoId}/preparar` | [API Marcar Pedido em Preparo](api/api-marcar-pedido-em-preparo.md) |
 | POST | `https://api2.chatmasterveloz.com/api/pdv/pedidos/{pedidoId}/pronto` | [API Marcar Pedido como Pronto](api/api-marcar-pedido-como-pronto.md) |
@@ -225,7 +228,9 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 | POST | `https://api2.chatmasterveloz.com/api/products` | [API Criar Produto](api/api-criar-produto.md) |
 | PUT | `https://api2.chatmasterveloz.com/api/products` | [API Atualizar Produto](api/api-atualizar-produto.md) |
 | GET | `https://api2.chatmasterveloz.com/api/products/codigo-de-barras/{codigoDeBarras}` | [API Obter um Produto pelo Código de Barras](api/api-obter-um-produto-pelo-codigo-de-barras.md) |
+| PUT | `https://api2.chatmasterveloz.com/api/products/codigo-de-barras/{codigoDeBarras}` | [API Atualizar ou Criar Produto pelo Código de Barras](api/api-atualizar-ou-criar-produto-pelo-codigo-de-barras.md) |
 | GET | `https://api2.chatmasterveloz.com/api/products/sku/{sku}` | [API Obter um Produto pelo SKU](api/api-obter-um-produto-pelo-sku.md) |
+| PUT | `https://api2.chatmasterveloz.com/api/products/sku/{sku}` | [API Atualizar ou Criar Produto pelo SKU](api/api-atualizar-ou-criar-produto-pelo-sku.md) |
 | GET | `https://api2.chatmasterveloz.com/api/products/{produtoId}` | [API Obter um Produto](api/api-obter-um-produto.md) |
 | POST | `https://api2.chatmasterveloz.com/api/products/{produtoId}/estoque` | [API Lançar Movimentação no Estoque](api/api-lancar-movimentacao-no-estoque.md) |
 | POST | `https://api2.chatmasterveloz.com/api/products/{produtoId}/estoque/transferencias` | [API Transferir Estoque entre Lojas](api/api-transferir-estoque-entre-lojas.md) |

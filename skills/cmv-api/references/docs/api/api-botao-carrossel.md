@@ -79,6 +79,8 @@ Bearer {seutokenaqui}
 
 ◽ O `caption` e o `footer` do nível de cima são aceitos, mas **não chegam ao cliente**: só o que está dentro de cada cartão é enviado.
 
+◽ Com o token de uma conexão que não é de WhatsApp, como a do Chat Externo, a chamada é recusada antes de conferir os cartões, e a resposta indica por onde enviar botões naquele canal. Nada é enviado.
+
 ◽ A mensagem fica gravada no atendimento como **Carrossel Enviado**.
 
 ⚠️ **Resposta de sucesso não garante que o cliente recebeu.** Se o motor recusar o envio — por exemplo com a conexão fora do ar — a recusa vira **mensagem interna** no atendimento e a resposta ainda volta como sucesso.

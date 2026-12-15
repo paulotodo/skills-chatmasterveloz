@@ -40,7 +40,7 @@ Bearer {seutokenaqui}
 
 ◽ A resposta traz a tarefa com quem criou e quem é o responsável.
 
-◽ Na tarefa que se repete, concluir cria a próxima ocorrência, que volta em `proximaTarefa`, com o `id` e o dia (`dueDate`).
+◽ Na tarefa que se repete, concluir cria a próxima ocorrência, que volta em `proximaTarefa`, com o `id` e o dia (`dueDate`). O mesmo `id` vem também sozinho, em `proximaTarefaId`, que fica `null` na tarefa que não se repete.
 
 ◽ Em `conflitosDeAgenda`, a resposta lista os compromissos de quem é responsável que a próxima ocorrência cobre (`sobreposicao`) ou deixa mais perto do que o **Intervalo mínimo entre compromissos** da empresa (`intervalo`). É só aviso: a próxima é criada mesmo assim. Sem próxima, ou com a agenda livre, vem `[]`.
 
