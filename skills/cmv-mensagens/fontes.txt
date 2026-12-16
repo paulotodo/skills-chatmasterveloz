@@ -59,7 +59,7 @@ plataforma:recursos/concatenador-de-mensagens.md
 plataforma:recursos/whatsapp-modo-hibrido-oficial-e-qrcode.md
 plataforma:recursos/adicionar-whatsapp-oficial.md
 plataforma:recursos/avaliacoes-em-configuracoes.md
-plataforma:recursos/chamadas-em-configuracoes.md   # Texto da autorização da gravação e Mensagem de Recusa de Chamada
+plataforma:recursos/chamadas-em-configuracoes.md   # Texto da autorização da gravação (o convidado do palco da live lê o mesmo texto) e Mensagem de Recusa de Chamada
 plataforma:recursos/remarketing-em-tags.md   # remarketing da tag: fluxo ou template aprovado
 plataforma:recursos/editar-mensagem-enviada-ao-cliente.md   # corrigir a mensagem já enviada
 plataforma:recursos/atualizacoes-2026-11-21.md   # Mensagem a todos os atendimentos (a nota em que chegou)
@@ -86,8 +86,22 @@ plataforma:recursos/atualizacoes-2026-12-08.md   # Recesso da empresa; bloco Bla
 plataforma:recursos/atualizacoes-2026-12-09.md   # agendada no minuto marcado, nunca antes; agendada barrada pela Blacklist em Não enviadas; Mail Marketing por provedor
 plataforma:recursos/atualizacoes-2026-12-10.md   # Sugerir com IA; Abrir sem template; barra / nos Agendamentos; saudação não se repete; Bloqueio total sem despedida
 plataforma:recursos/atualizacoes-2026-12-11.md   # saudação uma vez por dia no Chat Externo; Observação da transferência (só nesta nota); autorização da gravação
-plataforma:recursos/atualizacoes-2026-12-12.md   # resposta fora das opções do menu recebe só as opções, sem a saudação (só nesta nota)
+plataforma:recursos/atualizacoes-2026-12-12.md   # resposta fora das opções do menu: com a saudação uma vez por dia em Sim, só as opções; em Não, a saudação volta junto (o artigo Bot e FlowBuilder já traz)
 plataforma:recursos/atualizacoes-2026-11-20.md   # bloco API Oficial: envios e custo, no Dashboard (Custo estimado)
+plataforma:recursos/atualizacoes-2026-12-13.md   # Encaminhar para vários contatos; gravar de novo na mesma chamada
+plataforma:recursos/atualizacoes-2026-12-14.md   # GPT Actions: palavra inteira, com o #; a mensagem da equipe vai inteira ao cliente; o disparo não envia nada
+plataforma:recursos/atualizacoes-2026-12-15.md   # Live Shopping: mensagem do botão de interesse e lista da campanha; Lista de Convidados: convite pelo WhatsApp
+# Mensagens com lista própria de variáveis (seção 8 da ficha): a do botão de interesse do Live Shopping e o convite da Lista de Convidados
+plataforma:recursos/aba-whatsapp-em-live-shopping.md   # Mensagem: até 2.000 caracteres, vazia = padrão; as oito variáveis; na API Oficial começa com modelo aprovado
+plataforma:recursos/aba-geral-em-live-shopping.md   # Texto do botão até 40 caracteres, entra na mensagem por {{botao}}
+plataforma:recursos/aba-vendas-em-live-shopping.md   # ofertas: Texto do botão até 40 caracteres, Produto e Código do produto
+plataforma:recursos/pagina-da-live-para-quem-assiste.md   # Seu nome (opcional, até 60 caracteres) vira o nome do contato
+plataforma:recursos/participantes-e-historico-em-live-shopping.md   # coluna Mensagem; Criar campanha cria a lista Live: <título> (data)
+plataforma:recursos/convidados-no-palco-em-live-shopping.md   # o convidado do palco lê o Texto da autorização e marca Autorizo a gravação e a transmissão
+plataforma:recursos/lista-de-convidados-do-projeto.md   # convite: {{nome}} (primeiro nome), {{evento}}, {{link}}; vazia = padrão; sem abrir atendimento
+plataforma:recursos/roteiro-do-evento.md   # o link do roteiro só é copiado: a plataforma não envia mensagem
+plataforma:recursos/encaminhar-mensagem.md   # Comunicado para vários clientes: um contato por vez, só WhatsApp, pela conexão da conversa
+plataforma:recursos/gpt-actions.md   # a mensagem do atendente com a palavra vai inteira ao cliente; o disparo não envia nada
 # Mail Marketing: campanhas de e-mail (modelo, variáveis, listas, descadastro, teste); o webhook fica com a cmv-api
 subarvore:Mail Marketing
 # Avisos automáticos de agenda (ficha 12): Links de agendamento, Consultório e Reservas, cada um com as suas variáveis

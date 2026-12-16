@@ -26,8 +26,11 @@ plataforma:recursos/atualizacoes-2026-12-07.md  # Tipos de bloqueio da Blacklist
 plataforma:recursos/atualizacoes-2026-12-08.md  # Automações do Instagram pelo assistente do MCP: anúncio e versão (o artigo do MCP já as descreve)
 plataforma:recursos/atualizacoes-2026-12-09.md  # Agendamento barrado pela Blacklist como Não enviada; MCP: encerrados por atendente ou Setor, Mail Marketing, reativar fluxo, Conexão sem Setor
 plataforma:recursos/atualizacoes-2026-12-10.md  # Avisos automáticos no webhook da conexão com a origem Sistema: correção, na nota
-plataforma:recursos/atualizacoes-2026-12-11.md  # Webhook dos leads de anúncio: na nota, sem artigo
-plataforma:recursos/atualizacoes-2026-12-12.md  # Produto pelo SKU ou código de barras e saldo na atualização (diverge do artigo da API); assistente de fora desativa e reativa fluxo sem tirá-lo do Setor
+plataforma:recursos/atualizacoes-2026-12-11.md  # Webhook dos leads de anúncio: anunciado na nota; o artigo veio depois (api/webhook-dos-leads-de-anuncio.md)
+plataforma:recursos/atualizacoes-2026-12-12.md  # Produto pelo SKU ou código de barras e saldo na atualização: os artigos vieram depois e batem com a nota (api/api-atualizar-ou-criar-produto-pelo-*.md, api/api-atualizar-produto.md); assistente de fora desativa e reativa fluxo sem tirá-lo do Setor
+plataforma:recursos/atualizacoes-2026-12-13.md  # Outros códigos de barras do produto, retorno do sistema de gestão no pedido e desconto e taxa das formas de pagamento pela API: todos com artigo
+plataforma:recursos/atualizacoes-2026-12-14.md  # GPT Actions: o webhook tem artigo (api/webhook-do-gpt-actions.md)
+plataforma:recursos/atualizacoes-2026-12-15.md  # Live Shopping, Lista de Convidados e Roteiro do Evento: api/webhook-do-live-shopping.md e os eventos rsvp-* e roteiro-item-* de api/webhook-de-projetos.md
 plataforma:recursos/blacklist.md               # Blacklist: no bloqueio total, o envio pela API é recusado (ainda diz que o agendamento fica com erro; a API diz nao_enviado); o que o Webhook da Blacklist avisa
 plataforma:recursos/permissoes-blacklist.md    # Webhook da Blacklist: onde fica e quem configura
 plataforma:recursos/mensagens-automaticas-em-configuracoes.md  # Reenvio automático do template enviado pela API

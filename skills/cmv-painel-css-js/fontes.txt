@@ -7,3 +7,8 @@ revendedor:recursos/configuracoes-editar-empresa.md      # CSS desta empresa, JS
 revendedor:recursos/marca-e-acesso-em-plataforma.md      # Registro (Inscrição) Visível? e Permitida?
 revendedor:recursos/ancoras-css.md
 revendedor:recursos/configuracoes.md                     # quem vê cada card: Opções, Plataforma (só o super admin) e os de administração
+# Central de Ajuda: a página pública das lives, que o Live Shopping troca por HTML, CSS e JS próprios.
+# Vai para references/docs/recursos/.
+plataforma:recursos/aparencia-da-pagina-das-lives-em-live-shopping.md   # Página pública e Título, favicon e prévia do link
+plataforma:recursos/permissoes-live-shopping.md                         # só o administrador vê o botão Página pública
+plataforma:recursos/atualizacoes-2026-12-15.md                          # Live Shopping público na WS-30.501.0

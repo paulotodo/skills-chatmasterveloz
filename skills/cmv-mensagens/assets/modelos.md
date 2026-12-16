@@ -16,6 +16,7 @@ Modelos prontos por objetivo, para adaptar ao negócio do usuário. Não entregu
 - [9. Aniversário](#9-aniversário)
 - [10. Carrinho abandonado](#10-carrinho-abandonado)
 - [Extra: encerramento](#extra-encerramento)
+- [Extra: live e convite de evento](#extra-live-e-convite-de-evento)
 
 ## Convenções
 
@@ -25,6 +26,7 @@ Modelos prontos por objetivo, para adaptar ao negócio do usuário. Não entregu
 - **Mensagem de saudação do Setor:** `{{name}}`, confirmada no artigo do campo.
 - **Template da API Oficial:** `{{1}}`, `{{2}}`… em sequência. Cada modelo traz o que cada número significa e em qual campo extra da lista de campanha ele vai (o **extra2** é a `{{1}}`). Para campanha, no máximo cinco variáveis no corpo. Pelo artigo Template Recusado, Pausado ou Desabilitado, a Meta recusa variável no começo ou no fim do texto, fora de ordem, "com caracteres especiais, como #, $ ou %" ou "em número demais para o tamanho do texto"; o artigo não diz se o sinal conta quando está colado à variável (`#{{2}}`) ou no valor de exemplo (`R$ 189,90`), nem a proporção entre texto e variáveis.
 - **Aviso automático de agenda** (Links de agendamento, Consultório, Reservas): cada módulo tem a sua lista de variáveis, na seção 12 de `references/regras-por-tipo-de-mensagem.md`. As de um módulo não valem no outro, nem em resposta rápida, campanha ou template.
+- **Mensagem do Live Shopping e convite da Lista de Convidados:** cada um tem a sua lista de variáveis, na seção 8 de `references/regras-por-tipo-de-mensagem.md` (o `{{nome}}` de um não é o do outro, nem o do e-mail). Não valem em outro campo.
 - **Campos sem variável documentada** (mensagem simples de campanha, agendamento, mensagem de aniversário, conclusão): os modelos vêm sem variável. No agendamento, a exceção documentada é a resposta rápida escolhida pela barra **/** no campo **Mensagem**, que leva as variáveis dela (seção 5 de `references/regras-por-tipo-de-mensagem.md`). Os de fora de expediente do Setor e de ausência também vêm sem variável, mas as trilhas confirmam `{{name}}` nesses dois campos e na despedida por inatividade da Conexão (seções 7 e 8 de `references/regras-por-tipo-de-mensagem.md`): use se o usuário quiser o nome do cliente.
 - **Nome do template:** os nomes são sugestões, já no formato que os artigos descrevem: só letras minúsculas, números e sublinhado (a tela converte enquanto se digita: maiúscula vira minúscula e espaço vira sublinhado; artigo Criar Template pela Plataforma). O tamanho máximo do nome não está documentado.
 - **Categoria do template:** é indicada a categoria coerente com o artigo Mensagem Template. Quem decide é a Meta, na análise.
@@ -67,6 +69,8 @@ Onde: **Conexões** › editar a Conexão › aba **Mensagens**. O sistema acres
 ```
 Olá! Você está falando com a [Nome da Empresa]. Para agilizar, responda com o número do assunto:
 ```
+
+Com **Enviar a saudação no máximo uma vez por dia para o contato?** em **Não** (**Configurações › Opções › Automação**), este texto volta junto com as opções a cada resposta fora delas; em **Sim**, volta só a lista (artigo Bot e FlowBuilder Nativo em Configurações). Por isso, curto (dedução desta skill).
 
 ### Template
 
@@ -582,3 +586,27 @@ Onde: **Equipe › editar o usuário › aba Geral**, campo **Mensagem de Desped
 ```
 Foi um prazer te atender hoje! Estou encerrando este atendimento. Um ótimo dia para você.
 ```
+
+---
+
+## Extra: live e convite de evento
+
+### Mensagem do botão de interesse (Live Shopping)
+
+Onde: menu **Live Shopping** › **Editar**, na linha da live › aba **WhatsApp** › escolher a **Conexão** › campo **Mensagem** (até 2.000 caracteres) › **Salvar**. Só as variáveis da ajuda do campo; o modelo usa as três do exemplo da tela: `{{nome}}` vira o nome que a pessoa digitou ao entrar, `{{botao}}` o **Texto do botão** da aba **Geral** (com uma oferta da aba **Vendas** no ar, não documentado) e `{{live}}`, pelo exemplo, o nome da live (o artigo não explica).
+
+```
+Olá, {{nome}}! Vimos que você tocou em "{{botao}}" na live "{{live}}" da [Nome da Empresa]. Responda esta mensagem com o produto que você quer (e a cor ou o tamanho, se tiver), que a nossa equipe continua o atendimento por aqui.
+```
+
+A mensagem fica numa conversa fechada: pedir a resposta do cliente, em vez de prometer que alguém vai chamar, é dedução desta skill. Na conexão oficial, a conversa começa com um modelo aprovado, e o artigo não diz qual nem como este texto vai junto: peça um teste com o próprio número no **Modo de teste** da live. O que `{{link}}`, `{{produto}}` e `{{codigo}}` viram não está documentado: não use sem testar.
+
+### Convite da Lista de Convidados
+
+Onde: menu **Projetos** › abrir o projeto do evento › bloco **Convidados** › **Mandar os convites** (ou o ícone **Mandar o convite pelo WhatsApp**, na linha do convidado) › caixa da mensagem. `{{nome}}` vira o primeiro nome do convidado, `{{evento}}` o nome do projeto e `{{link}}` o link do convite dele.
+
+```
+Olá, {{nome}}! Você está convidado(a) para {{evento}}, no dia [data], às [hora], em [local]. Confirme a sua presença por este link, que é só seu: {{link}}
+```
+
+Troque os colchetes antes de enviar, e confira se o nome do projeto está como o convidado deve ler. **Mandar os convites** não reenvia a quem já recebeu: o convite tem de estar certo na primeira vez. Conexão, modelo na conexão oficial e tamanho máximo não estão documentados: mande antes para o próprio número, cadastrado como convidado.

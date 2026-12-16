@@ -1,4 +1,4 @@
-# Artigos incluídos nesta skill (21)
+# Artigos incluídos nesta skill (24)
 
 - [Chat Master Veloz — referência de CSS e JS personalizados](00-LEIA-PRIMEIRO.md) · Fonte: <https://app.chatmasterveloz.com/css-docs>
 - [Fundamentos](01-fundamentos.md)
@@ -15,6 +15,9 @@
 - [Chat Externo (página pública)](12-chat-externo.md)
 - [Histórico](13-historico.md)
 - [Rotas (URLs) do frontend (173)](14-rotas.md)
+- [Aparência da Página das Lives em Live Shopping](recursos/aparencia-da-pagina-das-lives-em-live-shopping.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aparencia-da-pagina-das-lives-em-live-shopping>
+- [Atualizações 15/12/2026](recursos/atualizacoes-2026-12-15.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-15>
+- [Permissões Live Shopping](recursos/permissoes-live-shopping.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-live-shopping>
 - [Âncoras CSS](revendedor/recursos/ancoras-css.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/ancoras-css>
 - [Cores em Configurações](revendedor/recursos/configuracoes-cores.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/configuracoes-cores>
 - [Editar Empresa em Configurações](revendedor/recursos/configuracoes-editar-empresa.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/configuracoes-editar-empresa>

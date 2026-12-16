@@ -1,12 +1,15 @@
-# Artigos incluídos nesta skill (137)
+# Artigos incluídos nesta skill (150)
 
 - [API Enviar Mensagem a Todos os Atendimentos de um Atendente](api/api-enviar-mensagem-a-todos-os-atendimentos-de-um-atendente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-mensagem-a-todos-os-atendimentos-de-um-atendente>
 - [Aba Avisos em Reservas](recursos/aba-avisos-em-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-reservas>
 - [Aba Avisos em Serviços](recursos/aba-avisos-em-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-servicos>
 - [Aba Confirmação em Cadastros do Consultório](recursos/aba-confirmacao-em-cadastros-do-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-confirmacao-em-cadastros-do-consultorio>
+- [Aba Geral em Live Shopping](recursos/aba-geral-em-live-shopping.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-geral-em-live-shopping>
 - [Aba Geral em Setores & Chatbot](recursos/aba-geral-em-setores-e-chatbot.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-geral-em-setores-e-chatbot>
 - [Aba Horários em Setores & Chatbot](recursos/aba-horarios-em-setores-e-chatbot.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-horarios-em-setores-e-chatbot>
 - [Aba Mensagens em Setores & Chatbot](recursos/aba-mensagens-em-setores-e-chatbot.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-mensagens-em-setores-e-chatbot>
+- [Aba Vendas em Live Shopping](recursos/aba-vendas-em-live-shopping.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-vendas-em-live-shopping>
+- [Aba WhatsApp em Live Shopping](recursos/aba-whatsapp-em-live-shopping.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-whatsapp-em-live-shopping>
 - [Adicionar Agendamento](recursos/adicionar-agendamento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/adicionar-agendamento>
 - [Adicionar WhatsApp Oficial](recursos/adicionar-whatsapp-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/adicionar-whatsapp-oficial>
 - [Adicionar WhatsApp QRCode](recursos/adicionar-whatsapp-qrcode.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/adicionar-whatsapp-qrcode>
@@ -36,6 +39,9 @@
 - [Atualizações 10/12/2026](recursos/atualizacoes-2026-12-10.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-10>
 - [Atualizações 11/12/2026](recursos/atualizacoes-2026-12-11.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-11>
 - [Atualizações 12/12/2026](recursos/atualizacoes-2026-12-12.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-12>
+- [Atualizações 13/12/2026](recursos/atualizacoes-2026-12-13.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-13>
+- [Atualizações 14/12/2026](recursos/atualizacoes-2026-12-14.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-14>
+- [Atualizações 15/12/2026](recursos/atualizacoes-2026-12-15.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-15>
 - [Automações do Instagram](recursos/automacoes-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/automacoes-do-instagram>
 - [Avaliações em Configurações](recursos/avaliacoes-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avaliacoes-em-configuracoes>
 - [Avaliações](recursos/avaliacoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avaliacoes>
@@ -54,6 +60,7 @@
 - [Concatenador de Mensagens](recursos/concatenador-de-mensagens.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/concatenador-de-mensagens>
 - [Configurações do Mail Marketing](recursos/configuracoes-do-mail-marketing.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/configuracoes-do-mail-marketing>
 - [Configurar Campanhas](recursos/configurar-campanhas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/configurar-campanhas>
+- [Convidados no Palco em Live Shopping](recursos/convidados-no-palco-em-live-shopping.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/convidados-no-palco-em-live-shopping>
 - [Criar Template no Gerenciador do WhatsApp](recursos/criar-template-no-gerenciador-do-whatsapp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/criar-template-no-gerenciador-do-whatsapp>
 - [Criar Template pela Plataforma](recursos/criar-template-pela-plataforma.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/criar-template-pela-plataforma>
 - [Descadastros do Mail Marketing](recursos/descadastros-do-mail-marketing.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/descadastros-do-mail-marketing>
@@ -61,6 +68,7 @@
 - [Editar Mensagem Enviada ao Cliente](recursos/editar-mensagem-enviada-ao-cliente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/editar-mensagem-enviada-ao-cliente>
 - [Editar Resposta Rápida](recursos/editar-resposta-rapida.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/editar-resposta-rapida>
 - [Empresa e região em Configurações](recursos/empresa-e-regiao-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/empresa-e-regiao-em-configuracoes>
+- [Encaminhar Mensagem](recursos/encaminhar-mensagem.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/encaminhar-mensagem>
 - [– Encerrar Ticket](recursos/encerrar-ticket.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/encerrar-ticket>
 - [Entenda a API Oficial](recursos/entenda-a-api-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/entenda-a-api-oficial>
 - [Erros de Entrega do WhatsApp Oficial](recursos/erros-de-entrega-do-whatsapp-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/erros-de-entrega-do-whatsapp-oficial>
@@ -73,10 +81,12 @@
 - [Gatilho via Campanha](recursos/gatilho-via-campanha.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/gatilho-via-campanha>
 - [Gatilho via Resposta Rápida](recursos/gatilho-via-resposta-rapida.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/gatilho-via-resposta-rapida>
 - [Gerenciamento de Expediente em Configurações](recursos/gerenciamento-de-expediente-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/gerenciamento-de-expediente-em-configuracoes>
+- [GPT Actions](recursos/gpt-actions.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/gpt-actions>
 - [Ideias de Respostas Rápidas](recursos/ideias-de-respostas-rapidas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/ideias-de-respostas-rapidas>
 - [Janela de Atendimento](recursos/janela-de-atendimento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/janela-de-atendimento>
 - [Limitador de Mensagens](recursos/limitador-de-mensagens.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/limitador-de-mensagens>
 - [Links de agendamento](recursos/links-de-agendamento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/links-de-agendamento>
+- [Lista de Convidados do Projeto](recursos/lista-de-convidados-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/lista-de-convidados-do-projeto>
 - [Lista de Espera das Reservas](recursos/lista-de-espera-das-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/lista-de-espera-das-reservas>
 - [Listas de Envio do Mail Marketing](recursos/listas-de-envio-do-mail-marketing.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/listas-de-envio-do-mail-marketing>
 - [Mail Marketing](recursos/mail-marketing.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/mail-marketing>
@@ -90,7 +100,9 @@
 - [Nova Campanha API Oficial](recursos/nova-campanha-api-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/nova-campanha-api-oficial>
 - [Nova Campanha](recursos/nova-campanha.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/nova-campanha>
 - [Número bloqueado no WhatsApp](recursos/numero-bloqueado-no-whatsapp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/numero-bloqueado-no-whatsapp>
+- [Página da Live para Quem Assiste](recursos/pagina-da-live-para-quem-assiste.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pagina-da-live-para-quem-assiste>
 - [Parcelas a Receber do Projeto](recursos/parcelas-a-receber-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/parcelas-a-receber-do-projeto>
+- [Participantes e Histórico em Live Shopping](recursos/participantes-e-historico-em-live-shopping.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/participantes-e-historico-em-live-shopping>
 - [Permissões Consultório](recursos/permissoes-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-consultorio>
 - [Permissões Mail Marketing](recursos/permissoes-mail-marketing.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-mail-marketing>
 - [Permissões Reservas](recursos/permissoes-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-reservas>
@@ -107,6 +119,7 @@
 - [Resposta Rápida Envio de Mídia](recursos/resposta-rapida-envio-de-midia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/resposta-rapida-envio-de-midia>
 - [Resposta Rápida Envio de Texto](recursos/resposta-rapida-envio-de-texto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/resposta-rapida-envio-de-texto>
 - [Respostas Rápidas](recursos/respostas-rapidas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/respostas-rapidas>
+- [Roteiro do Evento](recursos/roteiro-do-evento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/roteiro-do-evento>
 - [Serviços no Petshop](recursos/servicos-no-petshop.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/servicos-no-petshop>
 - [Status do Perfil](recursos/status-do-perfil.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/status-do-perfil>
 - [Template Recusado, Pausado ou Desabilitado](recursos/template-recusado-pausado-ou-desabilitado.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/template-recusado-pausado-ou-desabilitado>

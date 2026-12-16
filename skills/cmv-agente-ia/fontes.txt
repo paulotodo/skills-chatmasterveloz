@@ -1,6 +1,6 @@
 subarvore:Inteligência Artificial
-# A subárvore já traz o Copiloto de mensagens, a Sugestão de resposta IA, a Base de Conhecimento do GPT Assistant
-# e, desde 02/12, o Registro da IA.
+# A subárvore já traz o Copiloto de mensagens, a Sugestão de resposta IA, a Base de Conhecimento do GPT Assistant,
+# o Registro da IA (desde 02/12) e o GPT Actions (desde 14/12).
 subarvore:Avaliação pela IA       # o artigo principal e os doze de como ligar, alertas, relatório, permissões, webhook...
 subarvore:Assistente de IA        # o menu de consultas da equipe e os artigos de CRM, reservas e vendas perdidas nele
 plataforma:recursos/token-openai.md
@@ -69,11 +69,17 @@ plataforma:recursos/atualizacoes-2026-12-04.md
 plataforma:recursos/atualizacoes-2026-12-05.md
 # 06/12 a 12/12: a de 06/12 não tem nada de IA; a de 07/12 só leva ao aplicativo a transcrição dentro do balão do áudio.
 # Na IA que vende pelo PDV, as de 09/12 a 11/12 (regra de link da equipe, link pedido de novo sem outro pedido, nota
-# com os itens e o total, loja fechada) estão no artigo. Só nas notas: o resumo com uma pergunta só antes do sim
-# (08/12) e, em 12/12, a opção Dividir a resposta em várias mensagens (Prompt e bloco Agente de IA), seguida também
-# pela IA que vende, e o aviso de loja fechada a quem só pergunta se ela está aberta.
+# com os itens e o total, loja fechada) estão no artigo. O que a de 12/12 trouxe de IA (Dividir a resposta em várias
+# mensagens, no Prompt, no bloco Agente de IA e na IA que vende; a loja fechada avisada já na primeira resposta) também
+# já está nos artigos; a nota fica pela versão. Só na nota: o resumo com uma pergunta só antes do sim (08/12).
 plataforma:recursos/atualizacoes-2026-12-08.md
 plataforma:recursos/atualizacoes-2026-12-12.md
+# 13/12 e 14/12, só nas notas: no Prompt, o campo Quem lê os arquivos (Mistral OCR), as partes que param quando o
+# cliente escreve ou o atendente assume, a Temperatura com casa decimal e a ajuda de Tokens (800 ou mais para a lista
+# de produtos) (13/12); os modelos GPT-5 e GPT-6 e o aviso de usar só modelo de conversa (14/12). O GPT Actions (14/12)
+# já tem artigo, na subárvore. O Agente de IA do PABX (13/12) não tem artigo. A de 15/12 não tem nada de IA.
+plataforma:recursos/atualizacoes-2026-12-13.md
+plataforma:recursos/atualizacoes-2026-12-14.md
 # IA que vende pelo PDV: a opção que faz a IA do Setor (os prompts) responder preço e estoque e montar o pedido.
 plataforma:recursos/ia-que-vende-pelo-pdv-em-configuracoes.md
 # A IA do atendimento consulta os sistemas da empresa por um servidor MCP (citado no Tipo Prompt). O artigo
@@ -110,6 +116,7 @@ plataforma:trilhas/seu-primeiro-atendimento-do-comeco-ao-fim.md   # transferênc
 revendedor:recursos/como-habilitar-inteligencia-rtificial.md
 revendedor:recursos/como-habilitar-gpt-assistant.md
 revendedor:recursos/como-habilitar-gpt-assistant-em-grupos.md
+revendedor:recursos/como-habilitar-gpt-actions.md
 revendedor:recursos/como-habilitar-gpt-analises.md
 revendedor:recursos/como-habilitar-provedores-de-ia.md
 revendedor:recursos/como-habilitar-sugestao-de-resposta-ia.md

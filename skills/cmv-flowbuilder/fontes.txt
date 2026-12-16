@@ -22,7 +22,10 @@ plataforma:recursos/atualizacoes-2026-12-08.md  # bloco Blacklist, Condição Co
 plataforma:recursos/atualizacoes-2026-12-09.md  # assistente de IA reativa fluxo desativado, Bloqueio total no Chat Externo barra o fluxo, remarketing barrado pela Blacklist
 plataforma:recursos/atualizacoes-2026-12-10.md  # saudação não se repete enquanto ninguém assume o atendimento
 plataforma:recursos/atualizacoes-2026-12-11.md  # Ativar e Desativar no card do fluxo; o Setor ligado a fluxo desativado atende como Sem fluxo
-plataforma:recursos/atualizacoes-2026-12-12.md  # aviso a quem não pode ativar fluxo, assistente de IA desativa e reativa sem tirar do Setor, menu sem repetir a saudação, Dividir a resposta em várias mensagens no Agente de IA
+plataforma:recursos/atualizacoes-2026-12-12.md  # aviso a quem não pode ativar fluxo, assistente de IA desativa e reativa sem tirar do Setor, menu de opções sem repetir a saudação só com Enviar a saudação no máximo uma vez por dia em Sim (em Não, ela volta com as opções), Dividir a resposta em várias mensagens no Agente de IA
+plataforma:recursos/atualizacoes-2026-12-13.md  # cópia de fluxo duplicado nasce desativada e sem Setor; com Dividir a resposta em várias mensagens, as partes que faltam param quando o cliente escreve no meio ou o atendente assume, e o Agente de IA responde a pergunta feita no meio
+plataforma:recursos/atualizacoes-2026-12-14.md  # GPT Actions e modelos GPT-5 e GPT-6 no Prompt: a nota não cita bloco; pelo artigo do Agente de IA, o bloco usa a IA das Integrações, sem escolha própria de modelo
+plataforma:recursos/atualizacoes-2026-12-15.md  # Live Shopping e Lista de Convidados: a mensagem fica numa conversa sem abrir atendimento; a nota não cita Setor nem fluxo
 plataforma:recursos/o-que-o-assistente-faz-pelo-mcp.md  # fluxos pelo MCP sempre em rascunho, confirmação por código, atalho criar_fluxo, desativar e reativar fluxo, Setor com fluxo, automações do Instagram
 plataforma:recursos/permissoes-mcp-assistentes-de-ia.md  # só o acesso do administrador monta e desativa fluxos pelo MCP
 plataforma:recursos/automacoes-do-instagram.md  # a tela Automações do Instagram: modelos, os passos Quando, Faça e Ajustes, o fluxo que ela inicia e as variáveis dele

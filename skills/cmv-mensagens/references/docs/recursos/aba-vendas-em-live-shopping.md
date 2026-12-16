@@ -1,0 +1,53 @@
+# Aba Vendas em Live Shopping
+
+- **Fonte:** https://clihelper.chatmasterveloz.com/docs/aba-vendas-em-live-shopping
+- **Categoria:** Recursos
+- **Menu:** Live Shopping › Aba Vendas em Live Shopping
+
+---
+
+🧩 A aba **Vendas** cadastra, antes da live, um botão para cada produto que vai ser mostrado. Durante a transmissão, quem modera põe no ar o botão do produto da vez, e o botão de interesse da página troca pelo dele. A aba tem ainda o **Segundo botão**, que leva para um link fora da live, como a loja.
+
+> **[RESUMO]**
+>
+> #### Resumo Prático
+>
+> ➡️ Acesse o menu **Live Shopping**, abra a live em **Editar** e vá à aba **Vendas**.
+>
+> ➡️ Clique em **+ Adicionar oferta** para cada produto e preencha o **Texto do botão** e o **Produto**.
+>
+> ➡️ Clique em **Salvar**. Durante a live, ponha a oferta no ar pela aba **Vendas** do estúdio.
+
+## Ofertas (botões de interesse)
+
+🔘 **Texto do botão:** o que o cliente lê no botão quando a oferta está no ar, como *Quero o vestido azul*. Até 40 caracteres.
+
+🔘 **Produto:** o nome do produto, de até 120 caracteres.
+
+🔘 **Código do produto:** o código que a empresa usa para o produto, de até 60 caracteres.
+
+🔘 **Começa no ar:** a oferta já entra no ar quando a live começa.
+
+🔘 **✕:** tira a oferta da lista.
+
+Sem nenhuma oferta no ar, a página mostra o botão da aba **Geral**, e o estúdio avisa *"Nenhuma oferta no ar: vale o botão de sempre."* Com uma oferta no ar, o botão da página passa a ser o dela, e o contador de interesses do estúdio usa o texto da oferta.
+
+## Segundo botão (link)
+
+Um botão a mais na página da live, que leva para o link que a empresa quiser.
+
+🔘 **Texto do botão:** até 40 caracteres, como *Ver loja*.
+
+🔘 **Link (https://…):** o endereço que o botão abre, de até 500 caracteres.
+
+Na página da live, o toque no segundo botão abre o link numa aba nova, e o estúdio conta os cliques, como em *"1 clique(s) no link"*.
+
+> **[DUVIDAS]**
+>
+> #### Dúvidas Comuns
+>
+> **Preciso cadastrar as ofertas antes de começar?** É o recomendado: a aba **Vendas** da janela guarda as ofertas da live, e no estúdio basta pôr no ar a do produto que está sendo mostrado.
+>
+> **O toque no segundo botão conta como interesse?** Não. Ele é contado à parte, em cliques no link. O interesse é o toque no botão principal ou no botão da oferta no ar.
+>
+> **Tirei a oferta do ar. O que o cliente vê?** O botão de interesse da aba **Geral** volta para a página da live.

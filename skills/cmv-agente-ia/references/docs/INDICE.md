@@ -1,4 +1,4 @@
-# Artigos incluídos nesta skill (101)
+# Artigos incluídos nesta skill (104)
 
 - [API Listar Setores da Empresa](api/api-listar-setores-da-empresa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-setores-da-empresa>
 - [Aba Evolução da Avaliação pela IA](recursos/aba-evolucao-da-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-evolucao-da-avaliacao-pela-ia>
@@ -38,6 +38,8 @@
 - [Atualizações 05/12/2026](recursos/atualizacoes-2026-12-05.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-05>
 - [Atualizações 08/12/2026](recursos/atualizacoes-2026-12-08.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-08>
 - [Atualizações 12/12/2026](recursos/atualizacoes-2026-12-12.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-12>
+- [Atualizações 13/12/2026](recursos/atualizacoes-2026-12-13.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-13>
+- [Atualizações 14/12/2026](recursos/atualizacoes-2026-12-14.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-14>
 - [Aulas da Avaliação pela IA](recursos/aulas-da-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aulas-da-avaliacao-pela-ia>
 - [Automações do Instagram](recursos/automacoes-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/automacoes-do-instagram>
 - [Avaliação pela IA](recursos/avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avaliacao-pela-ia>
@@ -89,6 +91,7 @@
 - [Avaliação pela IA](revendedor/recursos/como-habilitar-avaliacao-pela-ia.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-avaliacao-pela-ia>
 - [Concatenador de Mensagens](revendedor/recursos/como-habilitar-concatenador-de-mensagens.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-concatenador-de-mensagens>
 - [Copiloto do CRM](revendedor/recursos/como-habilitar-copiloto-do-crm.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-copiloto-do-crm>
+- [GPT Actions](revendedor/recursos/como-habilitar-gpt-actions.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-gpt-actions>
 - [GPT Análises](revendedor/recursos/como-habilitar-gpt-analises.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-gpt-analises>
 - [GPT Assistant em Grupos](revendedor/recursos/como-habilitar-gpt-assistant-em-grupos.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-gpt-assistant-em-grupos>
 - [GPT Assistant](revendedor/recursos/como-habilitar-gpt-assistant.md) · Fonte: <https://revendedor.chatmasterveloz.com/docs/como-habilitar-gpt-assistant>
