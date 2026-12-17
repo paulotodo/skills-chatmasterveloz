@@ -38,6 +38,8 @@ Quem tem o link abre a página da ordem de serviço sem login. Ela mostra:
 
 ➡️ O **Laudo técnico**, quando a equipe escreveu um.
 
+➡️ As **Fotos**: só os arquivos que a equipe marcou com **O cliente vê** em **Fotos e arquivos**, na ordem de serviço.
+
 ➡️ O **Orçamento**: cada item com a quantidade e o total, o desconto, o total da ordem e o **Orçamento válido até**.
 
 ## Aprovar ou recusar o orçamento
@@ -46,7 +48,7 @@ Com o orçamento enviado e a opção **Cliente aprova pelo link** ligada na aba 
 
 🔘 **Aprovar orçamento:** *"Confirma a aprovação do orçamento de R$ 460,00? O serviço começa em seguida."* Confirmada, a ordem passa a **Aprovado**.
 
-🔘 **Recusar orçamento:** *"Confirma a recusa do orçamento? O equipamento fica disponível para retirada."*, com um campo para o cliente escrever o motivo. Confirmada, a ordem passa a **Orçamento recusado**, e a equipe vê o motivo na ordem.
+🔘 **Recusar orçamento:** *"Confirma a recusa do orçamento? O equipamento fica disponível para retirada."* (no petshop, *"…O pet fica disponível para buscar."*), com um campo para o cliente escrever o motivo. Confirmada, a ordem passa a **Orçamento recusado**, e a equipe vê o motivo na ordem.
 
 Na ordem de serviço, o **Histórico** registra a mudança com **Cliente** como autor.
 

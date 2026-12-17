@@ -63,7 +63,9 @@ Com as balanças salvas, a ordem de serviço pede os dados da balança:
 
 🔘 **Laudo técnico e calibração:** na página da ordem, o que foi encontrado e o resultado da calibração.
 
-O resto segue com os nomes da assistência: as abas **Ordens de serviço** e **Peças e serviços**, os botões **Nova ordem de serviço** e **Abrir ordem** e o **Técnico**.
+O resto segue com os nomes da assistência: as abas **Ordens de serviço** e **Peças e serviços**, os botões **Nova ordem de serviço** e **Abrir ordem** e o **Técnico**, também na página em que o cliente marca o horário.
+
+Na aba **Peças e serviços**, os exemplos dos campos falam da balança: *"Ex.: Célula de carga 30 kg"* e *"Ex.: Células de carga"* na **Nova peça**, *"Ex.: Calibração"* e *"Ex.: Calibração e aferição"* no **Novo serviço**.
 
 ## As etapas da balança
 

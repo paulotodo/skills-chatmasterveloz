@@ -26,6 +26,8 @@
 
 Quem entra com um número fora da lista vê *"Esta live ainda não está aberta ao público. Volte mais tarde."*
 
+⚠️ Com o modo de teste ligado, a gravação não fica no link depois do fim, mesmo com **Deixar a gravação no mesmo link quando a live acabar** ligado na aba **Gravação**. O estúdio avisa *"A gravação está pronta em Gravações. A reprise não vai ao ar porque a live está no modo de teste."* Desligue o modo de teste antes da live de verdade.
+
 ## Quando o Salvar não libera
 
 Com o modo ligado e a lista vazia, a aba **Teste** ganha o ponto de pendência, o **Salvar** fica desativado e a janela avisa *"Com o modo de teste ligado, informe de 1 a 50 números."*

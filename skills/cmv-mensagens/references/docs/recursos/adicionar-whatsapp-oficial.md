@@ -100,6 +100,10 @@ O cadastro dela tem **quatro abas**. Agora, preencha o **Nome** na aba **Geral**
 
 🔘 **Resposta na Volta e o bot:** decide o que acontece quando o contato responde e há uma mensagem guardada esperando. As opções são a resposta ser enviada e o bot não rodar, ou a resposta ser enviada e o bot rodar em seguida.
 
+🔘 **Envio de mídia:** escolhe como as fotos, os áudios, os vídeos e os documentos desta conexão vão para a Meta: **Link do servidor (como está)** ou **Upload na Meta (recomendado pela Meta)**. Nas palavras da tela, *"No upload, o servidor sobe o arquivo na Meta e a mensagem vai com o identificador dele: a Meta não precisa baixar nada do seu domínio. Se o upload falhar, a mídia vai pelo link, como antes."*
+
+🔘 **Ver os últimos envios de mídia:** abre a lista dos envios de mídia mais recentes desta conexão, com **Quando**, **Tipo**, **Modo** (*Link*, *Upload* ou *Link (o upload falhou)*), **Situação** (*Enviada* ou *Falhou*, com o status da Meta ao lado) e **Media ID / WAMID**. Com a lista aberta, o botão vira **Ocultar os envios de mídia**.
+
 🔘 **Código de teste da Meta (Test Events):** aparece quando o Pixel da Meta faz parte do seu plano. Serve só para testar no Gerenciador de Eventos da Meta: com o código preenchido, os eventos desta conexão vão como teste e não contam nas campanhas. Apague depois de testar.
 
 🔘 **Arquivo de Capa:** imagem enviada ao cliente no começo da conversa.
@@ -156,6 +160,8 @@ Os textos automáticos desta conexão, todos opcionais, e a regra da despedida:
 
 No lugar dos botões de sessão, o card ganha **Gestão de Templates**, **Erros de template**, **Limitador de Mensagens**, **Concatenador**, **Verificar agora**, **Gerenciar SIP / Chamadas de Voz** e **Modo Híbrido**, cada um com artigo próprio nesta mesma seção.
 
+O card ganha também **Recuperar mensagens do app**, logo depois de **Limitador de Mensagens**. Nas palavras da tela, ele *"Grava na conversa as mensagens que a empresa enviou pelo app WhatsApp Business ou pelo WhatsApp Web e que não chegaram ao sistema"*. A janela pede o período em **De** e **Até** e avisa: *"Até 31 dias. Só os avisos dos últimos 15 dias ficam guardados: os mais antigos já não podem ser recuperados."* Ainda nas palavras da tela, *"Nada é enviado ao cliente, nenhum robô é acionado, e o que já está na conversa não entra de novo."* Ao clicar em **Recuperar**, a janela acompanha o andamento e, no fim, mostra quantas mensagens foram **Recuperadas agora** e quantas **Já estavam na conversa**.
+
 O card também informa a **Plataforma** — **Cloud API** ou **Coexistência** — para você conferir, depois de pronto, qual dos dois caminhos aquele número seguiu.
 
 O card da conexão oficial mostra também os dados da conta na Meta:
@@ -191,6 +197,10 @@ O botão **Atualizar os dados da Meta**, que aparece só para o administrador, l
 > **A conexão ficou desconectada. O que faço?** Use **Reconectar** no card, com a mesma conta do Facebook que fez o cadastro. Se o aviso disser que o número mudou na Meta, o caso pede revisão manual e não reconexão.
 >
 > **Quantos modelos preciso?** Pelo menos um, para conseguir abrir conversa. O resto depende da operação.
+>
+> **Enviei uma mensagem pelo aplicativo WhatsApp Business e ela não aparece na conversa da plataforma. Como trago?** Pelo botão **Recuperar mensagens do app**, no card da conexão, no menu **Conexões**: escolha o período em **De** e **Até**, de até 31 dias, e clique em **Recuperar**. A janela avisa que só os avisos dos últimos 15 dias ficam guardados.
+>
+> **Onde vejo se uma foto enviada pela conexão oficial chegou à Meta?** Em **Ver os últimos envios de mídia**, na aba **Geral** da conexão: a coluna **Situação** mostra *Enviada* ou *Falhou*, com o status da Meta ao lado, e a coluna **Modo** diz se o arquivo foi pelo link ou pelo upload.
 >
 > **Posso trazer um número que já está na API oficial de outra plataforma?** Pode, e o caminho é outro. Há um artigo só sobre isso nesta seção.
 

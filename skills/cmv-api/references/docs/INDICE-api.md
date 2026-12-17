@@ -1,4 +1,4 @@
-# Índice — APIs (428 artigos)
+# Índice — APIs (434 artigos)
 
 Na ordem e na hierarquia do menu do site.
 
@@ -400,6 +400,12 @@ Na ordem e na hierarquia do menu do site.
     - [API Listar Horários Livres das Reservas](api/api-listar-horarios-livres-das-reservas.md)
     - [API Obter a Configuração das Reservas](api/api-obter-a-configuracao-das-reservas.md)
     - [API Obter o Relatório das Reservas](api/api-obter-o-relatorio-das-reservas.md)
+  - [Serviços](api/api-servicos.md)
+    - [API Criar Pet](api/api-criar-pet.md)
+    - [API Listar os Pets do Contato](api/api-listar-os-pets-do-contato.md)
+    - [API Obter o Histórico do Pet](api/api-obter-o-historico-do-pet.md)
+    - [API Atualizar Pet](api/api-atualizar-pet.md)
+    - [API Remover Pet](api/api-remover-pet.md)
   - [Extras](api/api-extras.md)
     - [API Listar Configurações da Empresa](api/api-listar-configuracoes-da-empresa.md)
     - [API Atualizar Configurações da Empresa](api/api-atualizar-configuracoes-da-empresa.md)

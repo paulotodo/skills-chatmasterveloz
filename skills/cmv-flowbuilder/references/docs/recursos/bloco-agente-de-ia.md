@@ -48,11 +48,11 @@ A janela **Adicionar bloco: Agente de IA** tem estes campos, de cima para baixo:
 
 🔘 **Mensagem ao sair por uma categoria:** a mensagem enviada ao cliente quando o fluxo segue por uma categoria, no lugar da resposta da IA. Aceita os dados do contato, como `{{firstName}}`. Vazia, a própria IA responde, como em *"Vou encaminhar sua solicitação para a equipe de vendas."*
 
-🔘 **Informações a coletar:** cada linha tem a **Variável**, o nome que a informação recebe, e o **O que coletar**, que diz à IA o que descobrir. A IA pergunta o que faltar. Quando o fluxo segue por **Concluído**, por uma categoria ou por **Não concluído**, cada informação vira variável do fluxo, que os blocos seguintes usam entre `%`, como `%produto%`, e a que o cliente não informou fica vazia. O botão **ADICIONAR INFORMAÇÃO** acrescenta uma linha, até 10 informações.
+🔘 **Informações a coletar:** cada linha tem a **Variável**, o nome que a informação recebe, e o **O que coletar**, que diz à IA o que descobrir. A IA pergunta o que faltar. Por qualquer saída (**Concluído**, uma categoria, **Não concluído** ou **Sem resposta**), cada informação vira variável do fluxo, que os blocos seguintes usam entre `%`, como `%produto%`, e a que o cliente não informou fica vazia. O botão **ADICIONAR INFORMAÇÃO** acrescenta uma linha, até 10 informações.
 
 🔘 **Limite de mensagens do cliente:** quantas mensagens o cliente pode mandar nesta etapa. Quando ele chega a esse número sem a etapa concluir, o fluxo segue pela saída **Não concluído**. No bloco novo, o campo vem com **10**.
 
-🔘 **Dividir a resposta em várias mensagens:** ligada, a IA escreve parágrafos curtos nesta etapa, e cada parágrafo é enviado ao cliente numa mensagem separada, com uma pausa entre uma e outra, sem o *digitando…* na conversa. A divisão acontece entre parágrafos, sem cortar frase no meio, e uma lista fica inteira numa mensagem. Nas palavras da janela, *"Se o cliente escrever no meio, as partes que faltam não são enviadas e a mensagem dele é respondida."* Desligada, cada resposta da IA chega numa mensagem só. A opção vale só para este bloco.
+🔘 **Dividir a resposta em várias mensagens:** ligada, a IA escreve parágrafos curtos nesta etapa, e cada parágrafo é enviado ao cliente numa mensagem separada, com uma pausa entre uma e outra, sem o *digitando…* na conversa. A divisão acontece entre parágrafos, sem cortar frase no meio, e uma lista fica inteira numa mensagem, junto da frase que a apresenta. Nas palavras da janela, *"Se o cliente escrever no meio, as partes que faltam não são enviadas e a mensagem dele é respondida."* Desligada, cada resposta da IA chega numa mensagem só. A opção vale só para este bloco.
 
 🔘 **Sem resposta: seguir pela saída depois de (minutos):** com minutos preenchidos, o bloco ganha a saída **Sem resposta**, para quem parar de responder nesse tempo. Vazio ou 0 desliga.
 
@@ -72,7 +72,7 @@ No desenho, o bloco **Agente de IA** mostra o **Nome da etapa**, o começo do mi
 
 🔘 **Sem resposta:** aparece só com minutos preenchidos, com o tempo ao lado, como *Sem resposta · 1 min*.
 
-Pela saída **Concluído**, pela **Não concluído** e pela de cada categoria, as **Informações a coletar** seguem para os próximos blocos como variáveis: a que o cliente disse vai preenchida, e a que ele não informou vai vazia.
+Por qualquer saída, inclusive a **Sem resposta**, as **Informações a coletar** seguem para os próximos blocos como variáveis: a que o cliente disse vai preenchida, e a que ele não informou vai vazia.
 
 ⚠️ Ligue cada saída a um próximo passo, inclusive **Não concluído** e **Sem resposta**. Saída sem ligação faz o fluxo parar ali.
 
@@ -88,7 +88,9 @@ Com **Informações a coletar** cadastradas, a IA pode perguntar o que falta ant
 
 Quem conversa com o cliente no bloco **Agente de IA** é a inteligência artificial configurada pela empresa no menu **Integrações**. Enquanto a etapa conversa, o atendimento fica em **Aguardando**, no Setor.
 
-Cada resposta da IA nesta etapa fica registrada no menu **Registro da IA**, com o tipo **Agente do fluxo** e o **Nome da etapa**. Cada uma traz escrita a decisão da etapa: enquanto a conversa segue, como *"Continuou a conversa: Cliente perguntou sobre entrega em Curitiba."*, e, na resposta que decidiu a saída, o motivo, como *"Concluiu a etapa: O cliente só queria tirar uma dúvida sobre um produto."*
+No WebChat, a nota *"Visitante preencheu o formulário"* não conta como mensagem do cliente: o **Agente de IA** não responde a ela.
+
+Cada resposta da IA nesta etapa fica registrada no menu **Registro da IA**, com o tipo **Agente do fluxo** e o **Nome da etapa**. Ao abrir a resposta, a caixa **Decisão da etapa** mostra o que a etapa decidiu: *"Continuou a conversa"*, enquanto a conversa segue, ou *"Concluiu a etapa"*, na resposta que decidiu a saída, às vezes com o motivo, como *"Concluiu a etapa: O cliente só queria tirar uma dúvida sobre um produto."* O botão **EXPLICAR O MOTIVO** explica a resposta em texto claro.
 
 > **[DUVIDAS]**
 >
@@ -96,13 +98,15 @@ Cada resposta da IA nesta etapa fica registrada no menu **Registro da IA**, com 
 >
 > **Qual a diferença entre o bloco Agente de IA e levar a conversa a um Setor atendido por IA?** O **Agente de IA** conversa só durante uma etapa, seguindo o **Mini prompt da etapa** escrito no próprio bloco, e devolve a conversa ao fluxo por uma das saídas, que seguem para os próximos blocos. Levar a conversa a um Setor atendido por IA entrega o atendimento à IA daquele Setor, que responde dali em diante.
 >
-> **Quando as Informações a coletar do Agente de IA viram variável?** Quando o fluxo deixa a etapa pela saída **Concluído**, pela **Não concluído** ou pela de uma categoria. Cada informação chega aos blocos seguintes com o nome escrito no campo **Variável**, e eles a usam entre `%`, como `%produto%`, sem precisar de um bloco Variável. A informação que o cliente não deu chega vazia.
+> **Quando as Informações a coletar do Agente de IA viram variável?** Quando o fluxo deixa a etapa, por qualquer saída: **Concluído**, uma categoria, **Não concluído** ou **Sem resposta**. Cada informação chega aos blocos seguintes com o nome escrito no campo **Variável**, e eles a usam entre `%`, como `%produto%`, sem precisar de um bloco Variável. A informação que o cliente não deu chega vazia.
+>
+> **O Agente de IA sabe qual botão o cliente tocou?** Sabe. Quando o bloco **Agente de IA** vem logo depois do bloco **Botões**, a IA recebe a pergunta, as opções e a escolha do cliente, e já responde sobre o que foi tocado, sem o cliente precisar escrever.
 >
 > **A mensagem que fez o fluxo começar conta no Limite de mensagens do cliente do Agente de IA?** Não. Conta só o que o cliente escreve depois que a conversa chega à etapa.
 >
 > **A Mensagem ao sair por uma categoria substitui a resposta da IA?** Substitui. Preenchida, ela é enviada quando o fluxo segue por uma categoria e a IA não responde. Vazia, a própria IA responde ao cliente.
 >
-> **Posso ver por que o Agente de IA escolheu uma saída?** Pode. No menu **Registro da IA**, que é do administrador, cada resposta da etapa aparece com o **Nome da etapa** e a decisão escrita, como *Continuou a conversa*, e a resposta que decidiu a saída traz o motivo.
+> **Posso ver por que o Agente de IA escolheu uma saída?** Pode. No menu **Registro da IA**, que é do administrador, cada resposta da etapa aparece com o **Nome da etapa** e a caixa **Decisão da etapa**, como *Continuou a conversa* ou *Concluiu a etapa*, e o botão **EXPLICAR O MOTIVO** explica a resposta em texto claro.
 >
 > **Que inteligência artificial o bloco Agente de IA usa?** A configurada pela empresa no menu **Integrações**. O bloco não tem escolha própria de modelo: o que muda de uma etapa para outra é o **Mini prompt da etapa**.
 >

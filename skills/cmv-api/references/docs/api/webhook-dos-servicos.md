@@ -24,7 +24,7 @@ O **Webhook dos Serviços** cobre só os **Serviços**. As conversas com os clie
 
 ## O nome do evento
 
-Tudo chega no mesmo endereço, e o nome do evento vai no cabeçalho `X-Servicos-Evento`.                                                                          
+Tudo chega no mesmo endereço, e o nome do evento vai no cabeçalho `X-Servicos-Evento`.                                                                                              
 
 | Evento | O que aconteceu |
 |---|---|
@@ -36,13 +36,18 @@ Tudo chega no mesmo endereço, e o nome do evento vai no cabeçalho `X-Servicos-
 | `aguardando-peca` · `servico-iniciado` · `servico-concluido` · `equipamento-entregue` · `ordem-cancelada` | a ordem passou a aguardar peça, o serviço começou ou terminou, o equipamento foi entregue ou a ordem foi cancelada |
 | `item-da-ordem-adicionado` · `item-da-ordem-alterado` · `item-da-ordem-removido` | uma peça ou um serviço foi acrescentado ao orçamento da ordem, mudou ou foi removido |
 | `pagamento-registrado` · `pagamento-estornado` · `ordem-paga` | um pagamento entrou ou foi estornado, ou a ordem ficou paga |
-| `nota-adicionada` · `anexo-adicionado` · `anexo-removido` | uma nota da equipe foi escrita, ou um arquivo foi anexado ou removido |
+| `nota-adicionada` · `anexo-adicionado` · `anexo-alterado` · `anexo-removido` | uma nota da equipe foi escrita, ou um arquivo foi anexado, mudou (como a caixa **O cliente vê**) ou foi removido |
 | `prova-da-arte-enviada` · `prova-da-arte-aprovada` · `prova-da-arte-ajustes` | uma prova da arte foi enviada ao cliente, ou o cliente aprovou a arte ou pediu ajustes |
 | `aviso-enviado` · `aviso-nao-enviado` · `avisos-alterados` | um aviso ao cliente foi enviado ou não pôde ser enviado, ou os avisos da aba **Avisos** mudaram |
 | `cobranca-gerada` · `cobranca-cancelada` · `cobranca-paga` | um link de pagamento foi gerado, cancelado ou pago |
 | `agenda-alterada` | a configuração da agenda mudou |
 | `agendamento-criado` · `agendamento-alterado` · `agendamento-confirmado` · `agendamento-concluido` · `agendamento-faltou` · `agendamento-cancelado` | um horário foi marcado, mudou, foi confirmado ou concluído, teve a falta registrada ou foi cancelado |
 | `agendamento-virou-ordem` | um horário virou ordem de serviço |
+| `agendamento-remarcacao-pedida` | o cliente pediu para remarcar o horário |
+| `proximo-marcado` | o próximo horário do pet foi marcado na entrega |
+| `item-do-cliente-criado` · `item-do-cliente-alterado` · `item-do-cliente-removido` | um pet foi cadastrado na ficha do tutor, mudou ou foi removido |
+| `retorno-alterado` · `retorno-enviado` · `retorno-nao-enviado` | os avisos de retorno do petshop mudaram, ou um aviso de retorno foi enviado ou não pôde ser enviado |
+| `retorno-do-relatorio` | a mensagem de retorno foi enviada pelo **Relatório** |
 | `aviso-do-agendamento-enviado` · `aviso-do-agendamento-nao-enviado` | um aviso de horário foi enviado ou não pôde ser enviado |
 
 ## Como saber que o aviso veio daqui

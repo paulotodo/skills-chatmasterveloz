@@ -32,7 +32,7 @@ A coexistência só vale para uma conexão nova: uma conexão do WhatsApp Oficia
 
 ◽ Deixam de funcionar as listas de transmissão e, nas conversas individuais, as mensagens temporárias, a visualização única e a localização em tempo real.
 
-◽ Os aparelhos conectados ao número, como o WhatsApp Web do computador, são desconectados.
+◽ Na hora de conectar, os aparelhos ligados ao número, como o WhatsApp Web do computador, são desconectados.
 
 ◽ O celular precisa ser aberto de tempos em tempos: com o aplicativo parado por muitos dias, a Meta desliga a coexistência.
 
@@ -41,6 +41,12 @@ A coexistência só vale para uma conexão nova: uma conexão do WhatsApp Oficia
 ◽ O que é enviado pelo aplicativo do celular não é cobrado pela Meta; o que é enviado pela plataforma segue a cobrança do WhatsApp Oficial.
 
 ◽ A mensagem enviada pelo aplicativo não abre nem estende a janela de 24 horas da plataforma: o prazo conta da última mensagem do cliente.
+
+## Quando uma mensagem do aplicativo não aparece na conversa
+
+Se uma mensagem que a empresa enviou pelo aplicativo WhatsApp Business ou pelo WhatsApp Web não aparece na conversa da plataforma, o administrador usa **Recuperar mensagens do app**, no card da conexão, no menu **Conexões**. Na janela, escolha o período em **De** e **Até**, de até 31 dias, e clique em **Recuperar**.
+
+Nas palavras da tela do **Recuperar mensagens do app**: *"O sistema relê os avisos que a Meta mandou nesse período e grava na conversa as mensagens enviadas pelo app ou pelo WhatsApp Web que ficaram de fora, com o horário original. Nada é enviado ao cliente, nenhum robô é acionado, e o que já está na conversa não entra de novo."* A janela avisa que só os avisos dos últimos 15 dias ficam guardados e, no fim, mostra quantas mensagens foram **Recuperadas agora** e quantas **Já estavam na conversa**.
 
 ## Pronto quando
 

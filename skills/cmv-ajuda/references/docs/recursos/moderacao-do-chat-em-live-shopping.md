@@ -32,7 +32,7 @@ Acesse o menu **Live Shopping** e clique em **Moderar o chat**, na linha da live
 |---|---|
 | **Livre** | texto e emoji |
 | **Só texto (sem emoji)** | só texto; a página avisa *"Agora o chat aceita só texto, sem emojis."* e recusa emoji, também misturado ao texto |
-| **Só emoji** | só emoji, como 👍 e 🔥 |
+| **Só emoji** | só emoji, como 👍 e 🔥; a página avisa *"Agora o chat aceita só emojis."* e recusa texto |
 | **Fechado** | nada; o campo some e a página mostra *"O chat está fechado agora."* |
 
 🔘 **Bloquear links no chat:** recusa mensagem com link, como `www…` e `https…`, e também com endereço de e-mail. Quem tenta lê *"Links não são permitidos no chat."*
@@ -41,9 +41,9 @@ Acesse o menu **Live Shopping** e clique em **Moderar o chat**, na linha da live
 
 🔘 **Fixar no chat:** ligado antes de **Enviar**, a mensagem fica fixada. Quem assiste a vê com 📌, e o estúdio mostra *"📌 Fixada no chat"*. **Desafixar** tira a fixação.
 
-🔘 **Limpar chat:** tira as mensagens do chat de quem assiste. A tela pergunta o que limpar:  
-- **Só as de quem assiste (as suas ficam):** *"As mensagens de quem assiste saem do chat; as suas e as dos moderadores ficam. Nada se perde: tudo continua no histórico do chat."*
-- **Todas as mensagens:** *"Todas as mensagens saem do chat de quem assiste, inclusive as suas e a fixada. Nada se perde: tudo continua no histórico do chat."*
+🔘 **Limpar chat:** tira as mensagens do chat de quem assiste, na hora, também da página aberta de quem está assistindo, sem ela precisar recarregar. A tela pergunta o que limpar:  
+- **Só as de quem assiste (as suas ficam):** *"As mensagens de quem assiste saem do chat; as suas e as dos moderadores ficam. Nada se perde: tudo continua no histórico do chat."* Feita a limpeza, a tela confirma *"Mensagens de quem assiste tiradas do chat."*
+- **Todas as mensagens:** *"Todas as mensagens saem do chat de quem assiste, inclusive as suas e a fixada. Nada se perde: tudo continua no histórico do chat."* Feita a limpeza, a tela confirma *"Chat limpo."*
 
 🔘 **Histórico:** abre o histórico do chat, com tudo o que passou por ele, na ordem, inclusive o que já foi limpo.
 
@@ -51,7 +51,7 @@ Acesse o menu **Live Shopping** e clique em **Moderar o chat**, na linha da live
 
 Em cada mensagem do público, o botão **Moderar** abre as ações sobre ela e sobre quem a escreveu.
 
-🔘 **Silenciar por 30 segundos**, **2 minutos**, **10 minutos** ou **1 hora:** a pessoa não consegue escrever pelo tempo escolhido, e as mensagens dela ganham o rótulo **Silenciado**. **Tirar o silêncio** devolve a palavra antes do fim.
+🔘 **Silenciar por 30 segundos**, **2 minutos**, **10 minutos** ou **1 hora:** a pessoa não consegue escrever pelo tempo escolhido, e as mensagens dela ganham o rótulo **Silenciado**. Ao tentar, ela lê *"Você foi silenciado por alguns instantes. Tente de novo daqui a pouco."* O silêncio acaba sozinho no fim do tempo, e **Tirar o silêncio** devolve a palavra antes.
 
 🔘 **Apagar mensagem:** a mensagem some da página de quem assiste, da moderação e do estúdio. No histórico, ela continua, com a marca de apagada.
 

@@ -66,7 +66,7 @@ Para mudar um momento, clique em **Editar momento**, na linha dele. **Apagar mom
 
 ## Copiar de outro evento
 
-Para não montar do zero um roteiro parecido com o de outro evento, clique em **Copiar de outro evento** e escolha o **Evento de onde copiar**. Nas palavras da tela: *"Os momentos vêm sem o "feito", e o dia anda junto com a data do evento."* O momento marcado para o dia seguinte ao evento de origem chega no dia seguinte ao evento novo. Os momentos copiados se somam aos que o roteiro já tem, e a tela avisa quantos vieram, como *"2 momentos copiados."*
+Para não montar do zero um roteiro parecido com o de outro evento, clique em **Copiar de outro evento** e escolha o **Evento de onde copiar**. Nas palavras da tela: *"Os momentos vêm sem o "feito", e o dia anda junto com a data do evento."* O momento marcado para o dia seguinte ao evento de origem chega no dia seguinte ao evento novo. Os momentos copiados se somam aos que o roteiro já tem, e a tela avisa quantos vieram, como *"2 momentos copiados."* Copiar o mesmo evento outra vez repete os momentos.
 
 ## O link do roteiro para a equipe e os fornecedores
 
@@ -78,15 +78,15 @@ Para não montar do zero um roteiro parecido com o de outro evento, clique em **
 
 ### O que o fornecedor vê no link
 
-O link abre sem login, com o nome da empresa, o nome do evento e *Roteiro do evento* com a data. Cada momento mostra a situação, como **Próximo** ou **Feito**, o horário, o que acontece, o local, o responsável, o fornecedor e a observação. No pé, a hora da última atualização, como *"Atualizado às 18:39"*. A página é só de leitura: o fornecedor não marca nada.
+O link abre sem login, com o nome da empresa, o nome do evento e *Roteiro do evento* com a data. Cada momento mostra a situação, como **Próximo** ou **Feito**, o horário, o que acontece, o local, o responsável, o fornecedor e a observação. No pé, a hora da última atualização, como *"Atualizado às 18:39"*. A página se atualiza sozinha a cada minuto: o momento que a equipe marca como **Feito** muda ali sem o fornecedor recarregar. Ela é só de leitura, e o fornecedor não marca nada.
 
 ## A lista dos eventos com roteiro
 
 Acesse o menu **Roteiro do Evento**. Nas palavras da tela: *"Os eventos com roteiro que você acompanha. Abra o roteiro para ver e marcar os momentos, ou vá direto ao projeto."*
 
-🔘 **Próximos** e **Já aconteceram:** as duas abas da lista. O evento sem data fica em **Próximos**.
+🔘 **Próximos** e **Já aconteceram:** as duas abas da lista. Quem decide é o último dia com momento no roteiro, e o momento sem **Dia** conta no dia do evento: o evento fica em **Próximos** até esse dia acabar e, no seguinte, passa para **Já aconteceram**. O evento sem data fica em **Próximos**.
 
-Cada evento mostra o nome, o selo **Em breve**, **Acontecendo**, **Terminou** ou **Sem data**, a data (ou o período, quando há momentos em mais de um dia), quantos momentos foram feitos, como *"1 de 4 momentos feitos"*, quantos estão atrasados ou acontecendo agora e, em **Próximo**, o momento que vem a seguir.
+Cada evento mostra o nome, o selo **Em breve**, **Acontecendo**, **Terminou** ou **Sem data**, a data (ou o período, quando há momentos em mais de um dia), quantos momentos foram feitos, como *"1 de 4 momentos feitos"*, quantos estão atrasados ou acontecendo agora e, em **Próximo**, o momento que vem a seguir. O evento que já terminou não mostra **Próximo**, só a conta, como *"1 atrasado"*.
 
 🔘 **Ver o roteiro:** abre ali mesmo o bloco **Roteiro do evento** inteiro, com os mesmos botões do projeto. O botão vira **Esconder o roteiro**.
 
@@ -96,7 +96,7 @@ Sem nenhum roteiro, a lista avisa *"Nenhum evento com roteiro por aqui. Monte o 
 
 ## A página própria do roteiro
 
-**Página própria**, no topo do bloco, troca a página que o fornecedor abre pelo link. Nas palavras da tela: *"A página do roteiro. Troque o HTML, o CSS e o JS, ou só o CSS; vazio, fica a nossa página."* O editor tem **Ver prévia**, com dados de exemplo, **Recomeçar do modelo inicial**, **Recuperar o meu último código**, **Publicar** e **Voltar à nossa página**, que tira o código do ar depois de uma confirmação e o deixa guardado. Só o CSS mantém a nossa página e muda o visual por cima dela.
+**Página própria**, no topo do bloco, troca a página que o fornecedor abre pelo link. Nas palavras da tela: *"A página do roteiro. Troque o HTML, o CSS e o JS, ou só o CSS; vazio, fica a nossa página."* O editor tem **Ver prévia**, com dados de exemplo, **Recomeçar do modelo inicial**, **Recuperar o meu último código**, **Publicar** e **Voltar à nossa página**, que tira o código do ar depois de uma confirmação e o deixa guardado. Só o CSS mantém a nossa página e muda o visual por cima dela. Só o JS, não: a página passa a mostrar apenas o que o código desenhar.
 
 ⚠️ **A página própria do roteiro vale para a empresa inteira.** Publicada a partir de um projeto, ela vale para o link de todos os eventos.
 
@@ -111,6 +111,8 @@ No menu **Roteiro do Evento**, o administrador e o supervisor veem os eventos de
 > #### Dúvidas Comuns
 >
 > **Um momento passa da meia-noite. Como cadastro?** Crie o momento no dia seguinte, preenchendo o **Dia**: o **Fim** antes do **Início** é recusado.
+>
+> **O horário mudou no meio da festa. Preciso mandar o link de novo?** Não. O link é o mesmo, e a página aberta se atualiza sozinha a cada minuto.
 >
 > **O fornecedor precisa de login para ver o roteiro?** Não. Clique em **Gerar o link do roteiro** e mande o link: ele abre sem login, só para leitura.
 >

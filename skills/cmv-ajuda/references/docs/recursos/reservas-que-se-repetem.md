@@ -38,7 +38,7 @@
 
 ➡️ Sem nenhum problema, a tela avisa, por exemplo, *"5 reservas criadas"*.
 
-Cada reserva da série mostra o selo da série, como *"Toda semana · 2 de 5"*, e tem o próprio valor e o próprio pagamento.
+Cada reserva da série mostra o selo da série, como *"Toda semana · 2 de 5"*, e tem o próprio valor e o próprio pagamento. No petshop, o pet e os cuidados da estadia vão para todas as reservas da série.
 
 ## Série com pacote
 

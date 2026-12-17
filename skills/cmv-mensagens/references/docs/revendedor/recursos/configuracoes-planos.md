@@ -48,9 +48,9 @@ Define os canais que deseja habilitar ou desabilitar no Plano:
 
 🔘 **Facebook INC** e **Instagram INC:** o Facebook Messenger e o Instagram ligados pelo **seu próprio aplicativo**, aprovado na Meta.
 
-🔘 **Instagram PORTAL** e **Facebook PORTAL:** os mesmos dois canais ligados pelo **aplicativo da plataforma**, sem precisar aprovar aplicativo nenhum na Meta.
+🔘 **Instagram PORTAL** e **Facebook PORTAL:** os mesmos dois canais ligados pelo **aplicativo da plataforma**, sem precisar aprovar aplicativo nenhum na Meta. O **Instagram INC** ou o **Instagram PORTAL** traz também o menu **Posts Instagram**.
 
-🔘 **Automação Instagram:** habilita automações no Instagram, a seção **Automação** passa a aparecer ao editar uma conexão de Instagram no menu **Conexões**.
+🔘 **Automação Instagram:** as automações do Instagram. Junto com o **Instagram INC** ou o **Instagram PORTAL**, traz o menu **Automações do Instagram**, com as respostas automáticas a comentário, Direct e story, para o administrador e o supervisor da empresa. Fora dessa combinação, a tela das Automações do Instagram avisa *"As Automações do Instagram não fazem parte do plano da sua empresa (é preciso a opção Automação Instagram). Fale com o suporte para liberar."* Ligada, a opção também traz a seção **Automação** ao editar uma conexão de Instagram no menu **Conexões**.
 
 🔘 **Tiktok INC:** o canal nativo de TikTok.
 

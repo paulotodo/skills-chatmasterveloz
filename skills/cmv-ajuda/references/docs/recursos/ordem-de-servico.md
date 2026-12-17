@@ -118,9 +118,15 @@ Na entrega, a ordem de serviço ganha o **Garantia até**: a data da entrega som
 
 🔘 **Anexar fotos ou arquivos:** guarda na ordem as fotos do equipamento e os documentos; a tela avisa *"Arquivos anexados."* Nas palavras da tela, *"A ordem aceita no máximo 50 arquivos."*
 
+🔘 **O cliente vê:** a caixa de cada arquivo. Marcada, o arquivo aparece nas **Fotos** da página que o cliente abre pelo link; desmarcada, só a equipe vê.
+
 🔘 **Nota:** o campo *"Escreva uma nota para a equipe"* e o botão **Adicionar nota** registram um recado no **Histórico**. A nota vale também na ordem entregue ou cancelada.
 
 O **Histórico** da ordem de serviço mostra, da linha mais nova para a mais antiga, a abertura, as mudanças de etapa (como *"Recebido → Em análise"*), os itens acrescentados e removidos, os pagamentos, os arquivos, as notas e os avisos ao cliente. Cada linha traz a data e quem fez: a pessoa da equipe, **Sistema** ou **Cliente**, quando a mudança veio da página do cliente.
+
+## A ordem que veio de uma reserva
+
+Para a empresa que usa também as **Reservas**, com a oferta ligada a um serviço do catálogo, a ordem aberta pela reserva mostra de onde veio, como *"Veio da reserva 3SX52DWR (17/12/2026 15:00)"*. O que for pago na reserva, antes ou depois de abrir a ordem, entra como pagamento da ordem, como *"Pix · R$ 70,00 · Pago na reserva 3SX52DWR"*, e o estorno feito na reserva estorna também na ordem.
 
 > **[DUVIDAS]**
 >

@@ -44,7 +44,9 @@ Bearer {seutokenaqui}
 
 ◽ `desconto` e `taxa`: cada um tem o `tipo` (`valor`, em reais, ou `percentual`, em %) e o `valor`. Sem desconto, ou sem taxa, vem `null`.
 
-◽ `canais`: onde a regra vale. `balcao` são as mesas, as comandas e o balcão; `delivery` é o pedido da loja online e o de entrega. No pedido criado pela API, a retirada segue a regra de `balcao`, e a entrega, a de `delivery`. Na forma sem regra, vêm os dois.
+◽ `canais`: onde a regra vale. `balcao` são as mesas, as comandas e o balcão; `delivery` é o pedido da loja online e o de entrega. Na forma sem regra, vêm os dois.
+
+◽ No pedido criado pela API ou na conversa, a retirada segue a regra de `balcao`, e a entrega, a de `delivery`. Quando a forma não tem regra no canal do pedido, o `ajusteDaForma` do pedido vem com o `valor` `0`.
 
 ◽ Exemplo: `"pix": { "nome": "Pix", "temRegra": true, "desconto": { "tipo": "percentual", "valor": 5 }, "taxa": null, "canais": ["delivery"] }` é 5% de desconto no Pix, sem taxa, só no delivery.
 

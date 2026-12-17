@@ -12,7 +12,7 @@
 >
 > #### Resumo Prático
 >
-> ➡️ Na caixa de mensagem da conversa, digite **/** e a primeira letra do atalho.
+> ➡️ Na caixa de mensagem da conversa, digite **/** e uma letra do atalho.
 >
 > ➡️ Clique na resposta na lista: o texto entra na caixa.
 >
@@ -20,7 +20,7 @@
 
 ## Chame a resposta pela barra
 
-Digite **/** seguida de uma letra: a lista abre com o atalho de cada resposta, a categoria entre parênteses e o começo do texto. Continue digitando para filtrar e clique na resposta certa. A barra sozinha, sem nenhuma letra depois, não abre a lista.
+Digite **/** seguida de uma letra: a lista abre com o atalho de cada resposta, a categoria entre parênteses e o começo do texto. Continue digitando para filtrar: os atalhos que começam com o que você digitou vêm primeiro na lista. Clique na resposta certa. A barra sozinha, sem nenhuma letra depois, não abre a lista.
 
 ⚠️ **Escolha sempre na lista.** Se você escrever o atalho inteiro e teclar Enter sem clicar na resposta, o cliente recebe o próprio atalho como texto — por exemplo, */endereco* — e não a mensagem.
 
@@ -33,6 +33,8 @@ Se você lembra um pedaço do texto e a resposta não aparece, a busca da barra 
 Acesse o menu **Respostas Rápidas** e clique na estrela da resposta que você mais usa.
 
 Na conversa, clique em **+**, na caixa de mensagem, e em **⭐ Respostas favoritas**: as respostas marcadas com a estrela ficam ali, sem precisar lembrar o atalho. Enquanto nenhuma está marcada, o botão avisa como marcar.
+
+Para ter sempre à vista as respostas que você mais envia, acesse o menu **Minha conta  ›  Perfil** e, na aba **Permissões**, ligue **Mostrar a barra das respostas rápidas mais usadas** e clique em **SALVAR**. Os atalhos ficam numa barra acima da caixa de mensagem, completados com as suas favoritas, e um clique põe o texto na caixa, sem enviar.
 
 ## Crie as suas respostas
 
@@ -54,7 +56,7 @@ A resposta que você cria leva o selo **Individual**: é sua, e só você a edit
 
 ✅ Você criou uma resposta sua com o nome do cliente, e ela chegou com o nome no lugar.
 
-✅ A resposta que você mais usa está nas **⭐ Respostas favoritas**.
+✅ A resposta que você mais usa está nas **⭐ Respostas favoritas** ou na barra acima da caixa de mensagem.
 
 ## Próximo Passo
 

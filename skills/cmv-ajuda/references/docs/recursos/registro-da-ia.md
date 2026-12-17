@@ -88,17 +88,21 @@ Clique na linha da resposta no **Registro da IA**. A janela mostra quando foi, o
 
 🔘 **4. Respondeu:** o texto que a IA respondeu. Na resposta **Descartada**, o passo traz antes do texto o aviso *"Esta resposta não foi enviada: o cliente mandou outra mensagem antes de ela sair, e a IA respondeu tudo junto."*
 
-No rodapé da janela ficam o modelo de IA, o provedor, os tokens lidos e escritos e o tempo da resposta.
+Logo abaixo do texto da resposta ficam o modelo de IA, o provedor, os tokens lidos e escritos e o tempo da resposta.
+
+Quando há algo a saber sobre a resposta, a janela mostra, depois do passo **4. Respondeu**, a caixa **Aviso da plataforma**, num campo próprio. É ali que aparece, por exemplo, a resposta cortada pelo limite do campo **Tokens** do prompt: *"A resposta bateu no limite de tokens do prompt (campo Tokens) e foi cortada: o pedaço que ficou pela metade não foi enviado. Aumente o campo Tokens para respostas longas, como a lista do catálogo."* Ou o arquivo que o Mistral OCR não leu: *"O Mistral OCR não leu o arquivo "…" (não há chave da Mistral configurada); a leitura foi a de sempre."* No Chat Externo e no WebChat, esse aviso cita o arquivo pelo nome com que o cliente o enviou.
+
+Nas respostas do tipo **Agente do fluxo**, no mesmo lugar, a caixa **Decisão da etapa** mostra o que a etapa decidiu: *"Continuou a conversa"*, enquanto a conversa segue, ou *"Concluiu a etapa"*, na resposta que decidiu a saída, às vezes com o motivo, como *"Concluiu a etapa: Cliente pediu para falar com uma pessoa."*
 
 ## Explicar o motivo da resposta
 
 Na janela de detalhe do **Registro da IA**, em **Por que a IA respondeu isso?**, o botão **EXPLICAR O MOTIVO** pede à IA configurada no menu **Integrações** que leia o registro e explique a resposta: o pedido que ela atendeu, a instrução que seguiu e as consultas que usou.
 
-A explicação fica guardada no registro, com a data e a hora em que foi feita, e o botão passa a ser **EXPLICAR DE NOVO**. Nas respostas do tipo **Agente do fluxo**, a resposta que decidiu a saída da etapa já vem com o motivo.
+A explicação fica guardada no registro, com a data e a hora em que foi feita, e o botão passa a ser **EXPLICAR DE NOVO**. A caixa **Aviso da plataforma** continua na janela depois da explicação. Nas respostas do tipo **Agente do fluxo**, o **EXPLICAR O MOTIVO** explica a resposta em texto claro, como nos outros tipos, e a caixa **Decisão da etapa** continua na janela.
 
 ## Exportar e abrir o atendimento
 
-**EXPORTAR CSV** baixa uma planilha com **todos** os registros do filtro, não só os da página, separada por ponto e vírgula. As colunas são Quando, Tipo, Situação, Atendimento, Contato, Setor, Conexão, Prompt, Atendente, Modelo, Tokens lidos, Tokens escritos, Duração (ms), Última mensagem do cliente, Consultas, Resposta, Erro e Motivo. A coluna **Motivo** traz a explicação quando ela já foi pedida e, no **Agente do fluxo**, a decisão da etapa.
+**EXPORTAR CSV** baixa uma planilha com **todos** os registros do filtro, não só os da página, separada por ponto e vírgula. As colunas são Quando, Tipo, Situação, Atendimento, Contato, Setor, Conexão, Prompt, Atendente, Modelo, Tokens lidos, Tokens escritos, Duração (ms), Última mensagem do cliente, Consultas, Resposta, Erro, Motivo e Aviso. A coluna **Motivo** traz a explicação quando ela já foi pedida; a coluna **Aviso**, o **Aviso da plataforma** e, no **Agente do fluxo**, a decisão da etapa.
 
 **ABRIR O ATENDIMENTO**, na janela de detalhe do **Registro da IA**, abre a conversa daquela resposta.
 
@@ -115,6 +119,8 @@ A explicação fica guardada no registro, com a data e a hora em que foi feita, 
 > **Onde vejo as sugestões que um atendente pediu à IA?** No **Registro da IA**, com o filtro **Tipo** em *Sugestão ao atendente* ou *Melhoria de texto*. A coluna **Prompt / atendente** mostra o nome de quem pediu.
 >
 > **A explicação do botão EXPLICAR O MOTIVO é gerada de novo a cada vez?** Não. A explicação fica guardada no registro, com a data e a hora, e aparece de novo quando você abre a mesma resposta. Para outra explicação, clique em **EXPLICAR DE NOVO**.
+>
+> **O que é o Aviso da plataforma no Registro da IA?** É a caixa que a janela da resposta mostra depois do passo **4. Respondeu** quando há algo a saber sobre ela, como a resposta cortada pelo limite do campo **Tokens** do prompt ou o arquivo que o Mistral OCR não leu. A caixa **Aviso da plataforma** continua na janela depois de **EXPLICAR O MOTIVO**.
 >
 > **O EXPORTAR CSV do Registro da IA leva só a página que estou vendo?** Não. A planilha leva todos os registros do filtro, de todas as páginas.
 >

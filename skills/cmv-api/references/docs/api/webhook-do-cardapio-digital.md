@@ -129,7 +129,7 @@ O mesmo cupom, quando é removido, chega só com o `id` e o `codigo`:
 
 ◽ **Mesas juntadas** (`comandas-unidas`): os pedidos e os pagamentos da outra conta vêm para esta. A comanda como ficou chega em `comanda`, e a que fechou, em `unida`, com `id` e `mesa`; a comanda que fechou passa a trazer `unidaNaId`.
 
-◽ O item tirado, a conta transferida, a rodada movida e as mesas juntadas trazem também o `usuarioId` de quem fez.
+◽ A conta transferida, a rodada movida e as mesas juntadas trazem também o `usuarioId` de quem fez. No item tirado, quem fez vem em `item.canceladoPorId`.
 
 ◽ **Reserva** (`reserva-criada`, `reserva-alterada`, `reserva-confirmada`, `reserva-compareceu`, `reserva-nao-compareceu` e `reserva-cancelada`): `reserva`, com `id`, `mesa`, `inicio`, `fim`, `duracao`, `pessoas`, `cliente`, `observacao`, `situacao` (`pendente`, `confirmada`, `compareceu`, `nao-compareceu` ou `cancelada`), `origem` (`painel`, `api` ou `cardapio`, a reserva feita pelo cliente na loja), `motivo` e `comandaId`. O `reserva-alterada` traz o que mudou em `mudou`, e os avisos de situação trazem a situação de antes em `de`. O `reserva-compareceu` da reserva com mesa abre a conta da mesa e traz o `comandaId`; o `reserva-cancelada` traz o `motivo`.
 

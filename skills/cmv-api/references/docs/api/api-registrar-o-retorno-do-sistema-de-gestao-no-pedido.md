@@ -48,7 +48,7 @@ Bearer {seutokenaqui}
 
 ◽ Outra situação, ou sem a `situacao`, é recusada, e nada muda.
 
-◽ A equipe vê o retorno na janela do pedido, no bloco **Sistema de gestão**, e na lista de pedidos, num selo ao lado do número: **Enviado**, **Faturado** ou **Erro**.
+◽ A equipe vê o retorno na janela do pedido, no bloco **Sistema de gestão**, e na lista de pedidos, num selo ao lado do número: **Enviado**, **Faturado** ou **Erro**. Os dois mudam na hora, também com a janela ou a lista já abertas, sem atualizar a tela.
 
 ➡️ **“numero”:** o número da pré-venda no seu sistema de gestão, com até 64 caracteres. Com mais, a chamada é recusada, e nada é gravado.
 

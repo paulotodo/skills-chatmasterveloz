@@ -45,6 +45,8 @@ Bearer {seutokenaqui}
 
 ◽ Também mudam: `recursoId`, `ofertaId`, `pessoas` e o cliente (`clienteNome`, `clienteTelefone`, `clienteEmail`, `contactId`).
 
+◽ No petshop, `itemDoClienteId` troca o pet da reserva (o `id` do pet na ficha do tutor), e `cuidados` troca a `alimentacao` e os `medicamentos` da estadia, até 2000 letras cada.
+
 ➡️ **“observacao”:** a observação, que a equipe vê no detalhe da reserva.
 
 ◽ `"pacoteClienteId": null` tira o pacote da reserva e devolve o crédito ao cliente.

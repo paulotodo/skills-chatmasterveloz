@@ -1,6 +1,6 @@
-<!-- gerado por _gerar.py · fonte: bundle WS-30.406.0 -->
+<!-- gerado por _gerar.py · fonte: bundle WS-30.551.0 -->
 
-# Rotas (URLs) do frontend (173)
+# Rotas (URLs) do frontend (177)
 
 Lidas do roteador do bundle, na ordem em que são declaradas. Servem para o JS decidir pela `location.pathname`. O catálogo **não** publica qual `#custom-css-<página>` pertence a qual rota: confirme inspecionando a tela. `:param` é parâmetro; `?` no fim é opcional.
 
@@ -127,14 +127,17 @@ Lidas do roteador do bundle, na ordem em que são declaradas. Servem para o JS d
 | `/pixel-logs` | sim |
 | `/ratings` | sim |
 | `/ratings/report` | sim |
+| `/afastamentos` | sim |
 | `/integrations` | sim |
 | `/products` | sim |
 | `/servicos` | sim |
 | `/lives` | sim |
 | `/veiculos` | sim |
+| `/importador` | sim |
 | `/blacklist` | sim |
 | `/lives/:id/estudio` | sim |
 | `/lives/:id/moderar` | sim |
+| `/lives/:id/fila` | sim |
 | `/servicos/ordens/:ordemId` | sim |
 | `/groups` | sim |
 | `/amqp-messages` | sim |
@@ -167,6 +170,7 @@ Lidas do roteador do bundle, na ordem em que são declaradas. Servem para o JS d
 | `/consultorio-recepcao` | sim |
 | `/comandas` | sim |
 | `/gpt-analyzer` | sim |
+| `/gpt-actions` | sim |
 | `/answer-from-ia` | sim |
 | `/registro-da-ia` | sim |
 | `/translation-manager` | sim |

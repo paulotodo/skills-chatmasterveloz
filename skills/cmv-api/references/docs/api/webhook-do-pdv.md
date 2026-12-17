@@ -8,7 +8,7 @@
 
 🧩 Quer que o seu sistema saiba na hora que um pedido foi confirmado, pago, despachado ou entregue — ou que um produto chegou ao estoque mínimo? O **Webhook do PDV** avisa o seu sistema a cada evento de pedido, pagamento, forma de pagamento, caixa, estoque, entrega, taxa de entrega, categoria e setor de produção do PDV.
 
-O **Webhook do PDV** cobre só o PDV. As conversas com os clientes são avisadas pelos webhooks da Conexão e do Setor.
+As conversas com os clientes não passam pelo **Webhook do PDV**: elas são avisadas pelos webhooks da Conexão e do Setor.
 
 > **[RESUMO]**
 >
@@ -24,9 +24,11 @@ O **Webhook do PDV** cobre só o PDV. As conversas com os clientes são avisadas
 
 O endereço precisa começar com http:// ou https://, sem espaços, e não pode apontar para a rede interna. Ele recebe **POST** com corpo em JSON.
 
+O endereço é um só para todas as vendas da empresa. Quem vende também por uma vitrine online recebe nele os avisos dela, como os que começam com `cardapio-`, `loja-`, `mesa-` e `comanda-`.
+
 ## O campo que separa um aviso do outro
 
-Tudo chega no mesmo endereço, e é o **`acao`** que diz o que aconteceu no PDV:                                                                                              
+Tudo chega no mesmo endereço, e é o **`acao`** que diz o que aconteceu no PDV:                                                                                                                                  
 
 | `acao` | O que aconteceu |
 |---|---|
@@ -39,18 +41,29 @@ Tudo chega no mesmo endereço, e é o **`acao`** que diz o que aconteceu no PDV:
 | `rastreio-enviado` · `entregador-posicao` | o link do rastreio foi enviado ao cliente; o entregador mandou a localização |
 | `pedido-entregue` · `pedido-nao-entregue` · `pedido-cancelado` | o pedido foi entregue, voltou da entrega ou foi cancelado |
 | `pedido-retorno-do-erp` | o seu sistema de gestão gravou no pedido o retorno dele: enviado, faturado ou erro |
-| `pagamento-registrado` · `pagamento-confirmado` · `pagamento-estornado` | um pagamento entrou, foi confirmado pelo Asaas ou foi estornado |
+| `pagamento-registrado` · `pagamento-confirmado` · `pagamento-estornado` | um pagamento entrou, foi confirmado pelo meio de pagamento ou foi estornado |
 | `pagamento-estorno-pendente` · `pagamento-estorno-cancelado` | o estorno pelo Asaas ficou aguardando autorização, ou a espera foi cancelada |
-| `link-de-pagamento-gerado` | o pedido gerou o link de pagamento do Asaas |
+| `pagamento-recusado` | o cartão do cliente foi recusado no pagamento dentro da loja online |
+| `link-de-pagamento-gerado` | o pedido gerou o link de pagamento |
 | `repasse-da-plataforma` | a parte da plataforma numa cobrança do Asaas mudou de situação |
 | `formas-de-pagamento-alteradas` | o desconto ou a taxa das formas de pagamento foi salvo |
+| `comissao-do-entregador-alterada` | a regra da comissão do entregador foi salva |
 | `caixa-aberto` · `caixa-movimentado` · `caixa-fechado` | um caixa abriu, recebeu um movimento ou fechou |
 | `estoque-movimentado` · `estoque-baixo` | o estoque de um produto mudou, ou chegou ao mínimo |
 | `estoque-cadastrado` · `estoque-alterado` · `estoque-removido` · `estoque-transferido` | uma loja de **Estoques por loja** foi cadastrada, mudou ou foi apagada, ou uma transferência entre lojas foi registrada |
 | `taxa-de-entrega-criada` · `taxa-de-entrega-alterada` · `taxa-de-entrega-removida` | a tabela de taxas por bairro mudou |
 | `faixa-de-cep-criada` · `faixa-de-cep-alterada` · `faixa-de-cep-removida` | a tabela de frete por faixa de CEP mudou |
+| `correios-alterado` | a configuração do frete pelos Correios foi salva |
+| `ifood-alterado` | a configuração da **Entrega pelo iFood** foi salva |
+| `ifood-entregador-chamado` · `ifood-entrega-atualizada` | o entregador do iFood foi chamado para um pedido, ou a entrega dele avançou |
+| `ifood-marketplace-alterado` · `ifood-marketplace-evento` | a opção de receber os pedidos feitos no aplicativo do iFood mudou, ou chegou um evento de um desses pedidos |
+| `ifood-loja-pausada` · `ifood-loja-retomada` | a loja foi pausada no aplicativo do iFood, ou a pausa foi encerrada antes da hora |
+| `ifood-horarios-alterados` | os horários da loja no iFood foram salvos |
 | `categoria-criada` · `categoria-alterada` · `categoria-removida` | uma categoria de produto foi criada, mudou ou foi apagada |
 | `setor-criado` · `setor-alterado` · `setor-removido` | um setor de produção, como a cozinha ou o bar, foi criado, mudou ou foi apagado |
+| `precos-arredondados` | os preços foram arredondados na troca da moeda da empresa |
+
+Os avisos que começam com `ifood-` chegam só na empresa que usa o iFood.
 
 Todo aviso do **Webhook do PDV** traz também:
 
@@ -167,7 +180,17 @@ O aviso de um pedido que saiu para entrega:
 
 ◽ **Caixa:** `caixa`, com o fundo de troco e o esperado de cada forma; no fechamento, também o contado e a diferença.
 
-◽ **Estoque** (`estoque-movimentado` e `estoque-baixo`): `movimento` (tipo, quantidade, saldo anterior e posterior, motivo e o pedido) e `produto` (estoque, estoque mínimo e `estoqueBaixo`).
+◽ **Formas de pagamento** (`formas-de-pagamento-alteradas`): `formas`, só com as formas que têm regra, cada uma com `desconto`, `taxa` e `canais`, e a hora em `alteradoEm`.
+
+◽ **Comissão do entregador** (`comissao-do-entregador-alterada`): `comissao`, com a regra `geral` e as próprias de cada um em `porEntregador`, e a hora em `alteradoEm`.
+
+◽ **Retorno do sistema de gestão** (`pedido-retorno-do-erp`): o pedido inteiro em `pedido`, com o retorno em `erp`: `situacao`, `numero`, `mensagem` e `atualizadoEm`.
+
+◽ **Estoque** (`estoque-movimentado` e `estoque-baixo`): `movimento` (tipo, quantidade, saldo anterior e posterior, motivo, o pedido e, em `usuario`, quem lançou) e `produto` (estoque, estoque mínimo e `estoqueBaixo`). O `usuario` vem `null` quando a mudança chega pela API sem dizer o usuário. Na empresa que usa os **Estoques por loja**, vem também `estoque`, com a loja e o saldo dela.
+
+◽ **Lojas de estoque** (`estoque-cadastrado`, `estoque-alterado` e `estoque-removido`): `estoque`, com `id`, `nome`, `padrao` e `ativo`.
+
+◽ **Transferência entre lojas** (`estoque-transferido`): `transferencia`, com `de`, `para`, `quantidade` e `motivo`, os dois movimentos em `saida` e `entrada`, e o `produto`.
 
 ◽ **Não entregue** (`pedido-nao-entregue`): o pedido, que volta à situação `pronto`, mais `entregador` e `motivo`.
 
@@ -176,6 +199,14 @@ O aviso de um pedido que saiu para entrega:
 ◽ **Taxa de entrega:** `taxa`, com o bairro e o valor.
 
 ◽ **Faixa de CEP** (`faixa-de-cep-criada`, `faixa-de-cep-alterada` e `faixa-de-cep-removida`): `faixa`, com `id`, `nome`, `cepInicial`, `cepFinal`, `taxa` (o frete em reais, como `7.5`), `prazo` e `updatedAt`. A faixa removida também chega completa.
+
+◽ **Correios** (`correios-alterado`): `correios`, com `ativo`, `usuario`, `cartao`, `cepOrigem`, `servicos`, `diasExtras` e `medidas`. O código de acesso não vai no aviso: `codigoConfigurado` diz se ele está preenchido.
+
+◽ **Entrega pelo iFood** (`ifood-alterado`): `ifood`, com `ativo`, o vínculo da loja (`vinculado`, `merchantId` e `vinculadoEm`), o endereço de saída em `origem`, e as escolhas da tela em `despacho`, `planoB` e `preparoMin`.
+
+◽ **Categoria** (`categoria-criada`, `categoria-alterada` e `categoria-removida`): `categoria`, com `id`, `nome`, `paiId`, `caminho`, `cor`, `imagem`, `setorId`, `ativa`, `observacao`, `disponivel` e `ordem`. A removida traz também quantos produtos ficaram sem categoria, em `produtosSemCategoria`.
+
+◽ **Setor de produção** (`setor-criado`, `setor-alterado` e `setor-removido`): `setor`, com `id`, `nome`, `cor`, `ativo` e `ordem`. O removido traz também quantas categorias ficaram sem setor, em `categoriasSemSetor`.
 
 ◽ **Pedido impresso** (`pedido-impresso`): `pedido` e `impressao`, com a `via` pedida, quantas vias da `cozinha` e do `cliente`, a `largura` da bobina e o `usuarioId` de quem imprimiu. A opção **Pedido** do botão **Imprimir** chega como `via` `cliente`, com uma via do `cliente` e nenhuma da `cozinha`; **Cozinha** chega como `cozinha` e **Ambos** como `ambas`. O **Imprimir sozinho** do **Painel de pedidos** chega como `via` `padrao`, com as vias da **Impressão térmica** das Opções do PDV.
 
@@ -191,7 +222,7 @@ Todo aviso do **Webhook do PDV** traz o cabeçalho `X-Pdv-Evento`, com o evento,
 >
 > #### Dúvidas Comuns
 >
-> **O Webhook do PDV avisa as mensagens dos clientes?** Não. O **Webhook do PDV** cobre só os eventos do PDV. As mensagens dos clientes são avisadas pelos webhooks da Conexão e do Setor.
+> **O Webhook do PDV avisa as mensagens dos clientes?** Não. O **Webhook do PDV** avisa só os eventos das vendas. As mensagens dos clientes são avisadas pelos webhooks da Conexão e do Setor.
 >
 > **Como sei que um pedido foi pago pelo link do Asaas?** Pelo aviso `pagamento-confirmado`, que chega quando o pagamento do link é baixado no pedido.
 >

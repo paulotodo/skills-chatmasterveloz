@@ -8,7 +8,9 @@
 
 🧩 A aba **Peças e serviços** é o catálogo da assistência: as peças, com o estoque de cada uma, e os serviços, com a duração. Nas palavras da tela, *"O preço daqui é o sugerido: na ordem dá para ajustar."*
 
-No **Tipo de negócio** da gráfica, escolhido na aba **Configuração**, a aba se chama **Materiais e serviços**, e o botão **Nova peça** vira **Novo material**.
+No **Tipo de negócio** da gráfica, escolhido na aba **Configuração**, a aba se chama **Materiais e serviços**, e o botão **Nova peça** vira **Novo material**. No petshop, a aba se chama **Produtos e serviços**, e o botão **Nova peça** vira **Novo produto**.
+
+Os exemplos dos campos acompanham o tipo, como *"Ex.: Shampoo hipoalergênico"* e *"Ex.: Banho e tosa"* no petshop, e *"Ex.: Célula de carga 30 kg"* e *"Ex.: Calibração"* nas balanças.
 
 > **[RESUMO]**
 >
@@ -57,6 +59,18 @@ No **Tipo de negócio** da gráfica, escolhido na aba **Configuração**, a aba 
 ## Só no serviço: a duração
 
 🔘 **Duração:** quanto tempo o serviço leva. Nas palavras da tela, *"Usada no agendamento."*: é o tempo que o horário ocupa na agenda dos técnicos.
+
+## Só no serviço: o preço por variação
+
+🔘 **O preço muda conforme a variação:** ligada, o serviço ganha uma tabela com uma linha por variação, cada uma com o **Nome**, o **Preço** e a **Duração**, e o botão **Adicionar linha**. Nas palavras da tela, *"Uma linha por variação, com o preço e a duração. A linha com o preço em branco não é atendida neste serviço."* No petshop, a opção se chama **O preço muda conforme o porte**, e a tabela já vem com **Mini**, **Pequeno**, **Médio**, **Grande** e **Gigante**.
+
+🔘 **O segundo critério:** nas palavras da tela, *"Um segundo critério que soma valor e minutos (ex.: o acabamento)."* No petshop, é a **Pelagem (opcional)**.
+
+🔘 **Adicionais:** os extras que o cliente pode somar ao serviço, cada um com o preço e os minutos.
+
+Na página em que o cliente marca, o serviço com variações aparece com o menor preço, como *Banho · a partir de R$ 40,00*.
+
+🔘 **Retorno em (dias):** só no petshop. Nas palavras da tela, *"O aviso do próximo banho sai depois desses dias. Vazio: sem aviso."*
 
 > **[DUVIDAS]**
 >

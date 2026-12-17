@@ -71,6 +71,39 @@ No **Tipo de negócio** da gráfica, escolhido na aba **Configuração**, os avi
 
 No **Histórico** do pedido, o aviso aparece com o nome da etapa da gráfica, como *"Aviso enviado: Criação da arte"*.
 
+## No tipo Petshop
+
+No **Tipo de negócio** *Petshop, banho e tosa*, a ajuda da aba diz *"As mensagens que saem sozinhas pelo WhatsApp a cada etapa do atendimento. Todas começam desligadas: ligue as que o seu petshop quer mandar."*, e os avisos ganham os nomes do petshop:                                                  
+
+| Na assistência | No petshop |
+|---|---|
+| Equipamento recebido | **Pet recebido** |
+| Em análise | **Em avaliação** |
+| Orçamento enviado | **Orçamento enviado** |
+| Orçamento aprovado | **Orçamento aprovado** |
+| Orçamento recusado | **Orçamento recusado** |
+| Aguardando peça | **Aguardando produto** |
+| Serviço iniciado | **Banho e tosa iniciado** |
+| Pronto para retirada | **Pet pronto** |
+| Equipamento entregue | **Entregue ao tutor** |
+| Ordem cancelada | **Atendimento cancelado** |
+
+No petshop, a lista de variáveis traz também `{{pet}}`, o pet do atendimento, o mesmo que `{{equipamento}}`. Nas palavras da tela, *"Cada variável vira o dado do atendimento: os é o número do atendimento; pet (ou equipamento), o pet."*
+
+No aviso **Pet pronto** e no de entrega, a opção **Mandar junto as fotos que o cliente vê** junta ao aviso as fotos que a equipe marcou com **O cliente vê** no atendimento.
+
+## Trazer o tutor de volta
+
+Só no petshop, a aba **Avisos** tem a seção **Trazer o tutor de volta**. Nas palavras da tela, *"Avisos que saem sozinhos depois da entrega, uma vez só por pet e por período, no horário de atendimento da agenda. Não vão a quem pediu para não receber (na ficha do pet). Todos começam desligados."*
+
+🔘 **Hora do próximo banho:** *"Passado o intervalo do serviço (ou da ficha do pet) desde a última entrega, sem horário marcado."* O texto padrão: *"Olá, {{cliente}}! Já faz {{dias}} dias do último banho do {{pet}}. Vamos marcar? {{link}}"*
+
+🔘 **Vacina e antipulgas vencendo:** *"Alguns dias antes do vencimento que está na ficha do pet."*, com quantos dias antes. O texto padrão: *"Olá, {{cliente}}! A {{vacina}} do {{pet}} vence em {{data}}. Que tal já deixar agendado? {{link}}"*
+
+🔘 **Aniversário do pet:** *"No dia do aniversário (pela data de nascimento da ficha)."* O texto padrão: *"Olá, {{cliente}}! Hoje é aniversário do {{pet}}! Toda a equipe da {{empresa}} deseja muitas felicidades."*
+
+As variáveis da seção são `{{cliente}}`, `{{pet}}`, `{{dias}}`, `{{link}}`, `{{servico}}`, `{{vacina}}`, `{{data}}`, `{{idade}}` e `{{empresa}}`. O intervalo do **Hora do próximo banho** vem do **Retorno em (dias)** do serviço, na aba **Produtos e serviços**, ou do **Próximo banho em (dias)** da ficha do pet.
+
 ## As variáveis
 
 O texto de cada aviso aceita variáveis, trocadas pelos dados da ordem de serviço na hora do envio:

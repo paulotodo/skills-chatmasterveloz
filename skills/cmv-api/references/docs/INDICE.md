@@ -1,7 +1,7 @@
-# Artigos incluídos nesta skill (547)
+# Artigos incluídos nesta skill (553)
 
-- [Endpoints da API (372)](INDICE-api-endpoints.md)
-- [Índice — APIs (428 artigos)](INDICE-api.md)
+- [Endpoints da API (377)](INDICE-api-endpoints.md)
+- [Índice — APIs (434 artigos)](INDICE-api.md)
 - [API Adicionar Tags ao Ticket](api/api-adicionar-tags-ao-ticket.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-adicionar-tags-ao-ticket>
 - [Agendamentos](api/api-agendamentos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-agendamentos>
 - [API Anexar Arquivo na Tarefa](api/api-anexar-arquivo-na-tarefa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-anexar-arquivo-na-tarefa>
@@ -33,6 +33,7 @@
 - [API Atualizar ou Criar Produto pelo SKU](api/api-atualizar-ou-criar-produto-pelo-sku.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-ou-criar-produto-pelo-sku>
 - [API Atualizar Parcela do Projeto](api/api-atualizar-parcela-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-parcela-do-projeto>
 - [API Atualizar Pedido](api/api-atualizar-pedido.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-pedido>
+- [API Atualizar Pet](api/api-atualizar-pet.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-pet>
 - [API Atualizar Produto](api/api-atualizar-produto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-produto>
 - [API Atualizar Projeto](api/api-atualizar-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-projeto>
 - [API Atualizar Publicação do Instagram](api/api-atualizar-publicacao-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-atualizar-publicacao-do-instagram>
@@ -101,6 +102,7 @@
 - [API Criar Paciente](api/api-criar-paciente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-paciente>
 - [API Criar Parcelas do Projeto](api/api-criar-parcelas-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-parcelas-do-projeto>
 - [API Criar Pedido](api/api-criar-pedido.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-pedido>
+- [API Criar Pet](api/api-criar-pet.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-pet>
 - [API Criar Produto](api/api-criar-produto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-produto>
 - [API Criar Projeto](api/api-criar-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-projeto>
 - [API Criar Publicação no Instagram](api/api-criar-publicacao-no-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-publicacao-no-instagram>
@@ -260,6 +262,7 @@
 - [API Listar Ofertas das Reservas](api/api-listar-ofertas-das-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-ofertas-das-reservas>
 - [API Listar Oportunidades](api/api-listar-oportunidades.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-oportunidades>
 - [API Listar Origens de Venda](api/api-listar-origens-de-venda.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-origens-de-venda>
+- [API Listar os Pets do Contato](api/api-listar-os-pets-do-contato.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-os-pets-do-contato>
 - [API Listar Pacotes das Reservas](api/api-listar-pacotes-das-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-pacotes-das-reservas>
 - [API Listar Parcelas do Projeto](api/api-listar-parcelas-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-parcelas-do-projeto>
 - [API Listar Pedidos](api/api-listar-pedidos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-listar-pedidos>
@@ -322,6 +325,7 @@
 - [API Obter a Transcrição de uma Gravação](api/api-obter-a-transcricao-de-uma-gravacao.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-a-transcricao-de-uma-gravacao>
 - [API Obter Bloqueio pelo ID](api/api-obter-bloqueio-pelo-id.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-bloqueio-pelo-id>
 - [API Obter o Bloqueio de um Número](api/api-obter-o-bloqueio-de-um-numero.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-o-bloqueio-de-um-numero>
+- [API Obter o Histórico do Pet](api/api-obter-o-historico-do-pet.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-o-historico-do-pet>
 - [API Obter o Recesso da Empresa](api/api-obter-o-recesso-da-empresa.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-o-recesso-da-empresa>
 - [API Obter o Relatório das Reservas](api/api-obter-o-relatorio-das-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-o-relatorio-das-reservas>
 - [API Obter o Relatório de um Rodízio](api/api-obter-o-relatorio-de-um-rodizio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-obter-o-relatorio-de-um-rodizio>
@@ -379,6 +383,7 @@
 - [API Reiniciar Conexões](api/api-reiniciar-conexoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-reiniciar-conexoes>
 - [API Relatório de Anúncios](api/api-relatorio-de-anuncios.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-relatorio-de-anuncios>
 - [API Remarcar Consulta](api/api-remarcar-consulta.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-remarcar-consulta>
+- [API Remover Pet](api/api-remover-pet.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-remover-pet>
 - [API Remover Tags do Ticket](api/api-remover-tags-do-ticket.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-remover-tags-do-ticket>
 - [API Reordenar Colunas do Quadro](api/api-reordenar-colunas-do-quadro.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-reordenar-colunas-do-quadro>
 - [API Reordenar Regras da Equipe do Quadro](api/api-reordenar-regras-da-equipe-do-quadro.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-reordenar-regras-da-equipe-do-quadro>
@@ -386,6 +391,7 @@
 - [Reservas](api/api-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-reservas>
 - [Respostas Rápidas](api/api-respostas-rapidas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-respostas-rapidas>
 - [Rodízios](api/api-rodizios.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-rodizios>
+- [Serviços](api/api-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-servicos>
 - [Setores](api/api-setores.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-setores>
 - [API Status das Conexões](api/api-status-das-conexoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-status-das-conexoes>
 - [Tags](api/api-tags.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-tags>

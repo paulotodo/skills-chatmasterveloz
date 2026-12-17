@@ -1,4 +1,4 @@
-# Índice — Recursos (618 artigos)
+# Índice — Recursos (622 artigos)
 
 Na ordem e na hierarquia do menu do site.
 
@@ -517,6 +517,8 @@ Na ordem e na hierarquia do menu do site.
   - [Serviços na Gráfica](recursos/doctermoservicos-na-grafica.md)
   - [Serviços nas Balanças](recursos/servicos-nas-balancas.md)
   - [Serviços no Petshop](recursos/servicos-no-petshop.md)
+  - [Ficha do Pet](recursos/ficha-do-pet.md)
+  - [Trazer o Tutor de Volta](recursos/trazer-o-tutor-de-volta.md)
   - [Aba Avisos em Serviços](recursos/aba-avisos-em-servicos.md)
   - [Ordem de Serviço](recursos/ordem-de-servico.md)
   - [Orçamento da Ordem de Serviço](recursos/orcamento-da-ordem-de-servico.md)
@@ -533,6 +535,7 @@ Na ordem e na hierarquia do menu do site.
   - [Aba WhatsApp em Live Shopping](recursos/aba-whatsapp-em-live-shopping.md)
   - [Aba Chat em Live Shopping](recursos/aba-chat-em-live-shopping.md)
   - [Aba Vendas em Live Shopping](recursos/aba-vendas-em-live-shopping.md)
+  - [Venda por Ordem de Pagamento em Live Shopping](recursos/venda-por-ordem-de-pagamento-em-live-shopping.md)
   - [Aba Vídeo em Live Shopping](recursos/aba-video-em-live-shopping.md)
   - [Aba Gravação em Live Shopping](recursos/aba-gravacao-em-live-shopping.md)
   - [Aba Teste em Live Shopping](recursos/aba-teste-em-live-shopping.md)
@@ -559,6 +562,7 @@ Na ordem e na hierarquia do menu do site.
 - [Vídeos](videos.md)
 - [Atualizações](recursos/atualizacoes.md)
   - [Atualizações 12/2026](recursos/atualizacoes-2026-12.md)
+    - [Atualizações 16/12/2026](recursos/atualizacoes-2026-12-16.md)
     - [Atualizações 15/12/2026](recursos/atualizacoes-2026-12-15.md)
     - [Atualizações 14/12/2026](recursos/atualizacoes-2026-12-14.md)
     - [Atualizações 13/12/2026](recursos/atualizacoes-2026-12-13.md)

@@ -30,6 +30,8 @@
 
 🔘 **Mensagens:** quantas mensagens passaram pelo chat.
 
+Sem nenhuma live criada, a lista avisa *"Nenhuma live ainda. Crie a primeira em "Nova live"."* Para quem não tem o botão **Nova live**, o aviso é *"Nenhuma live ainda. Quando o administrador criar, ela aparece aqui."*
+
 ## Os botões do topo
 
 🔘 **Título, favicon e prévia do link:** o título, o ícone e a imagem que a página das lives mostra na aba do navegador e ao compartilhar o link.
@@ -46,7 +48,7 @@
 
 🔘 **Moderar o chat:** a tela de quem modera, para silenciar, remover e apagar mensagens enquanto outra pessoa apresenta.
 
-🔘 **Copiar o link da live:** copia o link que vai para os clientes. O link é o mesmo do começo ao fim, inclusive quando a live é reaberta.
+🔘 **Copiar o link da live:** copia o link que vai para os clientes. O link é o mesmo do começo ao fim, inclusive na reprise e quando a live é reaberta.
 
 🔘 **Participantes:** quem entrou, com o WhatsApp, o e-mail, a hora do interesse e se a mensagem foi enviada.
 
@@ -64,7 +66,7 @@
 
 ➡️ **Ao vivo:** depois de **Começar a live**, no estúdio.
 
-➡️ **Encerrada:** depois de **Encerrar a live**, no estúdio. Quem abre o link vê que a live terminou, ou assiste à gravação, quando a live deixa a gravação no mesmo link.
+➡️ **Encerrada:** depois de **Encerrar a live**, no estúdio. Quem abre o link vê que a live terminou, ou assiste à gravação, quando a live deixa a gravação no mesmo link: fora do modo de teste, a página troca sozinha para a reprise em poucos segundos, com o selo **REPRISE**.
 
 ## Fora da lista
 

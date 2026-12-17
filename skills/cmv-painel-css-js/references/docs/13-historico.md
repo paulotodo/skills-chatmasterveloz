@@ -1,8 +1,12 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.406.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.551.0 -->
 
 # Histórico
 
 O que MUDOU em elemento que já tinha gancho, e se foi acréscimo ou troca. De fora não há como saber se um atributo novo substituiu algo — e a diferença é um realce que some sem ninguém entender por quê.
+
+### 30.483.0
+
+- Ganchos 15.8, 16.1–16.4 e 17.1–17.4: o nome do fluxo na etiqueta do Setor (`data-flow-name`), as seções da lista interativa (`.custom-css-msg-lista-secao` e `.custom-css-msg-lista-secao-titulo`), as linhas e os botões do cartão do Pesquisar no celular, as partes do relatório do atendimento, a janela Grupos de templates, o detalhe do Custo Meta (`.custom-css-custo-meta-popover`, `.custom-css-custo-meta-linha`, e `data-custo-total` e `data-moeda` no chip), as páginas do Instagram (`.custom-css-instagram-post`, `.custom-css-instagram-comentarios`, `.custom-css-instagram-comentario` e as partes da publicação e da automação), os Webhooks (`.custom-css-webhook-card`, `.custom-css-webhook-secao`, `.custom-css-webhook-url`, `.custom-css-webhook-campo`) e a janela do bloco HTTP Request do FlowBuilder (`.custom-css-flow-http-secao`, `.custom-css-flow-http-linha`, `.custom-css-flow-http-teste`). Só acréscimos.
 
 ### 30.371.0
 

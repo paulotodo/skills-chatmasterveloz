@@ -44,6 +44,8 @@
 
 🔘 **Webhook do recesso:** o endereço que recebe os avisos do **Recesso da empresa**, a mensagem automática das férias coletivas, do fim de ano e dos feriados prolongados. Nas palavras da tela: *"Recebe o recesso ligado, alterado ou desligado e cada mensagem de recesso enviada a um cliente."* Grave o endereço no botão **SALVAR** do campo. Embaixo, a tela lista: *"Eventos: recesso-alterado, recesso-mensagem-enviada"*.
 
+🔘 **Webhook do GPT Actions:** se disponível no seu plano, o endereço que recebe cada disparo do **GPT Actions**, o recurso em que a IA trabalha uma mensagem enviada pela equipe e entrega o resultado onde a ação manda. Nas palavras da tela: *"Recebe cada disparo do GPT Actions: a mensagem, o que a IA respondeu e o que cada ação fez."* Grave o endereço no botão **SALVAR** do campo, e a tela confirma *"Webhook do GPT Actions salvo."* Embaixo, a tela lista: *"Eventos: gpt-action-executada"*.
+
 🔘 **Webhook da avaliação:** se disponível no seu plano, o endereço que recebe os avisos da avaliação dos atendimentos pela IA. Nas palavras da tela: *"Recebe: atendimento-avaliado, avaliacao-falhou, aula-gerada, alerta-da-avaliacao, contato-fora-da-avaliacao, contato-de-volta-na-avaliacao"*. Grave o endereço no botão **SALVAR**, logo abaixo.
 
 > **[DUVIDAS]**
@@ -52,6 +54,6 @@
 >
 > **Os avisos do Webhook do PDV, do Webhook de Projetos, do Webhook de e-mail e do Webhook do MCP chegam assinados?** Sim. Pela própria tela, eles vão assinados com o token da empresa, cada um no seu cabeçalho: `X-Assinatura-Pdv`, `X-Assinatura-Projetos`, `X-Assinatura-Email` e `X-Assinatura-Mcp`.
 >
-> **O botão SALVAR do Webhook do Live Shopping, do Webhook das videochamadas sem contato, do Webhook da Blacklist, do Webhook do atendente afastado ou do Webhook do recesso fica desativado. Por quê?** O endereço precisa começar com `http://` ou `https://` e não pode ter espaço. Enquanto não estiver assim, o campo fica em vermelho e a tela avisa *"Use um endereço http:// ou https:// sem espaços."* Para tirar o endereço, apague o campo e clique em **SALVAR**.
+> **O botão SALVAR do Webhook do Live Shopping, do Webhook das videochamadas sem contato, do Webhook da Blacklist, do Webhook do atendente afastado, do Webhook do recesso ou do Webhook do GPT Actions fica desativado. Por quê?** O endereço precisa começar com `http://` ou `https://` e não pode ter espaço. Enquanto não estiver assim, o campo fica em vermelho e a tela avisa *"Use um endereço http:// ou https:// sem espaços."* Para tirar o endereço, apague o campo e clique em **SALVAR**.
 >
 > **Onde fica o Token de Validação, que incorpora a tela de um atendimento em outro sistema?** Na mesma aba, seção **Segurança**: menu **Configurações  ›  Opções  ›  Integrações e segurança**.

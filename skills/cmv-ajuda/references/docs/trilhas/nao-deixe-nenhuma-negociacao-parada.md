@@ -28,6 +28,8 @@ No topo do Board ficam os números do funil: **Oportunidades**, **Em andamento**
 
 Cada card traz o cliente, os itens, o responsável, o valor e o próximo passo, como *"Amanhã"* ou *"Atrasada 1d"*. Card sem próximo passo é negociação que ninguém vai lembrar: abra e agende.
 
+Para ver no topo de cada etapa as negociações mais velhas, clique uma vez na setinha no cabeçalho da coluna: a dica passa a *Mais antigos primeiro*, pela data da oportunidade. A escolha vale para aquela coluna e fica guardada no seu navegador.
+
 No funil individual, o Board avisa *"Funil individual — você vê só as suas"*.
 
 ## Mova, abra e responda

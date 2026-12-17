@@ -44,6 +44,10 @@ Ao clicar em **Registrar**, a tela avisa *"Pagamento registrado."*, e o **Histó
 
 A opção **Exigir o pagamento para entregar**, da aba **Configuração**, decide se a ordem pode ser entregue com saldo em aberto. Ligada, **Entregar ao cliente** com saldo é recusado com *"A entrega só pode ser feita com a ordem paga."* Desligada, a ordem é entregue mesmo com saldo.
 
+## O que foi pago na reserva
+
+Para a empresa que usa também as **Reservas**, a ordem aberta por uma reserva traz o que foi pago nela. O que for pago na reserva, antes ou depois de abrir a ordem, entra como pagamento da ordem, como *"Pix · R$ 70,00 · Pago na reserva 3SX52DWR"*, e o estorno feito na reserva estorna também na ordem. A reserva paga com o crédito de um pacote abre a ordem já paga pelo pacote, com a linha *"Pago pelo pacote NOME (reserva CÓDIGO)"* e o saldo, como *"Pacote NOME: restam 3 de 4"*.
+
 ## Link de pagamento
 
 Ao lado do **Registrar pagamento** fica o **Link de pagamento**, para o cliente pagar on-line. Sem uma conta de pagamento conectada pela empresa, ele fica desativado, com a dica *"Conecte uma conta de pagamento (Asaas, Mercado Pago, PagSeguro ou PaggPix) para gerar o link."*

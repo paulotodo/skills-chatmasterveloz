@@ -40,6 +40,8 @@
 
 🔘 **Vagas da turma:** nas visões **Dia** e **Semana**, cada reserva de uma oferta em turma mostra as vagas da sessão, como *"2 vagas livres de 3"*.
 
+🔘 **Ocupado nos Serviços:** para a empresa que usa também os **Serviços**, o horário marcado lá aparece na coluna do profissional que atende nos dois, como *08:30–09:00 · Ocupado nos Serviços*, na ordem da hora, na visão **Dia** e na **Semana** (com o nome do profissional).
+
 ## A visão Lista
 
 A visão **Lista** mostra as reservas de um período numa tabela, uma por linha, e conta quantas encontrou, como *"57 reservas"*. Ela abre com o período de hoje até 30 dias à frente.
@@ -76,6 +78,8 @@ Clicar na linha abre o detalhe da reserva, com os mesmos botões da agenda. O pe
 
 🔘 **Usar um pacote do cliente:** aparece quando o cliente tem um pacote ativo que cobre a oferta, com o saldo, como *"faltam 9 de 10"*. A reserva fica sem preço e gasta um crédito do pacote.
 
+🔘 **O pet do tutor:** para a empresa que usa também os **Serviços** no tipo petshop, escolhido o **Contato**, a janela mostra *"Pets do tutor (clique para escolher)"* e **Adicionar pet**. Na diária do hotel ou da creche, aparecem também **Alimentação na estadia** e **Medicamentos na estadia**, e a **Estadia** soma as noites, como *"2 noite(s) · total R$ 180,00 · entrada às 14:00, saída às 12:00"*.
+
 🔘 **Confirmar só depois do sinal pago:** aparece na oferta com sinal. Nas palavras da tela, *"A reserva fica aguardando o sinal e segura o horário até o prazo. Paga, vira confirmada e o cliente recebe a confirmação; sem o pagamento, cai sozinha."* Enquanto espera, a visão **Lista** mostra a reserva como **Aguardando sinal**; sem o pagamento no prazo, ela fica **Cancelada**, com o motivo *"O sinal não foi pago no prazo"*.
 
 Ao salvar, a tela avisa *"Reserva salva."*
@@ -83,6 +87,8 @@ Ao salvar, a tela avisa *"Reserva salva."*
 ## O detalhe da reserva
 
 O detalhe mostra o cliente, a situação, de onde a reserva veio (**Pela página**, **Pela conversa** ou **Pela integração**), o dia e a hora, a oferta e o recurso, as pessoas, o telefone, o valor e o sinal, a observação, o **Código da reserva**, o bloco **Mensagens ao cliente** e o pagamento.
+
+No petshop, o detalhe mostra também o pet, como *"Pet: Rex · Cão · Médio"*, as alergias, o temperamento e, quando houver, a **Alimentação na estadia** e os **Medicamentos na estadia**. Com a oferta ligada a um serviço do catálogo, o botão **Abrir atendimento** abre o atendimento do pet com o serviço, o preço da reserva e o que já foi pago (a diária entra com o total das noites); depois, o detalhe mostra o atendimento e a etapa dele no lugar do botão, como *"Atendimento PET-000023 · Pet recebido"*.
 
 Os botões mudam com a situação:
 

@@ -45,9 +45,11 @@ Bearer {seutokenaqui}
 
 ◽ Achou o produto: só os campos enviados mudam, e a resposta traz o produto com `"criado": false`.
 
+◽ O produto lido pelo `GET` pode voltar inteiro, só com o que mudou: `imageUrl`, `description` e `details` aceitam `null`, que vale como vazio, e no produto sem controle de estoque o `estoque` igual ao atual é ignorado.
+
 ◽ Não achou: o produto é criado com esse código de barras, e a resposta traz o produto com `"criado": true`. Para criar, o `name` e o `price` são obrigatórios.
 
-◽ O corpo não precisa do `codigoDeBarras`; se mandar, mande o mesmo do endereço. Para trocar o código de barras de um produto, atualize-o pelo `id`.
+◽ O corpo não precisa do `codigoDeBarras`. Se mandar, ele precisa ser um código deste produto: o do endereço, o `codigoDeBarras` dele ou um dos `outrosCodigosDeBarras`. Qualquer um deles é aceito, e o `codigoDeBarras` gravado não muda. Um código que não é deste produto é recusado. Os espaços nas pontas não contam. Para trocar o código de barras de um produto, atualize-o pelo `id`.
 
 ◽ O `id` e o `productId` no corpo são ignorados: quem decide o produto é o código do endereço.
 
@@ -57,9 +59,9 @@ Bearer {seutokenaqui}
 
 ➡️ **“price”:** preço em formato decimal, com os centavos depois do **ponto** — por exemplo, `24.90`. **Obrigatório** para criar o produto.
 
-➡️ **“description”:** descrição curta do produto.
+➡️ **“description”:** descrição curta do produto. `null` deixa vazio.
 
-➡️ **“details”:** detalhes ou especificações do produto.
+➡️ **“details”:** detalhes ou especificações do produto. `null` deixa vazio.
 
 ➡️ **“sku”:** o código do produto (SKU). Ele não se repete na empresa, nem com maiúsculas e minúsculas trocadas: o código que já está em uso em outro produto é recusado.
 
@@ -67,7 +69,7 @@ Bearer {seutokenaqui}
 
 ◽ No produto que já existe, a lista enviada fica no lugar da atual, e o código que não vier é tirado do produto. Sem o campo, a lista fica como está; `[]` ou `null` tira todos.
 
-◽ Na lista vão só os outros códigos, sem o `codigoDeBarras` do produto. O código que já está em uso em outro produto, como código de barras ou como um dos outros códigos, é recusado.
+◽ O código igual ao `codigoDeBarras` do produto pode vir na lista: ele é ignorado e não conta nos 20. O código que já está em uso em outro produto, como código de barras ou como um dos outros códigos, é recusado.
 
 ➡️ **“categoria”:** a categoria pelo nome: `Bebidas` ou, com a subcategoria, `Bebidas › Cafés` (o `>` também vale). A categoria ou a subcategoria que não existe é criada na hora, ativa e com o nome como foi enviado.
 
@@ -77,7 +79,7 @@ Bearer {seutokenaqui}
 
 ➡️ **“estoque”:** o saldo do produto como o seu sistema tem agora, com até três casas depois do ponto, como `12.5`. Diferente do saldo atual, ele entra no histórico do estoque como um ajuste, com o motivo *Sincronização pela API*; igual, nada é registrado.
 
-◽ O produto precisa estar com o controle de estoque ligado e não ter variações.
+◽ O produto precisa estar com o controle de estoque ligado e não ter variações. Sem o controle, o `estoque` igual ao atual é ignorado, e o diferente é recusado.
 
 ➡️ **“estoqueId”:** na empresa que usa os **Estoques por loja**, a loja do `estoque` enviado. Sem ele, o `estoque` é o saldo da loja padrão, e não o total do produto: com várias lojas, mande o saldo de cada uma numa chamada, com o `estoqueId` dela.
 

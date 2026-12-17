@@ -50,6 +50,8 @@ A lista mostra **Nº**, **Quando**, **Cliente**, **Vendido por**, **Total**, **S
 
 As ações da linha são **Abrir pedido**, **Reenviar nota** e **Abrir conversa**, que leva ao atendimento do pedido. O botão **Venda de balcão**, no topo, abre o Balcão.
 
+Na empresa que também vende nas lives do Live Shopping, a venda paga de uma oferta ligada a um produto do PDV vira pedido. Nas palavras da tela da live: *"Ligada a um produto do PDV, cada venda paga vira um pedido."*
+
 A janela do **Abrir pedido** mostra cada item com o preço, a quantidade e o total. No produto vendido a granel, o preço é o da medida e a quantidade é o peso, como *R$ 39,90 / kg · 25 g · R$ 1,00*. No produto em pack, a quantidade diz os packs e as unidades de cada um, como *R$ 18,00 · 2 packs (6 unidades cada) · R$ 36,00*, ou *1 pack (6 unidades)* com um pack só. O pedido guarda as unidades que o pack tinha no dia da venda: mudar depois as **Unidades no pack** do cadastro do produto não muda o pedido.
 
 No pedido cancelado, a janela do **Abrir pedido** mostra quem cancelou e o motivo, como *"Cancelado por Ana — Cliente desistiu"*. Quando o cancelamento precisou do código de outra pessoa da equipe, ela mostra também quem autorizou: *"Cancelado por Ana · Autorizado por Carla — Cliente desistiu"*.
@@ -73,6 +75,10 @@ Na empresa que integra os pedidos com o sistema de gestão dela pela API, a jane
 ◽ A data e a hora da resposta, como *"Retorno em 13/12/2026, 17:11"*.
 
 O pedido sem resposta do sistema de gestão não mostra o bloco. No pedido cancelado, o bloco continua, embaixo da linha de quem cancelou. O bloco e o selo aparecem para quem vê o pedido na lista: o administrador, o supervisor e o atendente que vendeu.
+
+O selo da coluna **Nº** e o bloco **Sistema de gestão** mudam sozinhos quando o retorno do sistema de gestão chega, em menos de um segundo, também com a tela **Pedidos** e a janela do **Abrir pedido** já abertas: não é preciso atualizar a tela.
+
+A janela aberta acompanha o pedido: quando ele muda em outro lugar, por exemplo cancelado por outra pessoa ou pela API, ou com os itens trocados, a janela mostra o pedido como ficou em menos de um segundo, sem atualizar a tela. No rascunho em que você já digitou alguma coisa, a janela não apaga o que foi digitado: mostra no topo *"Este pedido mudou em outro lugar (a situação, o pagamento ou os itens). O que você digitou aqui continua; atualize para ver o pedido como está agora."*, com o botão **ATUALIZAR**, que mostra o pedido como está agora e descarta o que foi digitado.
 
 ## Fechar a loja na hora
 
@@ -127,6 +133,10 @@ Os endereços importados aparecem no pedido da conversa, na lista de endereços 
 > **O pedido aparece com o selo Erro na coluna Nº. O que aconteceu?** O sistema de gestão da empresa respondeu com erro sobre esse pedido. Pare o mouse no selo para ler a mensagem, ou clique em **Abrir pedido**: o bloco **Sistema de gestão** mostra a mensagem inteira e a hora do retorno. Depois que o sistema de gestão responde **Faturado**, o selo e o bloco passam a mostrar **Faturado**, sem a mensagem.
 >
 > **Onde vejo o número da pré-venda que o sistema de gestão criou?** Em **Abrir pedido**, no bloco **Sistema de gestão**, como *Pré-venda nº 48213*. Sem o número na resposta, o bloco mostra só a situação e a hora do retorno.
+>
+> **Preciso atualizar a tela Pedidos para ver o retorno do sistema de gestão?** Não. Quando o sistema de gestão responde, o selo da coluna **Nº** e o bloco **Sistema de gestão** da janela do **Abrir pedido** mudam sozinhos, mesmo com a tela já aberta.
+>
+> **Estava com o rascunho aberto e apareceu "Este pedido mudou em outro lugar". O que faço?** Alguém mudou o pedido enquanto você editava, por exemplo cancelou ou trocou os itens. Clique em **ATUALIZAR** para ver como ele está; o que você digitou na janela é descartado.
 >
 > **Fechei a loja por 30 minutos. Preciso reabrir?** Não precisa: passado o tempo, a loja volta sozinha a seguir os horários da semana. Para abrir antes, clique em **REABRIR AGORA** na seção da loja.
 

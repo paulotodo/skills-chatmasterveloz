@@ -46,6 +46,8 @@ Bearer {seutokenaqui}
 
 ◽ Venda é a oportunidade **ganha** no CRM.
 
+◽ São os mesmos números da tela do menu **CRM  ›  Leads de anúncio**.
+
 ◽ A consulta traz até 5000 leads. Acima disso a resposta avisa que veio cortada — estreite o período.
 
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.

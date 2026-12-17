@@ -8,7 +8,7 @@
 
 🧩 O botão **Minha conta** é o mesmo para todos, mas o que cada perfil encontra dentro dele muda. O atendente e o supervisor mudam só o que é deles; o administrador abre o próprio cadastro inteiro, porque é quem cuida da equipe. Alguns acessos que trabalham numa tela própria nem têm o botão.
 
-## O que cada perfil vê e muda                                                                  
+## O que cada perfil vê e muda                                                                              
 
 | No Meu Perfil | Administrador | Supervisor | Atendente |
 |---|---|---|---|
@@ -19,10 +19,16 @@
 | Aba **Geral**: **Perfil**, **Horário de Trabalho**, **Limite de atendimentos simultâneos**, **Ocultar números (mostrar só os 4 últimos)**, **Campo extra 1** e **2** e **Página inicial após o login** | sim | não aparecem | não aparecem |
 | Aba **Geral**: **Restringir acesso apenas aos setores específicos** | não aparece | aparece | não aparece |
 | Aba **Permissões**: **Busca das respostas rápidas** | sim | sim | sim |
+| Aba **Permissões**: **Mostrar o botão Protocolos na conversa** | sim | sim | sim |
+| Aba **Permissões**: **Mostrar a barra das respostas rápidas mais usadas** | sim | sim | sim |
 | Aba **Permissões**: as demais permissões da pessoa | sim | não aparecem | não aparecem |
 | Abas **Setores e Conexões**, **Integrações** e **VoIP / Chamadas** | aparecem | não aparecem | não aparecem |
 
 As mensagens da aba **Geral** são a **Despedida ao encerrar**, a **Mensagem de Despedida**, a **Mensagem de Ausência** e o **Ativar Siga-Me**: os três perfis as encontram no próprio Perfil.
+
+A opção **Mostrar o botão Protocolos na conversa**, da aba **Permissões**, mostra nas conversas o botão **Protocolos deste atendimento** e vale só para a própria pessoa. Além de cada um ligar a sua no próprio Perfil, o administrador encontra a mesma opção no cadastro de cada pessoa no menu **Equipe**.
+
+A opção **Mostrar a barra das respostas rápidas mais usadas**, da mesma aba, mostra acima do campo de mensagem os atalhos das respostas rápidas que a pessoa mais envia, completados com as favoritas dela, e também vale só para a própria pessoa. Os três perfis a encontram no próprio Perfil, e o administrador também no cadastro de cada pessoa no menu **Equipe**.
 
 O item **Atalhos de teclado** do menu **Minha conta** aparece para o administrador e para o atendente. A janela **Atalhos de teclado** mostra só os atalhos do que a pessoa pode usar: sem **Acesso a Contatos** no cadastro, a linha *Ir para Contatos* não aparece.
 

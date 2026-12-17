@@ -66,6 +66,10 @@ O topo resume o funil escolhido: **Oportunidades**, **Em andamento**, **Ganho**,
 
 Cada coluna mostra o nome da etapa, a quantidade de cards, a soma dos valores e a probabilidade. Nas etapas de ganho e de perda aparece só a soma. Coluna vazia mostra *Nenhuma oportunidade aqui*.
 
+A setinha no cabeçalho de cada coluna, antes dos botões **Ação em massa na etapa** e **Copilot da raia**, ordena os cards daquela coluna. Passando o mouse, a dica diz a ordem em uso. A coluna começa na *Ordem do quadro*, com o card criado por último no topo; um clique passa a *Mais antigos primeiro*, outro a *Mais recentes primeiro*, e o terceiro volta à *Ordem do quadro*. A ordem segue a data da oportunidade e, sem ela, a data de criação.
+
+Cada coluna de cada funil guarda a sua ordem no navegador de quem escolheu, também ao recarregar a página; os colegas continuam vendo a ordem deles. Abrir e fechar uma oportunidade não refaz o quadro: a coluna mantém a ordem.
+
 No cabeçalho de cada coluna fica o botão **Copilot da raia**, para criar regras que agem sozinhas nos cards daquela etapa.
 
 Na coluna que tem cards, o cabeçalho também tem o botão **Ação em massa na etapa**, para mandar uma mensagem ou aplicar uma tag em todos os cards daquela etapa de uma vez.
@@ -117,6 +121,10 @@ Num funil **Individual**, o atendente vê só as próprias oportunidades, com o 
 > #### Dúvidas Comuns
 >
 > **Cliquei no card e nada abriu.** O card abre com **dois cliques**.
+>
+> **Como vejo primeiro as oportunidades mais antigas de uma etapa do Board?** Clique uma vez na setinha no cabeçalho da coluna: a dica passa a *Mais antigos primeiro*, e os cards daquela coluna ficam em ordem da data da oportunidade, do mais antigo ao mais recente. Mais um clique mostra os mais recentes primeiro, e o terceiro volta à ordem do quadro.
+>
+> **Mudei a ordem de uma coluna do Board e o meu colega não vê igual. Por quê?** A ordem escolhida na setinha da coluna fica guardada só no navegador de quem escolheu. Cada pessoa escolhe a sua, coluna por coluna.
 >
 > **Toda vez que entro no Board aparece outro funil.** O Board abre sempre no funil padrão ou, sem funil padrão, no primeiro da lista. Para escolher, acesse o menu **CRM  ›  Funis**, edite o funil desejado e marque **Funil padrão**.
 >

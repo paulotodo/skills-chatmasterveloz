@@ -76,7 +76,7 @@ Bearer {seutokenaqui}
 
 ➡️ **“outrosCodigosDeBarras”:** os outros códigos de barras do mesmo produto, como os de outra embalagem ou de outro fabricante, numa lista de até 20: `["7891234567888", "17891234567892"]`. Cada um segue a regra do `codigoDeBarras`, e o leitor de código de barras do Balcão, a busca da lista de produtos e a consulta pelo código de barras acham o produto por qualquer um deles.
 
-◽ Na lista vão só os outros códigos, sem o do `codigoDeBarras`. Os repetidos, mesmo com maiúsculas e minúsculas trocadas ou com espaços nas pontas, ficam uma vez só.
+◽ O código igual ao `codigoDeBarras` pode vir na lista: ele é ignorado e não conta nos 20. Os repetidos, mesmo com maiúsculas e minúsculas trocadas ou com espaços nas pontas, ficam uma vez só.
 
 ◽ O código que já está em uso em outro produto, como código de barras ou como um dos outros códigos, é recusado, e o produto não é criado.
 

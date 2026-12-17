@@ -12,6 +12,8 @@
 
 ☑️ E o atendente também poderá usar o sistema para ligar de volta para o cliente pela plataforma, sem precisar de aparelhos físicos.
 
+☑️ A ligação para o cliente pelo número Oficial depende de ele ter autorizado ligações para esse número. Na conversa, o painel do contato mostra a **Permissão de chamada** do cliente para o número do atendimento e, quando ele respondeu também a outra conexão Oficial da empresa, a de cada número em **Por conexão:**.
+
 > **[RESUMO]**
 >
 > #### Resumo Prático
@@ -28,13 +30,13 @@
 >
 > #### Pré-requisito
 >
-> É recomendável que você já tenha previamente configurado os ****Ramais**** de sua equipe em seu PABX e na plataforma.
+> É recomendável que você já tenha previamente configurado os **Ramais** de sua equipe em seu PABX e na plataforma.
 
 ## **Integrando WhatsApp Oficial no PABX**
 
 ### ⚡ 1. **CRIANDO A PONTE (PABX <-> **Chat Master Veloz**)**
 
-Em nossa plataforma, acesse o menu → Conexões e localize **ícone de Telefone (Verde)** no rodapé da conexão para abrir a "Gerenciador SIP" de seu WhatsApp Cloud.
+Em nossa plataforma, acesse o menu **Conexões** e localize **ícone de Telefone (Verde)** no rodapé da conexão para abrir a "Gerenciador SIP" de seu WhatsApp Cloud.
 
 🔘 **Configuração do Servidor SIP:** clique em Configurar.
 
@@ -44,7 +46,7 @@ Em nossa plataforma, acesse o menu → Conexões e localize **ícone de Telefone
 
 🔘 Marque a opção **Habilitar chamadas de saída**
 
-🔲 Clique em **Ativar SIP
+🔲 Clique em **Ativar SIP**.
 
 ***✍️ Ação:* Copie o Password (senha) para usar nos próximos passos.**
 
@@ -96,22 +98,22 @@ Em seu **PABX** acesse a área de **Rotas de Saída**.
 
 🔘 **Tronco Principal:** Selecione o "Tronco API Oficial".
 
-Em nossa plataforma, acesse o menu → Conexões > Editar > Integrações e no campo **Prefixo Voip** digite o número definido em Pattern da Rota de Saída do PABX (em nosso exemplo: 3)
+Em nossa plataforma, acesse o menu **Conexões  ›  Editar  ›  Integrações** e, no campo **Prefixo Voip**, digite o número definido em Pattern da Rota de Saída do PABX (em nosso exemplo: 3)
 
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
 >
-> **O cliente tem algum custo para me ligar por esse número Oficial? Não! Para o cliente final, o comportamento é exatamente igual ao de fazer uma chamada de voz tradicional pelo aplicativo do WhatsApp usando o Wi-Fi ou o 4G/5G dele.
+> **O cliente tem algum custo para me ligar por esse número Oficial?** Não! Para o cliente final, o comportamento é exatamente igual ao de fazer uma chamada de voz tradicional pelo aplicativo do WhatsApp usando o Wi-Fi ou o 4G/5G dele.
 >
-> **Posso usar o mesmo prefixo de discagem (Pattern) que já uso na minha operadora VoIP? Não. Cada "Rota de Saída" precisa de um prefixo único para o PABX não se confundir. Se você já configurou o Padrão _2. para fazer ligações via operadora SIP, defina _3. ou _4. para as ligações via WhatsApp Oficial Cloud
+> **Posso usar o mesmo prefixo de discagem (Pattern) que já uso na minha operadora VoIP?** Não. Cada "Rota de Saída" precisa de um prefixo único para o PABX não se confundir. Se você já configurou o Padrão _2. para fazer ligações via operadora SIP, defina _3. ou _4. para as ligações via WhatsApp Oficial Cloud
 
 > **[ERROS]**
 >
 > #### Erros Comuns
 >
-> **Digitar o número do WhatsApp com símbolos e espaços: Preencher o campo de "Usuário SIP" ou o cadastro do WhatsApp no PABX no formato +55 (11) 90000-0000. A Meta rejeitará a autenticação imediatamente. Você deve digitar **apenas os números** (Código do país + DDD + Número), por exemplo: 5511900000000.
+> **Digitar o número do WhatsApp com símbolos e espaços:** Preencher o campo de "Usuário SIP" ou o cadastro do WhatsApp no PABX no formato +55 (11) 90000-0000. A Meta rejeitará a autenticação imediatamente. Você deve digitar **apenas os números** (Código do país + DDD + Número), por exemplo: 5511900000000.
 >
-> **Não marcar a caixa "Sem REGISTER": Diferente de uma operadora VoIP tradicional, a arquitetura em nuvem da Meta não utiliza o protocolo de "registro constante". Se você esquecer de habilitar a caixinha **Sem REGISTER** lá no final da configuração do Tronco (Passo 2), o seu PABX ficará tentando forçar um registro na Meta, e o tronco constará como falho ou "Offline".
+> **Não marcar a caixa "Sem REGISTER":** Diferente de uma operadora VoIP tradicional, a arquitetura em nuvem da Meta não utiliza o protocolo de "registro constante". Se você esquecer de habilitar a caixinha **Sem REGISTER** lá no final da configuração do Tronco (Passo 2), o seu PABX ficará tentando forçar um registro na Meta, e o tronco constará como falho ou "Offline".
 >
-> **Errar a matemática do Prefixo (Strip): Configurar o Pattern como _3. mas esquecer de colocar o número 1 na regra de exclusão do Prefix. Se você não mandar o sistema cortar o 1º dígito, ele enviará o número do cliente para a Meta com o número 3 na frente (ex: 355119999...), invalidando o destino e derrubando a sua chamada de saída.
+> **Errar a matemática do Prefixo (Strip):** Configurar o Pattern como _3. mas esquecer de colocar o número 1 na regra de exclusão do Prefix. Se você não mandar o sistema cortar o 1º dígito, ele enviará o número do cliente para a Meta com o número 3 na frente (ex: 355119999...), invalidando o destino e derrubando a sua chamada de saída.

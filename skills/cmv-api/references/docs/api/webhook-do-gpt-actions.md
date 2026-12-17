@@ -42,7 +42,8 @@ O cliente escreveu *"#SUGESTÃO podiam ter entrega aos domingos"*, e a ação cr
 
 ```json
 {
-  "acao": {
+  "acao": "gpt-action-executada",
+  "gptAction": {
     "id": 18,
     "nome": "Sugestão do cliente",
     "palavra": "#SUGESTÃO"
@@ -102,7 +103,9 @@ O cliente escreveu *"#SUGESTÃO podiam ter entrega aos domingos"*, e a ação cr
 }
 ```
 
-◽ `acao`: a ação que disparou, com o `nome` e a `palavra`.
+◽ `acao`: o nome do evento, `gpt-action-executada`, no mesmo campo em que os outros webhooks da empresa trazem o evento deles.
+
+◽ `gptAction`: a ação que disparou, com o `id`, o `nome` e a `palavra`.
 
 ◽ `execucao.situacao`: `ok` quando todas as ações foram feitas, `parcial` quando uma parte falhou e `falhou` quando nenhuma foi feita.
 
@@ -133,5 +136,7 @@ O cliente escreveu *"#SUGESTÃO podiam ter entrega aos domingos"*, e a ação cr
 > **Qual a diferença entre o Webhook do GPT Actions e a ação Enviar para um sistema externo (POST)?** O **Webhook do GPT Actions** recebe os disparos de todas as ações da empresa, com o resultado de cada uma. **Enviar para um sistema externo (POST)** fica dentro de uma ação, envia só os disparos dela e aceita cabeçalhos e um corpo escrito por você.
 >
 > **O Webhook do GPT Actions diz o Setor, a Conexão e o atendente da conversa?** Não. Ele traz o contato e o atendimento, com o `id`, o `protocolo` e o `link`. Esses três dados vão no corpo da ação **Enviar para um sistema externo (POST)**, quando o **Corpo (opcional)** fica em branco.
+>
+> **Como meu sistema sabe que o aviso veio do GPT Actions?** Pelo `acao`, que vem como `gpt-action-executada`, no mesmo campo em que os outros webhooks da empresa trazem o nome do evento. A ação que disparou vem em `gptAction`.
 >
 > **Como meu sistema sabe que uma ação do GPT Actions falhou?** Pelo `execucao.situacao`, que vem como `parcial` ou `falhou`, e pelo `ok` em `false` dentro de `execucao.resultados`, com o motivo no `detalhe`.

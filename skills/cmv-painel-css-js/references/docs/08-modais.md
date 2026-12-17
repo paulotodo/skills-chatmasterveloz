@@ -1,8 +1,8 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.406.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.551.0 -->
 
 # Modais
 
-432 modais. Todos carregam também `custom-css-modal`, então `.custom-css-modal { border-radius: 12px; }` pega os 432 de uma vez.
+439 modais. Todos carregam também `custom-css-modal`, então `.custom-css-modal { border-radius: 12px; }` pega os 439 de uma vez.
 
 - `.custom-css-modal-accept-ticket`
 - `.custom-css-modal-acessos-do-usuario`
@@ -172,6 +172,7 @@
 - `.custom-css-modal-dashboard-visao`
 - `.custom-css-modal-descricao-cheia`
 - `.custom-css-modal-despesa-do-projeto`
+- `.custom-css-modal-devolver-reserva`
 - `.custom-css-modal-docker-code`
 - `.custom-css-modal-docker-perfil`
 - `.custom-css-modal-documento-do-projeto`
@@ -190,6 +191,7 @@
 - `.custom-css-modal-facebook-queue`
 - `.custom-css-modal-facilita-vendas`
 - `.custom-css-modal-facilita-vendas-remover`
+- `.custom-css-modal-fechar-a-loja`
 - `.custom-css-modal-filas-do-operador`
 - `.custom-css-modal-file-upload`
 - `.custom-css-modal-file-upload-hub`
@@ -264,6 +266,7 @@
 - `.custom-css-modal-grupo-membros`
 - `.custom-css-modal-grupo-participantes`
 - `.custom-css-modal-gupshup`
+- `.custom-css-modal-historico-do-pet`
 - `.custom-css-modal-hybrid-mode`
 - `.custom-css-modal-identidade-da-pagina`
 - `.custom-css-modal-imagem-ampliada`
@@ -278,6 +281,7 @@
 - `.custom-css-modal-instagram-portal`
 - `.custom-css-modal-invite-operators`
 - `.custom-css-modal-invoices`
+- `.custom-css-modal-item-do-cliente`
 - `.custom-css-modal-item-do-roteiro`
 - `.custom-css-modal-kanban`
 - `.custom-css-modal-kanban-team`
@@ -290,6 +294,7 @@
 - `.custom-css-modal-lista-por-grupo`
 - `.custom-css-modal-lista-por-tag`
 - `.custom-css-modal-lixeira`
+- `.custom-css-modal-loja-ifood`
 - `.custom-css-modal-mail-marketing-campanha`
 - `.custom-css-modal-mail-marketing-contatos`
 - `.custom-css-modal-mail-marketing-lista`
@@ -359,6 +364,7 @@
 - `.custom-css-modal-rcs`
 - `.custom-css-modal-recibos-chat-interno`
 - `.custom-css-modal-reconnect-choose`
+- `.custom-css-modal-recupera-mensagens-do-app`
 - `.custom-css-modal-registro-da-ia`
 - `.custom-css-modal-regra-do-quadro`
 - `.custom-css-modal-regras-do-quadro`
@@ -388,6 +394,7 @@
 - `.custom-css-modal-servicos-ordem`
 - `.custom-css-modal-servicos-pagamento`
 - `.custom-css-modal-servicos-prova`
+- `.custom-css-modal-servicos-proximo`
 - `.custom-css-modal-sessao-do-projeto`
 - `.custom-css-modal-short-link`
 - `.custom-css-modal-sip-dialer`

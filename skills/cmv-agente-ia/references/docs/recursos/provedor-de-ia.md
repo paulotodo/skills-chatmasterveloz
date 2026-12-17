@@ -40,7 +40,7 @@ Acesse o menu **Integrações**
 
 Na janela do prompt, no menu **Prompts OPEN.AI**, o campo **Modelo da IA** abre com a opção **Modelo do provedor**, que mostra entre parênteses o modelo do provedor que vale para a empresa.
 
-Quando a IA falha, por exemplo porque o provedor recusou a chave, o motivo fica registrado no menu **Erros do Sistema**, com o recurso e o atendimento, como *"o provedor recusou a chave de acesso"*.
+Quando a IA falha, por exemplo porque o provedor recusou a chave, o motivo fica registrado no menu **Erros do Sistema**, com o recurso e o atendimento, como *"o provedor recusou a chave de acesso"* ou *"o modelo escolhido não é de conversa"*. O menu **Registro da IA** mostra também a resposta que não chegou ao cliente, na situação **Falhou**, com o erro que o provedor devolveu.
 
 Quando falta alguma coisa no card **Provedor de IA**, a própria IA avisa o motivo e aponta o card:
 
@@ -66,6 +66,6 @@ Quando falta alguma coisa no card **Provedor de IA**, a própria IA avisa o moti
 >
 > **O campo URL do servidor não aparece no Provedor de IA.** Ele só aparece com o provedor **Local (Ollama / vLLM)**.
 >
-> **A IA parou de responder depois que troquei o Provedor de IA. Onde vejo o motivo?** No menu **Erros do Sistema**, que registra as falhas da IA com o motivo. Confira também se a **Chave de API do provedor** é a do provedor novo.
+> **A IA parou de responder depois que troquei o Provedor de IA. Onde vejo o motivo?** No menu **Erros do Sistema**, que registra as falhas da IA com o motivo, e no menu **Registro da IA**, na linha da resposta com a situação **Falhou**. Confira também se a **Chave de API do provedor** é a do provedor novo.
 >
 > **O card Provedor de IA não aparece no menu Integrações.** Fale com o suporte.

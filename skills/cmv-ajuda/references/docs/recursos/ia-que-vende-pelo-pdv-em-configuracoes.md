@@ -52,6 +52,8 @@ A IA procura o produto pelo nome e pela descrição do cadastro, sem diferença 
 
 Quando o cliente pede a lista de produtos sem dizer o que procura, a IA não lista o catálogo inteiro: mostra alguns produtos, cada um numa linha com o preço, e oferece as categorias do catálogo para o cliente escolher. Escolhida a categoria, a IA mostra os produtos dela.
 
+A lista precisa de espaço na resposta: no prompt do Setor, deixe o campo **Tokens** em 800 ou mais. Com menos, a resposta pode parar no meio da lista. O cliente recebe o texto até a última linha inteira, e o menu **Registro da IA** avisa que a resposta bateu no limite.
+
 Quando o produto é vendido em pack, a IA diz o preço do pack e quanto sai cada unidade: um pack de 6 unidades por R$ 18,00 sai por R$ 3,00 a unidade.
 
 Quando o cliente pede a foto numa mensagem seguinte, depois de a IA responder sobre o produto, a IA envia a foto do produto que acabou de oferecer, também com o nome e o preço na legenda, e a resposta dela vem logo depois. Sem foto nenhuma no cadastro do produto, a IA avisa o cliente que não tem foto daquele produto.
@@ -121,6 +123,8 @@ Com a loja fechada, o horário que a IA diz é o da loja, mesmo que o prompt tra
 > **A IA que vende pelo catálogo acha o produto se o cliente escrever sem acento?** Acha. A IA procura pelo nome e pela descrição do produto no cadastro, sem diferença de acento nem de maiúsculas: *pessego* acha o produto *Pêssego*, e *PRATO LIMAO* acha o *Prato Limão*.
 >
 > **A IA que vende pelo catálogo manda o catálogo inteiro quando o cliente pede a lista de produtos?** Não. Sem um produto procurado, a IA mostra alguns produtos com o preço e oferece as categorias; quando o cliente escolhe uma categoria, ela mostra os produtos dessa categoria.
+>
+> **A lista de produtos da IA que vende pelo catálogo parou no meio. O que faço?** Aumente o campo **Tokens** do prompt do Setor, no menu **Prompts OPEN.AI**, para 800 ou mais: é ele que limita o tamanho da resposta.
 >
 > **A IA que vende pelo catálogo diz o preço de cada unidade do pack?** Diz. No produto vendido em pack, a IA responde o preço do pack e quanto sai cada unidade, como R$ 3,00 a unidade num pack de 6 por R$ 18,00.
 >

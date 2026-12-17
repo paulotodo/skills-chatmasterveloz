@@ -42,7 +42,7 @@ O padrão manda corrigir ortografia e tom **sem** acrescentar informação nova,
 
 ## Modelo e contexto
 
-🔘 **Modelo:** qual inteligência responde. As opções são **GPT-4o Mini**, **GPT-4o**, **GPT-4 Turbo**, **GPT-4** e **GPT-3.5 Turbo**. O Mini é o mais barato e rápido; os maiores escrevem melhor e custam mais na conta da OpenAI dona da chave que a sua empresa usa.
+🔘 **Modelo:** qual inteligência responde. A lista traz os modelos de conversa da conta da OpenAI, em ordem alfabética e pelo nome técnico, como **gpt-4o-mini**. O **gpt-4o-mini** é o mais barato e rápido; os maiores escrevem melhor e custam mais na conta da OpenAI dona da chave que a sua empresa usa. Quem estava no GPT-4 Turbo, no GPT-4 ou no GPT-3.5 Turbo, que saíram de linha, passa a usar o **gpt-4o-mini**.
 
 🔘 **Mensagens de contexto:** quantas mensagens da conversa a IA lê antes de responder, de **1 a 50**. Poucas deixam a resposta genérica; muitas encarecem cada uso e podem trazer assunto velho.
 
@@ -86,4 +86,10 @@ Os quatro tipos do **Extrato de tokens**:
 >
 > **Um uso da IA falhou. Perdi o token?** Não. O token volta para o saldo, e o **Extrato de tokens** mostra a linha **Estorno**.
 >
-> **Qual modelo escolher?** Comece no **GPT-4o Mini**. Só suba se as respostas estiverem fracas para o seu tipo de atendimento.
+> **Qual modelo escolher?** Comece no **gpt-4o-mini**. Só passe para um modelo maior, como o **gpt-4o**, se as respostas estiverem fracas para o seu tipo de atendimento.
+
+> **[ERROS]**
+>
+> #### Erros Comuns
+>
+> **O modelo escolhido para a Sugestão de resposta não existe mais:** ao pedir **Sugerir resposta com IA**, o atendente vê o aviso *"O modelo escolhido para a Sugestão de resposta não existe mais. Peça ao administrador para escolher outro. Os pontos não foram descontados."* **Solução:** o administrador escolhe outro **Modelo** nesta tela e clica em **SALVAR**.

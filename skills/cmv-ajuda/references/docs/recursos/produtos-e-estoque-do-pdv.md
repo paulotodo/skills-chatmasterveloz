@@ -186,7 +186,7 @@ O nome longo não é cortado: o card da lista e a venda mostram o nome inteiro, 
 
 🔘 **Outros códigos de barras:** fica logo depois do **Código de barras** e antes da **Marca**, com a ajuda *"Um por linha: dá para bipar um atrás do outro. O leitor do Balcão acha o produto por qualquer um."* Serve para a outra embalagem ou o outro fabricante do mesmo produto: até 20 códigos, um por linha, com a mesma regra do **Código de barras**. Ao salvar, o cadastro tira os repetidos, o igual ao **Código de barras**, os espaços e as linhas vazias, e o ponto e vírgula e a vírgula também separam os códigos. Maiúscula e minúscula não diferenciam: *ABC-1* e *abc-1* são o mesmo código.
 
-Na lista de **Produtos**, o card mostra o código logo abaixo do SKU, como *Código de barras: 7891000100103*, com *(+2 outros)* ao lado quando o produto tem outros códigos, e a busca **Pesquisar produtos** acha o produto por qualquer um dos códigos.
+Na lista de **Produtos**, o card mostra o código logo abaixo do SKU, como *Código de barras: 7891000100103*, com *(+1 outro)* ao lado quando o produto tem mais um código em **Outros códigos de barras** e *(+2 outros)* quando tem mais dois. Com o **Código de barras** em branco, o card mostra o primeiro dos **Outros códigos de barras**, e os demais entram na contagem. Sem nenhum código, o card não mostra a linha. A busca **Pesquisar produtos** acha o produto por qualquer um dos códigos.
 
 O **Código de barras** não salva quando:
 
@@ -246,9 +246,17 @@ O bloco **Gráfica e personalizados**, logo depois do **Sob encomenda / pré-ven
 
 ⚠️ A **Área mínima por peça (m²)** aceita um número de 0 a 1000. Fora disso, o campo fica vermelho com *"Informe um número de 0 a 1000."*, e o produto não salva: a tela avisa *"A área mínima precisa ser um número de 0 a 1000 m²."*
 
-## Galeria de fotos e ficha técnica
+## Foto principal, galeria de fotos e ficha técnica
 
-🔘 **Galeria de fotos:** a tela explica *"Até 12 fotos a mais, além da principal. A primeira daqui aparece logo depois dela na loja."* As fotos novas sobem quando o produto é salvo, e com 12 fotos o botão **Adicionar fotos** fica desativado. Para mudar a ordem, salve o produto, reabra o cadastro e use as setas de cada foto.
+A foto principal do produto fica no campo que pede *"Clique para selecionar uma imagem"*, com a orientação *"JPG, PNG, GIF até 5MB"*, e é a primeira foto do produto na loja. Foto maior que 5 MB, ou arquivo que não é imagem, é recusado na hora, antes de salvar: o campo avisa *"A foto passa de 5 MB. Escolha uma menor."* ou *"Esse arquivo não é uma imagem. Use JPG, PNG ou GIF."*, e o arquivo não entra. Se já havia uma foto escolhida, ela continua no campo.
+
+🔘 **Galeria de fotos:** a tela explica *"Até 12 fotos a mais, além da principal. A primeira daqui aparece logo depois dela na loja."* As fotos novas sobem quando o produto é salvo. O arquivo maior que 5 MB ou que não é imagem fica de fora na hora, com um aviso que diz o nome dele, como *"foto.jpg: A foto passa de 5 MB. Escolha uma menor."*; as outras fotos entram. Com 12 fotos o botão **Adicionar fotos** fica desativado. Para mudar a ordem, salve o produto, reabra o cadastro e use as setas de cada foto.
+
+Ao salvar, a janela fica aberta enquanto as fotos sobem, e o aviso do produto, como *"Produto criado com sucesso!"*, só aparece depois que todas as fotos subiram, quando a janela fecha.
+
+Se uma foto não sobe, o produto já fica salvo, e a janela continua aberta, agora como **Editar Produto**, com as fotos. O aviso diz o que faltou: *"O produto e a foto principal foram salvos, mas as fotos da galeria não subiram. Elas continuam na janela: clique em Salvar para tentar de novo."*, quando só a galeria falhou; *"O produto foi salvo, mas as fotos não subiram. Elas continuam na janela: clique em Salvar para tentar de novo."*, quando nenhuma subiu. Quando a falha é na conexão, vem junto o aviso *"Não foi possível falar com o servidor. Confira a sua conexão e tente de novo."* Clique em **Salvar**: as fotos sobem sem ser escolhidas outra vez, a foto principal que já subiu continua, e o produto não é criado de novo.
+
+Se o aviso for *"O produto foi salvo, mas a foto não subiu: troque a foto (até 5 MB, JPG, PNG ou GIF) e clique em Salvar."*, escolha outra foto antes de clicar em **Salvar**.
 
 🔘 **Ficha técnica:** a tela explica *"As características do produto, como Marca, Modelo, Tamanho ou Ano. Aparecem na página do produto, na loja."* Cada linha tem **Característica** e **Valor** e é criada em **Adicionar característica**. Cada linha precisa do nome da característica: sem ele, o produto não salva, e a tela avisa *"Dê um nome a cada característica da ficha técnica."*
 
@@ -300,7 +308,7 @@ A **Transferência** registrada mostra o aviso *"Transferência registrada."* e 
 
 Os movimentos da integração com o sistema de gestão também entram no **Histórico**, como **Ajuste (contagem)**: com o motivo *Cadastro pela API*, quando o produto é criado com estoque, e *Sincronização pela API*, quando a atualização muda o saldo. A coluna de quem fez, **Por**, fica vazia nesses movimentos, e a atualização com o mesmo saldo não lança nada.
 
-As vendas entram no histórico sozinhas, cada uma com o número do pedido, o mesmo da página **Pedidos**: o pedido confirmado baixa o estoque, e o pedido cancelado devolve. No produto com variações, a venda baixa o estoque da variação vendida. No prato com **Ficha de insumos**, a venda baixa os insumos, cada um com o movimento de venda e o número do pedido, e o cancelamento devolve os insumos.
+As vendas entram no histórico sozinhas, cada uma com o número do pedido, o mesmo da página **Pedidos**: o pedido confirmado baixa o estoque, e o pedido cancelado devolve. No pedido confirmado ou cancelado pela integração com o sistema de gestão, a coluna **Por** fica vazia na venda e na devolução. No produto com variações, a venda baixa o estoque da variação vendida. No prato com **Ficha de insumos**, a venda baixa os insumos, cada um com o movimento de venda e o número do pedido, e o cancelamento devolve os insumos.
 
 ## Estoque e promoção pela planilha
 
@@ -369,6 +377,8 @@ No Cardápio digital, com **Não**, o produto com estoque zero aparece como *Ind
 > **Como faço o lanche baixar do estoque a carne e o queijo, e não o próprio lanche?** Com a **Ficha de insumos**, no cadastro do lanche: cadastre a carne e o queijo como produtos com **Controlar estoque** ligado e sem variações, e acrescente cada um na ficha, com a quantidade. A venda do lanche baixa os insumos.
 >
 > **Quantas fotos o produto do PDV pode ter?** A principal e mais 12 na **Galeria de fotos**. Com 12, o botão **Adicionar fotos** fica desativado.
+>
+> **Salvei o produto e apareceu que as fotos não subiram. Preciso cadastrar o produto de novo?** Não. O produto já está salvo, e as fotos continuam na janela: clique em **Salvar**, sem escolher as fotos outra vez, e o produto não é duplicado. Se o aviso pedir para trocar a foto, escolha outra, de até 5 MB, em JPG, PNG ou GIF, e clique em **Salvar**.
 >
 > **O atendente vê o Custo do produto?** Não. O **Custo** só aparece para administrador e supervisor, e o atendente vende o produto sem ver o custo dele.
 >

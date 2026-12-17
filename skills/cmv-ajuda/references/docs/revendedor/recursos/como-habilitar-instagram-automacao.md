@@ -8,15 +8,17 @@
 
 ⭐ Módulo Automação.
 
-🧩 Ofereça **automação de comentários no Instagram**: quem comenta uma palavra combinada numa publicação recebe a resposta em público, e a conversa segue no Direct pelo fluxo de um Setor.
+🧩 Ofereça **respostas automáticas no Instagram** a quem comenta um post, manda uma palavra no Direct ou responde aos stories, e a **automação de comentários da conexão**, em que a conversa segue no Direct pelo fluxo de um Setor.
 
 > **[RESUMO]**
 >
 > #### Resumo Prático
 >
-> ➡️ Habilite **Automação Instagram** no menu **Configurações  ›  Planos**.
+> ➡️ Habilite **Automação Instagram** no menu **Configurações  ›  Planos**, junto com a forma de conectar o Instagram: **Instagram INC** ou **Instagram PORTAL**. Com as duas, a empresa ganha o menu **Automações do Instagram**.
 >
-> ➡️ No menu **Conexões**, edite a conexão do Instagram: aparece a seção **Automação**, com **Habilitar ação para comentários** e **Habilitar ação para novo seguidor**.
+> ⚠️ A **Automação Instagram** sozinha não traz o menu **Automações do Instagram**: o plano precisa também do **Instagram INC** ou do **Instagram PORTAL**.
+>
+> ➡️ Para a automação de comentários da conexão, no menu **Conexões**, edite a conexão do Instagram: aparece a seção **Automação**, com **Habilitar ação para comentários** e **Habilitar ação para novo seguidor**.
 >
 > ➡️ Para os comentários, marque **Habilitar ação para comentários** e escolha o Setor em **Setor para Comentários (INSTAGRAM)**.
 >

@@ -64,6 +64,10 @@ Bearer {seutokenaqui}
 
 ➡️ **“observacao”:** uma observação, que a equipe vê no detalhe da reserva.
 
+◽ No petshop, `"itemDoClienteId"` liga a reserva a um pet do contato da reserva: o `id` do pet na ficha do tutor. O pet aparece no detalhe da reserva.
+
+◽ Na diária do hotel ou da creche, `"cuidados"` leva a `alimentacao` e os `medicamentos` da estadia, até 2000 letras cada, que aparecem no detalhe da reserva.
+
 ◽ Com `"comoCliente": true`, a reserva segue as regras da página de reservas, como a antecedência e o limite de dias à frente.
 
 ◽ Com `"pacoteClienteId"`, a reserva usa o pacote do cliente: fica sem preço e gasta um crédito, que volta se a reserva for cancelada. O pacote precisa ser do mesmo cliente, cobrir a oferta e ter crédito. A diária não usa pacote.

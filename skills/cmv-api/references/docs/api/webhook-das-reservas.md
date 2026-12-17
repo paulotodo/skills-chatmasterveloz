@@ -24,7 +24,7 @@ O **Webhook das Reservas** cobre só as Reservas. As conversas com os clientes s
 
 ## O nome do evento
 
-Tudo chega no mesmo endereço, e o nome do evento vai no cabeçalho `X-Reservas-Evento`. O mesmo nome vem no corpo do aviso, em **`acao`**.                                                                                          
+Tudo chega no mesmo endereço, e o nome do evento vai no cabeçalho `X-Reservas-Evento`. O mesmo nome vem no corpo do aviso, em **`acao`**.                                                                                              
 
 | Evento | O que aconteceu |
 |---|---|
@@ -33,6 +33,7 @@ Tudo chega no mesmo endereço, e o nome do evento vai no cabeçalho `X-Reservas-
 | `reserva-chegada` · `reserva-saida` | a entrada ou a saída do hóspede foi registrada |
 | `cancelamento-solicitado` | o cliente pediu o cancelamento pela página |
 | `serie-criada` · `serie-cancelada` | uma série de reservas foi criada ou cancelada |
+| `reserva-virou-atendimento` | a reserva abriu um atendimento nos **Serviços** |
 | `aviso-enviado` · `aviso-nao-enviado` | um aviso ao cliente foi enviado, ou não pôde ser enviado |
 | `avisos-alterados` | os avisos da aba **Avisos** mudaram |
 | `espera-criada` · `espera-avisada` · `espera-atendida` · `espera-removida` | alguém entrou na lista de espera, foi avisado da vaga, foi marcado como atendido ou foi removido |

@@ -56,9 +56,11 @@ A página mostra o selo **AO VIVO**, o vídeo, as reações, o chat e os botões
 
 🔘 **Reações:** ❤️ 🔥 👏 😍 😂 😮 👍 🛍️, contadas no estúdio.
 
-🔘 **Chat:** o campo **Escreva uma mensagem**, de até 200 caracteres, com os comandos da live listados abaixo, como em *Comandos: !site*. O comando é respondido na hora, no chat, em nome da empresa. A mensagem fixada aparece com 📌.
+🔘 **Chat:** o campo **Escreva uma mensagem**, de até 200 caracteres, com os comandos da live listados abaixo, como em *Comandos: !site*. O comando é respondido na hora, no chat, em nome da empresa. A mensagem fixada aparece com 📌. Quando quem modera muda o que o chat aceita, a página avisa, como em *"Agora o chat aceita só emojis."* Quem foi silenciado lê *"Você foi silenciado por alguns instantes. Tente de novo daqui a pouco."* Quando a moderação limpa o chat, as mensagens somem da página na hora.
 
 🔘 **Botão de interesse:** o texto da aba **Geral**, ou o da oferta no ar. Apertado, ele vira *"Pronto! Vamos falar com você pelo WhatsApp."* e fica desativado, o chat da live mostra *"… demonstrou interesse"*, e a mensagem da aba **WhatsApp** chega em segundos, com o nome trocado.
+
+🔘 **Oferta que vende por ordem de pagamento:** na oferta com preço e quantidade, a página mostra o preço e quantas peças restam, como *"R$ 19,90 · Restam 1"*, junto com o botão. O toque põe a pessoa na fila: o botão passa a **Você está na fila** e, quando chega a vez dela, a página avisa *"Sua vez! O link de pagamento está chegando pelo WhatsApp."*
 
 🔘 **Segundo botão:** quando a live tem um, abre o link dele numa aba nova. O estúdio conta os toques.
 
@@ -74,7 +76,9 @@ Na pausa, a página mostra a tela de pausa da aba **Vídeo**, com o texto dela, 
 
 ## Quando a live termina
 
-Quando a live é encerrada com **Tirar da sala, na hora, todo mundo que está assistindo**, quem está na página lê na hora *"Esta live já terminou. Obrigado por acompanhar!"* Quem abre o link depois do fim lê o mesmo aviso, ou assiste à gravação, quando a live tem **Deixar a gravação no mesmo link quando a live acabar** ligado na aba **Gravação**.
+Quando a live é encerrada, a página de quem está assistindo troca sozinha para *"Esta live já terminou. Obrigado por acompanhar!"* Quem abre o link depois do fim lê o mesmo aviso, a não ser que a reprise da live esteja no ar.
+
+A reprise vai ao ar com **Deixar a gravação no mesmo link quando a live acabar** ligado na aba **Gravação** e a live fora do modo de teste: a página troca sozinha para ela em poucos segundos, assim que a gravação fica pronta, também para quem estava com a página aberta. A reprise mostra o selo **REPRISE**, o aviso *"A live terminou, mas você pode assistir à gravação aqui."* e o vídeo, com os controles do player. Quem abre o link para ver a reprise não precisa informar o WhatsApp. Com o **Disponível até** preenchido na aba **Gravação**, a página mostra *"Disponível até"* com a data e a hora e, passada a hora, volta a *"Esta live já terminou. Obrigado por acompanhar!"*
 
 ## Quem não consegue entrar
 
@@ -89,6 +93,8 @@ Quando a live é encerrada com **Tirar da sala, na hora, todo mundo que está as
 > **O cliente precisa baixar algum aplicativo?** Não. A live abre no navegador, pelo link, e o cliente só informa o WhatsApp para entrar.
 >
 > **O cliente abriu o link antes da hora. Precisa voltar depois?** Não. Com a página aberta, o vídeo aparece sozinho quando a live começa.
+>
+> **O cliente perdeu a live. Ele assiste depois pelo mesmo link?** Assiste, quando a live tem **Deixar a gravação no mesmo link quando a live acabar** ligado na aba **Gravação** e não está no modo de teste: o link mostra a reprise, sem pedir o WhatsApp, até o **Disponível até**, quando a live tem um prazo.
 >
 > **O cliente diz que não recebeu o código.** O código vale por 10 minutos. Peça para ele conferir o número digitado e clicar em **Enviar outro código**, ou em **Usar outro número** para corrigir.
 >

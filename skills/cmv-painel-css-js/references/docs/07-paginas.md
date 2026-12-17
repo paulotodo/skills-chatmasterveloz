@@ -1,8 +1,8 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.406.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.551.0 -->
 
 # Páginas
 
-171 telas, uma âncora cada, no container:
+172 telas, uma âncora cada, no container:
 
 - `#custom-css-acompanhamento-publico`
 - `#custom-css-ai`
@@ -85,6 +85,7 @@
 - `#custom-css-link-na-bio`
 - `#custom-css-links-de-agendamento`
 - `#custom-css-live-estudio`
+- `#custom-css-live-fila`
 - `#custom-css-live-moderacao`
 - `#custom-css-lives`
 - `#custom-css-login`

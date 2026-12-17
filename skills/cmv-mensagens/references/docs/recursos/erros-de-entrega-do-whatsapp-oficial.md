@@ -78,6 +78,10 @@ Ideal para:
 
 🔘 **131053 · Arquivo não carregado:** a Meta não conseguiu carregar o arquivo enviado, por exemplo por um tipo que ela não aceita. **O que fazer:** confira o formato do arquivo.
 
+Quando o 131053 aparece com um formato que a Meta aceita, vale conferir como o arquivo vai para ela. Pelo link do servidor, é a Meta que baixa o arquivo do seu domínio; a conexão oficial tem também o upload: no menu **Conexões**, edite a conexão e, na aba **Geral**, o campo **Envio de mídia** oferece **Link do servidor (como está)** e **Upload na Meta (recomendado pela Meta)**. Nas palavras da tela, *"No upload, o servidor sobe o arquivo na Meta e a mensagem vai com o identificador dele: a Meta não precisa baixar nada do seu domínio. Se o upload falhar, a mídia vai pelo link, como antes."*
+
+Logo abaixo do campo, o botão **Ver os últimos envios de mídia** lista os envios recentes de fotos, áudios, vídeos e documentos da conexão, com o **Modo** de cada um (*Link*, *Upload* ou *Link (o upload falhou)*) e a **Situação**, *Enviada* ou *Falhou*, com o status da Meta ao lado.
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns

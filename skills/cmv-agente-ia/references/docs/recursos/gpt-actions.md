@@ -50,6 +50,8 @@ Acesse o menu **GPT Actions  ›  NOVA AÇÃO**
 
 🔘 **Conexões** e **Setores:** a ação vale só para as conversas das Conexões e dos Setores escolhidos. Em **Todas** e **Todos**, vale para qualquer conversa.
 
+Se o Setor ou a Conexão escolhidos na ação forem apagados, a linha da ação avisa *"O Setor (ou a conexão) desta ação foi apagado: ela não dispara em lugar nenhum. Edite e escolha de novo."* Quando ainda sobra outro Setor escolhido, o aviso é *"Um dos Setores (ou conexões) desta ação foi apagado."* Na janela da ação, o que foi apagado aparece como *"(apagado: …)"*, e a ação só salva depois que você escolhe de novo: *"Escolha o Setor: o que estava nesta ação foi apagado."*
+
 ## O que a IA faz com a mensagem
 
 🔘 **O que a IA faz com o conteúdo:** a instrução para a IA, como *"Resuma a sugestão do cliente em uma frase e diga a que área ela se refere: produto, atendimento, preço ou entrega."* A IA recebe a mensagem sem a palavra que dispara.
@@ -100,7 +102,7 @@ Na aba **AÇÕES**, cada linha mostra a palavra, quem dispara, o que a ação fa
 
 ⚠️ Apagar uma ação do **GPT Actions** apaga também o registro dos disparos dela. Para só parar de usar, desligue a opção **Ativa**.
 
-Na aba **REGISTRO** fica cada disparo, com **Quando**, **Ação**, **Contato**, **Quem escreveu** e **Situação**. Filtre por **Ação** ou por **Situação**, e clique no número embaixo do contato para abrir o atendimento. A seta no começo da linha mostra a mensagem, a resposta da IA, os campos e o resultado de cada ação. O ícone **Refazer**, no fim da linha, roda o disparo de novo.
+Na aba **REGISTRO** fica cada disparo, com **Quando**, **Ação**, **Contato**, **Quem escreveu** e **Situação**. Filtre por **Ação** ou por **Situação**, e clique no número embaixo do contato para abrir o atendimento. A seta no começo da linha mostra a mensagem, a resposta da IA, os campos e o resultado de cada ação. O ícone **Refazer**, no fim da linha, roda o disparo de novo. No disparo **Parcial**, ele refaz só o que falhou: o que já tinha dado certo aparece como *"(feita no disparo anterior)"*. No disparo **Concluído**, a tela pergunta antes, em **Refazer o disparo?**, porque todas as ações são feitas de novo: outra tarefa, outra nota, outro aviso.
 
 🟢 **Concluído:** todas as ações foram feitas.
 
@@ -112,7 +114,7 @@ Na aba **REGISTRO** fica cada disparo, com **Quando**, **Ação**, **Contato**, 
 >
 > #### Dúvidas Comuns
 >
-> **O cliente percebe que o GPT Actions foi acionado?** O disparo do **GPT Actions** não envia nada ao cliente. Mas, quando é o atendente quem escreve a palavra numa mensagem ao cliente, a mensagem é enviada inteira, com a palavra. Para acionar sem o cliente ver, marque **Nota interna** na ação e escreva a palavra numa nota interna.
+> **O cliente percebe que o GPT Actions disparou?** O disparo do **GPT Actions** não envia nada ao cliente. Mas, quando é o atendente quem escreve a palavra numa mensagem ao cliente, a mensagem é enviada inteira, com a palavra. Para acionar sem o cliente ver, marque **Nota interna** na ação e escreva a palavra numa nota interna.
 >
 > **Duas ações do GPT Actions podem ter a mesma palavra?** Podem, e as duas disparam. Uma mensagem com as palavras de ações diferentes também dispara todas elas.
 >

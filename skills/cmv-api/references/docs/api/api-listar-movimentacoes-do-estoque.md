@@ -54,7 +54,11 @@ Bearer {seutokenaqui}
 
 ◽ Na empresa que usa os **Estoques por loja**, a resposta traz também `estoques`, com o saldo de cada loja e, em `variacoes`, o saldo de cada variação naquela loja (`variacaoId` e `saldo`). A variação só aparece numa loja depois do primeiro movimento dela ali.
 
-◽ Cada movimento traz `tipo`, `quantidade` (negativa na saída e na venda), `saldoAnterior`, `saldoPosterior`, `motivo`, `pedidoId` (o pedido da venda), `variacaoId`, quem lançou em `usuario` e `createdAt`. Com os **Estoques por loja**, cada movimento diz também a loja, em `estoque` (`id` e `nome`), que vem `null` nos movimentos de antes das lojas.
+◽ Cada movimento traz `tipo`, `quantidade` (negativa na saída e na venda), `saldoAnterior`, `saldoPosterior`, `motivo`, `pedidoId` e `pedidoNumero` (o pedido da venda), `variacaoId`, quem lançou em `usuario` e `createdAt`.
+
+◽ O `usuario` vem com o `id` e o `nome` de quem lançou pela tela, ou do `userId` enviado na chamada. Ele vem `null` quando a mudança chegou pela API sem usuário: o cadastro e a sincronização do produto, o movimento sem `userId` e a venda ou o cancelamento do pedido pela API.
+
+◽ Com os **Estoques por loja**, cada movimento diz também a loja, em `estoque` (`id` e `nome`), que vem `null` nos movimentos de antes das lojas.
 
 #### Utilize o código em requisições HTTPS com ferramentas como cURL ou bibliotecas de integração.
 

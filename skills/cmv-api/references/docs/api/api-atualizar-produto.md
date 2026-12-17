@@ -49,9 +49,9 @@ Bearer {seutokenaqui}
 
 ➡️ **“price”:** novo preço em formato decimal, com os centavos depois do **ponto** — por exemplo, `1800.00`.
 
-➡️ **“description”:** nova descrição curta do produto.
+➡️ **“description”:** nova descrição curta do produto. `null` deixa vazio.
 
-➡️ **“details”:** novos detalhes ou especificações do produto.
+➡️ **“details”:** novos detalhes ou especificações do produto. `null` deixa vazio.
 
 ➡️ **“imageUrl”:** novo endereço público da imagem do produto.
 
@@ -81,7 +81,7 @@ Bearer {seutokenaqui}
 
 ◽ A lista enviada fica no lugar da atual, na ordem enviada, e o código que não vier é tirado do produto. Sem o campo, a lista fica como está; `[]` ou `null` tira todos.
 
-◽ Na lista vão só os outros códigos, sem o do `codigoDeBarras`. Os repetidos, mesmo com maiúsculas e minúsculas trocadas ou com espaços nas pontas, ficam uma vez só.
+◽ O código igual ao `codigoDeBarras` pode vir na lista: ele é ignorado e não conta nos 20. Os repetidos, mesmo com maiúsculas e minúsculas trocadas ou com espaços nas pontas, ficam uma vez só.
 
 ◽ O código que já está em uso em outro produto, como código de barras ou como um dos outros códigos, é recusado, e nada do corpo é gravado.
 
@@ -121,7 +121,7 @@ Bearer {seutokenaqui}
 
 ➡️ **“estoque”:** o saldo do produto como o seu sistema tem agora, com até três casas depois do ponto, como `12.5`. Diferente do saldo atual, ele entra no histórico do estoque como um ajuste, com o motivo *Sincronização pela API*; igual, nada é registrado.
 
-◽ O produto precisa estar com o controle de estoque ligado e não ter variações: o saldo de cada variação muda pela movimentação de estoque (`POST /api/products/{produtoId}/estoque`).
+◽ O produto precisa estar com o controle de estoque ligado e não ter variações: o saldo de cada variação muda pela movimentação de estoque (`POST /api/products/{produtoId}/estoque`). Sem o controle, o `estoque` igual ao atual é ignorado.
 
 ◽ Valor negativo, ou que não é número, é recusado, e nada do corpo é gravado.
 

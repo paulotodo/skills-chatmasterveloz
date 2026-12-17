@@ -1,4 +1,4 @@
-# Endpoints da API (372)
+# Endpoints da API (377)
 
 Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos da categoria APIs que não estão aqui são conceituais (webhooks, autenticação, exemplos).
 
@@ -294,6 +294,11 @@ Uma linha por artigo que declara um endpoint, em ordem de endereço. Os artigos 
 | GET | `https://api2.chatmasterveloz.com/api/schedules/{agendamentoId}` | [API Obter um Agendamento](api/api-obter-um-agendamento.md) |
 | PUT | `https://api2.chatmasterveloz.com/api/schedules/{agendamentoId}` | [API Atualizar Agendamento](api/api-atualizar-agendamento.md) |
 | GET | `https://api2.chatmasterveloz.com/api/schedules?situacao={situacaoDoAgendamento}&contactId={contactId}&de={dataInicio}&ate={dataFim}&pageNumber={pageNumber}` | [API Listar Agendamentos](api/api-listar-agendamentos.md) |
+| GET | `https://api2.chatmasterveloz.com/api/servicos/contatos/{contactId}/itens` | [API Listar os Pets do Contato](api/api-listar-os-pets-do-contato.md) |
+| POST | `https://api2.chatmasterveloz.com/api/servicos/contatos/{contactId}/itens` | [API Criar Pet](api/api-criar-pet.md) |
+| DELETE | `https://api2.chatmasterveloz.com/api/servicos/itens-do-cliente/{petId}` | [API Remover Pet](api/api-remover-pet.md) |
+| PUT | `https://api2.chatmasterveloz.com/api/servicos/itens-do-cliente/{petId}` | [API Atualizar Pet](api/api-atualizar-pet.md) |
+| GET | `https://api2.chatmasterveloz.com/api/servicos/itens-do-cliente/{petId}/historico` | [API Obter o Histórico do Pet](api/api-obter-o-historico-do-pet.md) |
 | POST | `https://api2.chatmasterveloz.com/api/tags` | [API Criar Tag](api/api-criar-tag.md) |
 | POST | `https://api2.chatmasterveloz.com/api/tags/add` | [API Atualizar Tags do Ticket](api/api-atualizar-tags-do-ticket.md) |
 | DELETE | `https://api2.chatmasterveloz.com/api/tags/{tagId}` | [API Deletar Tag](api/api-deletar-tag.md) |

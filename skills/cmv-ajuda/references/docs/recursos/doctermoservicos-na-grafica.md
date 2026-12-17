@@ -50,7 +50,7 @@ As situações do pedido também mudam: **Recebido** vira **Pedido recebido**, *
 
 Os botões da **Próxima etapa** acompanham: **Iniciar análise** vira **Iniciar a arte**, **Iniciar serviço** vira **Iniciar produção**, **Aguardar peça** vira **Aguardar material**, **Concluir serviço** vira **Concluir produção** e **Cancelar ordem** vira **Cancelar pedido**.
 
-Na **Agenda**, cada horário mostra o **Responsável** e o **Produto**, e o filtro vira **Todos os responsáveis**; em **Configurar agenda**, o campo dos técnicos vira **Responsáveis que atendem**, com o aviso *"Sem responsáveis marcados, a agenda atende um cliente por vez."* A página do cliente diz *"Acompanhe aqui o seu pedido."* Na aba **Configuração**, a ajuda de **Cliente aprova pelo link** passa a dizer *"Com o orçamento enviado, o cliente aprova ou recusa na página do pedido, sem precisar responder no WhatsApp."*
+Na **Agenda**, cada horário mostra o **Responsável** e o **Produto**, e o filtro vira **Todos os responsáveis**; na página em que o cliente marca o horário, o campo é **Responsável**, com **Qualquer responsável**; em **Configurar agenda**, o campo dos técnicos vira **Responsáveis que atendem**, com o aviso *"Sem responsáveis marcados, a agenda atende um cliente por vez."* A página do cliente diz *"Acompanhe aqui o seu pedido."* Na aba **Configuração**, a ajuda de **Cliente aprova pelo link** passa a dizer *"Com o orçamento enviado, o cliente aprova ou recusa na página do pedido, sem precisar responder no WhatsApp."*
 
 ## O pedido
 

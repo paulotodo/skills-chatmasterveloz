@@ -1,8 +1,8 @@
-# Artigos incluídos nesta skill (779)
+# Artigos incluídos nesta skill (783)
 
 - [Chat Master Veloz — documentação da plataforma (Central de Ajuda)](00-LEIA-PRIMEIRO.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs>
 - [Índice — artigos fora do menu (2)](INDICE-outros.md)
-- [Índice — Recursos (618 artigos)](INDICE-recursos.md)
+- [Índice — Recursos (622 artigos)](INDICE-recursos.md)
 - [Índice — Trilhas (53 artigos)](INDICE-trilhas.md)
 - [Adicionar Tag](outros/adicionar-tag.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/adicionar-tag>
 - [Tipos de Tags](outros/tipos-de-tags.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/tipos-de-tags>
@@ -146,6 +146,7 @@
 - [Atualizações 13/12/2026](recursos/atualizacoes-2026-12-13.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-13>
 - [Atualizações 14/12/2026](recursos/atualizacoes-2026-12-14.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-14>
 - [Atualizações 15/12/2026](recursos/atualizacoes-2026-12-15.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-15>
+- [Atualizações 16/12/2026](recursos/atualizacoes-2026-12-16.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-16>
 - [Atualizações 12/2026](recursos/atualizacoes-2026-12.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12>
 - [Atualizações](recursos/atualizacoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes>
 - [Auditoria de Vendas](recursos/auditoria-de-vendas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/auditoria-de-vendas>
@@ -330,6 +331,7 @@
 - [Facebook Messenger](recursos/facebook-messenger.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/facebook-messenger>
 - [Favoritos no Menu](recursos/favoritos-no-menu.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/favoritos-no-menu>
 - [Férias e Afastamento de Atendente](recursos/ferias-e-afastamento-de-atendente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/ferias-e-afastamento-de-atendente>
+- [Ficha do Pet](recursos/ficha-do-pet.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/ficha-do-pet>
 - [Filtros do Dashboard](recursos/filtros-do-dashboard.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/filtros-do-dashboard>
 - [FlowBuilder Nativo](recursos/flowbuilder.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/flowbuilder>
 - [Fontes de Contatos para Campanhas](recursos/fontes-de-contatos-para-campanhas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/fontes-de-contatos-para-campanhas>
@@ -572,12 +574,14 @@
 - [Transcrever Áudios](recursos/transcrever-audios.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/transcrever-audios>
 - [Transferências em Configurações](recursos/transferencias-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/transferencias-em-configuracoes>
 - [– Transferir Ticket](recursos/transferir-ticket.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/transferir-ticket>
+- [Trazer o Tutor de Volta](recursos/trazer-o-tutor-de-volta.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/trazer-o-tutor-de-volta>
 - [Trazer um Número da API Oficial de Outra Plataforma](recursos/trazer-um-numero-da-api-oficial-de-outra-plataforma.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/trazer-um-numero-da-api-oficial-de-outra-plataforma>
 - [Trocar Minha Senha](recursos/trocar-minha-senha.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/trocar-minha-senha>
 - [Uma Página por Profissional nas Reservas](recursos/uma-pagina-por-profissional-nas-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/uma-pagina-por-profissional-nas-reservas>
 - [Unidades, Equipes e Metas](recursos/unidades-equipes-e-metas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/unidades-equipes-e-metas>
 - [Usuário Não Consegue Entrar na Plataforma](recursos/usuario-nao-consegue-entrar-na-plataforma.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/usuario-nao-consegue-entrar-na-plataforma>
 - [Venda no Balcão](recursos/venda-no-balcao.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/venda-no-balcao>
+- [Venda por Ordem de Pagamento em Live Shopping](recursos/venda-por-ordem-de-pagamento-em-live-shopping.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/venda-por-ordem-de-pagamento-em-live-shopping>
 - [Vendas em Configurações](recursos/vendas-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/vendas-em-configuracoes>
 - [Vendas Perdidas na Avaliação pela IA](recursos/vendas-perdidas-na-avaliacao-pela-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/vendas-perdidas-na-avaliacao-pela-ia>
 - [Vendas Perdidas no Assistente de IA](recursos/vendas-perdidas-no-assistente-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/vendas-perdidas-no-assistente-de-ia>

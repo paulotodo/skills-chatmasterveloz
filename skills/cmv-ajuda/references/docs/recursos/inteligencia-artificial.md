@@ -18,6 +18,8 @@ Pense num assistente que passa o dia inteiro no balcão: responde o que já sabe
 
 ➡️ **Acompanhando o atendimento.** A IA pode dar nota aos atendimentos encerrados e escrever aulas curtas para cada atendente, e responder perguntas sobre os atendimentos com relatórios em tabela. Cada resposta e cada sugestão da IA ficam registradas, com o que ela leu, as instruções que seguiu e as consultas que fez, para o administrador da empresa conferir no menu **Registro da IA**.
 
+➡️ **Transformando mensagens em ações.** Uma palavra combinada, escrita pelo cliente ou pela equipe, faz a IA ler a mensagem e entregar o resultado onde você mandar: uma tarefa, um aviso para alguém da equipe, uma nota no atendimento ou um envio para outro sistema.
+
 ## O que a IA gasta
 
 ➡️ **A chave da OpenAI.** É por ela que a plataforma fala com a inteligência artificial, e é na conta dona da chave que a OpenAI cobra o uso. A chave fica no menu **Integrações**, card **OPEN.AI**. Se o card avisar *"A inteligência artificial desta conta usa a chave da plataforma. Não é preciso cadastrar uma chave aqui."*, a sua conta já vem com a chave e não há nada a cadastrar.

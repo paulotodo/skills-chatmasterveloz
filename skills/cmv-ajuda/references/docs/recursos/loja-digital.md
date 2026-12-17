@@ -236,6 +236,8 @@ Ligar ou desligar a Loja digital não tem aviso próprio: chega o `loja-alterada
 
 ### Os outros avisos da Loja digital
 
+◽ **Loja fechada na hora** (`loja-pausada` e `loja-reaberta`): a Loja digital foi fechada pelo **Fechar agora** ou reaberta. Traz `loja`, com `id`, `slug` e `tipo`, e `situacao`, com `noAr`, `aberta`, `motivo`, os horários, a `proximaAbertura` e a `pausa`, que diz desde quando e até quando a loja fica fechada e o motivo.
+
 ◽ **Tenho interesse** (`loja-interesse`): chega quando o cliente deixa o interesse num produto, com `interesse`: a `oportunidade` criada (`id` e `versao`), o `produto` (`id`, `nome`, `variacao` e `valor`, em texto e em reais, como `"26.90"`), o `cliente` (`id`, `nome` e `numero`), a `mensagem` do cliente, o `ticketId` do atendimento e a `loja`, com o `slug`.
 
 ◽ **Cliente que entrou** (`cardapio-cliente-entrou`): o cliente entrou na Loja digital com o código do WhatsApp, com `contactId`, `nome` e `numero` em `cliente`.

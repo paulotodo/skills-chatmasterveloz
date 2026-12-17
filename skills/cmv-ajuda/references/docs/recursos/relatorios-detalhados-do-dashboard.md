@@ -52,7 +52,7 @@ A seção **Relatório por Período**, logo abaixo do **Relatório por Operador*
 
 🔘 **Detalhes por Período:** um card por período, com os atendimentos (e quantos foram fechados), as mensagens (e quantas foram enviadas) e os **Top Operadores**, com quantos atendimentos cada um resolveu.
 
-O primeiro e o último dia do período entram no relatório. O **Relatório por Período** conta os atendimentos como a **Linha do Tempo de Tickets**: os que começaram em cada período, e a soma dá o **Total de Tickets** de **Estatísticas e Informações**.
+O primeiro e o último dia do período entram no relatório. O total de atendimentos de cada período é o mesmo dos **Abertos** da **Linha do Tempo de Tickets**: os que começaram naquele período, e a soma dá o **Total de Tickets** de **Estatísticas e Informações**. Os fechados do relatório contam só os atendimentos que começaram naquele período, e por isso podem ser diferentes dos **Encerrados** da **Linha do Tempo de Tickets**, que contam os encerrados em cada ponto, abertos em qualquer dia.
 
 O ícone **Exportar PDF** da seção baixa o relatório do período em PDF, com as datas no nome do arquivo e cada período em dia/mês/ano, como *09/11/2026*.
 
@@ -60,7 +60,7 @@ O ícone **Exportar PDF** da seção baixa o relatório do período em PDF, com 
 
 O botão **Exportar para Excel**, embaixo das duas seções, baixa um arquivo com os números do período, da conexão e do recorte de **Setores**, **Atendentes** e **Tags** escolhidos nos filtros, com o aviso *Relatório exportado com sucesso!*. O nome do arquivo traz as datas do período, como `relatorio_dashboard_2026-11-05_2026-11-12.xlsx`.
 
-O arquivo tem seis abas: **Resumo**, **Ranking de Agentes**, **Desempenho por Setor**, **Estatísticas por Canal**, **Linha do Tempo de Tickets** e **Alertas Ativos**. Na aba **Estatísticas por Canal**, a coluna **Tipo** traz o nome do canal, como *WebChat* ou *Chat Externo*.
+O arquivo tem seis abas: **Resumo**, **Ranking de Agentes**, **Desempenho por Setor**, **Estatísticas por Canal**, **Linha do Tempo de Tickets** e **Alertas Ativos**. Na aba **Estatísticas por Canal**, a coluna **Tipo** traz o nome do canal, como *WebChat* ou *Chat Externo*. A aba **Linha do Tempo de Tickets** traz, em cada período, as colunas **Período**, **Abertos**, **Encerrados**, **Aguardando no fim** e **Tempo Médio**, com os números do gráfico.
 
 A aba **Ranking de Agentes** leva todos os indicadores do ranking da tela, um por coluna: **Nome**, **Contatos**, **Quantidade de Atendimentos**, **Resolvidos**, **Tempo Médio**, **1ª Resposta**, **% no SLA**, **Avaliação**, **Taxa**, **Mensagens Enviadas**, **Mensagens por Atendimento** e **Status**. Quem não tem avaliação no período aparece com um traço na coluna **Avaliação**, onde a tela mostra 0.0.
 
@@ -70,7 +70,7 @@ A aba **Desempenho por Setor** traz as colunas do quadro de mesmo nome, uma linh
 
 O botão **Exportar para PDF**, ao lado do **Exportar para Excel**, baixa os números do Dashboard num PDF, com o período e a conexão escolhidos nos filtros, e mostra o aviso *Relatório exportado com sucesso!*. O nome do arquivo traz as datas do período, como `relatorio_dashboard_2026-12-03_2026-12-10.pdf`.
 
-O PDF vem em folha A4 deitada, com o nome da sua empresa e o período no cabeçalho. As seções vêm nesta ordem: **Indicadores Chave de Performance (KPIs)**, **Ranking de Agentes**, **Desempenho por Setor**, **Estatísticas por Canal**, **Linha do Tempo de Tickets**, em forma de tabela, e **Alertas Ativos**. Na tabela **Ranking de Agentes**, a coluna **Contatos** vem logo depois de **Nome**, como no Excel.
+O PDF vem em folha A4 deitada, com o nome da sua empresa e o período no cabeçalho. As seções vêm nesta ordem: **Indicadores Chave de Performance (KPIs)**, **Ranking de Agentes**, **Desempenho por Setor**, **Estatísticas por Canal**, **Linha do Tempo de Tickets**, em forma de tabela, com as mesmas colunas do Excel, e **Alertas Ativos**. Na tabela **Ranking de Agentes**, a coluna **Contatos** vem logo depois de **Nome**, como no Excel.
 
 As tabelas do PDF trazem todas as linhas da tela. Quando uma tabela passa de uma página, o cabeçalho dela se repete no alto da página seguinte, e o rodapé de cada página diz quando o arquivo foi gerado e o número da página.
 
@@ -84,7 +84,7 @@ As tabelas do PDF trazem todas as linhas da tela. Quando uma tabela passa de uma
 >
 > **Onde fica o Relatório por Período nos Relatórios Detalhados?** Na mesma página do **Relatório por Operador**, logo abaixo dele: os **Relatórios Detalhados** não têm abas.
 >
-> **Qual a diferença entre o Relatório por Período e a Linha do Tempo?** Os dois contam os atendimentos do mesmo jeito: a soma do **Relatório por Período** dá o mesmo total da **Linha do Tempo de Tickets** e do **Total de Tickets**. A diferença está no que cada um mostra: o **Relatório por Período** tem agrupamento próprio, traz as mensagens e os **Top Operadores**, e é calculado na hora; a **Linha do Tempo** mostra os criados, resolvidos e pendentes de cada ponto do período e os contatos novos.
+> **Qual a diferença entre o Relatório por Período e a Linha do Tempo?** Os dois contam os atendimentos abertos do mesmo jeito: a soma do **Relatório por Período** dá o mesmo total dos **Abertos** da **Linha do Tempo de Tickets** e do **Total de Tickets**. A diferença está no que cada um mostra: o **Relatório por Período** tem agrupamento próprio, traz as mensagens e os **Top Operadores**, e é calculado na hora; a **Linha do Tempo** mostra os abertos, os encerrados e os que ficaram aguardando em cada ponto do período, e os contatos novos, com a média por dia.
 >
 > **Por que o supervisor não vê a equipe inteira em Selecionar Operador?** Com **Restringir acesso apenas aos setores específicos** em **SIM** no cadastro do supervisor, a lista **Selecionar Operador** traz só as pessoas dos Setores dele.
 >

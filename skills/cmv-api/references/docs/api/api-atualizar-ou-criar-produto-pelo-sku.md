@@ -55,9 +55,9 @@ Bearer {seutokenaqui}
 
 ➡️ **“price”:** preço em formato decimal, com os centavos depois do **ponto** — por exemplo, `24.90`. **Obrigatório** para criar o produto.
 
-➡️ **“description”:** descrição curta do produto.
+➡️ **“description”:** descrição curta do produto. `null` deixa vazio.
 
-➡️ **“details”:** detalhes ou especificações do produto.
+➡️ **“details”:** detalhes ou especificações do produto. `null` deixa vazio.
 
 ➡️ **“codigoDeBarras”:** o código de barras da embalagem, com até 64 caracteres: letras, números e `-` `.` `/` `+`. Ele não se repete na empresa: o código que já está em uso em outro produto, como código de barras ou como um dos outros códigos, é recusado.
 
@@ -65,7 +65,7 @@ Bearer {seutokenaqui}
 
 ◽ No produto que já existe, a lista enviada fica no lugar da atual, e o código que não vier é tirado do produto. Sem o campo, a lista fica como está; `[]` ou `null` tira todos.
 
-◽ Na lista vão só os outros códigos, sem o do `codigoDeBarras`. O código que já está em uso em outro produto, como código de barras ou como um dos outros códigos, é recusado.
+◽ O código igual ao `codigoDeBarras` do produto pode vir na lista: ele é ignorado e não conta nos 20. O código que já está em uso em outro produto, como código de barras ou como um dos outros códigos, é recusado.
 
 ➡️ **“categoria”:** a categoria pelo nome: `Bebidas` ou, com a subcategoria, `Bebidas › Cafés` (o `>` também vale). A categoria ou a subcategoria que não existe é criada na hora, ativa e com o nome como foi enviado.
 
@@ -75,7 +75,7 @@ Bearer {seutokenaqui}
 
 ➡️ **“estoque”:** o saldo do produto como o seu sistema tem agora, com até três casas depois do ponto, como `12.5`. Diferente do saldo atual, ele entra no histórico do estoque como um ajuste, com o motivo *Sincronização pela API*; igual, nada é registrado.
 
-◽ O produto precisa estar com o controle de estoque ligado e não ter variações.
+◽ O produto precisa estar com o controle de estoque ligado e não ter variações. Sem o controle, o `estoque` igual ao atual é ignorado.
 
 ➡️ **“estoqueId”:** na empresa que usa os **Estoques por loja**, a loja do `estoque` enviado. Sem ele, o `estoque` é o saldo da loja padrão, e não o total do produto: com várias lojas, mande o saldo de cada uma numa chamada, com o `estoqueId` dela.
 

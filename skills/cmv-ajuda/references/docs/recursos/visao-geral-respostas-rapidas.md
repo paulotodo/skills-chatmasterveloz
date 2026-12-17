@@ -60,21 +60,37 @@ Nem todo card tem os três ícones: **Editar resposta rápida** e **Excluir resp
 
 ## A barra / na conversa
 
-Na conversa, digitar **/** e a primeira letra do atalho no campo de mensagem abre a lista das respostas rápidas, cada uma com o atalho, a **Categoria** entre parênteses, quando ela tem uma, e o começo da mensagem. Escolha sempre a resposta rápida na lista: escrever o atalho inteiro e teclar Enter sem clicar na lista envia o próprio atalho ao cliente, como texto.
+Na conversa, digitar **/** e uma letra do atalho no campo de mensagem abre a lista das respostas rápidas, cada uma com o atalho, a **Categoria** entre parênteses, quando ela tem uma, e o começo da mensagem. Escolha sempre a resposta rápida na lista: escrever o atalho inteiro e teclar Enter sem clicar na lista envia o próprio atalho ao cliente, como texto.
 
-🔘 **Busca na barra /:** continuar digitando depois da **/** filtra a lista por qualquer pedaço do atalho, por uma palavra do texto da mensagem ou pelo nome da **Categoria**, sem diferença entre maiúsculas e minúsculas. Uma palavra digitada sem acento também acha a mesma palavra escrita com acento, como `/acai` para *açaí*. A busca é a mesma no computador e no celular.
+🔘 **Busca na barra /:** com uma letra só depois da **/**, a lista traz só as respostas rápidas cujo atalho tem aquela letra, em qualquer posição. Continuar digitando filtra a lista por qualquer pedaço do atalho e, a partir de dois caracteres, também por uma palavra do texto da mensagem ou pelo nome da **Categoria**, sem diferença entre maiúsculas e minúsculas. Uma palavra digitada sem acento também acha a mesma palavra escrita com acento, como `/acai` para *açaí*. A busca é a mesma no computador e no celular.
+
+🔘 **Ordem da lista na barra /:** primeiro vêm os atalhos que começam com o que você digitou e depois os que têm o termo no meio do atalho. A partir de dois caracteres, vêm em seguida as respostas rápidas cuja **Categoria** tem o termo e, por último, as que têm o termo só no texto da mensagem. Dentro de cada grupo, a ordem é alfabética do atalho: com `/pro`, o atalho `/promocao` vem antes de `/compro`.
 
 ⚠️ A barra busca assim quando a pessoa está com **No texto todo (atalho, categoria e mensagem)** em **Busca das respostas rápidas**, o padrão, no cadastro dela, no menu **Equipe  ›  editar a pessoa  ›  aba Permissões**. A própria pessoa também escolhe a busca no **Perfil**, no ícone 👤 do canto superior direito, na aba **Permissões**. Com **Só pelo começo do atalho**, a barra acha só as respostas rápidas cujo atalho começa com o que foi digitado, e a lista fica vazia quando o termo está no meio do atalho, na mensagem ou na categoria. Nesse modo, a lista aparece em ordem alfabética do atalho, e o atalho gravado com a barra, como **/ola**, também aparece.
+
+## A barra das respostas rápidas mais usadas
+
+Com a opção ligada, a conversa mostra uma barra fina acima do campo de mensagem, com os atalhos das respostas rápidas que você mais envia. Cada pessoa liga a sua no **Perfil**, na aba **Permissões**, em **Mostrar a barra das respostas rápidas mais usadas**, e clica em **SALVAR**: a barra aparece sem recarregar a página. O administrador também encontra a opção no cadastro de cada pessoa, no menu **Equipe  ›  editar a pessoa  ›  aba Permissões**.
+
+🔘 **Quais atalhos aparecem:** até 8. Primeiro as respostas rápidas que você mais enviou, em ordem de uso; as suas favoritas completam as vagas que sobram, também depois que você já usou outras. Quem ainda não enviou nenhuma vê só as favoritas.
+
+🔘 **Como usar:** passando o mouse sobre um atalho, a dica mostra o texto da resposta rápida. Um clique põe o texto no campo de mensagem, sem enviar, para você conferir; clicar em outro atalho troca o texto.
+
+🔘 **O que conta como uso:** a resposta rápida que você envia na conversa.
 
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
 >
-> **Posso achar uma resposta rápida pela categoria digitando / na conversa?** Sim, quando a **Busca das respostas rápidas** da pessoa está em **No texto todo (atalho, categoria e mensagem)**, o padrão. Na conversa, digite **/** e o nome da categoria, ou uma palavra dele: a lista traz as respostas rápidas daquela categoria, cada uma com o atalho, a **Categoria** entre parênteses e o começo da mensagem. Na lista do menu **Respostas Rápidas**, use o **Filtrar por categoria** para ver só as respostas rápidas de uma categoria.
+> **Posso achar uma resposta rápida pela categoria digitando / na conversa?** Sim, quando a **Busca das respostas rápidas** da pessoa está em **No texto todo (atalho, categoria e mensagem)**, o padrão. Na conversa, digite **/** e o nome da categoria, ou uma palavra dele, com pelo menos dois caracteres: a lista traz as respostas rápidas daquela categoria, depois das que têm o termo no atalho, cada uma com o atalho, a **Categoria** entre parênteses e o começo da mensagem. Na lista do menu **Respostas Rápidas**, use o **Filtrar por categoria** para ver só as respostas rápidas de uma categoria.
 >
-> **Na barra / da conversa, preciso digitar o começo do atalho para achar a resposta rápida?** Depende da **Busca das respostas rápidas** do cadastro da pessoa. Com **No texto todo (atalho, categoria e mensagem)**, o padrão, não: a barra **/** acha a resposta rápida por qualquer pedaço do atalho, por uma palavra do texto da mensagem ou pelo nome da **Categoria**, sem diferença entre maiúsculas e minúsculas: o atalho `/promocao` aparece com `/pro`, com `/PRO` e com `/mocao`. Uma palavra digitada sem acento também acha a mesma palavra escrita com acento, como `/acai` para *açaí*. A busca é a mesma no computador e no celular. Com **Só pelo começo do atalho**, sim: o atalho `/promocao` aparece com `/pro`, mas não com `/mocao`.
+> **Na barra / da conversa, preciso digitar o começo do atalho para achar a resposta rápida?** Depende da **Busca das respostas rápidas** do cadastro da pessoa. Com **No texto todo (atalho, categoria e mensagem)**, o padrão, não: a barra **/** acha a resposta rápida por qualquer pedaço do atalho e, a partir de dois caracteres, também por uma palavra do texto da mensagem ou pelo nome da **Categoria**, sem diferença entre maiúsculas e minúsculas: o atalho `/promocao` aparece com `/pro`, com `/PRO` e com `/mocao`. Uma palavra digitada sem acento também acha a mesma palavra escrita com acento, como `/acai` para *açaí*. A busca é a mesma no computador e no celular. Com **Só pelo começo do atalho**, sim: o atalho `/promocao` aparece com `/pro`, mas não com `/mocao`.
 >
 > **Digito / e uma palavra da mensagem, e a lista de respostas rápidas fica vazia.** A **Busca das respostas rápidas** da pessoa está em **Só pelo começo do atalho**: a barra só acha pelo começo do atalho, e não avisa quando não acha nada. Para buscar também pela mensagem e pela categoria, a opção precisa estar em **No texto todo (atalho, categoria e mensagem)**: a própria pessoa troca no **Perfil**, na aba **Permissões**, e a gestão no cadastro dela, no menu **Equipe  ›  editar a pessoa  ›  aba Permissões**.
+>
+> **Em que ordem aparecem as respostas rápidas na barra / da conversa?** Com **No texto todo (atalho, categoria e mensagem)**, primeiro os atalhos que começam com o que você digitou, depois os que têm o termo no meio do atalho e, a partir de dois caracteres, as respostas rápidas com o termo na **Categoria** e, por último, só no texto da mensagem. Dentro de cada grupo, em ordem alfabética do atalho. Com **Só pelo começo do atalho**, a lista tem só os atalhos que começam com o termo, em ordem alfabética.
+>
+> **Por que uma resposta rápida favorita aparece no fim da barra das mais usadas?** As favoritas completam as vagas da barra das respostas rápidas mais usadas, depois das respostas rápidas que você mais enviou. Quanto mais você envia uma resposta rápida, mais à frente ela fica na barra.
 >
 > **Não vejo o Filtrar por categoria nas Respostas Rápidas.** O **Filtrar por categoria** aparece só quando ao menos uma resposta rápida tem **Categoria**. Edite uma resposta rápida, preencha a **Categoria** e salve.
 >

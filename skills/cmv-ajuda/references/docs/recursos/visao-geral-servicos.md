@@ -60,7 +60,9 @@ Com o **Tipo de negócio** **Gráfica, comunicação visual e personalizados**, 
 
 Com o **Tipo de negócio** **Petshop, banho e tosa**, as abas, a lista e as etapas falam do atendimento do pet:
 
-🔘 **Abas:** **Atendimentos**, **Agenda**, **Produtos e serviços**, **Configuração**, **Avisos** e **Webhook**.
+🔘 **Abas:** **Atendimentos**, **Agenda**, **Produtos e serviços**, **Configuração**, **Avisos**, **Relatório** e **Webhook**.
+
+🔘 **Relatório:** só no petshop, os atendimentos entregues no período, as faltas da agenda e os pets que não voltam.
 
 🔘 **Novo atendimento:** o botão da aba **Atendimentos**, no lugar de **Nova ordem de serviço**.
 

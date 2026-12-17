@@ -38,11 +38,13 @@ Acesse o menu **Chats**, abra a conversa de WhatsApp e, no menu da mensagem, cli
 
 ## A janela Encaminhar mensagem
 
-🔘 **Buscar outro contato:** procura o contato pelo nome ou pelo número, a partir de 3 letras ou números. Cada resultado aparece com a foto, ou as iniciais, o nome e o número. O contato escolhido entra no topo da lista, já marcado.
+🔘 **Buscar outro contato:** procura o contato pelo nome ou pelo número, a partir de 3 letras ou números. Cada resultado aparece com a foto, ou as iniciais, o nome e o número. Só aparecem contatos de WhatsApp. O contato escolhido entra no topo da lista, já marcado.
 
-🔘 **Adicionar:** a última opção da busca é **Adicionar** seguido do que você digitou; sem nenhum resultado, a busca mostra *"Nenhum contato encontrado com o nome …"*. As duas opções abrem a janela **Adicionar contato** com o que você digitou já preenchido: o nome no campo **Nome** ou o número no campo **Número**.
+🔘 **Adicionar:** a última opção da busca é **Adicionar** seguido do que você digitou; sem nenhum resultado, a busca mostra *"Nenhum contato encontrado com o nome …"*. As duas opções abrem a janela **Adicionar contato** com o que você digitou já preenchido: o nome no campo **Nome** ou o número no campo **Número**. O número de celular digitado só com o DDD ganha o **55** na frente. Ao salvar, o contato novo entra no topo da lista, já marcado. Se o número já é de um contato, a tela avisa *"Contato Já Cadastrado"* e marca, no topo da lista, o contato que já existe.
 
-🔘 **Seus atendimentos abertos:** a lista dos atendimentos abertos que estão com você, incluindo o da conversa em que você está, cada um com a foto ou as iniciais, o nome, o número e uma caixa de marcar. O atendente vê os atendimentos dos Setores dele, como na aba **Atendendo**. O administrador e o supervisor veem todos os que estão com eles, de qualquer Setor ou sem Setor. Atendimento que está com outra pessoa não aparece. Sem nenhum atendimento aberto, a lista avisa *"Você não tem atendimentos abertos agora. Use a busca acima."*
+🔘 **Seus atendimentos abertos:** a lista dos atendimentos abertos de WhatsApp que estão com você, incluindo o da conversa em que você está, cada um com a foto ou as iniciais, o nome, o número e uma caixa de marcar. O atendente vê os atendimentos dos Setores dele, como na aba **Atendendo**. O administrador e o supervisor veem todos os que estão com eles, de qualquer Setor ou sem Setor. Atendimento que está com outra pessoa não aparece, nem o atendimento de outro canal. Sem nenhum atendimento aberto, a lista avisa *"Você não tem atendimentos abertos agora. Use a busca acima."*
+
+🔘 **Assinar:** a chave ao lado do **ENCAMINHAR**, que vem ligada quando a janela abre. Ligada, o nome de quem encaminha vai na primeira linha da mensagem, no lugar da assinatura que ela já tinha; desligada, a mensagem vai sem assinatura nenhuma.
 
 🔘 **ENCAMINHAR:** fica apagado até você marcar um contato. Com dois ou mais contatos marcados, o botão mostra quantos, como **ENCAMINHAR PARA 3 CONTATOS**.
 
@@ -50,9 +52,11 @@ Acesse o menu **Chats**, abra a conversa de WhatsApp e, no menu da mensagem, cli
 
 Ao clicar em **ENCAMINHAR**, as mensagens marcadas são enviadas para um contato por vez, e a janela mostra *"Enviando para …"* com o nome de cada um. No fim, a janela fecha.
 
+Na conversa de cada contato, a mensagem encaminhada aparece com o nome de quem encaminhou, a data e a hora no rodapé.
+
 🔘 **Quando não chega a alguém:** a tela avisa contato por contato, como *"Não foi possível encaminhar para Maria."*, e o envio segue para os outros contatos marcados.
 
-⚠️ Encaminhar só chega a contatos de WhatsApp. Um contato de outro canal não recebe a mensagem, e a tela avisa *"Não foi possível encaminhar para Maria. Encaminhar só chega a contatos de WhatsApp: a mensagem sai pela conexão de WhatsApp desta conversa."*
+⚠️ Encaminhar só chega a contatos de WhatsApp. Por isso a lista **Seus atendimentos abertos** e a busca da janela **Encaminhar mensagem** trazem só esses contatos.
 
 > **[DUVIDAS]**
 >
@@ -62,6 +66,6 @@ Ao clicar em **ENCAMINHAR**, as mensagens marcadas são enviadas para um contato
 >
 > **Como encaminho para um contato que não está nos meus atendimentos abertos?** Use o campo **Buscar outro contato**: digite pelo menos 3 letras do nome, ou o número, e escolha o contato. Ele entra no topo da lista, já marcado.
 >
-> **Um atendimento meu não aparece em Seus atendimentos abertos. Por quê?** Para o atendente, a lista mostra só os atendimentos dos Setores dele, como a aba **Atendendo**: o atendimento sem Setor, ou de um Setor que não é o dele, fica de fora. Use a busca para achar o contato.
+> **Um atendimento meu não aparece em Seus atendimentos abertos. Por quê?** A lista mostra só os atendimentos de WhatsApp: o de outro canal fica de fora. Para o atendente, a lista mostra só os atendimentos dos Setores dele, como a aba **Atendendo**: o atendimento sem Setor, ou de um Setor que não é o dele, fica de fora. Se o contato é de WhatsApp, ache-o pela busca.
 >
-> **Apareceu "Não foi possível encaminhar para…". O que aconteceu?** Aquele contato não recebeu a mensagem; os outros contatos marcados seguem recebendo. Quando o aviso diz *"Encaminhar só chega a contatos de WhatsApp"*, o contato é de outro canal: abra a conversa dele e envie a mensagem por lá.
+> **Apareceu "Não foi possível encaminhar para…". O que aconteceu?** Aquele contato não recebeu a mensagem; os outros contatos marcados seguem recebendo. Para ele, encaminhe de novo ou abra a conversa dele e envie a mensagem por lá.

@@ -26,7 +26,7 @@ Ideal para:
 >
 > ➡️ Se a pessoa já está fora e tem atendimentos abertos, escolha o **Setor de destino** e transfira todos de uma vez.
 >
-> ➡️ Decida o que o cliente recebe no menu **Configurações  ›  Opções  ›  Automação**, seção **Atendente afastado**.
+> ➡️ Decida o que o cliente recebe no menu **Configurações  ›  Opções  ›  Automação**, seção **Atendente afastado**, ou só para essa pessoa, nos **Ajustes deste afastamento (opcional)**.
 
 ## Como marcar o período
 
@@ -36,7 +36,7 @@ Acesse o menu **Férias e afastamentos** e clique em **FÉRIAS / AFASTAMENTO**, 
 
 🔘 **Início** e **Fim:** a data e a hora em que o afastamento começa e termina. Cada um pode ter até um ano, e dois períodos da mesma pessoa não podem se cruzar.
 
-Os **Ajustes deste afastamento (opcional)** valem só para esse período. Em branco, vale o que a empresa configurou.
+Os **Ajustes deste afastamento (opcional)** valem só para esse período e só para essa pessoa. Nas palavras da tela: *"Preenchido, vale para esta pessoa mesmo com a opção desligada nas Opções; em branco, vale o padrão da empresa."*
 
 🔘 **Setor de destino:** para onde vão os atendimentos da pessoa. **Padrão da empresa** deixa valer o Setor que a empresa configurou. O administrador escolhe qualquer Setor; o supervisor, só um dos Setores dele.
 
@@ -44,7 +44,7 @@ Os **Ajustes deste afastamento (opcional)** valem só para esse período. Em bra
 
 🔘 **Resposta ao cliente** e **Nota interna:** os textos usados nesse período, no lugar dos textos da empresa.
 
-⚠️ O **Setor de destino** e os textos do período trocam o conteúdo, mas não ligam a ação. Para o cliente receber a resposta, por exemplo, **Responder o cliente** precisa estar ligado na seção **Atendente afastado**.
+⚠️ A **Resposta ao cliente** e o **Setor de destino** do afastamento valem mesmo com a ação desligada na seção **Atendente afastado**: com a resposta preenchida, o cliente que escreve recebe essa resposta; com um Setor escolhido, o atendimento vai para o **Aguardando** desse Setor, sem atendente. Um ajuste alterado vale na hora, para o próximo cliente que escrever.
 
 ## Quem marca os afastamentos
 
@@ -60,13 +60,15 @@ O supervisor sem Setor encontra a tela vazia, com o aviso *"Nenhum atendente nos
 
 ## O que muda enquanto a pessoa está fora
 
-➡️ **Selo com a data da volta:** aparece no menu **Equipe** (abaixo do nome), no topo dos atendimentos que estão com a pessoa e na lista da janela **Transferir Ticket**, como *de férias até 16/12*. O selo aparece na hora em que o período começa e some quando ele termina, sem precisar recarregar a página.
+➡️ **Selo com a data da volta:** aparece no menu **Equipe** (abaixo do nome), no topo dos atendimentos que estão com a pessoa e na lista da janela **Transferir Ticket**, com a data e a hora da volta, como *de férias até 16/12 18:00*. O selo aparece na hora em que o período começa e some quando ele termina, sem precisar recarregar a página.
 
 ➡️ **Distribuição automática:** a pessoa não recebe atendimentos novos até o fim do período, mesmo que esteja **Online**. O bloco **Rodízio** do FlowBuilder Nativo e o **Rodízio de Atendentes** do Setor pulam a pessoa. Com **Retornar ao mesmo atendente** ligado no Setor, o cliente que volta não é devolvido a ela: o atendimento fica em **Aguardando**, para outra pessoa aceitar.
 
-➡️ **Cliente que escreve:** no atendimento que está com a pessoa, em **Atendendo** ou em **Aguardando**, a plataforma faz o que a empresa ligou: nota interna, resposta ao cliente, transferência para um Setor e aviso à equipe. O aviso à equipe diz quem escreveu, o protocolo do atendimento e até quando a pessoa está fora, com o link do atendimento.
+➡️ **Transferência:** ninguém transfere um atendimento para quem está afastado. Na janela **Transferir Ticket**, a pessoa aparece apagada, com o selo, e não pode ser escolhida: transfira para outra pessoa ou só para o Setor. Por outro caminho, a transferência é recusada com o aviso *"Esta pessoa está afastada (férias, licença, folga…) e não recebe atendimentos agora. Escolha outra pessoa ou só o setor."*
 
-O afastamento não bloqueia o acesso nem muda o status. A pessoa ainda consegue entrar e responder, e um colega ainda consegue transferir um atendimento para ela. Nesse caso, a janela **Transferir Ticket** avisa: *"Maria está de férias até 16/12. Dá para transferir, mas a pessoa só verá quando voltar."*
+➡️ **Cliente que escreve:** no atendimento que está com a pessoa, em **Atendendo** ou em **Aguardando**, a plataforma faz o que a empresa ligou e o que foi preenchido nos ajustes do afastamento: nota interna, resposta ao cliente, transferência para um Setor e aviso à equipe. O aviso à equipe diz quem escreveu, o protocolo do atendimento e até quando a pessoa está fora, com o link do atendimento.
+
+O afastamento não bloqueia o acesso nem muda o status: a pessoa ainda consegue entrar e responder os atendimentos que estão com ela. Ao entrar, ela vê uma faixa logo abaixo da barra do topo, como *"Você está de folga até 16/12 18:00: não recebe atendimentos novos nem transferências enquanto o afastamento valer."* Quando o afastamento é encerrado, a faixa some na hora, sem recarregar a página.
 
 ## Como transferir os atendimentos abertos
 
@@ -98,13 +100,13 @@ Para o supervisor, o **Relatório de afastamentos** traz só os atendentes dos S
 >
 > **Quem pode marcar férias e afastamentos?** O administrador, para qualquer pessoa da equipe, e o supervisor, só para os atendentes dos Setores dele. Os dois marcam no menu **Férias e afastamentos**; o administrador também pelo guarda-sol, no card da pessoa no menu **Equipe**. O atendente não tem o item no menu.
 >
-> **Quem está de férias continua recebendo atendimentos?** Pela distribuição automática, não: os rodízios pulam a pessoa, e o cliente que volta não é devolvido a ela. Um colega ainda consegue transferir um atendimento para ela, e a janela **Transferir Ticket** avisa até quando ela está fora.
+> **Quem está de férias continua recebendo atendimentos?** Não. Os rodízios pulam a pessoa, o cliente que volta não é devolvido a ela e ninguém transfere um atendimento para ela: na janela **Transferir Ticket**, o nome aparece apagado, com o selo de até quando ela está fora, e não pode ser escolhido.
 >
 > **Preciso desligar o afastamento quando a pessoa volta das férias?** Não. Na data e na hora do **Fim**, o afastamento termina sozinho e o selo deixa de aparecer. Se ela voltar antes, use **Encerrar agora**.
 >
-> **A pessoa de férias consegue entrar na plataforma?** Sim. **Férias / afastamento** não bloqueia o acesso. Para impedir a entrada, use **Inativar Usuário**, na aba **Permissões** do cadastro dela.
+> **A pessoa de férias consegue entrar na plataforma?** Sim. **Férias / afastamento** não bloqueia o acesso. Ao entrar, ela vê uma faixa no topo da tela que diz até quando está afastada e que não recebe atendimentos novos nem transferências. Para impedir a entrada, use **Inativar Usuário**, na aba **Permissões** do cadastro dela.
 >
-> **O cliente é avisado quando transfiro os atendimentos de quem saiu de férias?** Não. **Transferir os abertos agora** não envia mensagem nenhuma. O cliente só recebe a resposta automática se escrever num atendimento que continua com a pessoa, e se **Responder o cliente** estiver ligado.
+> **O cliente é avisado quando transfiro os atendimentos de quem saiu de férias?** Não. **Transferir os abertos agora** não envia mensagem nenhuma. O cliente só recebe a resposta automática se escrever num atendimento que continua com a pessoa, e se **Responder o cliente** estiver ligado ou o afastamento tiver a **Resposta ao cliente** preenchida.
 >
 > **Qual a diferença entre a Mensagem de Ausência e Férias / afastamento?** A **Mensagem de Ausência** é para saídas curtas: depende do status **Ausente** e responde a cada mensagem do cliente. **Férias / afastamento** é para períodos com data de volta: responde uma vez em cada protocolo e pode passar o cliente para outra pessoa atender.
 

@@ -78,7 +78,7 @@ Quando a despedida não é obrigatória, o cliente não recebe nada do atendimen
 
 A permissão **Pode encerrar atendimentos da fila sem aceitar** fica no menu **Equipe  ›  editar o usuário  ›  aba Permissões** e vale para qualquer perfil, inclusive administrador e supervisor. O atendente encerra sem aceitar só os atendimentos dos Setores dele. Com a permissão em **NÃO**, a pessoa não tem o **FINALIZAR**: ela aceita o atendimento e encerra pelo **Resolver**.
 
-Com **Registrar Logs de Ação dos Atendimentos?** em **Sim**, no menu **Configurações  ›  Opções  ›  Integrações e segurança**, a conversa encerrada pelo **FINALIZAR** ganha uma mensagem interna com o nome de quem finalizou. Com os logs ligados ou não, a lista do botão **Protocolos deste atendimento**, na conversa, mostra quem encerrou o protocolo finalizado, com *encerrado por* e o nome.
+Com **Registrar Logs de Ação dos Atendimentos?** em **Sim**, no menu **Configurações  ›  Opções  ›  Integrações e segurança**, a conversa encerrada pelo **FINALIZAR** ganha uma mensagem interna com o nome de quem finalizou. Com os logs ligados ou não, a lista do botão **Protocolos deste atendimento**, na conversa, mostra quem encerrou o protocolo finalizado, com *encerrado por* e o nome. O botão aparece para quem liga **Mostrar o botão Protocolos na conversa** no próprio **Perfil**, na aba **Permissões**.
 
 ## Reabrir um atendimento encerrado
 

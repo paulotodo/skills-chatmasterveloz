@@ -16,6 +16,8 @@
 >
 > ➡️ Template que não chegou ao cliente: abra **Erros de Template** e leia o código.
 >
+> ➡️ Foto ou documento que não chegou: edite a conexão e clique em **Ver os últimos envios de mídia**.
+>
 > ➡️ Aviso no card da conexão: clique em **VERIFICAR AGORA**.
 
 ## O template voltou Rejeitado
@@ -36,6 +38,12 @@ Acesse o menu **Erros de Template** — ele aparece para administradores e super
 
 O detalhe de cada envio mostra **O que o template pedia e o envio não levou**: uma variável que foi vazia, um cabeçalho maior que o permitido, uma mídia que não foi. Corrija na origem do envio — o atendimento, a automação ou o sistema que manda pela API — e envie de novo.
 
+## A foto ou o documento não chegou ao cliente
+
+No menu **Conexões**, edite a conexão e, na aba **Geral**, clique em **Ver os últimos envios de mídia**. A lista mostra os envios recentes de fotos, áudios, vídeos e documentos da conexão, com a **Situação** de cada um, *Enviada* ou *Falhou*, e o status da Meta ao lado.
+
+Na mesma aba, o campo **Envio de mídia** escolhe entre **Link do servidor (como está)** e **Upload na Meta (recomendado pela Meta)**. Nas palavras da tela, *"No upload, o servidor sobe o arquivo na Meta e a mensagem vai com o identificador dele: a Meta não precisa baixar nada do seu domínio. Se o upload falhar, a mídia vai pelo link, como antes."*
+
 ## O card da conexão mostra um aviso
 
 Quando a Meta avisa algo sobre a conta, o card da conexão mostra uma faixa com o aviso, como *Violação de política*, *Restrição na conta* ou *App desautorizado pelo cliente*.
@@ -52,6 +60,6 @@ A qualidade do número cai com os bloqueios e as denúncias dos clientes. Qualid
 
 ## Pronto quando
 
-✅ Você sabe onde olhar em cada caso: a **Gestão de Templates**, os Erros de Template e o card da conexão.
+✅ Você sabe onde olhar em cada caso: a **Gestão de Templates**, os Erros de Template, os últimos envios de mídia e o card da conexão.
 
 ✅ O template corrigido foi aprovado, ou o envio corrigido chegou ao cliente.

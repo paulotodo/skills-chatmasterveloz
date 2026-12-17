@@ -36,6 +36,10 @@ Ideal para:
 
 ➡️ **Reservar** — o último passo.
 
+Para a empresa que usa também os **Serviços** no tipo petshop, a página pede o pet no bloco **Seu pet**: **Nome do pet**, **Espécie**, **Raça (opcional)** e **Porte**, com o peso de cada porte, e o aviso *"Escreva o nome, a espécie e o porte do pet."*
+
+Quando a empresa vende pacotes, a página mostra *"Tem um pacote? Confirme seu WhatsApp para usar o crédito."*, com o botão **Enviar código**.
+
 Na oferta por diária, o cliente escolhe o dia da entrada e depois o da saída, num calendário que só deixa escolher as noites livres.
 
 Quando a oferta é atendida por mais de um profissional ou local, o cliente escolhe com quem na lista **Com quem (ou onde)**. Quem tem foto ganha também um card com o botão **Escolher este**: clicado, o card mostra **Escolhido** e a lista já fica preenchida. Clicar de novo desfaz a escolha.
@@ -94,7 +98,7 @@ Cada visita à página de reservas conta no Pixel como *PageView* e no Google An
 >
 > **O cliente perdeu o código da reserva.** A equipe encontra a reserva na **Agenda de reservas**: o detalhe mostra o **Código da reserva**.
 >
-> **O cliente tem um pacote e reservou pela página. O crédito do pacote é usado?** Não sozinho: a reserva da página entra com o preço da oferta. Para usar o crédito, a equipe abre a reserva na **Agenda de reservas**, clica em **Editar**, escolhe o pacote em **Usar um pacote do cliente** e salva.
+> **O cliente tem um pacote e reservou pela página. O crédito do pacote é usado?** A página oferece o crédito em *"Tem um pacote? Confirme seu WhatsApp para usar o crédito."*, com o botão **Enviar código**. Sem essa confirmação, a reserva da página entra com o preço da oferta. Para usar o crédito depois, a equipe abre a reserva na **Agenda de reservas**, clica em **Editar**, escolhe o pacote em **Usar um pacote do cliente** e salva.
 >
 > **O cliente não fala português. Como mando a página de reservas em outro idioma?** Acrescente o idioma ao fim do link antes de mandar: `?lang=en` para inglês ou `?lang=es` para espanhol. Vale também para o link da **Minha reserva**.
 >

@@ -71,7 +71,7 @@ Bearer {seutokenaqui}
 
 ◽ `"formas": {}` tira todas as regras. Corpo vazio, sem `formas` nem `lista`, é recusado.
 
-◽ No lugar de `formas`, o corpo pode trazer a `lista`: as regras em sequência, cada uma com a forma em `forma`, como `{ "forma": "pix", "desconto": { "tipo": "percentual", "valor": 5 } }`. Mande um dos dois. A mesma forma duas vezes na `lista` é recusada.
+◽ No lugar de `formas`, o corpo pode trazer a `lista`: as regras em sequência, cada uma com a forma em `forma`, como `{ "forma": "pix", "desconto": { "tipo": "percentual", "valor": 5 } }`. Com as duas chaves no corpo, vale a `formas`, e a `lista` é ignorada. A mesma forma duas vezes na `lista` é recusada.
 
 ◽ O retorno inteiro da consulta das formas, com `GET` neste mesmo endereço, pode voltar como corpo: o `nome` e o `temRegra` são ignorados, e as regras ficam como estão. Dá para ler, mudar só o que precisa e mandar de volta.
 
@@ -93,7 +93,7 @@ Bearer {seutokenaqui}
 
 ◽ Sem o `canais`, a regra vale nos dois. Lista vazia ou outro valor é recusado.
 
-◽ No pedido criado pela API, a retirada segue a regra de `balcao`, e a entrega, a de `delivery`.
+◽ No pedido criado pela API ou na conversa, a retirada segue a regra de `balcao`, e a entrega, a de `delivery`. Quando a forma não tem regra no canal do pedido, o `ajusteDaForma` do pedido vem com o `valor` `0`.
 
 ➡️ **A resposta traz as cinco formas**, com e sem regra, em `formas` e em `lista`.
 

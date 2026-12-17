@@ -28,12 +28,13 @@ Acesse o menu **Configurações  ›  Opções  ›  Integrações e segurança*
 
 ## O campo que separa um aviso do outro
 
-Cada aviso chega por **POST**, com o corpo em JSON, e é o `acao` que diz o que aconteceu. A tela lista os mesmos eventos abaixo do campo, em **Eventos:**.                                                                                                  
+Cada aviso chega por **POST**, com o corpo em JSON, e é o `acao` que diz o que aconteceu. A tela lista os mesmos eventos abaixo do campo, em **Eventos:**.                                                                                                              
 
 | `acao` | O que aconteceu |
 |---|---|
 | `live-criada` · `live-alterada` · `live-removida` | uma live foi criada, mudou ou foi removida |
 | `live-iniciada` · `live-pausada` · `live-retomada` · `live-encerrada` · `live-reaberta` | a live começou, foi pausada, voltou ao ar, foi encerrada ou foi reaberta, no estúdio |
+| `live-transmissao-assumida` | outra pessoa da equipe assumiu a transmissão da live no ar |
 | `participante-entrou` | alguém entrou pela página da live |
 | `mensagem` · `interesse` | alguém do público escreveu no chat, ou tocou no botão de interesse |
 | `aviso-enviado` · `aviso-nao-enviado` | a mensagem do WhatsApp a quem tocou no botão de interesse foi enviada, ou não pôde ser enviada |
@@ -42,6 +43,8 @@ Cada aviso chega por **POST**, com o corpo em JSON, e é o `acao` que diz o que 
 | `participante-removido` · `participante-readmitido` | a moderação removeu alguém da live, ou a pessoa removida voltou a poder entrar |
 | `moderacao-alterada` · `chat-limpo` | o modo do chat ou o bloqueio de links mudou; o chat foi limpo |
 | `oferta-ativada` · `ofertas-alteradas` | uma oferta foi posta no ar; a lista de ofertas mudou |
+| `oferta-reservada` · `oferta-paga` · `reserva-vencida` | na oferta que vende por ordem de pagamento, a peça ficou reservada para alguém da fila, foi paga, ou o prazo para pagar acabou |
+| `oferta-esgotada` · `pagamento-devolvido` | a oferta que vende por ordem de pagamento esgotou; um pagamento foi devolvido |
 | `botao-alterado` · `clique-no-link` | o segundo botão da live mudou; alguém tocou nele |
 | `enquete-aberta` · `enquete-encerrada` | uma enquete foi aberta ou encerrada |
 | `alerta-enviado` | um aviso a todos foi enviado pelo estúdio |

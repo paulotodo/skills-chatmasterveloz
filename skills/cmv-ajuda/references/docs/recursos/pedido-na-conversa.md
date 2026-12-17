@@ -104,6 +104,8 @@ Quando a IA do atendimento vende pelo catálogo do PDV, opção do menu **Config
 
 🔘 **Ver onde foi entregue** e **Ver a foto da entrega:** no pedido entregue por um entregador, junto com o nome de quem entregou.
 
+🔘 **Sistema de gestão:** na empresa que integra os pedidos com o sistema de gestão dela pela API, a janela do pedido mostra no fim, embaixo de **Pagamentos**, o bloco **Sistema de gestão**, com o que esse sistema respondeu sobre o pedido: **Enviado**, **Faturado** ou **Erro**, o número da pré-venda quando ele manda, como *"Pré-venda nº 48213"*, e a hora do retorno. O bloco muda sozinho quando o retorno chega, também com a janela já aberta pela conversa, sem atualizar a tela.
+
 ## Cancelar o pedido
 
 **Cancelar pedido**, no rodapé da janela do pedido, mostra o campo **Motivo do cancelamento**, com até 500 caracteres, e o botão **Cancelar o pedido**.
@@ -140,7 +142,7 @@ O cliente só quer saber quanto custa ou se tem? Ao lado do botão **Pedido**, n
 
 🔘 **Preço para enviar:** aparece quando a empresa dá desconto ou cobra taxa por forma de pagamento. Em **Preço normal**, que já vem escolhido, a janela mostra e envia o preço do cadastro, sem o nome de forma nenhuma. Escolhida uma forma, como *Pix · 5% de desconto*, cada linha mostra o preço naquela forma, como *R$ 27,45*, com *"Normal: R$ 28,90"* ao lado, e o **Enviar na conversa** envia esse preço com o nome da forma, como *"X-Burguer — R$ 27,45 (Pix)"*.
 
-🔘 **Foto**, **Produto**, **Preço** e **Estoque:** cada linha traz a miniatura da foto do produto, o produto, com o SKU, o código de barras e a categoria embaixo do nome, o preço e o estoque. Embaixo do nome vai o **Código de barras** principal, também quando a busca achou o produto por um dos **Outros códigos de barras**. O produto com variações ganha uma linha por variação, como *"Cheese (Simples)"* e *"Cheese (Duplo)"*, cada uma com o preço e o estoque dela.
+🔘 **Foto**, **Produto**, **Preço** e **Estoque:** cada linha traz a miniatura da foto do produto, o produto, com o SKU, o código de barras e a categoria embaixo do nome, o preço e o estoque. Embaixo do nome vai o **Código de barras** principal, também quando a busca achou o produto por um dos **Outros códigos de barras**. Sem código principal, vai o primeiro dos outros. Com outros códigos, a linha diz quantos são, como *"7891234567890 (+1 outro)"*. O produto com variações ganha uma linha por variação, como *"Cheese (Simples)"* e *"Cheese (Duplo)"*, cada uma com o preço e o estoque dela.
 
 🔘 **Estoque:** como *"10 em estoque"*; *"5 pela ficha"*, no prato com **Ficha de insumos**; *"Sem controle de estoque"*, no produto sem o controle ligado; ou *"Serviço"*. O produto inativo leva *"Inativo"* embaixo do nome.
 
@@ -160,7 +162,7 @@ Com o atendimento encerrado, o ícone **Consultar preço e estoque** continua no
 >
 > #### Dúvidas Comuns
 >
-> **Dá para achar o produto pelo código de barras no Consultar preço e estoque?** Dá. A busca **Procurar produto pelo nome, SKU ou código de barras** acha o produto pelo **Código de barras** e pelos **Outros códigos de barras** do cadastro, inteiro ou por um trecho, e mostra embaixo do nome o **Código de barras** principal.
+> **Dá para achar o produto pelo código de barras no Consultar preço e estoque?** Dá. A busca **Procurar produto pelo nome, SKU ou código de barras** acha o produto pelo **Código de barras** e pelos **Outros códigos de barras** do cadastro, inteiro ou por um trecho, e mostra embaixo do nome o **Código de barras** principal (sem ele, o primeiro dos outros), com *"(+1 outro)"* ou *"(+N outros)"* quando há mais.
 >
 > **Qual foto vai na conversa pelo Consultar preço e estoque?** A primeira foto do cadastro do produto. A janela da foto mostra as outras e avisa *"Com "Enviar com a foto", vai a primeira foto. As outras ficam no cadastro."*
 >

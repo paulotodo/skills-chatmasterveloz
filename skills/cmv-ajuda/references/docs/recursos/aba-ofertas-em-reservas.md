@@ -46,6 +46,8 @@
 
 🔘 **Ativo:** desligado, a oferta sai das novas reservas, e a lista mostra **Inativo**.
 
+🔘 **Serviço do catálogo (Serviços):** para a empresa que usa também os **Serviços**, **Nenhum** ou um serviço do catálogo deles. Nas palavras da tela, *"A reserva abre o atendimento já com este serviço, o preço da reserva e o que foi pago."*
+
 ## Os campos da diária
 
 🔘 **Entrada (check-in)** e **Saída (check-out):** os horários de entrada e de saída de toda estadia.

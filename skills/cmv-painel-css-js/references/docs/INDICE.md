@@ -10,11 +10,11 @@
 - [Páginas](07-paginas.md)
 - [Modais](08-modais.md)
 - [Âncoras específicas, por área](09-ancoras-por-area.md)
-- [Âncoras específicas, de A a Z (3977)](10-ancoras-indice-az.md)
+- [Âncoras específicas, de A a Z (4500)](10-ancoras-indice-az.md)
 - [Classes sem prefixo](11-classes-sem-prefixo.md)
 - [Chat Externo (página pública)](12-chat-externo.md)
 - [Histórico](13-historico.md)
-- [Rotas (URLs) do frontend (173)](14-rotas.md)
+- [Rotas (URLs) do frontend (177)](14-rotas.md)
 - [Aparência da Página das Lives em Live Shopping](recursos/aparencia-da-pagina-das-lives-em-live-shopping.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aparencia-da-pagina-das-lives-em-live-shopping>
 - [Atualizações 15/12/2026](recursos/atualizacoes-2026-12-15.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-15>
 - [Permissões Live Shopping](recursos/permissoes-live-shopping.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-live-shopping>

@@ -50,6 +50,8 @@ Na **Nova reserva**, ao escolher o **Contato** ou digitar o telefone de um clien
 
 O detalhe da reserva mostra o pacote e **Valor: R$ 0,00**, sem o bloco de pagamento.
 
+Para a empresa que usa também os **Serviços**, com a oferta ligada a um serviço do catálogo, o atendimento aberto pela reserva já nasce pago pelo pacote e mostra o saldo, como *"Pacote Banho: restam 3 de 4"*.
+
 🔘 **Cancelar a reserva devolve o crédito:** o saldo do pacote volta.
 
 🔘 **Pacote esgotado:** quando o último crédito é usado, o pacote fica **Esgotado**, e o **Usar um pacote do cliente** some da **Nova reserva**. O campo também não aparece para uma oferta que o pacote não cobre.

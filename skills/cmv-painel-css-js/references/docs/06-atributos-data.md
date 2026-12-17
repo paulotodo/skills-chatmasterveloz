@@ -1,8 +1,8 @@
-<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.406.0 -->
+<!-- gerado por _gerar.py · fonte: https://app.chatmasterveloz.com/catalogo-css/pt.json · versão WS-30.551.0 -->
 
 # Atributos de estado
 
-Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Valores abaixo.
+Formato: um título `###` por **Atributo** (897 itens), com os campos Onde · Valores abaixo.
 
 ### `data-a-cobrar`
 
@@ -34,10 +34,15 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cada dia nos horários de atendimento da agenda (`.custom-css-servicos-agenda-dia`)
 - **Valores:** `true` tem horário · `false` fechado
 
+### `data-aberto`
+
+- **Onde:** o bloco Testar Requisição da janela do HTTP Request (`.custom-css-flow-http-teste`; o topo que abre e fecha é `.custom-css-flow-http-teste-topo`)
+- **Valores:** `true` aberto · `false` fechado
+
 ### `data-acao`
 
 - **Onde:** os botões de ação dos cartões e das tabelas dos cadastros: Tags, Setores, Respostas Rápidas, Categorias (de setores e de fluxos), Usuários (o cartão e as janelas de encerrar e de transferir os tickets), Contatos, Webhooks, Templates WABA, Arquivos do Bot, Contas de e-mail e Avaliações; o ícone de conversar dos Aniversariantes da Dashboard; o botão de concluir e de reabrir da lista de Tarefas
-- **Valores:** o verbo do botão, em português. Em toda tela: `editar` · `excluir`. E os de cada uma — Tags: `ver-contatos`. Respostas Rápidas: `favoritar` (a estrela, também `.custom-css-quickmessage-favorita`). Usuários, no cartão: `encerrar-tickets` · `transferir-tickets` · `transferir-carteira` · `trocar-senha` · `acessos` (o histórico de entradas e saídas, `.custom-css-user-btn-acessos`); nas janelas de encerrar e de transferir os tickets: `cancelar` · `confirmar`. Contatos, na tabela: `resumo` · `iniciar-conversa` · `mais-acoes` (os três pontinhos do celular, que abrem o menu com os mesmos nomes em `data-menu-action`). Webhooks: `configurar` (abre o fluxo do webhook). Templates WABA: `visualizar` · `ver-json` · `editar-midia-local` (o botão que troca a mídia de exemplo) · `enviar-para-aprovacao`. Arquivos do Bot: `copiar-url`. Contas de e-mail: `adicionar` Usuários, no cartão (29.521.0): `presenca` — a bolinha do status e da sessão da pessoa (`.custom-css-user-btn-presenca`), com o status em `data-status`. No atendimento do canal Chat Externo (29.524.0), o botão de bloquear a conversa: `bloquear-conversa` · `desbloquear-conversa` — o mesmo valor do `data-action` dele. Só no botão: recolhida no menu `⋯` da barra, a ação vira um item que leva só o `data-action`. Aniversariantes da Dashboard (29.972.0): `abrir-atendimento` (abre um atendimento com o contato). Tarefas, na lista e nos cartões (29.973.0): `concluir` · `reabrir`. Contatos, na tabela (30.266.0): `videochamada`. Tarefas, nos cartões e na lista (30.266.0): `comentarios` · `anexos` · `compartilhar` · `editar` · `excluir`. Cadastros do CRM (30.266.0): `renomear` · `desativar` · `reativar` · `salvar` · `cancelar`. Produtos (30.266.0): `editar` · `duplicar` · `excluir`. Usuários, no cartão (30.395.0): `afastamento` (Férias / afastamento, só admin e supervisor), `relatorio-afastamentos` (o Relatório de afastamentos, no topo da tela, só admin e supervisor). Opções → Atendente afastado (30.395.0): `nota` · `resposta` · `transferir` · `aviso` (o liga/desliga de cada ação).
+- **Valores:** o verbo do botão, em português. Em toda tela: `editar` · `excluir`. E os de cada uma — Tags: `ver-contatos`. Respostas Rápidas: `favoritar` (a estrela, também `.custom-css-quickmessage-favorita`). Usuários, no cartão: `encerrar-tickets` · `transferir-tickets` · `transferir-carteira` · `trocar-senha` · `acessos` (o histórico de entradas e saídas, `.custom-css-user-btn-acessos`); nas janelas de encerrar e de transferir os tickets: `cancelar` · `confirmar`. Contatos, na tabela: `resumo` · `iniciar-conversa` · `mais-acoes` (os três pontinhos do celular, que abrem o menu com os mesmos nomes em `data-menu-action`). Webhooks: `configurar` (abre o fluxo do webhook). Templates WABA: `visualizar` · `ver-json` · `editar-midia-local` (o botão que troca a mídia de exemplo) · `enviar-para-aprovacao`. Arquivos do Bot: `copiar-url`. Contas de e-mail: `adicionar` Usuários, no cartão (29.521.0): `presenca` — a bolinha do status e da sessão da pessoa (`.custom-css-user-btn-presenca`), com o status em `data-status`. No atendimento do canal Chat Externo (29.524.0), o botão de bloquear a conversa: `bloquear-conversa` · `desbloquear-conversa` — o mesmo valor do `data-action` dele. Só no botão: recolhida no menu `⋯` da barra, a ação vira um item que leva só o `data-action`. Aniversariantes da Dashboard (29.972.0): `abrir-atendimento` (abre um atendimento com o contato). Tarefas, na lista e nos cartões (29.973.0): `concluir` · `reabrir`. Contatos, na tabela (30.266.0): `videochamada`. Tarefas, nos cartões e na lista (30.266.0): `comentarios` · `anexos` · `compartilhar` · `editar` · `excluir`. Cadastros do CRM (30.266.0): `renomear` · `desativar` · `reativar` · `salvar` · `cancelar`. Produtos (30.266.0): `editar` · `duplicar` · `excluir`. Usuários, no cartão (30.395.0): `afastamento` (Férias / afastamento, só admin e supervisor), `relatorio-afastamentos` (o Relatório de afastamentos, no topo da tela, só admin e supervisor). Opções → Atendente afastado (30.395.0): `nota` · `resposta` · `transferir` · `aviso` (o liga/desliga de cada ação). Produtos → Estoques por loja (30.465.0): `criar-estoque` (o botão Adicionar da janela das lojas). Relatório de Anúncios → Leads para recuperar (30.467.0): `criar-lista` (cria a Lista de Contatos com os leads).
 
 ### `data-acao`
 
@@ -119,6 +124,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** a lista de atividades da oportunidade (`.custom-css-atividade`), a partir da WS-30.403.0
 - **Valores:** `abrir-tarefa` (o assunto, `.custom-css-atividade-titulo`: abre a tarefa completa) · `editar-atividade` (o lápis, `.custom-css-atividade-edicao-rapida`: a edição rápida no formulário ao lado)
 
+### `data-action`
+
+- **Onde:** os botões do cartão do Pesquisar no celular, da janela Grupos de templates, das páginas do Instagram (Posts e Automações), da tela do webhook e da janela do bloco HTTP Request do FlowBuilder
+- **Valores:** no cartão do Pesquisar: `ver-relatorio` · `ver-atendimento`. Em Grupos de templates: `adicionar-grupo` · `renomear-grupo` · `apagar-grupo` · `salvar-nome-grupo` · `cancelar-renomear-grupo` · `fechar`. Nos Posts do Instagram: `copiar-id-do-post` · `abrir-no-instagram` · `fechar` (o painel dos comentários) · `copiar-id-do-comentario` · `iniciar-atendimento`; nas publicações: `abrir-no-instagram` · `editar-publicacao` · `excluir-publicacao`. Nas Automações: `menu-da-automacao` (o ⋮) · `editar-automacao` · `duplicar-automacao` · `renomear-automacao` · `excluir-automacao`. Na tela do webhook: `ativar-webhook` · `desativar-webhook` · `copiar-url` · `atualizar-dados` · `adicionar-campo` · `remover-campo` · `salvar-configuracao`. No HTTP Request: `adicionar-header` · `adicionar-parametro` · `adicionar-mapeamento` · `remover-linha` · `alternar-teste` (abre e fecha o teste, com `aria-expanded`) · `enviar-requisicao`
+
 ### `data-action-rotulo`
 
 - **Onde:** o texto ao lado do ícone na barra agrupada (`.custom-css-ticket-acao-rotulo`)
@@ -133,6 +143,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** a linha de um usuário em "Quem vê qual agenda" do Consultório (`.custom-css-consultorio-acesso`)
 - **Valores:** `sim` (o administrador, que vê todas) · `nao`
+
+### `data-afastado`
+
+- **Onde:** cada linha da tela Férias e afastamentos (`.custom-css-afastamentos-linha`, com `data-user-id`)
+- **Valores:** `sim` quando a pessoa está afastada agora (com o selo) · `nao` quando está trabalhando
 
 ### `data-afastamento-id`
 
@@ -163,6 +178,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** selo na mensagem represada pelo concatenador
 - **Valores:** `true` — a mensagem existe e ainda não saiu
+
+### `data-ajustado`
+
+- **Onde:** cada período do tempo dedicado de uma tarefa (`.custom-css-tarefa-periodo`)
+- **Valores:** `sim` — o início ou o fim foi ajustado à mão pela gestão · `nao` — como foi registrado
 
 ### `data-ajuste-da-forma`
 
@@ -279,6 +299,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** chip de pasta no seletor de figurinhas e item de pasta na tela de Figurinhas; e, no editor de imagem, cada botão de ferramenta (`.custom-css-editor-de-imagem-ferramenta`) e cada cor da paleta (`.custom-css-editor-de-imagem-cor`)
 - **Valores:** `true` na pasta aberta · `false`. No editor: `true` na ferramenta em uso e na cor escolhida · `false`
 
+### `data-atividade`
+
+- **Onde:** a atividade na plataforma de cada pessoa: o selo nos cartões de Usuários e o texto no seletor do Meu dia (`.custom-css-atividade-do-operador`) e a bolinha do Ranking de Agentes do Dashboard (`.custom-css-dashboard-ranking-presenca`)
+- **Valores:** `ativo` (ação há menos que o tempo das Opções) · `inativo` · `semRegistro` (nenhuma ação registrada ainda)
+
 ### `data-atividade-mcp-aba`
 
 - **Onde:** cada aba da página Atividade do MCP (a atividade e o que espera aprovação)
@@ -296,6 +321,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 ### `data-ativo`
 
+- **Onde:** cada fluxo no seletor de fluxo das janelas de Setor, Tag e Resposta rápida (`.custom-css-fluxo-opcao`); o aviso do escolhido desativado é `.custom-css-fluxo-inativo-aviso`
+- **Valores:** `true` no fluxo ativo · `false` no desativado (aparece com "(inativo)" e não roda para os clientes)
+
+### `data-ativo`
+
 - **Onde:** o cartão de cada fluxo na lista de fluxos (`.custom-css-flow-card`) e a etiqueta de estado dele (`.custom-css-flow-card-status`)
 - **Valores:** `true` no fluxo ativo · `false` no desativado — o mesmo que a etiqueta diz
 
@@ -308,6 +338,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** cada aviso da aba Avisos dos Serviços (`.custom-css-servicos-aviso`)
 - **Valores:** `true` ligado (sai sozinho na etapa) · `false` desligado
+
+### `data-ativo`
+
+- **Onde:** o cartão de cada webhook (`.custom-css-webhook-card`) e a pílula da situação dele (`.custom-css-webhook-card-situacao`)
+- **Valores:** `true` ativo · `false` inativo
 
 ### `data-atrasada`
 
@@ -374,10 +409,25 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** a seção Autenticação na tela de configuração do Webhook Trigger (`.custom-css-webhook-autenticacao`)
 - **Valores:** `nenhuma`, `basic`, `header` ou `jwt` (o tipo escolhido no seletor)
 
+### `data-autorizacao`
+
+- **Onde:** WS-30.477.0: o selo da autorização da gravação na janela da videochamada da equipe (`.custom-css-chamada-gravacao-recusada` e `.custom-css-chamada-gravacao-aguardando`)
+- **Valores:** `recusada` quando o cliente não autorizou (a chamada não grava mais) · `aguardando` enquanto o Gravar espera a autorização do cliente
+
+### `data-autorizacoes`
+
+- **Onde:** o bloco "Autorização da gravação" da janela Assistir das Gravações (`.custom-css-gravacoes-autorizacao`)
+- **Valores:** quantas pessoas de fora autorizaram a gravação (`0`: ninguém precisou autorizar)
+
 ### `data-avaliacao`
 
 - **Onde:** cada linha da tabela dos atendimentos avaliados (`[data-lista="avaliacoes"]`)
 - **Valores:** o id da avaliação
+
+### `data-avaliacao`
+
+- **Onde:** a barra da avaliação do relatório do atendimento (`.custom-css-atendimento-report-avaliacao`)
+- **Valores:** a avaliação, de `0` a `100`
 
 ### `data-avaliacao-detalhe`
 
@@ -388,6 +438,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** avatar no balão
 - **Valores:** `contact` · `user` · `ia` (a mensagem do assistente de IA, com o selo IA) · `none`
+
+### `data-aviso`
+
+- **Onde:** o aviso fixo da loja no app do iFood no Painel de Pedidos (`.custom-css-painel-loja-ifood-aviso`)
+- **Valores:** `erro` (vermelho: fechada, com problema ou sem resposta do iFood) · `aviso` (laranja: pausada pela loja)
 
 ### `data-aviso-de-seguranca`
 
@@ -424,6 +479,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cada peça ou serviço da ordem (`.custom-css-servicos-ordem-linha`)
 - **Valores:** `true` a peça já saiu do estoque · `false` ainda não (ou é serviço)
 
+### `data-balao`
+
+- **Onde:** cada balão da prévia do editor da automação do Instagram (`.custom-css-ig-automacao-previa-balao`)
+- **Valores:** `comentario` (a resposta no comentário) · `seguir` (o pedido para seguir) · `direct` (a mensagem no Direct)
+
 ### `data-barra`
 
 - **Onde:** cada barra do gráfico da distribuição das notas (`[data-grafico="distribuicao"]`)
@@ -433,6 +493,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** barra que avisa que a próxima mensagem será concatenada
 - **Valores:** `true`
+
+### `data-batem`
+
+- **Onde:** a agenda do dia de quem é responsável, no formulário da tarefa (`.custom-css-tarefa-agenda-do-dia`)
+- **Valores:** quantos compromissos do dia batem com o horário escolhido (`0` = nenhum)
 
 ### `data-bloco`
 
@@ -534,6 +599,26 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** o campo da variável da opção no bloco Menu do FlowBuilder (`.custom-css-fluxo-menu-variavel`)
 - **Valores:** `variavel-da-opcao`
 
+### `data-campo`
+
+- **Onde:** cada linha do cartão do Pesquisar no celular (`.custom-css-atendimentos-cartao-linha`, com `-rotulo` e `-valor`), e o protocolo e a conexão no topo do cartão
+- **Valores:** o que a linha mostra: `protocolo` · `origem` · `ticket` · `conexao` · `contato` · `atendente` · `criado` · `inicio` · `finalizado` · `espera` · `atendimento` · `setor-inicial` · `transferencias` · `tags` · `avaliacao` · `motivo` · `valor`
+
+### `data-campo`
+
+- **Onde:** cada cartão de dados do relatório do atendimento (`.custom-css-atendimento-report-dado`, com `-rotulo` e `-valor`, na grade `.custom-css-atendimento-report-dados`)
+- **Valores:** `usuario` · `operador` · `conexao` · `primeira-mensagem` · `inicio` · `fim`
+
+### `data-campo`
+
+- **Onde:** cada linha do detalhe do Custo Meta (`.custom-css-custo-meta-linha`, com `-rotulo` e `-valor`, dentro do `.custom-css-custo-meta-popover`; o título é `.custom-css-custo-meta-titulo` e os divisores, `.custom-css-custo-meta-divisor`)
+- **Valores:** `enviadas` · `tarifadas` · `nao-tarifadas` · `marketing` · `utilidade` · `autenticacao` · `servico` · `outra` (só quando há valor) · `total`
+
+### `data-campo`
+
+- **Onde:** cada linha de campo da tela do webhook (`.custom-css-webhook-campo`; o nome do campo é `.custom-css-webhook-campo-nome`)
+- **Valores:** `celular` · `nome` · `email` · `extra1` · `extra2` · `extra3` · `extra4`
+
 ### `data-campo-responsavel`
 
 - **Onde:** campo de responsável no modal da oportunidade
@@ -543,6 +628,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** a lista de campos extras do formulário inicial, na tela Editar WebChat → Geral (`.custom-css-webchat-campos-extras`)
 - **Valores:** quantos campos extras estão configurados (0 a 8)
+
+### `data-canal`
+
+- **Onde:** cada linha do quadro Por canal do Relatório do PDV (`.custom-css-relatorio-pdv-por-canal`)
+- **Valores:** `ifood` (os pedidos do app do iFood) · `proprio` (a venda própria)
 
 ### `data-canal`
 
@@ -599,6 +689,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** chips de filtro de canal, na página de Conexões
 - **Valores:** `all` ou a chave do canal. Junto vai `aria-pressed`, que diz se o filtro está ligado
 
+### `data-chat-aberto`
+
+- **Onde:** o palco da videochamada com o chat aberto ao lado do vídeo (`.custom-css-chamada-palco`, na janela grande da equipe) e o palco da sala do convidado (`.custom-css-sala-convidado-palco`)
+- **Valores:** `true` com o chat aberto ao lado do vídeo · `false` (só na sala do convidado) com o chat fechado
+
 ### `data-chat-externo`
 
 - **Onde:** balão de mensagem vinda do chat externo
@@ -613,6 +708,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** cada conversa da lista do chat interno (`.custom-css-chats-item`) e os quatro botões dentro dela: favoritar, marcar como não lida, editar e excluir
 - **Valores:** o id da conversa
+
+### `data-chave`
+
+- **Onde:** a chave da Mistral do leitor de documentos, na janela do Prompt (`.custom-css-prompt-leitor-chave`)
+- **Valores:** `propria` chave da Mistral gravada · `provedor` usa a chave do Provedor de IA (Mistral) · `sem` falta a chave
 
 ### `data-chegadas`
 
@@ -634,6 +734,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** o valor da venda do projeto (`.custom-css-projeto-venda-cobranca`, ao lado de `.custom-css-projeto-venda-valor`)
 - **Valores:** as cobranças da venda, separadas por espaço: `unica` · `mensal` · `anual` (só as que existem)
 
+### `data-codigo`
+
+- **Onde:** cada motivo na janela de cancelar ou recusar um pedido do app do iFood (`.custom-css-cancelar-pedido-do-ifood-motivo`)
+- **Valores:** o código do motivo que o iFood manda para aquele pedido (ex.: `501`, `502`); muda de pedido para pedido
+
 ### `data-collapsed`
 
 - **Onde:** menu lateral
@@ -651,6 +756,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 ### `data-coluna`
 
+- **Onde:** o cabeçalho que ordena cada coluna da tabela Desempenho por Setor (`.custom-css-dashboard-por-setor`)
+- **Valores:** `atendimentos` · `encerrados` · `emAtendimento` · `aguardando` · `primeiraResposta` · `tempoDeAtendimento` · `dentroDoPrazo` · `avaliacao`
+
+### `data-coluna`
+
 - **Onde:** as colunas do Ranking de Agentes e da lista do número do Dashboard (`.custom-css-modal-dashboard-lista`)
 - **Valores:** no Ranking: `mensagens-enviadas` · `mensagens-por-atendimento` · `custo-por-atendimento` (além de `primeira-resposta` e `no-sla`); na lista: `contato` · `atendente` · `setor` · `tempo` · `acoes`
 
@@ -658,6 +768,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** as células de números do Relatório de afastamentos (`.custom-css-afastamentos-relatorio-linha` e `.custom-css-afastamentos-relatorio-total`)
 - **Valores:** `tratados` · `transferidos` · `notas` · `respostas` · `avisos` · `comFalha`
+
+### `data-coluna`
+
+- **Onde:** cada linha do cartão do Pesquisar no celular (`.custom-css-atendimentos-cartao-linha`)
+- **Valores:** a coluna da tabela larga em que o valor mora, com os nomes do `data-coluna` dela: `protocolo` · `ticket` · `contato` · `atendente` · `datas` · `tempos` · `setor-inicial` · `transferencias` · `tags` · `avaliacao` · `motivo` · `valor`
 
 ### `data-coluna-pausada`
 
@@ -699,6 +814,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cada comentário da tarefa e da oportunidade (`.custom-css-comentarios`) e do diálogo de comentários da página de Tarefas
 - **Valores:** o id do comentário — o que a notificação aponta ganha também `.custom-css-comentario-em-destaque`
 
+### `data-comentario-id`
+
+- **Onde:** cada comentário no painel dos Posts do Instagram (`.custom-css-instagram-comentario`)
+- **Valores:** o id do comentário na Meta
+
 ### `data-compacta`
 
 - **Onde:** cada oportunidade do modo lista no celular em pé (`.custom-css-oportunidades-linha` dentro de `.custom-css-oportunidades-lista-compacta`)
@@ -708,6 +828,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** o link público na janela da gravação (`.custom-css-gravacoes-compartilhar`)
 - **Valores:** `true` a gravação tem um link público no ar · `false` não tem
+
+### `data-completo`
+
+- **Onde:** o resultado do Testar acesso no Importar atendimentos (`.custom-css-importador-teste`)
+- **Valores:** `sim` (a lista da origem está completa) · `nao` (a origem ainda vai mandar mais atendimentos)
 
 ### `data-comprovante`
 
@@ -772,7 +897,7 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 ### `data-connection-action`
 
 - **Onde:** botões do cartão de conexão
-- **Valores:** `close-all` · `close-pending` · `templates` · `template-errors` (os templates que a Meta recusou) · `edit` · `delete` · `qrcode` · `profile` · `sip` · `sip-config` · `hybrid` · `proxy` · `rotate-ip` · `restart-pro` (reiniciar a conexão whatsmeow_pro) · `validate-code` (validar o código de registro) · `events` · `import-session` · `pair-code` · `passkey` · `reconnect` · `new-qr` · `disconnect` (Desconectar) · `delete-session` (Excluir Sessão: apaga a sessão, e o número precisa ler o QR de novo) · `send-limit` (o limitador de mensagens) · `concatenador` · `meta-recheck` (Verificar agora, na oficial nativa) · `meta-reconnect` (Reconectar, na oficial nativa) · `ig-check-subscription` (Verificar inscrição, no Instagram) · `copiar-link-entrada` (Copiar link de entrada, no canal Chat Externo) · `pause` · `resume` (pausar e retomar a conexão; só o admin vê, e o botão troca de valor conforme a conexão está pausada ou não). "Fechar Todos" e "Fechar Pendentes" são o mesmo botão no DOM — só o texto difere, e texto morre na troca de idioma. O "Conectando…", desabilitado, não tem ação No WhatsApp Gupshup: `copiar-url-gupshup` (copia a URL de recebimento para cadastrar no painel da Gupshup). No RCS: `copiar-url-rcs` (copia a URL do webhook para cadastrar no painel do provedor). E `clone` (Clonar conexão: a cópia com a configuração, os atendimentos passam para ela e a atual é apagada; só nas conexões de QR Code, e só o admin vê).
+- **Valores:** `close-all` · `close-pending` · `templates` · `template-errors` (os templates que a Meta recusou) · `edit` · `delete` · `qrcode` · `profile` · `sip` · `sip-config` · `hybrid` · `proxy` · `rotate-ip` · `restart-pro` (reiniciar a conexão whatsmeow_pro) · `validate-code` (validar o código de registro) · `events` · `import-session` · `pair-code` · `passkey` · `reconnect` · `new-qr` · `disconnect` (Desconectar) · `delete-session` (Excluir Sessão: apaga a sessão, e o número precisa ler o QR de novo) · `send-limit` (o limitador de mensagens) · `concatenador` · `recover-app-messages` (Recuperar mensagens do app, na oficial nativa) · `meta-recheck` (Verificar agora, na oficial nativa) · `meta-reconnect` (Reconectar, na oficial nativa) · `ig-check-subscription` (Verificar inscrição, no Instagram) · `copiar-link-entrada` (Copiar link de entrada, no canal Chat Externo) · `pause` · `resume` (pausar e retomar a conexão; só o admin vê, e o botão troca de valor conforme a conexão está pausada ou não). "Fechar Todos" e "Fechar Pendentes" são o mesmo botão no DOM — só o texto difere, e texto morre na troca de idioma. O "Conectando…", desabilitado, não tem ação No WhatsApp Gupshup: `copiar-url-gupshup` (copia a URL de recebimento para cadastrar no painel da Gupshup). No RCS: `copiar-url-rcs` (copia a URL do webhook para cadastrar no painel do provedor). E `clone` (Clonar conexão: a cópia com a configuração, os atendimentos passam para ela e a atual é apagada; só nas conexões de QR Code, e só o admin vê).
 
 ### `data-connection-color`
 
@@ -839,6 +964,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cada convênio no cadastro do profissional do Consultório (`.custom-css-consultorio-profissional-convenio`)
 - **Valores:** o id do convênio
 
+### `data-convidado`
+
+- **Onde:** cada mensagem do chat da chamada na janela Assistir da gravação (`.custom-css-gravacoes-chat-mensagem`)
+- **Valores:** `true` quando quem escreveu é o cliente ou um convidado · `false` quando é da equipe
+
 ### `data-convidado-id`
 
 - **Onde:** cada linha da janela dos convidados externos (`.custom-css-convidados-externos-linha`)
@@ -859,6 +989,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** os campos de cor da aparência do WebChat (a janela de criar/editar o WebChat)
 - **Valores:** `cabecalho` (a cor inicial do degradê do cabeçalho)
 
+### `data-cor`
+
+- **Onde:** a bolinha da cor de cada grupo na janela Grupos de templates (`.custom-css-template-grupo-cor`)
+- **Valores:** a cor do grupo, como foi gravada (ex.: `#1976d2`)
+
 ### `data-count`
 
 - **Onde:** o selo dos convidados no cartão do ticket (`.ticket-collaborators`); e o "+N" dos convidados que não couberam no cabeçalho do atendimento (`.ticket-collaborators-more`)
@@ -868,6 +1003,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** cada cupom na tela do Cardápio Digital (`.custom-css-cardapio-cupom`)
 - **Valores:** o código do cupom
+
+### `data-custo-total`
+
+- **Onde:** o chip do Custo Meta (`.custom-css-custo-meta`)
+- **Valores:** o total acumulado, como número (ex.: `0.1234`), sem moeda nem formatação
 
 ### `data-da-equipe`
 
@@ -931,6 +1071,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 ### `data-dia`
 
+- **Onde:** cada dia da semana nos horários da loja no app do iFood (`.custom-css-loja-ifood-dia`)
+- **Valores:** `MONDAY` a `SUNDAY`
+
+### `data-dia`
+
 - **Onde:** coluna do gráfico de logs do Pixel; e cada dia do calendário de Agendamentos (`.custom-css-agenda-dia`)
 - **Valores:** a data daquele dia (`YYYY-MM-DD` no calendário)
 
@@ -974,10 +1119,20 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cada dispositivo nas métricas do Link na Bio (`.custom-css-link-na-bio-metricas-dispositivo`)
 - **Valores:** `celular` (celular e tablet) · `computador`
 
+### `data-disputa`
+
+- **Onde:** a disputa do cliente no cartão do pedido do iFood no Painel de Pedidos (`.custom-css-painel-ifood-disputa`) e a janela de responder (`.custom-css-disputa-do-ifood`)
+- **Valores:** `aberta` (esperando a resposta da loja) · `respondida` (aguardando o iFood) · `encerrada`
+
+### `data-do-atendimento`
+
+- **Onde:** cada conexão na permissão de ligação do painel do contato (`.custom-css-contact-permissao-conexao`)
+- **Valores:** `true` na conexão deste atendimento; `false` nas outras
+
 ### `data-docker-aviso`
 
 - **Onde:** avisos do cadastro por app próprio
-- **Valores:** `numero-canonico` · `metodo-atendido`
+- **Valores:** `numero-canonico` · `metodo-atendido` · `numero-da-meta` · `como-android`
 
 ### `data-docker-bloqueio`
 
@@ -1149,6 +1304,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cada e-mail na tabela do relatório da campanha do Mail Marketing (`.custom-css-mail-marketing-envios`)
 - **Valores:** o número do envio
 
+### `data-erp-situacao`
+
+- **Onde:** o retorno do sistema de gestão (ERP) do pedido: o quadro na janela do pedido (`.custom-css-pedido-retorno-do-erp`) e o selo na lista de pedidos (`.custom-css-pedidos-retorno-do-erp`)
+- **Valores:** `enviado`, `faturado` ou `erro`
+
 ### `data-erro`
 
 - **Onde:** diálogo de erro da Meta
@@ -1219,6 +1379,16 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cada peça ou serviço do catálogo dos Serviços (`.custom-css-servicos-item`)
 - **Valores:** `true` a peça chegou ao estoque mínimo · `false` não
 
+### `data-estoque-id`
+
+- **Onde:** cada loja (estoque) nas telas do estoque por loja: a linha do cadastro (`.custom-css-estoque-da-loja`), o saldo de cada loja na janela do estoque (`.custom-css-estoque-por-loja`) e a coluna Loja do histórico
+- **Valores:** o id do estoque (loja); vazio na linha do histórico sem loja
+
+### `data-estoques`
+
+- **Onde:** o saldo de cada loja no cartão do produto da página de Produtos (`.custom-css-produtos-saldo-por-loja`)
+- **Valores:** quantas lojas aparecem (2 ou mais)
+
 ### `data-estornado`
 
 - **Onde:** cada pagamento da ordem de serviço (`.custom-css-servicos-ordem-pagamento`)
@@ -1263,6 +1433,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** linha da empresa na conciliação de conexões
 - **Valores:** `true` quando ela usa mais conexões do que o plano permite
+
+### `data-excluido`
+
+- **Onde:** a linha do Desempenho por Setor no Dashboard (`.custom-css-dashboard-por-setor-linha`) e o Setor de cada atendimento na lista que o número abre
+- **Valores:** `true` no Setor que já foi excluído (aparece com o nome que tinha e “(excluído)”, ou como “Setor excluído (nº X)”) · `false` nos outros
 
 ### `data-exemplo`
 
@@ -1444,10 +1619,20 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** filtro de janela de tempo no histórico do fluxo
 - **Valores:** quantas horas
 
+### `data-flow-name`
+
+- **Onde:** a etiqueta FlowBuilder do cartão do Setor (`.custom-css-queue-card`, a de `data-tipo="flowbuilder"`)
+- **Valores:** o nome do fluxo, como aparece na lista de fluxos
+
 ### `data-flow-status`
 
 - **Onde:** os mesmos elementos do `data-bot-ativo`
 - **Valores:** `executing` (um nó rodando agora) · `waiting_input` · `menu` · `pending` (fluxo parado, esperando o contato) · `idle` (nenhum fluxo em curso — também para quem nunca entrou num fluxo). Ausente quando o payload não traz o campo
+
+### `data-fonte`
+
+- **Onde:** a seção Leads para recuperar do Relatório de Anúncios (`.custom-css-relatorio-anuncios-recuperar`, o filtro escolhido), cada filtro de origem (`.custom-css-relatorio-anuncios-recuperar-fonte`) e cada linha (`.custom-css-relatorio-anuncios-recuperar-linha`, que leva também `data-situacao`: `semResposta` · `parou` · `semConversa`)
+- **Valores:** `todas` (só na seção e no filtro) · `conversa` (veio do anúncio e a conversa parou) · `formulario` (formulário de lead) · `pagina` (cadastro numa página vindo do anúncio)
 
 ### `data-fora-das-vendas`
 
@@ -1627,7 +1812,7 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 ### `data-guia-mcp-erro`
 
 - **Onde:** cada erro da seção Para quem integra do Guia do MCP (`.custom-css-guia-mcp-erro`)
-- **Valores:** `semToken`, `foraDoPlano`, `muitasChamadas`, `metodo`, `parametros` ou `erroDaFerramenta`
+- **Valores:** `semToken`, `foraDoPlano`, `muitasChamadas`, `parse`, `metodo`, `parametros` ou `erroDaFerramenta`
 
 ### `data-guia-mcp-evento`
 
@@ -1744,6 +1929,16 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** a linha da entrega pelo iFood no cartão do Painel de Pedidos (`.custom-css-painel-ifood`)
 - **Valores:** `sim` — pede a atenção da loja (sem entregador, voltando, devolvido ou cancelada; em vermelho) · `nao` — o resto
 
+### `data-ifood-entregue-por`
+
+- **Onde:** o bloco do pedido do app do iFood no cartão do Painel de Pedidos (`.custom-css-painel-ifood-pedido`)
+- **Valores:** `IFOOD` (o entregador do iFood leva) · `MERCHANT` (entrega própria da loja) · vazio (retirada ou no local)
+
+### `data-ifood-marketplace`
+
+- **Onde:** o bloco Pedidos do app do iFood em Opções do PDV (`.custom-css-ifood-marketplace`)
+- **Valores:** `sem-plataforma` — a plataforma ainda não tem o app do iFood · `desvinculado` — falta vincular a loja · `desligado` — vinculada, sem receber os pedidos do app · `ligado` — recebendo os pedidos do app
+
 ### `data-ifood-plataforma`
 
 - **Onde:** o app do iFood na aba Plataforma (`.custom-css-ifood-plataforma`, só o super admin)
@@ -1753,6 +1948,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** a entrega pelo iFood no cartão do Painel de Pedidos (`.custom-css-painel-ifood`) e na janela da entrega (`.custom-css-modal-entrega-do-ifood`, `.custom-css-entrega-do-ifood-situacao`)
 - **Valores:** `chamando` · `solicitado` · `procurando` · `a-caminho-da-loja` · `na-loja` · `coletado` · `a-caminho-do-cliente` · `no-cliente` · `entregue` · `cancelando` · `cancelado` · `falhou` · `voltando` · `devolvido` (vazio enquanto a janela carrega)
+
+### `data-ifood-tipo`
+
+- **Onde:** o bloco do pedido do app do iFood no cartão do Painel de Pedidos (`.custom-css-painel-ifood-pedido`)
+- **Valores:** `DELIVERY` (entrega) · `TAKEOUT` (retirada no balcão) · `DINE_IN` (consumo no local)
 
 ### `data-iframe-altura`
 
@@ -1819,6 +2019,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cada item de uma rodada (`.custom-css-salao-da-mesa-item`) e cada item tirado (`.custom-css-salao-da-mesa-tirado`) na janela da conta da mesa
 - **Valores:** o id do item na rodada; no tirado, o id do registro do cancelamento
 
+### `data-ja-marcado`
+
+- **Onde:** a janela Marcar o próximo horário, na entrega do atendimento dos Serviços (`.custom-css-modal-servicos-proximo`): se o pet já tem horário futuro marcado (WS-30.536.0)
+- **Valores:** `true` (a janela só mostra o horário que já existe) · `false` (a janela sugere o próximo)
+
 ### `data-juntas`
 
 - **Onde:** o rótulo de cada saída no desenho do fluxo, com a estatística ligada (`.custom-css-flow-estatistica-saida`)
@@ -1849,6 +2054,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cada clique na tabela de cliques do link curto (`.custom-css-link-curto-lead`)
 - **Valores:** `aguardando` — a mensagem com o código ainda não chegou · `recebida` · `ga4Enviado` · `ga4SemConfiguracao` · `ga4SemClientId` · `ga4Recusou`
 
+### `data-leitor`
+
+- **Onde:** a escolha de quem lê os arquivos do cliente, na janela do Prompt (`.custom-css-prompt-leitor-de-arquivos`, só com "Interpretar imagens e arquivos" ligado)
+- **Valores:** `modelo` o próprio modelo do prompt · `mistral` o Mistral OCR
+
 ### `data-ligada`
 
 - **Onde:** o cartão da automação do Instagram (`.custom-css-ig-automacao-card`)
@@ -1873,6 +2083,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** o campo Texto do botão do Criar Template (WABA)
 - **Valores:** quantos caracteres o texto do botão aceita (`25`, o limite da Meta)
+
+### `data-limpa`
+
+- **Onde:** cada mensagem do Histórico do chat da live (`.custom-css-live-historico-mensagem`)
+- **Valores:** `sim` (saiu do chat de quem assiste por uma limpeza; continua no histórico) · `nao`
 
 ### `data-linha`
 
@@ -1929,6 +2144,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** a moderação da live (`.custom-css-live-moderacao`) e o chat da página pública (`.custom-css-live-publica-chat`, `.custom-css-live-publica-chat-fechado`)
 - **Valores:** `livre` · `so_texto` (sem emoji) · `so_emoji` (só emoji) · `fechado` (ninguém escreve)
 
+### `data-live-conta`
+
+- **Onde:** a conta de pagamento da fila de venda, no painel de vendas do estúdio (`.custom-css-live-vendas-conta`)
+- **Valores:** `asaas` · `mercadopago` · `pagseguro` · `paggpix`; vazio quando nenhuma conta está conectada no PDV (o link não sai)
+
 ### `data-live-convidado`
 
 - **Onde:** cada quadro de convidado no palco da live (`.custom-css-live-convidado`), no estúdio, na página pública, na página do palco e na transmissão
@@ -1953,6 +2173,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** cada destino da retransmissão da live, na lista e no formulário (`.custom-css-live-retransmissao-destino`, `.custom-css-live-retransmissao-destino-editar`)
 - **Valores:** a rede: `youtube`, `instagram`, `facebook` ou `outro`
+
+### `data-live-disponivel`
+
+- **Onde:** a fila de cada oferta que vende por ordem de pagamento, no estúdio e na tela da fila ao vivo (`.custom-css-live-vendas-fila`)
+- **Valores:** quantas unidades estão livres agora (a quantidade menos as pagas e as que esperam o pagamento)
 
 ### `data-live-dispositivo`
 
@@ -1987,7 +2212,7 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 ### `data-live-gravacao`
 
 - **Onde:** a gravação da live no estúdio: o botão de gravar (`.custom-css-live-estudio-gravar`) e o aviso depois do fim (`.custom-css-live-estudio-aviso-da-gravacao`) (WS-30.392.0)
-- **Valores:** `gravando` · `parada` (o botão) · `salvando` · `pronta` · `repriseNoAr` · `falhou` (o aviso)
+- **Valores:** `gravando` · `parada` (o botão) · `salvando` · `pronta` · `repriseNoAr` · `prontaSemRepriseTeste` · `prontaSemReprisePrazo` · `falhou` (o aviso)
 
 ### `data-live-interesse`
 
@@ -2024,6 +2249,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** o painel de vendas da live, no estúdio e na tela do moderador (`.custom-css-live-vendas`)
 - **Valores:** o id da oferta no ar, ou vazio (vale o botão de sempre)
 
+### `data-live-oferta-venda`
+
+- **Onde:** os campos da venda por ordem de pagamento de cada oferta, na janela da live e no estúdio (`.custom-css-live-oferta-venda`)
+- **Valores:** `sim` (tem preço e quantidade: vende por ordem de pagamento), `nao` (o botão de interesse de sempre) ou `incompleta` (só um dos dois preenchido)
+
 ### `data-live-patrocinador`
 
 - **Onde:** o patrocinador que está aparecendo na sobreposição da live (`.custom-css-live-sobreposicao-patrocinador`)
@@ -2054,10 +2284,20 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** a reprise na página pública da live (`.custom-css-live-publica-reprise`): se ela tem prazo para sair do ar (WS-30.392.0)
 - **Valores:** `com-prazo` · `sem-prazo`
 
+### `data-live-reserva`
+
+- **Onde:** cada pessoa na fila de uma oferta, no estúdio e na tela da fila ao vivo (`.custom-css-live-vendas-reserva`), e o recado da vez na página de quem assiste (`.custom-css-live-publica-reserva`)
+- **Valores:** no estúdio: `fila` · `aguardando` · `pago` · `vencida` · `falhou`. Na página: `suaVez` · `linkChegando` · `listaDeEspera` · `pago` · `vencida` · `falhou`
+
 ### `data-live-retransmissao`
 
 - **Onde:** o painel "Transmitir também em outras redes" do estúdio da live (`.custom-css-live-retransmissao`)
 - **Valores:** `transmitindo` (algum envio no ar) ou `parada`
+
+### `data-live-selo`
+
+- **Onde:** o preço e o selo da oferta no ar acima do botão de interesse, na página de quem assiste (`.custom-css-live-publica-oferta-venda`)
+- **Valores:** `restam` ("Restam N") ou `esgotado`
 
 ### `data-live-silencio`
 
@@ -2089,6 +2329,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** o palco do vídeo na página pública da live (`.custom-css-live-publica-palco`)
 - **Valores:** `inteiro` (o vídeo todo, no formato dele) ou `preencher` (cobre o espaço; arrastar escolhe o pedaço)
 
+### `data-lives-vazio`
+
+- **Onde:** o texto da lista de lives vazia (`.custom-css-lives-vazio`): quem lê pode criar a live ou não (WS-30.517.0)
+- **Valores:** `cria` (o administrador) · `nao-cria` (o supervisor e o atendente)
+
 ### `data-livre`
 
 - **Onde:** cada noite do calendário da diária na página pública (`.custom-css-reservas-publica-noite`)
@@ -2109,10 +2354,25 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cada local no filtro "Onde você prefere?" da página pública do link de agendamento (`.custom-css-agendar-publico-locais`)
 - **Valores:** o id do local cadastrado no link (8 letras e números); o chip "Todos os locais" não tem o atributo
 
+### `data-loja-ifood`
+
+- **Onde:** o botão da loja no app do iFood no topo do Painel de Pedidos (`.custom-css-painel-loja-ifood`) e a situação na janela (`.custom-css-loja-ifood-situacao`)
+- **Valores:** `aberta` · `pausada` · `fechada` · `com-problema` · `sem-consulta` (o iFood não respondeu)
+
+### `data-loja-no-ifood`
+
+- **Onde:** a situação da loja no app do iFood, no bloco Pedidos do app do iFood (`.custom-css-ifood-marketplace-loja`)
+- **Valores:** `aberta` · `fechada` · `com-problema` — o iFood aponta um problema · `sem-consulta` — o iFood não respondeu agora
+
 ### `data-lugar`
 
 - **Onde:** pódio de vendas
 - **Valores:** `1` · `2` · `3`
+
+### `data-mais`
+
+- **Onde:** link “mais N reservas” na ficha do contato (`.custom-css-contato-reservas-mais`)
+- **Valores:** quantas próximas reservas do contato não cabem na lista (1, 2, …)
 
 ### `data-mais-recente`
 
@@ -2144,6 +2404,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cada servidor MCP da empresa na seção do MCP (`.custom-css-mcp-externo-servidor`)
 - **Valores:** `true` · `false`
 
+### `data-mcp-so-com-login`
+
+- **Onde:** o quadro de segurança do MCP em Opções → Integrações e segurança (`.custom-css-mcp-seguranca`)
+- **Valores:** `sim` (a empresa só aceita o MCP conectado com login) ou `nao`
+
 ### `data-mcp-token-novo`
 
 - **Onde:** o quadro do token do MCP recém-gerado, em Configurações → Opções → Integrações e segurança (`.custom-css-mcp-token-novo`)
@@ -2153,6 +2418,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** cada linha da lista de tokens do MCP (`.custom-css-mcp-token`)
 - **Valores:** `true` (o token foi revogado e não vale mais) · `false` (ativo)
+
+### `data-mcp-token-situacao`
+
+- **Onde:** a situação de cada token na lista do MCP (`.custom-css-mcp-token-situacao`)
+- **Valores:** `ativo` · `venceEm` (ativo até uma data) · `vencido` · `semEfeito` (token fixo com o "só com login" ligado) · `revogado`
 
 ### `data-media`
 
@@ -2244,6 +2514,16 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** opções de método de cadastro do número
 - **Valores:** a chave do método
 
+### `data-metodo`
+
+- **Onde:** a pílula do método no teste do HTTP Request (`.custom-css-flow-http-teste-metodo`, ao lado da URL `.custom-css-flow-http-teste-url`)
+- **Valores:** `GET` · `POST` · `PUT` · `PATCH` · `DELETE`
+
+### `data-metodo-do-ifood`
+
+- **Onde:** cada seletor do de-para das formas do iFood nas Opções do PDV (`.custom-css-ifood-marketplace-de-para`)
+- **Valores:** o método de pagamento do iFood: `CASH`, `CREDIT`, `DEBIT`, `MEAL_VOUCHER`, `FOOD_VOUCHER`, `PIX`, `DIGITAL_WALLET` ou `OTHER`
+
 ### `data-metrica`
 
 - **Onde:** cada cartão da aba Métricas dos Posts do Instagram (`.custom-css-instagram-metricas-cartao`)
@@ -2324,6 +2604,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** o modelo da API oficial no lembrete e na confirmação do Consultório (`.custom-css-consultorio-modelo`)
 - **Valores:** `sim` usa um modelo aprovado · `nao` só o texto
 
+### `data-modelo-id`
+
+- **Onde:** cada linha da lista de Modelos de live (`.custom-css-live-modelo`)
+- **Valores:** o id do modelo (ex.: `3`)
+
 ### `data-modo`
 
 - **Onde:** o botão que troca os comentários entre aba e lateral direita (`.custom-css-comentarios-modo`, na tarefa, na oportunidade e no projeto)
@@ -2364,6 +2649,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** o Monte seu plano: cada módulo à venda na página pública (`.custom-css-monte-seu-plano-modulo`) e na tabela da tela de planos (`.custom-css-planos-monte-modulo`)
 - **Valores:** a chave do módulo no plano (`useCampaigns`, `useKanban`, `usePDV`...)
 
+### `data-moeda`
+
+- **Onde:** o chip do Custo Meta (`.custom-css-custo-meta`)
+- **Valores:** o código da moeda (ex.: `BRL`, `USD`)
+
 ### `data-momento`
 
 - **Onde:** cada mensagem da janela Avisos ao cliente das Tarefas (`.custom-css-avisos-da-tarefa-momento`) e o que aconteceu com cada aviso na janela da tarefa (`.custom-css-tarefa-aviso-situacao`)
@@ -2378,6 +2668,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** botão que liga e desliga o encerrar nos cards, na barra do quadro de atendimentos
 - **Valores:** `true` · `false`
+
+### `data-motivo`
+
+- **Onde:** cada compromisso da agenda do dia no formulário da tarefa (`.custom-css-tarefa-agenda-do-dia-item`)
+- **Valores:** `sobreposicao` (no mesmo horário) · `intervalo` (intervalo curto) · `livre`
 
 ### `data-motivo`
 
@@ -2419,6 +2714,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** o mesmo selo
 - **Valores:** os nomes dos convidados, separados por vírgula e espaço (`Ana, Bruno`), como estão no cadastro — antes só existiam no balão do :hover. Dá para mostrá-los com `content: attr(data-names)`
 
+### `data-nao-lidas`
+
+- **Onde:** botão do chat na videochamada (`.custom-css-chamada-chat-botao`), na janela da equipe e na sala do convidado
+- **Valores:** quantas mensagens chegaram com o chat fechado (`0` quando não há nenhuma ou o chat está aberto)
+
 ### `data-nivel`
 
 - **Onde:** linha do histórico de remarketing; o selo do modo da conta Meta no cartão da conexão (`.custom-css-connection-badge`); e o chip do tamanho do fluxo, no editor (`.custom-css-flow-tamanho`)
@@ -2449,10 +2749,20 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cada explicação abaixo do Custo Meta do atendimento (`.custom-css-custo-meta-nota`)
 - **Valores:** `semCobranca` (nada foi cobrado pela Meta) · `precoDeHoje` (mensagens calculadas pelo preço de hoje) · `semPreco` (categoria sem preço na tabela)
 
+### `data-nota`
+
+- **Onde:** a nota da estimativa no fim do detalhe do Custo Meta (`.custom-css-custo-meta-nota`)
+- **Valores:** `estimado` (sempre presente: o custo é uma estimativa)
+
 ### `data-nota-id`
 
 - **Onde:** bloco de nota interna do atendimento
 - **Valores:** o id da nota
+
+### `data-nota-preenchida`
+
+- **Onde:** o quadro da observação na janela Transferir atendimento (`.custom-css-transfer-ticket-nota`: o título, a ajuda, o campo e o contador de caracteres) — a observação vira a nota de transferência
+- **Valores:** `sim` (há texto: vai virar nota interna ao transferir) · `nao` (vazio)
 
 ### `data-notification-action`
 
@@ -2489,6 +2799,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cada número da seção Abandono e reabertura do Dashboard (`.custom-css-dashboard-abandono-numero`)
 - **Valores:** `abandonos` · `reaberturas`
 
+### `data-numero`
+
+- **Onde:** cada número da tabela Desempenho por Setor que abre a lista dos atendimentos do setor (`.custom-css-dashboard-por-setor-numero`)
+- **Valores:** `atendimentos` · `encerrados`
+
 ### `data-ocupacao`
 
 - **Onde:** cada recurso no relatório das reservas (`.custom-css-reservas-relatorio-recurso`)
@@ -2523,6 +2838,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** os dois botões de escolha do pagamento da reserva (`.custom-css-reservas-publica-sinal-escolha`), quando a empresa deixa pagar o valor cheio
 - **Valores:** `sinal` (só o sinal) · `cheio` (o valor cheio); o escolhido tem `aria-pressed="true"`
+
+### `data-opcoes`
+
+- **Onde:** a tabela de opções do serviço (`.custom-css-servicos-item-opcao` em cada linha): qual lista ela edita (WS-30.526.0)
+- **Valores:** `variacoes` (os portes), `acrescimos` (a pelagem) ou `adicionais`
 
 ### `data-operacional`
 
@@ -2598,6 +2918,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** balão da mensagem da empresa (`.custom-css-msg-bubble`) e a marca `.custom-css-mensagem-enviada-automaticamente`
 - **Valores:** `painel` · `celular` · `api` · `flowbuilder` · `chatbot` · `campanha` · `agendamento` · `ia` · `sistema` (o aviso que a plataforma manda sozinha); sem o atributo nas mensagens antigas
+
+### `data-origem-id`
+
+- **Onde:** cada linha do de-para do Importar atendimentos — conexões, departamentos e atendentes (`.custom-css-importador-de-para-conexoes`, `-setores`, `-atendentes`)
+- **Valores:** o id do item na plataforma de origem (ex.: `48`)
 
 ### `data-origin`
 
@@ -2684,6 +3009,16 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** caixa de seleção de pasta no modal de conta de e-mail; e a pasta de figurinhas (chip do seletor no compositor e item da lista na tela de Figurinhas)
 - **Valores:** no e-mail: o caminho IMAP da pasta (ex.: `INBOX`, `INBOX.Comercial`). Nas figurinhas: o id da pasta
 
+### `data-pausa`
+
+- **Onde:** cada pausa da loja no app do iFood na janela da loja (`.custom-css-loja-ifood-pausa`)
+- **Valores:** o id da pausa no iFood
+
+### `data-pausa`
+
+- **Onde:** o bloco "Fechar a loja agora" da tela do Cardápio e da Loja Digital (`.custom-css-cardapio-pausa`)
+- **Valores:** `fechada` (a loja está fechada na hora, com o aviso `.custom-css-cardapio-pausa-aviso`) · `aberta` (sem pausa)
+
 ### `data-pct`
 
 - **Onde:** o rótulo de cada saída no desenho do fluxo, com a estatística ligada (`.custom-css-flow-estatistica-saida`)
@@ -2748,6 +3083,16 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** cada pessoa do seletor "Ver o dia de" do Meu dia, para admin e supervisor (`.custom-css-meu-dia-ver-dia-de`)
 - **Valores:** o id do usuário (número)
+
+### `data-pet-alerta`
+
+- **Onde:** o pet com alerta (a alergia, o temperamento ou a vacina vencida): no chip do pet (`.custom-css-pet-do-contato`) e no quadro do pet no atendimento (`.custom-css-servicos-ordem-pet`) (WS-30.525.0)
+- **Valores:** `sim` · `nao`
+
+### `data-pets`
+
+- **Onde:** a lista dos pets do tutor (`.custom-css-pets-do-contato`): quantos pets ativos ele tem (WS-30.525.0)
+- **Valores:** o número (`0`, `1`, `2`…)
 
 ### `data-ping-ms`
 
@@ -2814,10 +3159,20 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cada porta da aba Marcação do Consultório (`.custom-css-consultorio-marcacao-porta`)
 - **Valores:** `painel` a regra da tela (recepção) · `api` a regra de quem marca de fora
 
+### `data-portao`
+
+- **Onde:** a tela do Importador de atendimentos (`.custom-css-importador`) enquanto ela não mostra o formulário — quem não pode é levado à tela inicial; fora do plano, só o aviso (`.custom-css-importador-fora-do-plano`)
+- **Valores:** `carregando` (esperando o usuário e o plano) · `sem-permissao` (não é administrador: volta à tela inicial) · `fora-do-plano` (só o aviso do plano)
+
 ### `data-posicao`
 
 - **Onde:** cada etiqueta na faixa do cartão do ticket (`.ticket-tags .custom-css-contact-tag`), na lista e nos grupos
 - **Valores:** a posição da etiqueta na faixa, de `1` em diante, na ordem da tela. Nas etiquetas de outros lugares, o atributo não sai
+
+### `data-post-id`
+
+- **Onde:** o cartão de cada post do Instagram (`.custom-css-instagram-post`) e o painel dos comentários (`.custom-css-instagram-comentarios`)
+- **Valores:** o id do post (media id) na Meta
 
 ### `data-poucos-seguidores`
 
@@ -2838,6 +3193,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** botão que abre e recolhe a lista de prefixos do discador SIP
 - **Valores:** `aberto` · `recolhido`
+
+### `data-presenca`
+
+- **Onde:** cada pessoa do seletor "Ver o dia de" do Meu dia (`.custom-css-meu-dia-pessoa`, a opção com `data-pessoa`)
+- **Valores:** `online` · `away` (ausente) · `offline`
 
 ### `data-presence-state`
 
@@ -2938,6 +3298,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** a barra da seleção da Pesquisa de atendimentos (`.custom-css-atendimentos-selecao`), que aparece com algum atendimento marcado
 - **Valores:** quantos atendimentos estão marcados
+
+### `data-quem`
+
+- **Onde:** as opções do Limpar chat da live (`.custom-css-live-moderacao-limpar-menu`)
+- **Valores:** `todas` (todas as mensagens) · `convidados` (só as de quem assiste)
 
 ### `data-queue-chatbot`
 
@@ -3129,6 +3494,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cada barra (`.custom-css-reservas-relatorio-barra`) e cada cliente (`.custom-css-reservas-relatorio-cliente`) do relatório das reservas
 - **Valores:** o número de reservas (`0`, `1`, `2`...)
 
+### `data-resposta-id`
+
+- **Onde:** cada atalho da barra das respostas rápidas mais usadas, acima do campo de digitação (`.custom-css-composer-barra-de-respostas-item`, WS-30.538.0)
+- **Valores:** o id da resposta rápida (o mesmo da tela Respostas rápidas)
+
 ### `data-resposta-na-volta`
 
 - **Onde:** modal que oferece deixar pronta a retomada, ao enviar um template
@@ -3143,6 +3513,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** o selo de respostas ao lado da nota, na tabela do Relatório de Avaliações (`.custom-css-ratings-report-respostas-selo`)
 - **Valores:** quantas respostas o cliente deu nas perguntas do fluxo da nota
+
+### `data-respostas-rapidas`
+
+- **Onde:** o campo Mensagem da janela Novo/Editar Agendamento (`.custom-css-agendamento-mensagem`); a lista aberta é `.custom-css-agendamento-respostas-rapidas`
+- **Valores:** `abertas` (o texto começa com "/" e a lista das respostas rápidas está à vista) · `fechadas`
 
 ### `data-restantes`
 
@@ -3229,6 +3604,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cada seção da página das classes (`.custom-css-documentacao-css-secao`) e o link dela no sumário (`.custom-css-documentacao-css-sumario-item`); cada seção das janelas de Tag, de Categoria (de setores e de fluxos) e de Webhook (`.custom-css-dialog-secao`); e cada seção do corpo do Criar Template (`.custom-css-waba-template-form-secao`)
 - **Valores:** o nome da seção: `como-usar` · `convencoes` · `propriedades` · `tema-escuro` · `eventos` · `atributos` · `paginas` · `modais` · `especificas` · `sem-prefixo` · `chat-externo` · `historico` · `nao-achou` — o mesmo que, depois do `#` no endereço, abre a página já na seção. Nas janelas: na de Tag, `informacoes-basicas` · `configuracoes-avancadas` · `pixel` · `automacao`; na de Categoria, `informacoes` · `cor`; na de Webhook, `informacoes-basicas` · `status`. No Criar Template: `cabecalho` · `corpo` · `rodape` · `botoes`
 
+### `data-secao`
+
+- **Onde:** os títulos de seção do relatório do atendimento (`.custom-css-atendimento-report-secao-titulo`), os três blocos da tela do webhook (`.custom-css-webhook-secao`) e as seções da janela do bloco HTTP Request (`.custom-css-flow-http-secao`)
+- **Valores:** no relatório: `avaliacao` · `historico`. No webhook: `url` · `ultima-requisicao` · `campos`. No HTTP Request: `headers` · `mapeamentos`
+
 ### `data-section`
 
 - **Onde:** a faixa de seção do cadastro de Planos (`.custom-css-planos-secao`) e o título de seção da janela de contato (`.custom-css-contact-modal-secao`)
@@ -3274,6 +3654,16 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** o selo de entrega segura do iFood na janela da entrega (`.custom-css-entrega-do-ifood-segura`)
 - **Valores:** `LOW` · `MODERATE` · `HIGH` · `VERY_HIGH` (como o iFood manda)
 
+### `data-sem-autorizacao`
+
+- **Onde:** WS-30.477.0: a pergunta da autorização da gravação, antes de entrar, na sala do convidado (`.custom-css-sala-convidado-autorizacao`)
+- **Valores:** `segue` quando, sem autorizar, a pessoa entra e a chamada não grava · `nao_entra` quando só entra autorizando
+
+### `data-sem-avisos`
+
+- **Onde:** cada pet da lista Pets que não voltam, no relatório do petshop (`.custom-css-servicos-relatorio-pet`): se o tutor pediu para não receber os avisos de retorno (WS-30.537.0)
+- **Valores:** `true` (a caixa fica desligada e a mensagem não vai) · `false` (pode receber)
+
 ### `data-sem-foto`
 
 - **Onde:** o aviso "Sem foto: vai só o valor" na linha da consulta de preço e estoque (`.custom-css-consulta-de-produtos-sem-foto`), com "Enviar com a foto do produto" marcado
@@ -3283,6 +3673,16 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** a célula do nome na lista de Contatos (`.custom-css-contacts-nome`)
 - **Valores:** `true` quando o contato não tem nome no cadastro (a célula mostra "Sem nome"); ausente quando tem
+
+### `data-sem-onde-disparar`
+
+- **Onde:** o aviso na lista do GPT Actions (`.custom-css-gpt-action-apagado`): o Setor ou a conexão da ação foi apagado (WS-30.522.0)
+- **Valores:** `sim` (todos os que limitavam a ação sumiram: ela não dispara) · `nao` (só um deles)
+
+### `data-sem-template`
+
+- **Onde:** os botões de envio da janela Criar Ticket com a janela de 24h fechada (`.custom-css-novo-ticket-sem-template`), só quando a conexão da API Oficial permite abrir sem template
+- **Valores:** `sim` — o atendimento vai ser aberto sem mandar template · `nao` — vai mandar o template escolhido
 
 ### `data-semana`
 
@@ -3324,6 +3724,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** a marca da série no detalhe da reserva (`.custom-css-reservas-reserva-serie`)
 - **Valores:** o número da série (`1`, `2`, `3`...)
 
+### `data-servicos`
+
+- **Onde:** o bloqueio na agenda das Reservas (`.custom-css-reservas-agenda-bloqueio`): se é o horário marcado nos Serviços para o usuário do recurso (WS-30.531.0)
+- **Valores:** `sim` ou `nao`
+
 ### `data-setor`
 
 - **Onde:** cada setor de produção — na lista da janela dos setores (`.custom-css-setor-do-pdv`), no nome do setor ao lado da categoria (`.custom-css-categoria-setor`) e no setor de cada item do Painel de Pedidos (`.custom-css-painel-item-setor`)
@@ -3333,6 +3738,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** cada linha de setor na janela das metas do Dashboard (`.custom-css-dashboard-metas-por-setor`)
 - **Valores:** o id do setor, o mesmo de `GET /queue`
+
+### `data-setor`
+
+- **Onde:** cada linha da tabela Desempenho por Setor do Dashboard (`.custom-css-dashboard-por-setor-linha`)
+- **Valores:** o id do setor, o mesmo de `GET /queue` · `sem-setor` (os atendimentos sem setor, na última linha)
 
 ### `data-setor-da-resposta`
 
@@ -3377,7 +3787,7 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 ### `data-settings-secao`
 
 - **Onde:** cada seção de Configurações (`.custom-css-settings-secao`) e a faixa dela (`.custom-css-section-header`)
-- **Valores:** `empresa` · `expediente` · `permissoes` · `rodizio` · `transferencias` · `bot` · `ia-pdv` · `atendente-afastado` · `avaliacoes` · `chamadas` · `grupos` · `contatos-campos` · `mensagens` · `sons-notificacoes` · `carteiras` · `pdv` (só com o PDV) · `webhooks` · `pixel-meta` · `google-analytics-paginas` · `mcp` · `crm` · `armazenamento` · `seguranca` · `logs` · `sistema` (desde a WS-29.936.0; `aniversario` virou parte de `mensagens` e `2fa`, de `seguranca`); e, só para o super: `senha` · `global` · `smtp` · `google-calendar` · `ifood-plataforma` · `pix-efi` · `mercado-pago` · `stripe` · `asaas` · `paypal` · `patibill` · `pwa` · `baileys` · `ajuda` · `nome-app` · `layout-v2` · `apps-externos` · `waba` · `google-analytics` · `infra` · `desempenho`
+- **Valores:** `empresa` · `expediente` · `recesso` · `permissoes` · `rodizio` · `transferencias` · `bot` · `ia-pdv` · `atendente-afastado` · `avaliacoes` · `chamadas` · `grupos` · `contatos-campos` · `mensagens` · `sons-notificacoes` · `carteiras` · `pdv` (só com o PDV) · `webhooks` · `pixel-meta` · `google-analytics-paginas` · `mcp` · `crm` · `armazenamento` · `seguranca` · `logs` · `sistema` (desde a WS-29.936.0; `aniversario` virou parte de `mensagens` e `2fa`, de `seguranca`); e, só para o super: `senha` · `captcha` · `global` · `smtp` · `google-calendar` · `ifood-plataforma` · `pix-efi` · `mercado-pago` · `stripe` · `asaas` · `paypal` · `patibill` · `pwa` · `baileys` · `ajuda` · `nome-app` · `layout-v2` · `apps-externos` · `waba` · `google-analytics` · `infra` · `desempenho`
 
 ### `data-settings-secao`
 
@@ -3393,6 +3803,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** cada oferta da aba Ofertas das Reservas (`.custom-css-reservas-oferta`)
 - **Valores:** `nenhum` (sem sinal) · `percentual` (uma parte do preço) · `valor` (um valor fixo)
+
+### `data-sinal-do-ifood`
+
+- **Onde:** o bloco Pedidos do app do iFood (`.custom-css-ifood-marketplace`, `.custom-css-ifood-marketplace-sinal`) e o endereço do webhook na aba Plataforma (`.custom-css-ifood-plataforma-webhook`)
+- **Valores:** `recebendo` — o iFood mandou sinal nos últimos 3 minutos · `parado` — o último sinal é mais antigo · `sem-sinal` — o iFood nunca mandou sinal
 
 ### `data-sincroniza-agenda`
 
@@ -3494,6 +3909,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cada linha do Relatório de afastamentos (`.custom-css-afastamentos-relatorio-linha`)
 - **Valores:** `agendado` · `vigente` · `encerrado`
 
+### `data-situacao`
+
+- **Onde:** a última requisição na tela do webhook (`.custom-css-webhook-ultima-requisicao`, agora sempre presente)
+- **Valores:** `nenhuma` (nenhuma chegou ainda: o nó vem vazio) · `aceita` · `recusada` · `desativado`
+
 ### `data-situacao-na-tela`
 
 - **Onde:** a situação escrita no cartão da agenda das Reservas (dentro de `.custom-css-reservas-agenda-reserva`)
@@ -3512,7 +3932,7 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 ### `data-stat`
 
 - **Onde:** cartão de número (`.custom-css-stat-card`)
-- **Valores:** qual número o cartão mostra — em Contatos: `hoje` · `semana` · `mes` · `total`; Tarefas: `total` · `concluidas` · `pendentes` · `prioridade-alta` · `prioridade-media` · `prioridade-baixa`; Pesquisar: `total` · `tempos`; Monitor AMQP: `total` · `processadas` · `com-erro` · `pendentes`; os quatro Kanban e o Dashboard: `total` · `abertos` · `pendentes` · `fechados` (o Dashboard, sem o total); Pipeline: `em-andamento` · `vendas-ganhas` · `vendas-perdidas` · `valor-ganho` · `valor-perdido` · `taxa-de-conversao` · `ticket-medio`; Dashboard legado: `em-atendimento` · `aguardando` · `atendentes-ativos` · `finalizados` · `novos-contatos` · `recebidas` · `enviadas` · `tempo-medio-atendimento` · `tempo-medio-espera` · `empresas` · `conexoes` · `vencimento`; Logs de Auditoria: `total` · `acoes-bloqueadas` · `usuarios`; Relatório de Avaliações: `total` · `nota-media` · `opcao-mais-comum` · `periodo`; Ranking de Vendas: `vendas-do-time` · `meta` · `melhor-vendedor` · `ticket-medio`; Relatório de Vendas: `vendas` · `valor` · `ticket-medio`; Leads de anúncio: `leads` · `conversoes` · `taxa` · `receita`; Distribuição do rodízio: `atendimentos` · `transbordos` · `operadores` · `nos`; Ranking do CRM: `vendas` · `conversao` ou `meta` · `melhor-vendedor` · `ticket-medio`; Relatório da Campanha: `total` · `enviados` · `nao-enviados` · `repetidos` · `offline` · `com-retry`; Relatório de Ligações: `total` · `realizadas` · `recebidas` · `taxa-de-atendimento` · `nao-atendidas` · `tempo-medio`; Relatório da Empresa: `id` · `cadastro` · `vencimento` · `gestor-de-chaves` · `ultima-mensagem` · `mensagens` · `mensagens-no-mes` · `audios` · `videos` · `imagens` · `arquivos` · `usuarios` · `setores` · `mensagens-de-grupo` · `percentual-de-grupo` · `campanhas` · `agendamentos`; Grupos: `total` · `sou-admin` · `membros` · `bloqueados`; Consumo de Voz: `saldo` · `franquia` · `consumido` · `custo`; Minha Evolução: `pontos` · `pontos-no-mes` (no período que não é o mês, o mesmo cartão traz os pontos do período) · `meta` (no mês) ou `vendido` (no período personalizado e na campanha, em `.custom-css-minha-evolucao-vendido-periodo`); Estatísticas das Tags: `tag-mais-usada` · `aplicacoes` · `tags-usadas`; Estatísticas dos Contatos: `protocolos` · `contatos-ativos` · `novos-contatos` · `horario-de-pico`
+- **Valores:** qual número o cartão mostra — em Contatos: `hoje` · `semana` · `mes` · `total`; Tarefas: `total` · `concluidas` · `pendentes` · `prioridade-alta` · `prioridade-media` · `prioridade-baixa`; Pesquisar: `total` · `tempos`; Monitor AMQP: `total` · `processadas` · `com-erro` · `pendentes`; os quatro Kanban e o Dashboard: `total` · `abertos` · `pendentes` · `fechados` (o Dashboard, sem o total); Pipeline: `em-andamento` · `vendas-ganhas` · `vendas-perdidas` · `valor-ganho` · `valor-perdido` · `taxa-de-conversao` · `ticket-medio`; Dashboard legado: `em-atendimento` · `aguardando` · `atendentes-ativos` · `finalizados` · `novos-contatos` · `recebidas` · `enviadas` · `tempo-medio-atendimento` · `tempo-medio-espera` · `empresas` · `conexoes` · `vencimento`; Logs de Auditoria: `total` · `acoes-bloqueadas` · `usuarios`; Relatório de Avaliações: `total` · `nota-media` · `opcao-mais-comum` · `periodo`; Ranking de Vendas: `vendas-do-time` · `meta` · `melhor-vendedor` · `ticket-medio`; Relatório de Vendas: `novas-oportunidades` · `vendas` · `conversao` · `valor` · `ticket-medio`; Leads de anúncio: `leads` · `conversoes` · `taxa` · `receita`; Distribuição do rodízio: `atendimentos` · `transbordos` · `operadores` · `nos`; Ranking do CRM: `vendas` · `conversao` ou `meta` · `melhor-vendedor` · `ticket-medio`; Relatório da Campanha: `total` · `enviados` · `nao-enviados` · `repetidos` · `offline` · `com-retry`; Relatório de Ligações: `total` · `realizadas` · `recebidas` · `taxa-de-atendimento` · `nao-atendidas` · `tempo-medio`; Relatório da Empresa: `id` · `cadastro` · `vencimento` · `gestor-de-chaves` · `ultima-mensagem` · `mensagens` · `mensagens-no-mes` · `audios` · `videos` · `imagens` · `arquivos` · `usuarios` · `setores` · `mensagens-de-grupo` · `percentual-de-grupo` · `campanhas` · `agendamentos`; Grupos: `total` · `sou-admin` · `membros` · `bloqueados`; Consumo de Voz: `saldo` · `franquia` · `consumido` · `custo`; Minha Evolução: `pontos` · `pontos-no-mes` (no período que não é o mês, o mesmo cartão traz os pontos do período) · `meta` (no mês) ou `vendido` (no período personalizado e na campanha, em `.custom-css-minha-evolucao-vendido-periodo`); Estatísticas das Tags: `tag-mais-usada` · `aplicacoes` · `tags-usadas`; Estatísticas dos Contatos: `protocolos` · `contatos-ativos` · `novos-contatos` · `horario-de-pico`
 
 ### `data-status`
 
@@ -3524,10 +3944,25 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cada tarefa do quadro na página do projeto (`.custom-css-projeto-tarefa`)
 - **Valores:** a situação da tarefa como o sistema grava (`pending`, `completed`...)
 
+### `data-status`
+
+- **Onde:** a pílula da situação da publicação do Instagram (`.custom-css-instagram-publicacao-situacao`)
+- **Valores:** o mesmo `data-status` da publicação (`.custom-css-instagram-publicacao`)
+
 ### `data-substituicao`
 
 - **Onde:** o resultado da importação de produtos (`.custom-css-modal-product-import`)
 - **Valores:** `nao_pedida` (a importação de sempre) · `feita` (os produtos fora da planilha foram apagados) · `cancelada` (havia linha com problema: nada foi apagado)
+
+### `data-sucesso`
+
+- **Onde:** o resultado do teste do HTTP Request: a pílula do status (`.custom-css-flow-http-teste-situacao`) e o console da resposta (`.custom-css-flow-http-teste-resposta`)
+- **Valores:** `true` a requisição deu certo · `false` falhou
+
+### `data-sugerindo`
+
+- **Onde:** o quadro Sugerir com IA no formulário do template da API Oficial (`.custom-css-waba-template-ia`)
+- **Valores:** `true` enquanto a IA monta a sugestão · `false` parado
 
 ### `data-tag-color`
 
@@ -3578,6 +4013,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** bloco de identificação de quem liga, na janela de chamada recebida do webphone
 - **Valores:** `true` quando o número casou com um contato (a linha do nome existe) · `false`
+
+### `data-tem-estoque`
+
+- **Onde:** o campo Loja (estoque) desta conexão, na janela da conexão (`.custom-css-conexao-estoque`)
+- **Valores:** `true` (a conexão tem uma loja) · `false` (vazio: o estoque padrão)
 
 ### `data-tem-fila`
 
@@ -3764,6 +4204,16 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** o selo de quem está de férias ou afastado, ao lado do nome em Usuários, no cabeçalho do atendimento e na coluna do Quadro (`.custom-css-selo-afastamento`)
 - **Valores:** `ferias` · `afastado` · `licenca` · `folga`
 
+### `data-tipo`
+
+- **Onde:** o cartão de cada post do Instagram (`.custom-css-instagram-post`) e a pílula do tipo dele (`.custom-css-instagram-post-tipo`), a pílula do tipo da publicação (`.custom-css-instagram-publicacao-tipo`) e o tipo da automação (`.custom-css-ig-automacao-tipo`)
+- **Valores:** no post: o `media_type` (`IMAGE` · `VIDEO` · `CAROUSEL_ALBUM`); na publicação e na automação, o mesmo `data-tipo` do cartão
+
+### `data-tipo`
+
+- **Onde:** cada linha da janela do bloco HTTP Request (`.custom-css-flow-http-linha`)
+- **Valores:** `header` · `parametro` (o corpo em formulário) · `mapeamento`
+
 ### `data-tipo-conexao`
 
 - **Onde:** a conexão de cada regra de lembrete do Consultório (`.custom-css-consultorio-lembrete-conexao`)
@@ -3839,6 +4289,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cartão do ticket; cada conversa da lista do chat interno; e o botão `mark-as-read` do cabeçalho do atendimento
 - **Valores:** QUANTAS mensagens não lidas, como número. O valor já era desenhado no badge, mas só como texto dentro do MUI
 
+### `data-urgente`
+
+- **Onde:** o prazo de aceite do pedido do iFood no cartão do Painel de Pedidos (`.custom-css-painel-ifood-prazo`, com `data-vencido`)
+- **Valores:** `sim` nos 2 últimos minutos do prazo (vermelho, piscando) · `nao` antes
+
 ### `data-user-color`
 
 - **Onde:** cartão do ticket; e a pílula do operador no card do Quadro (`.custom-css-quadro-operador`)
@@ -3899,6 +4354,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** as vagas da sessão da turma no cartão da agenda (`.custom-css-reservas-agenda-vagas`)
 - **Valores:** as vagas que sobram na sessão (`0`, `1`, `2`...), contando as reservas da mesma oferta, do mesmo início e do mesmo recurso
 
+### `data-valor`
+
+- **Onde:** cada linha do detalhe do Custo Meta (`.custom-css-custo-meta-linha`), as curtidas e os comentários do post e do comentário do Instagram, e o total de requisições do cartão do webhook (`.custom-css-webhook-card-requisicoes`)
+- **Valores:** o número cru, sem formatação (no Custo Meta, a quantidade ou o valor na moeda do chip)
+
 ### `data-variacao`
 
 - **Onde:** a última coluna de cada linha da Evolução da Avaliação pela IA: quanto a média mudou entre as duas últimas semanas com avaliação
@@ -3933,6 +4393,11 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 
 - **Onde:** cada versão da prova da arte: no bloco "Prova da arte" da ordem de serviço (`.custom-css-servicos-ordem-prova-versao`) e na página do pedido para o cliente (`.custom-css-servicos-publica-prova`)
 - **Valores:** o número da versão (1, 2, 3…): cada novo envio da gráfica é a versão seguinte
+
+### `data-versao-nova`
+
+- **Onde:** o aviso de versão nova do painel, embaixo da tela (`.custom-css-aviso-versao-nova`, com os botões `-depois` e `-recarregar`)
+- **Valores:** a versão que o servidor já entrega (ex.: `WS-30.548.0`), mais nova que a da aba aberta
 
 ### `data-video`
 
@@ -3969,10 +4434,25 @@ Formato: um título `###` por **Atributo** (801 itens), com os campos Onde · Va
 - **Onde:** cada visão salva no menu Visões do Dashboard (aberto pelo `.custom-css-dashboard-visoes-botao`)
 - **Valores:** o nome da visão, como a pessoa a salvou
 
+### `data-visivel-ao-cliente`
+
+- **Onde:** cada foto ou arquivo do atendimento dos Serviços (`.custom-css-servicos-ordem-anexo`): se o cliente vê o arquivo na página do atendimento (WS-30.536.0)
+- **Valores:** `true` (o cliente vê, e pode ir junto do aviso) · `false` (só a equipe)
+
 ### `data-vista`
 
 - **Onde:** a etiqueta "Vista por" de uma aula da IA já vista
 - **Valores:** `sim`
+
+### `data-vista`
+
+- **Onde:** o cartão de cada webhook (`.custom-css-webhook-card`)
+- **Valores:** `card` (em cartões) · `list` (em lista)
+
+### `data-vitrine`
+
+- **Onde:** cada loja na janela Fechar a loja da tela de Pedidos e do Painel de Pedidos (`.custom-css-fechar-a-loja-vitrine`)
+- **Valores:** `cardapio` (o Cardápio digital) · `loja` (a Loja digital)
 
 ### `data-volta`
 
