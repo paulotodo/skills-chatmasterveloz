@@ -11,4 +11,5 @@ revendedor:recursos/configuracoes.md                     # quem vê cada card: O
 # Vai para references/docs/recursos/.
 plataforma:recursos/aparencia-da-pagina-das-lives-em-live-shopping.md   # Página pública e Título, favicon e prévia do link
 plataforma:recursos/permissoes-live-shopping.md                         # só o administrador vê o botão Página pública
-plataforma:recursos/atualizacoes-2026-12-15.md                          # Live Shopping público na WS-30.501.0
+plataforma:recursos/atualizacoes-2026-12-15.md                          # Live Shopping público (a nota hoje diz WS-30.517.0; dizia WS-30.501.0)
+plataforma:recursos/venda-por-ordem-de-pagamento-em-live-shopping.md    # a fila de venda da live, a tela Fila de venda e o que a página pública mostra

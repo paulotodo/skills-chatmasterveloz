@@ -1,4 +1,4 @@
-# Artigos incluídos nesta skill (553)
+# Artigos incluídos nesta skill (556)
 
 - [Endpoints da API (377)](INDICE-api-endpoints.md)
 - [Índice — APIs (434 artigos)](INDICE-api.md)
@@ -456,6 +456,7 @@
 - [Atualizações 13/12/2026](recursos/atualizacoes-2026-12-13.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-13>
 - [Atualizações 14/12/2026](recursos/atualizacoes-2026-12-14.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-14>
 - [Atualizações 15/12/2026](recursos/atualizacoes-2026-12-15.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-15>
+- [Atualizações 16/12/2026](recursos/atualizacoes-2026-12-16.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-16>
 - [Blacklist](recursos/blacklist.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/blacklist>
 - [Chave Google Maps](recursos/chave-google-maps.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/chave-google-maps>
 - [- Conectar um Assistente ao MCP](recursos/conectar-um-assistente-ao-mcp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/conectar-um-assistente-ao-mcp>
@@ -473,6 +474,7 @@
 - [n8n via FlowBuilder Nativo](recursos/n8n-via-flowbuilder.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/n8n-via-flowbuilder>
 - [n8n via Webhook](recursos/n8n-via-webhook.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/n8n-via-webhook>
 - [- O que o Assistente Faz pelo MCP](recursos/o-que-o-assistente-faz-pelo-mcp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/o-que-o-assistente-faz-pelo-mcp>
+- [Pedidos do PDV](recursos/pedidos-do-pdv.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pedidos-do-pdv>
 - [Permissões Blacklist](recursos/permissoes-blacklist.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-blacklist>
 - [- Permissões MCP (assistentes de IA)](recursos/permissoes-mcp-assistentes-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-mcp-assistentes-de-ia>
 - [Provedor de IA](recursos/provedor-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/provedor-de-ia>
@@ -483,6 +485,7 @@
 - [Token OpenAI](recursos/token-openai.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/token-openai>
 - [Token PagSeguro (PagBank)](recursos/token-pagseguro-pagbank.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/token-pagseguro-pagbank>
 - [- Tokens do MCP](recursos/tokens-do-mcp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/tokens-do-mcp>
+- [Venda por Ordem de Pagamento em Live Shopping](recursos/venda-por-ordem-de-pagamento-em-live-shopping.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/venda-por-ordem-de-pagamento-em-live-shopping>
 - [Vendas em Configurações](recursos/vendas-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/vendas-em-configuracoes>
 - [Videochamadas e vídeos](recursos/videochamadas-e-videos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/videochamadas-e-videos>
 - [- Visão Geral MCP (assistentes de IA)](recursos/visao-geral-mcp-assistentes-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-mcp-assistentes-de-ia>

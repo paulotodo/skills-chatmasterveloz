@@ -74,12 +74,17 @@ plataforma:recursos/atualizacoes-2026-12-05.md
 # já está nos artigos; a nota fica pela versão. Só na nota: o resumo com uma pergunta só antes do sim (08/12).
 plataforma:recursos/atualizacoes-2026-12-08.md
 plataforma:recursos/atualizacoes-2026-12-12.md
-# 13/12 e 14/12, só nas notas: no Prompt, o campo Quem lê os arquivos (Mistral OCR), as partes que param quando o
-# cliente escreve ou o atendente assume, a Temperatura com casa decimal e a ajuda de Tokens (800 ou mais para a lista
-# de produtos) (13/12); os modelos GPT-5 e GPT-6 e o aviso de usar só modelo de conversa (14/12). O GPT Actions (14/12)
-# já tem artigo, na subárvore. O Agente de IA do PABX (13/12) não tem artigo. A de 15/12 não tem nada de IA.
+# 13/12 a 16/12: o que trouxeram de IA no Prompt (Quem lê os arquivos com o Mistral OCR, as partes que param, a
+# Temperatura com casa decimal, os 800 tokens da lista de produtos, a família GPT-5, a lista só com modelos de conversa,
+# o botão tocado, a mensagem repetida), no Registro da IA (Aviso da plataforma, Decisão da etapa), no GPT Actions
+# (Setor apagado, Refazer) e na Sugestão de resposta IA (modelo que saiu de linha) já está nos artigos; as notas ficam
+# pela versão. Só nas notas: a família GPT-6 e a lista de 14/12 com modelos de imagem, voz e programação (14/12); a IA
+# que volta a responder a PDF e foto do visitante e não responde ao formulário do chat do site (16/12). O Agente de IA
+# do PABX (13/12) não tem artigo. O GPT Actions (14/12) tem artigo, na subárvore.
 plataforma:recursos/atualizacoes-2026-12-13.md
 plataforma:recursos/atualizacoes-2026-12-14.md
+plataforma:recursos/atualizacoes-2026-12-15.md
+plataforma:recursos/atualizacoes-2026-12-16.md
 # IA que vende pelo PDV: a opção que faz a IA do Setor (os prompts) responder preço e estoque e montar o pedido.
 plataforma:recursos/ia-que-vende-pelo-pdv-em-configuracoes.md
 # A IA do atendimento consulta os sistemas da empresa por um servidor MCP (citado no Tipo Prompt). O artigo

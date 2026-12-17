@@ -21,7 +21,7 @@ plataforma:recursos/atualizacoes-2026-12-01.md  # Reenvio automático do templat
 plataforma:recursos/atualizacoes-2026-12-02.md  # Opções de volta em abas, com a busca Pesquisar opção: a nota diverge do artigo do MCP, que fala em filtro
 plataforma:recursos/atualizacoes-2026-12-04.md  # insertMessage sem disparar webhook nem robô (o resto tem artigo), toque no botão do template no webhook, link de pagamento ao confirmar o pedido e template de Autenticação: na nota
 plataforma:recursos/atualizacoes-2026-12-05.md  # Ferramentas de Instagram e de campanhas do MCP: na nota
-plataforma:recursos/atualizacoes-2026-12-06.md  # Evento pagamento-recusado do Webhook do PDV: na nota, a tabela do artigo não o lista
+plataforma:recursos/atualizacoes-2026-12-06.md  # Motivo do pagamento-recusado do Webhook do PDV em pagamento.observacao: na nota (o evento já está no artigo)
 plataforma:recursos/atualizacoes-2026-12-07.md  # Tipos de bloqueio da Blacklist e o motivo "Não enviado – blacklist (só disparos)" do agendamento barrado
 plataforma:recursos/atualizacoes-2026-12-08.md  # Automações do Instagram pelo assistente do MCP: anúncio e versão (o artigo do MCP já as descreve)
 plataforma:recursos/atualizacoes-2026-12-09.md  # Agendamento barrado pela Blacklist como Não enviada; MCP: encerrados por atendente ou Setor, Mail Marketing, reativar fluxo, Conexão sem Setor
@@ -31,6 +31,9 @@ plataforma:recursos/atualizacoes-2026-12-12.md  # Produto pelo SKU ou código de
 plataforma:recursos/atualizacoes-2026-12-13.md  # Outros códigos de barras do produto, retorno do sistema de gestão no pedido e desconto e taxa das formas de pagamento pela API: todos com artigo
 plataforma:recursos/atualizacoes-2026-12-14.md  # GPT Actions: o webhook tem artigo (api/webhook-do-gpt-actions.md)
 plataforma:recursos/atualizacoes-2026-12-15.md  # Live Shopping, Lista de Convidados e Roteiro do Evento: api/webhook-do-live-shopping.md e os eventos rsvp-* e roteiro-item-* de api/webhook-de-projetos.md
+plataforma:recursos/atualizacoes-2026-12-16.md  # Segurança do MCP (só login, validade máxima, validade e endereços de rede por token): na nota, sem artigo
+plataforma:recursos/pedidos-do-pdv.md  # a venda paga da live (oferta ligada a produto do PDV) vira pedido
+plataforma:recursos/venda-por-ordem-de-pagamento-em-live-shopping.md  # a venda por ordem de pagamento que gera os eventos oferta-* do Webhook do Live Shopping
 plataforma:recursos/blacklist.md               # Blacklist: no bloqueio total, o envio pela API é recusado (ainda diz que o agendamento fica com erro; a API diz nao_enviado); o que o Webhook da Blacklist avisa
 plataforma:recursos/permissoes-blacklist.md    # Webhook da Blacklist: onde fica e quem configura
 plataforma:recursos/mensagens-automaticas-em-configuracoes.md  # Reenvio automático do template enviado pela API

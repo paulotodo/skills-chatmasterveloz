@@ -91,10 +91,12 @@ plataforma:recursos/atualizacoes-2026-11-20.md   # bloco API Oficial: envios e c
 plataforma:recursos/atualizacoes-2026-12-13.md   # Encaminhar para vários contatos; gravar de novo na mesma chamada
 plataforma:recursos/atualizacoes-2026-12-14.md   # GPT Actions: palavra inteira, com o #; a mensagem da equipe vai inteira ao cliente; o disparo não envia nada
 plataforma:recursos/atualizacoes-2026-12-15.md   # Live Shopping: mensagem do botão de interesse e lista da campanha; Lista de Convidados: convite pelo WhatsApp
+plataforma:recursos/atualizacoes-2026-12-16.md   # link de pagamento da live (Vender pela fila da live no Instagram, link pelo Direct: só na nota); barra das respostas rápidas; trazer o tutor de volta; tag com dono nas campanhas (só na nota)
 # Mensagens com lista própria de variáveis (seção 8 da ficha): a do botão de interesse do Live Shopping e o convite da Lista de Convidados
 plataforma:recursos/aba-whatsapp-em-live-shopping.md   # Mensagem: até 2.000 caracteres, vazia = padrão; as oito variáveis; na API Oficial começa com modelo aprovado
 plataforma:recursos/aba-geral-em-live-shopping.md   # Texto do botão até 40 caracteres, entra na mensagem por {{botao}}
 plataforma:recursos/aba-vendas-em-live-shopping.md   # ofertas: Texto do botão até 40 caracteres, Produto e Código do produto
+plataforma:recursos/venda-por-ordem-de-pagamento-em-live-shopping.md   # link de pagamento pelo WhatsApp; na oficial, Modelo do link de pagamento com {{pagamento}}, {{preco}}, {{prazo}} e {{ate}}
 plataforma:recursos/pagina-da-live-para-quem-assiste.md   # Seu nome (opcional, até 60 caracteres) vira o nome do contato
 plataforma:recursos/participantes-e-historico-em-live-shopping.md   # coluna Mensagem; Criar campanha cria a lista Live: <título> (data)
 plataforma:recursos/convidados-no-palco-em-live-shopping.md   # o convidado do palco lê o Texto da autorização e marca Autorizo a gravação e a transmissão
@@ -119,6 +121,9 @@ plataforma:recursos/aba-avisos-em-servicos.md
 plataforma:recursos/prova-da-arte-nos-servicos.md
 plataforma:recursos/agenda-dos-servicos.md
 plataforma:recursos/servicos-no-petshop.md   # Nome do petshop "aparece para o tutor nos avisos"; Avisar o tutor reenvia o aviso da etapa
+plataforma:recursos/trazer-o-tutor-de-volta.md   # avisos de retorno do petshop: próximo banho, vacina, aniversário do pet; Retorno em (dias)
+plataforma:recursos/ficha-do-pet.md   # Não enviar os avisos de retorno (o tutor pediu); vacinas com Vence em; Nascimento
+plataforma:recursos/pagina-de-agendamento-do-cliente-nos-servicos.md   # página do horário: Confirmar presença, Remarcar; Regras para marcar
 # Avisos ao cliente dos Projetos (ficha 12); o das Tarefas já está acima
 plataforma:recursos/avisos-ao-cliente-em-projetos.md
 plataforma:recursos/parcelas-a-receber-do-projeto.md   # avisos das parcelas: lembrete e atraso, com texto e variáveis próprias

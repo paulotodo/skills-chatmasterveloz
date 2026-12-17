@@ -1,4 +1,4 @@
-# Artigos incluídos nesta skill (106)
+# Artigos incluídos nesta skill (107)
 
 - [API Criar Fluxo](api/api-criar-fluxo.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-criar-fluxo>
 - [Aba Geral em Setores & Chatbot](recursos/aba-geral-em-setores-e-chatbot.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-geral-em-setores-e-chatbot>
@@ -26,6 +26,7 @@
 - [Atualizações 13/12/2026](recursos/atualizacoes-2026-12-13.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-13>
 - [Atualizações 14/12/2026](recursos/atualizacoes-2026-12-14.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-14>
 - [Atualizações 15/12/2026](recursos/atualizacoes-2026-12-15.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-15>
+- [Atualizações 16/12/2026](recursos/atualizacoes-2026-12-16.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-16>
 - [Automações do Instagram](recursos/automacoes-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/automacoes-do-instagram>
 - [Automações Rápidas](recursos/automacoes-rapidas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/automacoes-rapidas>
 - [Agente de IA](recursos/bloco-agente-de-ia.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/bloco-agente-de-ia>

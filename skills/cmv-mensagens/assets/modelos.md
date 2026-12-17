@@ -90,15 +90,15 @@ Olá! Estou fora do computador agora e volto às [14h]. Pode deixar sua mensagem
 
 ### Atendente de férias, licença ou folga (Atendente afastado)
 
-Onde: **Configurações › Opções › Automação**, seção **Atendente afastado** › ligar **Responder o cliente** › campo **Texto ao cliente** › **SALVAR**. Vai uma vez por protocolo a quem escreve num atendimento que está com a pessoa afastada. `{{volta}}` vira a data e a hora, como *07/12 às 12:40*; `{{nome}}` vira *Visitante* quando o cliente não tem nome.
+Onde: **Configurações › Opções › Automação**, seção **Atendente afastado** › ligar **Responder o cliente** › campo **Texto ao cliente** › **SALVAR**. Para uma pessoa só: menu **Férias e afastamentos** › **FÉRIAS / AFASTAMENTO** › **Ajustes deste afastamento (opcional)** › **Resposta ao cliente**, que vai mesmo com **Responder o cliente** desligado. Vai uma vez por protocolo a quem escreve num atendimento que está com a pessoa afastada. `{{volta}}` vira a data e a hora, como *07/12 às 12:40*; `{{nome}}` vira *Visitante* quando o cliente não tem nome.
 
-Com **Transferir para um setor (Aguardando, sem atendente)** também ligado:
+Com **Transferir para um setor (Aguardando, sem atendente)** ligado, ou com um **Setor de destino** no afastamento:
 
 ```
 Olá, {{nome}}! {{atendente}} está fora e volta em {{volta}}. Passamos a sua conversa para a equipe de {{setor}}, e outra pessoa vai continuar o seu atendimento por aqui.
 ```
 
-Só com **Responder o cliente** (o atendimento continua com quem está fora):
+Sem transferência e sem **Setor de destino** no afastamento (o atendimento continua com quem está fora):
 
 ```
 Olá, {{nome}}! {{atendente}} está fora e volta em {{volta}}. Sua mensagem fica guardada aqui e será respondida no retorno. Se for urgente, fale com [canal alternativo].
@@ -495,6 +495,30 @@ Versão curta do próprio artigo Mensagem Template (termina em variável, o que 
 Oi {{1}}, faz tempo que não nos falamos! Selecionamos uma oferta especial para você voltar: {{2}}
 ```
 
+### Aviso automático do petshop (Trazer o tutor de volta)
+
+Onde: menu **Serviços** › aba **Avisos** › seção **Trazer o tutor de volta** (só no tipo **Petshop, banho e tosa**) › ligar o aviso › texto › **Salvar**. Sai uma vez por pet e por período, no horário de atendimento da agenda, e não vai ao tutor com **Não enviar os avisos de retorno (o tutor pediu)** marcado na ficha do pet. Só as variáveis da seção (`{{cliente}}`, `{{pet}}`, `{{dias}}`, `{{link}}`, `{{servico}}`, `{{vacina}}`, `{{data}}`, `{{idade}}`, `{{empresa}}`); o artigo não diz o que cada uma vira, e os modelos usam só as que aparecem nos textos padrão. A página que `{{link}}` abre não está documentada: confira com um teste antes de prometer "marque por aqui".
+
+Hora do próximo banho (o intervalo vem do **Retorno em (dias)** do serviço ou do **Próximo banho em (dias)** da ficha):
+
+```
+Olá, {{cliente}}! Já faz {{dias}} dias do último banho do {{pet}}. Quer deixar o próximo horário marcado? É por aqui: {{link}}
+```
+
+Vacina e antipulgas vencendo (precisa do **Vence em** da vacina na ficha):
+
+```
+Olá, {{cliente}}! A {{vacina}} do {{pet}} vence em {{data}}. Se quiser, já deixe o próximo horário marcado por aqui: {{link}}
+```
+
+Aniversário do pet (precisa do **Nascimento** na ficha):
+
+```
+Olá, {{cliente}}! Hoje é aniversário do {{pet}}! A equipe da {{empresa}} deseja muita saúde e muitos passeios. Um abraço para vocês dois.
+```
+
+Conexão oficial: janela de 24 horas e modelo aprovado não estão documentados para esses avisos (seção 12 de `references/regras-por-tipo-de-mensagem.md`): avise e peça um teste.
+
 ---
 
 ## 9. Aniversário
@@ -601,6 +625,19 @@ Olá, {{nome}}! Vimos que você tocou em "{{botao}}" na live "{{live}}" da [Nome
 
 A mensagem fica numa conversa fechada: pedir a resposta do cliente, em vez de prometer que alguém vai chamar, é dedução desta skill. Na conexão oficial, a conversa começa com um modelo aprovado, e o artigo não diz qual nem como este texto vai junto: peça um teste com o próprio número no **Modo de teste** da live. O que `{{link}}`, `{{produto}}` e `{{codigo}}` viram não está documentado: não use sem testar.
 
+### Link de pagamento da live (template, conexão oficial)
+
+Onde: na live com oferta que vende por ordem de pagamento (aba **Vendas**, com **Preço** e **Quantidade disponível**), campo **Modelo do link de pagamento (venda por ordem de pagamento)**; a aba em que ele fica não está documentada. O artigo só fala desse modelo na conexão oficial, para o link chegar também a quem nunca conversou com a empresa; com a janela aberta, o link sai sem campo de texto descrito. Nas outras conexões: não documentado.
+
+- Nome sugerido: `link_pagamento_live`
+- Categoria: Utilidade, pela pergunta do artigo Mensagem Template (o cliente está esperando o link porque pediu a peça); quem decide é a Meta.
+
+```
+Chegou a sua vez na fila da live da [Nome da Empresa]. Para garantir a peça que você pediu, pague por este link: [variável do link] Depois do prazo, a peça passa para a próxima pessoa da fila.
+```
+
+Troque `[variável do link]` antes de enviar para aprovação. O artigo diz que o modelo vai *"com `{{pagamento}}` (o link), `{{preco}}`, `{{prazo}}` e `{{ate}}`"*, mas não diz se o texto do template leva esses nomes entre chaves ou a numerada `{{1}}`, ligada ao link pela tela: isso não está documentado. Confira o que a tela pede ao escolher o modelo e teste com o próprio número no **Modo de teste** da live. O modelo não usa `{{preco}}`, `{{prazo}}` nem `{{ate}}` porque o artigo não diz o que viram.
+
 ### Convite da Lista de Convidados
 
 Onde: menu **Projetos** › abrir o projeto do evento › bloco **Convidados** › **Mandar os convites** (ou o ícone **Mandar o convite pelo WhatsApp**, na linha do convidado) › caixa da mensagem. `{{nome}}` vira o primeiro nome do convidado, `{{evento}}` o nome do projeto e `{{link}}` o link do convite dele.
@@ -609,4 +646,4 @@ Onde: menu **Projetos** › abrir o projeto do evento › bloco **Convidados** �
 Olá, {{nome}}! Você está convidado(a) para {{evento}}, no dia [data], às [hora], em [local]. Confirme a sua presença por este link, que é só seu: {{link}}
 ```
 
-Troque os colchetes antes de enviar, e confira se o nome do projeto está como o convidado deve ler. **Mandar os convites** não reenvia a quem já recebeu: o convite tem de estar certo na primeira vez. Conexão, modelo na conexão oficial e tamanho máximo não estão documentados: mande antes para o próprio número, cadastrado como convidado.
+Troque os colchetes antes de enviar, e confira se o nome do projeto está como o convidado deve ler. **Mandar os convites** não reenvia a quem já recebeu, e o ícone **Mandar o convite pelo WhatsApp** reenvia a uma pessoa só: o convite tem de estar certo antes do envio para todos. Conexão, modelo na conexão oficial e tamanho máximo não estão documentados: mande antes para o próprio número, cadastrado como convidado.

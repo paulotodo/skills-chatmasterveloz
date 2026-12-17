@@ -84,7 +84,7 @@ claude mcp add --transport http atendimento https://SEU-BACKEND/mcp --header "Au
 
 - O bloco JSON é o do artigo, que o dá para "clientes que aceitam JSON (Cursor, VS Code, Claude Desktop com servidor remoto)". Mande copiar o da tela, que já vem com o endereço e o token, e conferir o formato na documentação do cliente usado.
 - Para o n8n, os agentes com SDK e outros sistemas que usam token, o que existe é o manual técnico, logo abaixo; não há passo a passo de cada um.
-- **"O assistente diz que não está autorizado":** o acesso foi revogado na lista, o token está errado ou a conexão pelo login venceu. Conectar de novo pelo login, ou pedir um token novo ao administrador.
+- **"O assistente diz que não está autorizado":** o acesso foi revogado na lista, o token está errado ou a conexão pelo login venceu. Conectar de novo pelo login, ou pedir um token novo ao administrador. Com token, confira também o bloco **Segurança** (seção 5, só na nota de 16/12/2026): a empresa pode aceitar só quem conecta com login, o token pode ter passado da validade, ou a chamada pode ter saído de um endereço de rede fora dos permitidos. O que o servidor responde nesses casos não está documentado.
 - **No claude.ai, o login passa e o Claude avisa em seguida que a solicitação foi recusada** (caso visto em 03/12/2026): o acesso fica com 0 usos na lista de acessos do MCP. Causa: o campo de endereço do conector recebeu o comando inteiro do Claude Code (o endereço seguido de `--header "Authorization: Bearer …"`), e as chamadas foram para um caminho que não existe (401). Correção: remover o conector e cadastrar de novo só com o endereço terminado em `/mcp`; no claude.ai não se cola token, o acesso é pelo login. O token que foi parar no endereço deve ser revogado.
 
 ### Direto no servidor: agente próprio, n8n ou outro sistema
@@ -157,6 +157,14 @@ O artigo não mostra a resposta de nenhuma dessas chamadas: mostre a resposta cr
 - A empresa pode ter até 50 tokens ativos.
 - Vai no cabeçalho `Authorization`, como `Bearer` e o token. O manual técnico escreve `Authorization: Bearer mcp_…`; os exemplos, `Bearer SEU_TOKEN` (`recursos/manual-tecnico-do-mcp.md`, `recursos/conectar-um-assistente-ao-mcp.md`).
 - **Não é token de API.** O token do MCP não é o Token da Conexão nem o Token da Empresa, e nenhum artigo diz que um sirva no lugar do outro.
+
+**Segurança do acesso (só na nota de 16/12/2026, `recursos/atualizacoes-2026-12-16.md`, WS-30.551.0; nenhum artigo do MCP traz o bloco):** em **Configurações › Opções › Integrações e segurança › MCP**, o bloco **Segurança** é só do administrador e começa todo desligado.
+
+- **Só aceitar o MCP conectado com login:** ligado, os tokens param de valer, e a lista mostra que estão sem efeito. Desligado, eles voltam a valer. Pelos artigos, Cursor, VS Code, n8n e agentes próprios entram por token: com a opção ligada, param.
+- **Validade máxima dos tokens novos:** de 30 a 365 dias, ou sem máximo. O token novo nasce com o máximo, e os antigos não mudam.
+- **Validade** e **Endereços de rede permitidos**, em cada token: um IP ou uma faixa por linha. De outro endereço, o token não vale.
+- **Avisar quando um token for usado de um endereço novo:** a opção que liga esse aviso.
+- **Não documentado:** o que o servidor responde ao token recusado por esses motivos (código HTTP e erro), por onde sai o aviso do endereço novo (o Webhook do MCP continua com os mesmos dez avisos) e como escrever a faixa de endereços.
 
 **Limites do acesso** (`recursos/limites-do-token-do-mcp.md`), no botão **Limites** da lista ou ao gerar o token; valem também para quem conectou pelo login:
 
@@ -314,6 +322,7 @@ Da skill (seção Segurança do `SKILL.md`), valendo aqui também:
 | Qual lista de ferramentas tem o supervisor, o atendente ou o acesso que só lê? | Os artigos dizem em texto o que cada perfil perde (seção 5); a lista vista inteira é a de um acesso só, de operador e administrador com **Pode agir** (03/12/2026). Do acesso de empresa com **Pode agir** visto em 07/12/2026, a skill registra só as seis de Instagram e de Campanhas. Vale o `tools/list` do acesso da pessoa. |
 | O passo a passo do n8n e dos agentes com SDK | O manual técnico dá o protocolo (seção 4): endereço, cabeçalhos, métodos, limite e erros. Não há passo a passo do nó do n8n nem de um SDK. |
 | Como o revendedor usa o acesso de gestão da plataforma? | A frase do guia (seção 5), o aviso `plataforma-alterada` e, do servidor, as doze `plataforma_*` com os parâmetros delas (seção 6). Como um acesso vira o do operador da instalação, nenhuma das fontes diz. A documentação do revendedor só traz a opção do plano (`revendedor/recursos/configuracoes-planos.md`, `revendedor/recursos/como-habilitar-mcp-assistentes-de-ia.md`, que diz que o resto é do administrador da empresa). |
+| O que o servidor responde ao token recusado pelo bloco **Segurança** (só login, validade vencida, endereço de rede fora da lista)? | Nada: o bloco só está na nota de 16/12/2026 (seção 5), sem código de erro. A tabela de erros do manual técnico (seção 4) não cita esses casos. |
 | O que o servidor MCP da empresa precisa oferecer para a IA do atendimento? | Só o transporte HTTP, o endereço `https://` e o token (seção 7). |
 
 Para o formato de um aviso, o caminho honesto é capturar um aviso real no receptor da pessoa e mapear a partir dele, ou perguntar ao Suporte.

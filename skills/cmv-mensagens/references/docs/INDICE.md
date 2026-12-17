@@ -1,4 +1,4 @@
-# Artigos incluídos nesta skill (150)
+# Artigos incluídos nesta skill (155)
 
 - [API Enviar Mensagem a Todos os Atendimentos de um Atendente](api/api-enviar-mensagem-a-todos-os-atendimentos-de-um-atendente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/api-enviar-mensagem-a-todos-os-atendimentos-de-um-atendente>
 - [Aba Avisos em Reservas](recursos/aba-avisos-em-reservas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/aba-avisos-em-reservas>
@@ -42,6 +42,7 @@
 - [Atualizações 13/12/2026](recursos/atualizacoes-2026-12-13.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-13>
 - [Atualizações 14/12/2026](recursos/atualizacoes-2026-12-14.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-14>
 - [Atualizações 15/12/2026](recursos/atualizacoes-2026-12-15.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-15>
+- [Atualizações 16/12/2026](recursos/atualizacoes-2026-12-16.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/atualizacoes-2026-12-16>
 - [Automações do Instagram](recursos/automacoes-do-instagram.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/automacoes-do-instagram>
 - [Avaliações em Configurações](recursos/avaliacoes-em-configuracoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avaliacoes-em-configuracoes>
 - [Avaliações](recursos/avaliacoes.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/avaliacoes>
@@ -76,6 +77,7 @@
 - [Excluir Agendamento](recursos/excluir-agendamento.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/excluir-agendamento>
 - [Excluir Resposta Rápida](recursos/excluir-resposta-rapida.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/excluir-resposta-rapida>
 - [Férias e Afastamento de Atendente](recursos/ferias-e-afastamento-de-atendente.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/ferias-e-afastamento-de-atendente>
+- [Ficha do Pet](recursos/ficha-do-pet.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/ficha-do-pet>
 - [Fontes de Contatos para Campanhas](recursos/fontes-de-contatos-para-campanhas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/fontes-de-contatos-para-campanhas>
 - [Forma de Pagamento do WhatsApp Oficial](recursos/forma-de-pagamento-do-whatsapp-oficial.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/forma-de-pagamento-do-whatsapp-oficial>
 - [Gatilho via Campanha](recursos/gatilho-via-campanha.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/gatilho-via-campanha>
@@ -101,6 +103,7 @@
 - [Nova Campanha](recursos/nova-campanha.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/nova-campanha>
 - [Número bloqueado no WhatsApp](recursos/numero-bloqueado-no-whatsapp.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/numero-bloqueado-no-whatsapp>
 - [Página da Live para Quem Assiste](recursos/pagina-da-live-para-quem-assiste.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pagina-da-live-para-quem-assiste>
+- [Página de Agendamento do Cliente nos Serviços](recursos/pagina-de-agendamento-do-cliente-nos-servicos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/pagina-de-agendamento-do-cliente-nos-servicos>
 - [Parcelas a Receber do Projeto](recursos/parcelas-a-receber-do-projeto.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/parcelas-a-receber-do-projeto>
 - [Participantes e Histórico em Live Shopping](recursos/participantes-e-historico-em-live-shopping.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/participantes-e-historico-em-live-shopping>
 - [Permissões Consultório](recursos/permissoes-consultorio.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/permissoes-consultorio>
@@ -123,6 +126,8 @@
 - [Serviços no Petshop](recursos/servicos-no-petshop.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/servicos-no-petshop>
 - [Status do Perfil](recursos/status-do-perfil.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/status-do-perfil>
 - [Template Recusado, Pausado ou Desabilitado](recursos/template-recusado-pausado-ou-desabilitado.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/template-recusado-pausado-ou-desabilitado>
+- [Trazer o Tutor de Volta](recursos/trazer-o-tutor-de-volta.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/trazer-o-tutor-de-volta>
+- [Venda por Ordem de Pagamento em Live Shopping](recursos/venda-por-ordem-de-pagamento-em-live-shopping.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/venda-por-ordem-de-pagamento-em-live-shopping>
 - [Visão Geral Agendamentos](recursos/visao-geral-agendamentos.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-agendamentos>
 - [Visão Geral Mail Marketing](recursos/visao-geral-mail-marketing.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-mail-marketing>
 - [Visão Geral Respostas Rápidas](recursos/visao-geral-respostas-rapidas.md) · Fonte: <https://clihelper.chatmasterveloz.com/docs/visao-geral-respostas-rapidas>
