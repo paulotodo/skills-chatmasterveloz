@@ -53,6 +53,8 @@ Bearer {seutokenaqui}
 
 ◽ O dono continua na conversa de todo jeito.
 
+◽ Numa conversa **Minhas notas**, que é só de uma pessoa, não dá para acrescentar ninguém: a chamada é recusada.
+
 ➡️ **“somenteAvisos”:** `true` deixa só o dono e os administradores publicarem; `false` libera todos.
 
 ➡️ **“webhookUrl”:** endereço que recebe os avisos **desta** conversa, começando com `http://` ou `https://` e sem espaços.

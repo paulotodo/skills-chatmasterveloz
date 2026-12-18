@@ -25,6 +25,8 @@ Ideal para:
 > ➡️ Escolha **Conversa Direta** ou **Grupo** e clique em **Continuar**.
 >
 > ➡️ Dê um nome ao grupo, adicione os participantes e clique em **Criar Grupo**.
+>
+> ➡️ Para anotar algo só para você, clique em **Minhas notas**, no topo da lista de conversas.
 
 ## Como criar uma conversa
 
@@ -35,6 +37,14 @@ Acesse o menu **Chat Interno** e clique em **Nova Conversa**. A janela pergunta 
 🔘 **Grupo:** conversar com várias pessoas. Preencha o **Nome do Grupo**, busque os colegas em **Buscar e adicionar participantes** e clique em **Criar Grupo**. Você entra no grupo como criador.
 
 🔘 **Somente avisos:** aparece ao criar ou editar um grupo, para administradores e supervisores. Ligada, só você (dono) e os administradores publicam; os demais participantes leem e podem reagir.
+
+## Minhas notas
+
+O botão **Minhas notas**, no topo da lista de conversas, ao lado do **Nova Conversa**, abre uma conversa só sua, para ideias, informações e lembretes. O primeiro clique cria a conversa **Minhas notas**, e os seguintes abrem a mesma.
+
+Você escreve nas **Minhas notas** como numa conversa comum. Dá para renomear, favoritar, marcar como não lida e excluir; excluída, um novo clique em **Minhas notas** cria outra conversa, vazia.
+
+As **Minhas notas** nascem com o cadeado de conversa privada. Na tela do **Chat Interno**, ninguém mais da equipe as vê, nem o administrador: elas não aparecem na lista dos outros e não abrem para eles. Não dá para acrescentar ninguém nem tirar o cadeado: ao tentar acrescentar alguém em **Editar conversa**, a tela avisa *"“Minhas notas” é uma conversa só sua: não dá para acrescentar ninguém nem deixar de ser privada."*
 
 ## Grupos dos Setores
 
@@ -155,6 +165,8 @@ Cada aviso chega ao endereço cadastrado por **POST**, em JSON, com o campo `aca
 > **Tornei uma conversa do Chat Interno privada. Quem ainda vê?** Só quem participa dela. Quem não participa, administrador ou supervisor, não vê a conversa na lista, não consegue abri-la e não consegue escrever nela. Para os administradores verem de novo, clique outra vez no cadeado da conversa.
 >
 > **O supervisor consegue abrir uma conversa do Chat Interno de que não participa?** Não, mesmo quando a conversa não é privada: ela não aparece na lista dele, não abre pelo endereço da conversa e ele não consegue escrever nela. Sem o cadeado, os administradores da empresa veem as conversas de que não participam.
+>
+> **O administrador vê as minhas notas no Chat Interno?** Na tela, não: as **Minhas notas** não aparecem na lista do administrador nem de mais ninguém da equipe, e não abrem para eles. Também não dá para acrescentar alguém nelas.
 >
 > **Tirei uma pessoa do Setor. Ela sai do grupo do Setor no Chat Interno?** Sai, enquanto a opção **Criar grupo no chat interno com o mesmo nome** estiver ligada no Setor. Com a opção desligada, o grupo deixa de acompanhar o Setor, e a pessoa continua nele.
 >

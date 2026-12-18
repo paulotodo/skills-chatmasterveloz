@@ -52,6 +52,10 @@ Com o tipo **Encerramento**, o formulário mostra a seção **Venda**:
 
 🔘 **Motivos sugeridos:** aparece com **Registrar como venda perdida** marcada. Um motivo por linha: *"Aparecem para o atendente escolher com um toque; ele também pode escrever outro."*
 
+🔘 **Aceitar só os motivos da lista:** aparece com **Registrar como venda perdida** marcada, logo abaixo dos **Motivos sugeridos**. Nas palavras da tela: *"Ao encerrar, o atendente escolhe um dos motivos acima e não escreve outro. O relatório de perdas fica sem variações do mesmo motivo."* Sem nenhum motivo escrito, a opção fica desabilitada, com a ajuda *"Escreva os motivos acima para poder aceitar só os da lista."*
+
+Com **Aceitar só os motivos da lista** ligada, o encerramento com um motivo fora da lista é recusado com *"Escolha um dos motivos da lista: esta tag não aceita outro motivo."*, e o atendimento continua aberto.
+
 ⚠️ **Contar como venda no ranking** e **Registrar como venda perdida** não andam juntas: marcar uma desmarca a outra. **Solicitar valor de venda ao encerrar** pode ficar marcada com a venda perdida, para o atendente informar quanto valia a venda que não aconteceu.
 
 Na janela de encerramento, a tag que pede valor aparece com o selo **R$ obrigatório** ou **R$ opcional**, e a tag de venda perdida, com o selo **Venda perdida**.
@@ -77,6 +81,8 @@ Ao encerrar um atendimento desse setor, escolha a tag em *"Como terminou este at
 > **Apaguei a tag. As vendas registradas com ela somem?** Não. As vendas já registradas continuam no Ranking e na pesquisa de atendimentos.
 >
 > **Onde vejo as vendas perdidas e os motivos?** Na pesquisa de atendimentos, no menu **Pesquisar**: o rodapé conta as vendas perdidas do resultado, o valor somado delas e os motivos mais citados, e a planilha de **Atendimentos** traz a coluna **Motivo da perda**.
+>
+> **Como evito que o mesmo motivo de perda apareça escrito de vários jeitos?** Na tag de venda perdida, escreva os motivos em **Motivos sugeridos** e ligue **Aceitar só os motivos da lista**: ao encerrar, o atendente escolhe um dos motivos e não escreve outro.
 >
 > **A venda perdida conta no Ranking?** Não soma venda nem valor. Na opção **Encerramento de atendimentos**, o encerramento com a tag de venda perdida entra na conta dos encerramentos.
 >

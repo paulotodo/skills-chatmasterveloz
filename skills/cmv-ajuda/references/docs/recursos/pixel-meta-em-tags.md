@@ -52,7 +52,7 @@ No formato **Mensagens do WhatsApp** o evento só é enviado quando as três con
 
 ▫️ aquele clique **ainda não recebeu** esse evento.
 
-Os eventos disponíveis são três: **Lead (LeadSubmitted)**, **Lead qualificado (QualifiedLead)** e **Venda (Purchase)**.
+Na tag, os eventos são dois: **Lead (LeadSubmitted)** e **Lead qualificado (QualifiedLead)**. A **Venda (Purchase)** não precisa de tag: nas palavras da tela, *"ela vai sozinha, com o valor, quando o atendimento é encerrado com uma tag que conta como venda ou quando uma oportunidade é ganha."*
 
 O resultado de cada tentativa aparece no **Registro do atendimento** e no menu **Logs Pixel (META)**, com a situação — **Na fila**, **Enviando**, **Enviado**, **Não enviado** ou **Falhou** — e o motivo quando o evento não foi enviado.
 
@@ -92,7 +92,7 @@ Acesse o menu **Tags  ›  adicionar ou editar Tag  ›  aba Pixel META**
 
 🔘 **Nome do Evento:** deve ser digitado exatamente igual a documentação da Meta: **Leads**, **CompleteRegistration**, **AddToWishlist**, **AddToCart**, **Purchase**, por exemplo. (documentação completa em [https://developers.facebook.com/docs/meta-pixel/reference](https://developers.facebook.com/docs/meta-pixel/reference))
 
-🔘 **Evento:** no formato Mensagens, no lugar de digitar o nome você escolhe entre **Lead**, **Lead qualificado** e **Venda**.
+🔘 **Evento:** no formato Mensagens, no lugar de digitar o nome você escolhe entre **Lead** e **Lead qualificado**. A **Venda** não está na lista: ela vai sozinha, sem tag.
 
 🔘 **Custom Data:** consulte a documentação para saber os campos opcionais e obrigatórios. Só no formato Site.
 
@@ -122,6 +122,8 @@ No evento Purchase é obrigatório "currency" e "value". Veja um exemplo:
 > **Onde pego o Access Token?** No Gerenciador de Eventos do Facebook. No formato **Mensagens do WhatsApp** você não precisa dele: o token vem da conexão.
 >
 > **Qual formato devo escolher?** Se o atendimento vem de anúncio de WhatsApp e você quer que a Meta ligue a conversão ao anúncio certo, use **Mensagens do WhatsApp**. Se você já tem o Pixel do site e quer repetir aqueles eventos, use **Site**.
+>
+> **Preciso de uma tag para a Venda no formato Mensagens do WhatsApp?** Não. Nas palavras da aba **Pixel META**: *"A Venda não precisa de tag: ela vai sozinha, com o valor, quando o atendimento é encerrado com uma tag que conta como venda ou quando uma oportunidade é ganha."*
 >
 > **Marquei a tag e o evento não foi enviado.** Abra o menu **Logs Pixel (META)**: a linha daquele atendimento traz o motivo. Os mais comuns no formato Mensagens são o atendimento não ter vindo de anúncio e a conexão não ser da API Oficial.
 

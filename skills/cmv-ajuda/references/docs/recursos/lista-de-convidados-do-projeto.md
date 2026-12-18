@@ -72,7 +72,7 @@ Clique em **Colar a lista**. Nas palavras da tela: *"Uma pessoa por linha: nome;
 Ana Souza; 11 99999-0000; Família da noiva; 1
 ```
 
-Separe as colunas com ponto e vírgula, ou copie direto da planilha. Só o nome é preciso: a linha com só o nome entra sem telefone e sem acompanhantes. Clique em **Colar a lista**: a tela diz quantos convidados foram cadastrados, como *"1 convidado cadastrado."* ou *"2 convidados cadastrados."*, e quantas linhas não entraram, como *"Linhas que não entraram: 1."*, como a que tem o telefone com letras ou incompleto ou pede mais acompanhantes do que o permitido. Cabem até 500 linhas por vez: acima disso, a tela avisa *"Lista grande demais para colar de uma vez (até 500 linhas)."*
+Separe as colunas com ponto e vírgula, ou copie direto da planilha. Só o nome é preciso: a linha com só o nome entra sem telefone e sem acompanhantes. Clique em **Colar a lista**: a tela diz quantos convidados foram cadastrados, como *"1 convidado cadastrado."* ou *"2 convidados cadastrados."*, e **quais** linhas não entraram, pelo número da linha, como *"Linhas que não entraram: 1, 2."*: a que tem o telefone com letras ou incompleto, ou pede mais acompanhantes do que o permitido. Se nenhuma linha entra, a tela diz *"Nenhum convidado cadastrado."* Cabem até 500 linhas por vez: acima disso, a tela avisa *"Lista grande demais para colar de uma vez (até 500 linhas)."*
 
 ## Como mandar os convites
 

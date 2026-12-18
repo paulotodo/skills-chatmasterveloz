@@ -72,6 +72,8 @@ claude mcp add --transport http atendimento https://api2.chatmasterveloz.com/mcp
 
 O endereço é o **Endereço do servidor MCP** da seção, e `SEU_TOKEN` é o token gerado para o usuário.
 
+Se a empresa ligar **Só aceitar o MCP conectado com login**, no bloco **Segurança** da seção, os tokens param de valer na hora, e o caminho passa a ser o login. O token também pode valer só de alguns endereços de rede, escolhidos nos limites dele.
+
 > **[DUVIDAS]**
 >
 > #### Dúvidas Comuns
@@ -88,4 +90,4 @@ O endereço é o **Endereço do servidor MCP** da seção, e `SEU_TOKEN` é o to
 >
 > #### Erros Comuns
 >
-> **O assistente diz que não está autorizado:** o acesso foi revogado na lista, o token está errado ou a conexão pelo login venceu. **Solução:** conecte de novo pelo login, ou peça ao administrador um token novo.
+> **O assistente diz que não está autorizado:** o acesso foi revogado na lista, o token está errado ou a conexão pelo login venceu. Com token, também quando a empresa ligou **Só aceitar o MCP conectado com login** (o assistente recebe *"Não autorizado: esta empresa só aceita o MCP conectado com login…"*) ou quando o token não vale do endereço de onde o assistente chama (*"Não autorizado: este token não vale a partir deste endereço de rede."*). **Solução:** conecte de novo pelo login, peça ao administrador um token novo ou peça para ele acrescentar o endereço nos **Limites** do token.

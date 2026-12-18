@@ -36,6 +36,10 @@ O **Guia do MCP** descreve cada um:
 
 ➡️ **`token-limites-alterados`:** os limites de um token mudaram (Setores, Conexões, teto de mensagens, horário ou aprovação).
 
+➡️ **`token-endereco-novo`:** um token gerado no painel foi usado de um endereço de rede que ele nunca tinha usado (o token, pelo começo, e o endereço), com o aviso de endereço novo ligado.
+
+➡️ **`seguranca-alterada`:** um administrador mudou a segurança do MCP (só com login, validade máxima dos tokens, aviso de endereço novo): como ficou e quem mudou.
+
 ➡️ **`conexao-autorizada`:** um assistente foi conectado pelo login, com o nome dele e quem autorizou.
 
 ➡️ **`conexao-revogada`:** um assistente foi desconectado, pelo painel ou por ele mesmo.

@@ -58,7 +58,7 @@ A janela **Adicionar bloco: Menu** começa pelo tipo.
 
 No **Menu em Texto**:
 
-◽ **Imagem de Capa (Opcional):** uma imagem enviada junto com o menu, escolhida pelo botão **Arquivo de Capa**.
+◽ **Imagem de Capa (Opcional):** uma imagem enviada junto com o menu, escolhida no campo **Arquivo de Capa** entre os arquivos do Gerenciador de Arquivos, que aparecem pelo identificador e pelo nome. A imagem pode ter qualquer nome, com acento e espaço.
 
 ◽ **Mensagem de explicação do menu:** o texto que pergunta o que o cliente deseja. Não numere as opções nela: a plataforma acrescenta a lista numerada no fim da mensagem, como `*1* - Vendas`.
 

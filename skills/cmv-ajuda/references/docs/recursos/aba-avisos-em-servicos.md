@@ -71,6 +71,8 @@ No **Tipo de negócio** da gráfica, escolhido na aba **Configuração**, os avi
 
 No **Histórico** do pedido, o aviso aparece com o nome da etapa da gráfica, como *"Aviso enviado: Criação da arte"*.
 
+Na gráfica, a lista de variáveis é a mesma da assistência, e a ajuda dela fala do pedido: *"Cada variável vira o dado do pedido: os é o número do pedido; equipamento, o que entrou."*
+
 ## No tipo Petshop
 
 No **Tipo de negócio** *Petshop, banho e tosa*, a ajuda da aba diz *"As mensagens que saem sozinhas pelo WhatsApp a cada etapa do atendimento. Todas começam desligadas: ligue as que o seu petshop quer mandar."*, e os avisos ganham os nomes do petshop:                                                  
@@ -88,7 +90,7 @@ No **Tipo de negócio** *Petshop, banho e tosa*, a ajuda da aba diz *"As mensage
 | Equipamento entregue | **Entregue ao tutor** |
 | Ordem cancelada | **Atendimento cancelado** |
 
-No petshop, a lista de variáveis traz também `{{pet}}`, o pet do atendimento, o mesmo que `{{equipamento}}`. Nas palavras da tela, *"Cada variável vira o dado do atendimento: os é o número do atendimento; pet (ou equipamento), o pet."*
+Só no petshop, a lista de variáveis traz também `{{pet}}`, o pet do atendimento, o mesmo que `{{equipamento}}`. Nas palavras da tela, *"Cada variável vira o dado do atendimento: os é o número do atendimento; pet (ou equipamento), o pet."*
 
 No aviso **Pet pronto** e no de entrega, a opção **Mandar junto as fotos que o cliente vê** junta ao aviso as fotos que a equipe marcou com **O cliente vê** no atendimento.
 
@@ -106,7 +108,7 @@ As variáveis da seção são `{{cliente}}`, `{{pet}}`, `{{dias}}`, `{{link}}`, 
 
 ## As variáveis
 
-O texto de cada aviso aceita variáveis, trocadas pelos dados da ordem de serviço na hora do envio:
+O texto de cada aviso aceita variáveis, trocadas pelos dados da ordem de serviço na hora do envio. Nas palavras da tela, *"Cada variável vira o dado da ordem: os é o número da ordem; equipamento, o que entrou."*
 
 ◽ `{{cliente}}` — o nome do cliente.
 

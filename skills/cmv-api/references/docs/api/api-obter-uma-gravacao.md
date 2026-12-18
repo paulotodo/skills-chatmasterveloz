@@ -40,6 +40,8 @@ Bearer {seutokenaqui}
 
 ➡️ **“gravacaoId”:** ID da gravação.
 
+◽ Uma gravação que está na lixeira da página **Gravações** não é encontrada; restaurada, a chamada volta a trazê-la.
+
 ◽ Além do que vem na lista, traz a **transcricao** (um trecho por linha, com o tempo — `[00:04] …`), os **trechos** (cada fala com `inicio` e `fim` em segundos, `quem` falou e o `texto`) e a **analise**.
 
 ◽ O `quem` vem `null` quando não se sabe quem falou.

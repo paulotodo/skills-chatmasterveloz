@@ -28,7 +28,7 @@ Cada linha mostra **Número**, **Cliente**, **Vendedor**, **Status**, o total e 
 
 🔘 **Status:** a proposta nasce como **Rascunho** e passa a **Enviada** quando é enviada pelo **Enviar ao cliente** ou quando o cliente abre o link da proposta. Copiar o link, sozinho, não muda o status. Quando o cliente responde pelo link da proposta, ela passa a **Aceita** ou **Recusada**.
 
-🔘 **Total:** quando nenhuma proposta da lista tem cobrança mensal ou anual, o valor fica numa coluna só, **Total**. Quando alguma tem, ele se divide em **Total único** e, conforme as propostas da lista, **Mensalidade** e **Anuidade**. O valor anual aparece com */ano*, como *R$ 1.200,00/ano*.
+🔘 **Total:** quando nenhuma proposta da lista tem cobrança mensal, trimestral, semestral ou anual, o valor fica numa coluna só, **Total**. Quando alguma tem, ele se divide em **Total único** e, conforme as propostas da lista, **Mensalidade**, **Trimestral**, **Semestral** e **Anuidade**. O valor recorrente aparece com o período, como *R$ 300,00/trimestre* ou *R$ 1.200,00/ano*.
 
 🔘 **Configurar:** o botão do topo, com os dados da empresa que aparecem no PDF, as observações prontas e a opção de agrupar os itens por cobrança.
 
@@ -66,4 +66,4 @@ Administrador e supervisor veem todas as propostas da empresa. O atendente vê s
 >
 > **O Enviar ao cliente diz que a proposta não está ligada a um atendimento. Como mando?** A oportunidade foi criada sem conversa. Abra a oportunidade e, em **Propostas desta oportunidade**, clique em **Copiar o link da proposta** e cole o link na conversa com o cliente.
 >
-> **Por que a lista de propostas não tem a coluna Mensalidade ou Anuidade?** Essas colunas só aparecem quando alguma proposta da lista tem item de cobrança mensal ou anual. Sem nenhuma, a lista mostra uma coluna só, **Total**.
+> **Por que a lista de propostas não tem a coluna Mensalidade, Trimestral, Semestral ou Anuidade?** Essas colunas só aparecem quando alguma proposta da lista tem item de cobrança mensal, trimestral, semestral ou anual. Sem nenhuma, a lista mostra uma coluna só, **Total**.

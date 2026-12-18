@@ -118,6 +118,8 @@ Com a opção **IA nas gravações das chamadas** ligada, no menu **Configuraç�
 >
 > **Um colega vê os vídeos que eu gravei em Meus vídeos?** Não. A lista **Meus vídeos** mostra a cada pessoa só os vídeos dela. Para mostrar um vídeo a alguém, use **Baixar** ou gere o **Link público**. O administrador encontra as gravações das salas na página **Gravações**, com a **Origem** **Sala livre**.
 >
+> **Um vídeo sumiu de Meus vídeos. O que houve?** O administrador pode ter mandado a gravação para a lixeira, na página **Gravações**. Na lixeira, o vídeo sai de **Meus vídeos** de quem gravou e volta quando o administrador clica em **Restaurar**.
+>
 > **Onde vejo a transcrição e a análise do vídeo que gravei em Videochamadas e vídeos?** O **Assistir** de **Meus vídeos** mostra só o vídeo. A transcrição e a análise da IA ficam no **Assistir** da página **Gravações**, e o **Link público** pode mostrá-las a quem é de fora, com **Mostrar a transcrição** e **Mostrar o resumo da IA**.
 >
 > **Como mostro a minha tela no vídeo que estou gravando em Videochamadas e vídeos?** Na janela da chamada, clique em **Compartilhar a tela** e escolha o que mostrar. A gravação já está rodando desde que a sala abriu.

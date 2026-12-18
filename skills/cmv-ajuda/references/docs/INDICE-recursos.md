@@ -1,4 +1,4 @@
-# Índice — Recursos (622 artigos)
+# Índice — Recursos (633 artigos)
 
 Na ordem e na hierarquia do menu do site.
 
@@ -110,6 +110,10 @@ Na ordem e na hierarquia do menu do site.
   - [Avisos ao Cliente em Tarefas](recursos/avisos-ao-cliente-em-tarefas.md)
   - [Avisos das Minhas Tarefas no WhatsApp](recursos/avisos-das-minhas-tarefas-no-whatsapp.md)
   - [Meu dia](recursos/meu-dia.md)
+- [Importar atendimentos](recursos/importar-atendimentos.md)
+  - [Visão Geral Importar atendimentos](recursos/visao-geral-importar-atendimentos.md)
+  - [Origem e teste de acesso em Importar atendimentos](recursos/origem-e-teste-de-acesso-em-importar-atendimentos.md)
+  - [Análise e de-para em Importar atendimentos](recursos/analise-e-de-para-em-importar-atendimentos.md)
 - [Tags](recursos/tags.md)
   - [Visão Geral Tags](recursos/visao-geral-tags.md)
   - [Tags de Atendimento](recursos/tags-de-atendimento.md)
@@ -546,6 +550,13 @@ Na ordem e na hierarquia do menu do site.
   - [Moderação do Chat em Live Shopping](recursos/moderacao-do-chat-em-live-shopping.md)
   - [Página da Live para Quem Assiste](recursos/pagina-da-live-para-quem-assiste.md)
   - [Participantes e Histórico em Live Shopping](recursos/participantes-e-historico-em-live-shopping.md)
+- [Loja de Veículos](recursos/loja-de-veiculos.md)
+  - [Visão Geral Loja de Veículos](recursos/visao-geral-loja-de-veiculos.md)
+  - [Permissões Loja de Veículos](recursos/permissoes-loja-de-veiculos.md)
+  - [Cadastro do Veículo](recursos/cadastro-do-veiculo.md)
+  - [Tabela FIPE e Consulta de Placa](recursos/tabela-fipe-e-consulta-de-placa.md)
+  - [Fotos do Veículo](recursos/fotos-do-veiculo.md)
+  - [Opções da Loja de Veículos](recursos/opcoes-da-loja-de-veiculos.md)
 - [Aplicativo](recursos/aplicativo.md)
   - [Como Instalar o PWA](recursos/como-instalar-o-pwa.md)
   - [Notificações Push](recursos/notificacoes-push.md)

@@ -12,7 +12,7 @@
 
 |  | Administrador | Supervisor | Atendente |
 |---|---|---|---|
-| Seção **MCP (assistentes de IA)** nas Opções: gerar e revogar tokens, servidores MCP da empresa | sim | não | não |
+| Seção **MCP (assistentes de IA)** nas Opções: gerar e revogar tokens, a **Segurança**, servidores MCP da empresa | sim | não | não |
 | Campo **Webhook do MCP** | sim | não | não |
 | **Guia do MCP** | sim | sim, pelo endereço `/guia-do-mcp` do painel | sim, pelo endereço `/guia-do-mcp` do painel |
 | **Atividade do MCP** | as ações da empresa | as ações da empresa | não vê as ações feitas com os acessos dos outros |

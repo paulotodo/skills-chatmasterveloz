@@ -46,7 +46,9 @@ O **Editar** da aba **Vendas** do estúdio traz os mesmos campos, para ajustar a
 
 ## O que quem assiste vê
 
-Com a oferta no ar, a página da live mostra o preço e quantas peças restam, como *"R$ 19,90 · Restam 1"*, junto com o botão da oferta. O toque põe a pessoa na fila: o botão passa a **Você está na fila** e, quando chega a vez dela, a página avisa *"Sua vez! O link de pagamento está chegando pelo WhatsApp."*
+Com a oferta no ar, a página da live mostra o preço e quantas peças restam, como *"R$ 19,90 · Restam 1"*, junto com o botão da oferta. O toque põe a pessoa na fila: o botão passa a **Você está na fila** e a página avisa *"Estamos gerando o seu link…"*. Com o link pronto, ele chega pelo WhatsApp e a página mostra até que horas pagar.
+
+Se o link não sai, a página avisa *"Não deu certo desta vez: não conseguimos gerar o seu link. Toque no botão para tentar de novo."* e o botão vira **Tentar de novo**. A peça continua livre.
 
 ## O pagamento
 
@@ -64,7 +66,7 @@ Na Conexão do WhatsApp oficial, o link de pagamento só chega com a janela de 2
 
 ## O estúdio e a tela da fila
 
-Na aba **Vendas** do estúdio, cada oferta que vende mostra o preço, a quantidade e o prazo, como *"R$ 19,90 · 1 un. · 2 min para pagar"*, e os contadores **Disponível**, **Aguardando pagamento**, **Pagas** e **Na fila**. **Ver a fila** mostra quem está na fila daquela peça, e **Esconder a fila** fecha a lista.
+Na aba **Vendas** do estúdio, cada oferta que vende mostra o preço, a quantidade e o prazo, como *"R$ 19,90 · 1 un. · 2 min para pagar"*, e os contadores **Disponível**, **Aguardando pagamento**, **Pagas** e **Na fila**. Quando o link de alguém não sai, aparece também o contador **Link não gerado**, com quantas pessoas ficaram sem link. **Ver a fila** mostra quem está na fila daquela peça, e **Esconder a fila** fecha a lista; a pessoa sem link aparece com *Link não gerado* e o motivo, como *"nenhuma conta de pagamento conectada no PDV (Asaas, Mercado Pago, PagSeguro ou PaggPix)"*.
 
 🔘 **Abrir a tela da fila ao vivo:** abre numa aba nova a tela **Fila de venda**, feita para ficar aberta ao lado durante a live. Nas palavras da tela: *"Deixe esta tela aberta durante a live: ela mostra, por peça, quem está na vez, quem pagou e quem perdeu o prazo. Ela se atualiza sozinha."* Cada peça aparece com o nome, o código, o preço, os contadores e a fila; a peça que ninguém tocou ainda mostra *"Ninguém na fila ainda."*
 
@@ -91,3 +93,5 @@ Na empresa com as automações do Instagram, a automação de comentário també
 > **"Informe a quantidade para vender por ordem de pagamento.":** a oferta tem **Preço** e não tem **Quantidade disponível**, e o **Salvar** fica desativado. **Solução:** informe a quantidade, ou apague o preço para a oferta ser a de sempre.
 >
 > **"Informe o preço para vender por ordem de pagamento.":** a oferta tem **Quantidade disponível** e não tem **Preço**, e o **Salvar** fica desativado. **Solução:** informe o preço, ou apague a quantidade.
+>
+> **"Não deu certo desta vez: não conseguimos gerar o seu link.":** a pessoa tocou no botão da oferta e o link de pagamento não foi gerado; no estúdio, ela entra no contador **Link não gerado**. **Solução:** veja o motivo na linha da pessoa em **Ver a fila**, como a falta de uma conta de pagamento conectada no PDV, e corrija. Depois, a pessoa toca em **Tentar de novo**.

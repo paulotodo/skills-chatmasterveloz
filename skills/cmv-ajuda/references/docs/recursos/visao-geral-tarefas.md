@@ -52,7 +52,7 @@
 
 **🔘 Tipo:** **Lembrete**, **Reunião**, **Ligação**, **E-mail**, **Visita** ou **Tarefa**. **Todos os tipos** mostra tudo.
 
-**🔘 Responsável:** abre em **Minhas tarefas**. Marque um ou mais colegas para ver a agenda deles junto com a sua. A primeira opção, **Sem responsável**, mostra as tarefas que ainda não têm responsável e pode ser marcada junto com as pessoas. Marcando uma pessoa, a lista traz só as tarefas de que ela é responsável, também como **Outros responsáveis**, e não as que ela criou para outras pessoas. Esse filtro só existe para quem tem colegas liberados pela administração no menu **Equipe  ›  editar usuário  ›  Permissões  ›  Ver a agenda de** — quem não tem nenhum vê os cinco filtros anteriores.
+**🔘 Responsável:** abre em **Minhas tarefas**. Marque um ou mais colegas para ver a agenda deles junto com a sua. A primeira opção, **Sem responsável**, mostra as tarefas que ainda não têm responsável e pode ser marcada junto com as pessoas. Marcando uma pessoa, a lista traz só as tarefas de que ela é responsável, também como **Outros responsáveis**, e não as que ela criou para outras pessoas. Esse filtro só existe para quem tem colegas liberados pela administração no menu **Equipe  ›  editar usuário  ›  Permissões  ›  Ver a agenda de** — quem não tem nenhum vê os cinco filtros anteriores. Na lista do filtro, depois de **Sem responsável**, vêm as pessoas sob **Ativos** e, no fim, em cinza, sob **Removidos**, os usuários inativos, cada grupo em ordem alfabética.
 
 ⚡ **Lista de Tarefas:** cada box representa uma tarefa cadastrada no sistema, sendo composta por:
 
@@ -72,7 +72,7 @@
 
 ◽ **Horário:** tempo inicial e final da tarefa.
 
-◽ **Lembrete:** notificação alguns minutos antes do início da tarefa, para os responsáveis por ela. Na tarefa sem responsável, vai para quem a criou.
+◽ **Lembrete:** notificação alguns minutos antes do término da tarefa (sem término, antes do início), para os responsáveis por ela. Na tarefa sem responsável, vai para quem a criou.
 
 ◽ **Repetir:** frequência recorrente que essa tarefa deve se repetir.
 

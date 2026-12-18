@@ -26,7 +26,7 @@ No Relatório de vendas, venda é oportunidade ganha, contada na data em que foi
 
 ➡️ **De onde vem:** a aba **POR ORIGEM** soma as vendas pela **Origem da venda** escolhida na oportunidade. As vendas registradas no encerramento ficam na linha **Encerramento de atendimento**.
 
-➡️ **Por que perde:** a aba **PERDAS** lista os motivos, com a quantidade e o valor das oportunidades perdidas no período.
+➡️ **Por que perde:** a aba **PERDAS** lista os motivos, com a quantidade e o valor das oportunidades perdidas no período. No fim da linha de cada motivo, **Ver os contatos e espiar as conversas** mostra quem foi perdido por ele, com o vendedor, a data e o valor.
 
 No topo, em todas as abas, cinco números comparam o período com o anterior: **NOVAS OPORTUNIDADES**, **VENDAS**, **CONVERSÃO**, **VALOR TOTAL** e **TICKET MÉDIO**. A **CONVERSÃO** mostra, das oportunidades novas do período, quantas já viraram venda.
 

@@ -30,6 +30,8 @@
 
 🔘 **Vídeo nas chamadas:** nas palavras da tela, *este operador liga com câmera e vê o vídeo que a central entrega. Desmarcado, as chamadas dele continuam somente de áudio — e o navegador nem pede permissão de câmera*.
 
+No discador da plataforma, aberto pelo botão **Abrir Discador** no topo, a lista **Ramais da empresa** mostra os ramais dos colegas ativos, com o nome e o número do ramal, como *Ana · 9037*. A própria pessoa não aparece na lista dela, e o colega com o cadastro inativado sai da lista até ser reativado.
+
 ### Com o widget da central
 
 Ao escolher **Widget (PBX externo)**, a **Configuração SIP** e o **Vídeo nas chamadas** saem da tela e entra o bloco **Webphone Widget (PBX)**.
@@ -55,3 +57,5 @@ Ao escolher **Widget (PBX externo)**, a **Configuração SIP** e o **Vídeo nas 
 > **Escolhi o widget e o discador sumiu do topo.** É o esperado. Com o widget, o discador nativo sai de cena para os dois não disputarem o microfone.
 >
 > **A pessoa não quer ligar com câmera.** Desmarque **Vídeo nas chamadas**, no telefone nativo. As chamadas dela ficam só de áudio.
+>
+> **Um colega sumiu dos Ramais da empresa no discador.** Confira se o cadastro dele está inativado: com **Inativar Usuário** em **SIM**, na aba **Permissões**, o ramal dele sai da lista dos colegas. Com **NÃO**, ele volta.

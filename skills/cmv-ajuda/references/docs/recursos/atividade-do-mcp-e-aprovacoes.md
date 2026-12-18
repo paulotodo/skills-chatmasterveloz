@@ -24,17 +24,19 @@ Cada linha é uma ação feita por um assistente, da mais nova para a mais antig
 
 🔘 **Quando:** a data e a hora.
 
-🔘 **O que foi:** a ferramenta usada, como `enviar_mensagem` ou `encerrar_atendimento`, ou o que mudou no acesso — **limites alterados**, **token gerado**, **token revogado**, **assistente conectado**. A decisão de uma aprovação aparece como *enviar_mensagem (aprovada)* ou *enviar_mensagem (recusada)*.
+🔘 **O que foi:** a ferramenta usada, como `enviar_mensagem` ou `encerrar_atendimento`, ou o que mudou no acesso — **limites alterados**, **token gerado**, **token revogado**, **assistente conectado**, **segurança alterada**. A decisão de uma aprovação aparece como *enviar_mensagem (aprovada)* ou *enviar_mensagem (recusada)*.
 
-🔘 **Onde:** o alvo da ação, como o número do atendimento.
+🔘 **Onde:** o alvo da ação, como o número do atendimento. Na **segurança alterada**, o que mudou, como *Validade máxima: 30 dias*, *Aviso de endereço novo: ligado* ou *Só com login: desligado*.
 
 🔘 **Token:** o acesso que o assistente usou.
 
-🔘 **Em nome de:** a pessoa dona do acesso. Na decisão de uma aprovação, quem aprovou ou recusou.
+🔘 **Em nome de:** a pessoa dona do acesso. Na decisão de uma aprovação, quem aprovou ou recusou. Na **segurança alterada**, o administrador que mudou.
 
 🔘 **Resultado:** **Deu certo** ou **Recusado**.
 
 Os filtros **Token**, **Ferramenta**, **De** e **Até** se somam. As consultas do assistente, como ler uma conversa ou contar atendimentos, não entram na lista: ela mostra o que foi feito. Nas ações que pedem confirmação, como excluir um Setor ou desativar um fluxo, o primeiro pedido também não entra: a linha aparece quando a ação é confirmada e feita. Sem nada no período, a tela diz *"Nenhuma atividade no período."*
+
+O uso de um token de um endereço novo não entra na **Atividade do MCP**: com **Avisar quando um token for usado de um endereço novo** ligado, o aviso vai para o sino dos administradores.
 
 ## A aba Aguardando aprovação
 

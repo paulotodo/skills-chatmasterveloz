@@ -30,9 +30,11 @@ O MCP também funciona no sentido contrário: a IA que responde os seus clientes
 
 ➡️ **Login de cada pessoa ou token.** No claude.ai, no ChatGPT e no Claude Code cada pessoa entra com o próprio login e autoriza. Os outros clientes e os agentes próprios usam um token, que o administrador gera para um usuário.
 
-➡️ **Até onde o assistente vai.** Cada acesso pode ficar restrito a Setores e Conexões (numa Conexão do Instagram, a restrição vale também para as automações dela), a um número de mensagens ao cliente por dia e a dias e horários.
+➡️ **Até onde o assistente vai.** Cada acesso pode ficar restrito a Setores e Conexões (numa Conexão do Instagram, a restrição vale também para as automações dela), a um número de mensagens ao cliente por dia, a dias e horários e, no token, a alguns endereços de rede.
 
 ➡️ **Quem confere antes de enviar.** Com a aprovação ligada, o que o assistente prepara para o cliente espera alguém da equipe aprovar.
+
+➡️ **Quanta segurança a mais.** A empresa pode aceitar só o assistente conectado pelo login, dar validade aos tokens novos e avisar os administradores quando um token for usado de um endereço novo.
 
 > **[DUVIDAS]**
 >

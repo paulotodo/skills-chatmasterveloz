@@ -18,7 +18,7 @@ Acesse o menu **Configurações  ›  Opções  ›  Integrações e segurança*
 
 ➡️ **O que as páginas externas medem.** Um pixel da Meta e um ID do Google Analytics valem para todas as páginas externas da empresa, e cada página pode ficar de fora da medição.
 
-➡️ **O que os assistentes de IA podem fazer.** Cada acesso do MCP age como uma pessoa da equipe: só consulta ou também responde clientes e mexe nos atendimentos, com limites e aprovação antes de enviar.
+➡️ **O que os assistentes de IA podem fazer.** Cada acesso do MCP age como uma pessoa da equipe: só consulta ou também responde clientes e mexe nos atendimentos, com limites e aprovação antes de enviar. A empresa também pode aceitar só o assistente conectado pelo login, dar validade aos tokens e limitar de quais endereços de rede cada token vale.
 
 ➡️ **Onde os arquivos ficam.** No armazenamento da plataforma ou num bucket da sua empresa.
 

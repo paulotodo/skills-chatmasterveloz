@@ -54,7 +54,7 @@ Acesse o menu **Tarefas**, clique em **+ Nova Tarefa** e preencha o formulário:
 
 ◽ O compromisso de uma tarefa que você não pode abrir aparece como *Compromisso*, com o horário e o selo, sem o título.
 
-🔘 **Notificar antes (minutos):** o lembrete — **Sem lembrete**, **5**, **15** ou **30 minutos antes**, **1 hora**, **2 horas** ou **1 dia antes**. O lembrete vai para os responsáveis pela tarefa, os de **Atribuir para** e os de **Outros responsáveis**. Quem criou a tarefa só recebe o lembrete quando também é responsável, ou quando a tarefa não tem responsável. Embaixo do campo, a tela diz para quem ele vai: com outra pessoa responsável, *"O lembrete vai para os responsáveis pela tarefa, não para quem a criou"*; sem responsável, ou só com você, *"Você receberá uma notificação antes da tarefa"*.
+🔘 **Notificar antes (minutos):** o lembrete — **Sem lembrete**, **5**, **15** ou **30 minutos antes**, **1 hora**, **2 horas** ou **1 dia antes**, contados do término da tarefa (sem término, do início). O lembrete vai para os responsáveis pela tarefa, os de **Atribuir para** e os de **Outros responsáveis**. Quem criou a tarefa só recebe o lembrete quando também é responsável, ou quando a tarefa não tem responsável. Embaixo do campo, a tela diz para quem ele vai: com outra pessoa responsável, *"O lembrete vai para os responsáveis pela tarefa, não para quem a criou, antes do término (sem término, antes do início)"*; sem responsável, ou só com você, *"Você receberá uma notificação antes do término da tarefa (sem término, antes do início)"*.
 
 🔘 **Repetir:** a frequência com que a tarefa se repete.
 
@@ -107,6 +107,8 @@ O mínimo da empresa é a opção **Intervalo mínimo entre compromissos (minuto
 > **A pessoa precisa recarregar a tela para ver a tarefa que atribuí a ela?** Não. O aviso *📋 Nova tarefa para você* chega na hora, em qualquer tela, e clicar nele abre a tarefa na janela **Editar Tarefa**.
 >
 > **Criei uma tarefa para outra pessoa. Recebo o lembrete do Notificar antes (minutos)?** Não. O lembrete vai para os responsáveis pela tarefa. Para receber também, coloque o seu nome em **Outros responsáveis**.
+>
+> **O lembrete da tarefa chegou depois que ela já tinha começado. Por quê?** O **Notificar antes (minutos)** conta a partir do término da tarefa: numa tarefa das 9h às 10h com lembrete de 15 minutos, o aviso chega por volta das 9h45. Na tarefa sem término, conta a partir do início.
 >
 > **Apareceu "Conflito de agenda detectado". Consigo criar a tarefa assim mesmo?** Consegue: clique em **Salvar mesmo assim**. Para trocar o horário, clique em **Revisar horário**, e a tarefa volta preenchida.
 >

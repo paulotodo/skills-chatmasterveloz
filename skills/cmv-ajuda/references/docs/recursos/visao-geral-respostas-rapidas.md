@@ -74,7 +74,7 @@ Com a opção ligada, a conversa mostra uma barra fina acima do campo de mensage
 
 🔘 **Quais atalhos aparecem:** até 8. Primeiro as respostas rápidas que você mais enviou, em ordem de uso; as suas favoritas completam as vagas que sobram, também depois que você já usou outras. Quem ainda não enviou nenhuma vê só as favoritas.
 
-🔘 **Como usar:** passando o mouse sobre um atalho, a dica mostra o texto da resposta rápida. Um clique põe o texto no campo de mensagem, sem enviar, para você conferir; clicar em outro atalho troca o texto.
+🔘 **Como usar:** passando o mouse sobre um atalho, a dica mostra o texto da resposta rápida. Um clique põe o texto no campo de mensagem, sem enviar, para você conferir; clicar em outro atalho troca o texto. Na conversa estreita, como com o painel do contato aberto, os atalhos quebram em mais linhas, acima do campo de mensagem, e todos ficam à vista.
 
 🔘 **O que conta como uso:** a resposta rápida que você envia na conversa.
 

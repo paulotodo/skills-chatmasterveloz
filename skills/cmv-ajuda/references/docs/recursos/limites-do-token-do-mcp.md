@@ -6,7 +6,7 @@
 
 ---
 
-🧩 Sem limites, o assistente alcança tudo o que o usuário do token alcança, a qualquer hora. Os **limites** estreitam isso: Setores e Conexões, mensagens ao cliente por dia, dias e horários, e a aprovação antes de enviar. Nas palavras da tela: *"Deixe em branco o que não quiser limitar. Os limites valem também para quem conectou pelo login."*
+🧩 Sem limites, o assistente alcança tudo o que o usuário do token alcança, a qualquer hora. Os **limites** estreitam isso: Setores e Conexões, mensagens ao cliente por dia, dias e horários, a aprovação antes de enviar e os endereços de rede de onde o token vale. Nas palavras da tela: *"Deixe em branco o que não quiser limitar. Os limites valem também para quem conectou pelo login."*
 
 > **[RESUMO]**
 >
@@ -46,6 +46,12 @@ Fora da janela, o token não consulta nem age. O assistente recebe, por exemplo,
 
 A aprovação vale para o que vai ao cliente. A nota interna, que só a equipe vê, é escrita na hora.
 
+## Endereços de rede permitidos
+
+🔘 **Endereços de rede permitidos (opcional):** um IP ou uma faixa por linha, como *203.0.113.10* ou *203.0.113.0/24*, até 20. Nas palavras da tela: *"O token gerado aqui só vale a partir destes IPs (ou faixas). Bom para integrações de servidor, que saem sempre do mesmo endereço. Vazio: de qualquer endereço. Até 20."* O campo aceita também endereços IPv6. Na lista, a coluna **Limites** resume, como *"1 endereço(s)"*.
+
+De um endereço fora da lista, o assistente recebe *"Não autorizado: este token não vale a partir deste endereço de rede."* A troca dos endereços pelo botão **Limites** vale na hora.
+
 ## Chamadas por minuto
 
 Além dos limites escolhidos pelo administrador, cada token tem um teto fixo de chamadas. Nas palavras do **Guia do MCP**: *"Até 120 chamadas por minuto por token. Passou disso, a resposta é HTTP 429 — espere o minuto virar e tente de novo."*
@@ -53,6 +59,8 @@ Além dos limites escolhidos pelo administrador, cada token tem um teto fixo de 
 ## Quando o limite está errado
 
 Com um limite inválido, a tela avisa *"Confira os limites: o teto é um número inteiro, e o horário precisa de ao menos um dia e começar antes de terminar."*, e os botões **Gerar token** e **SALVAR** ficam desligados até corrigir.
+
+Com um endereço inválido, ou com mais de 20 linhas, em **Endereços de rede permitidos**, o campo fica vermelho e a tela avisa *"Confira os endereços: um IP ou faixa por linha (ex.: 203.0.113.0/24), até 20."* O **Gerar token** só liga depois de corrigir.
 
 > **[DUVIDAS]**
 >
@@ -67,3 +75,5 @@ Com um limite inválido, a tela avisa *"Confira os limites: o teto é um número
 > **A nota interna conta nas Mensagens ao cliente por dia?** Não. O teto conta o que vai ao cliente: mensagens, templates e agendamentos.
 >
 > **Os limites valem para quem conectou o assistente pelo login?** Sim. A linha do assistente conectado pelo login também tem o botão **Limites**, e a tela avisa que os limites valem para ele.
+>
+> **O assistente recebe "Não autorizado: este token não vale a partir deste endereço de rede." O que houve?** O token tem **Endereços de rede permitidos**, e a chamada veio de um endereço fora da lista. Acrescente o endereço pelo botão **Limites**, na linha do token: a troca vale na hora.

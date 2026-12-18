@@ -56,7 +56,7 @@ No celular, o estúdio lembra: *"No celular, deixe esta tela aberta: ao trocar d
 
 Quem modera a live vê os controles da câmera na aba **Controles**, ao lado das abas **Moderação**, **Convidados**, **Vendas** e **Redes**. Quem não modera vê os mesmos controles da câmera e o **Começar a live**, sem as abas e sem **Encerrar a live**, **Pausar (volto logo)**, **Esconder a sobreposição** e **Gravar a live**.
 
-Com a live no ar, só quem modera assume a transmissão. Quem não modera, ao clicar em **Abrir câmera e microfone**, lê *"Ana está transmitindo esta live. Só quem modera pode assumir a transmissão."*, e a transmissão não muda. Quem modera confirma antes: *"Ana está transmitindo. Assumir a transmissão? A sua câmera entra no ar no lugar da de quem transmite agora, e essa pessoa recebe o aviso."* Confirmado, a câmera de quem assumiu entra no ar, e quem transmitia lê o aviso, como *"Bruno assumiu a transmissão."*
+Com a live no ar, só quem modera assume a transmissão. Quem não modera, ao clicar em **Abrir câmera e microfone**, lê *"Ana está transmitindo esta live. Só quem modera pode assumir a transmissão."*, e a transmissão não muda. Quem modera confirma antes: *"Ana está transmitindo. Assumir a transmissão? A sua câmera entra no ar no lugar da de quem transmite agora, e essa pessoa recebe o aviso."* Confirmado, a câmera de quem assumiu entra no ar, e quem transmitia lê o aviso, como *"Bruno assumiu a transmissão."* O aviso some sozinho depois de alguns segundos.
 
 ## Começar, pausar e gravar
 
@@ -76,7 +76,7 @@ Se a gravação para durante a live, o estúdio avisa, como em *"A gravação pa
 
 🔘 **Ofertas:** a lista das ofertas cadastradas na aba **Vendas** da janela da live. **Editar** muda a lista ali mesmo, com o texto do botão, o produto e o código de cada oferta, e os campos da venda por ordem de pagamento, e **Salvar ofertas** confirma com *"Ofertas salvas."* Sem nenhuma oferta cadastrada, o botão é **Adicionar oferta**. **Pôr no ar** troca o botão de interesse da página pelo da oferta, e o contador do estúdio passa a usar o texto dela. **Tirar do ar** volta ao botão de sempre. Sem nenhuma oferta no ar, a tela avisa *"Nenhuma oferta no ar: vale o botão de sempre."* A oferta mostra quantas pessoas se interessaram e quem foi a primeira, com o fim do número e a hora.
 
-🔘 **Oferta que vende por ordem de pagamento:** mostra o preço, a quantidade e o prazo, como *"R$ 19,90 · 1 un. · 2 min para pagar"*, e os contadores **Disponível**, **Aguardando pagamento**, **Pagas** e **Na fila**. **Ver a fila** mostra quem está na fila daquela peça, e **Esconder a fila** fecha a lista. Sem conta de pagamento conectada, a aba avisa *"Para mandar o link de pagamento, conecte uma conta no PDV (Asaas, Mercado Pago, PagSeguro ou PaggPix)."*
+🔘 **Oferta que vende por ordem de pagamento:** mostra o preço, a quantidade e o prazo, como *"R$ 19,90 · 1 un. · 2 min para pagar"*, e os contadores **Disponível**, **Aguardando pagamento**, **Pagas** e **Na fila**. Quando o link de pagamento de alguém não sai, aparece também o contador **Link não gerado**, com quantas pessoas ficaram sem link. **Ver a fila** mostra quem está na fila daquela peça, com o motivo de cada link não gerado, e **Esconder a fila** fecha a lista. Sem conta de pagamento conectada, a aba avisa *"Para mandar o link de pagamento, conecte uma conta no PDV (Asaas, Mercado Pago, PagSeguro ou PaggPix)."*
 
 🔘 **Abrir a tela da fila ao vivo:** abre numa aba nova a tela **Fila de venda**, que mostra, por peça, quem está na vez, quem pagou e quem perdeu o prazo, e se atualiza sozinha. É de quem modera a live.
 
@@ -131,9 +131,9 @@ Com **Deixar a gravação no mesmo link quando a live acabar** ligado na aba **G
 
 ➡️ **Prazo vencido:** *"A gravação está pronta em Gravações. A reprise saiu do ar: passou o Disponível até."*
 
-Encerrada, o estúdio mostra *"Esta live foi encerrada."*, só as abas **Controles**, **Vendas** e **Redes**, e o botão **Reabrir a live**.
+Encerrada, o estúdio mostra *"Esta live foi encerrada."*, só as abas **Controles**, **Vendas** e **Redes** e, para quem modera a live, o botão **Reabrir a live**.
 
-🔘 **Reabrir a live:** de quem modera a live. Sem pedir confirmação, a live volta para **Em preparação** no mesmo link. A tela explica: *"A live volta a "Em preparação" no mesmo link: abra a câmera e comece de novo quando quiser."*
+🔘 **Reabrir a live:** de quem modera a live. Sem pedir confirmação, a live volta para **Em preparação** no mesmo link, com o aviso *"Live reaberta no mesmo link."* A tela explica: *"A live volta a "Em preparação" no mesmo link: abra a câmera e comece de novo quando quiser."*
 
 ## Quem assistiu
 

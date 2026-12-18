@@ -36,7 +36,7 @@ Ideal para:
 
 ## Como o sistema se identifica no MCP
 
-🔘 **Por token:** o cabeçalho `Authorization: Bearer mcp_…`. O administrador gera o token para um usuário no menu **Configurações  ›  Opções  ›  Integrações e segurança**, e o sistema age como esse usuário, com as permissões dele e com os limites do token: Setores, Conexões, horário, teto de mensagens e aprovação.
+🔘 **Por token:** o cabeçalho `Authorization: Bearer mcp_…`. O administrador gera o token para um usuário no menu **Configurações  ›  Opções  ›  Integrações e segurança**, e o sistema age como esse usuário, com as permissões dele e com os limites do token: Setores, Conexões, horário, teto de mensagens, aprovação e endereços de rede.
 
 🔘 **Por login (OAuth 2.1):** para clientes que fazem o login sozinhos. A descoberta fica em `/.well-known/oauth-protected-resource` e `/.well-known/oauth-authorization-server`, com registro dinâmico de cliente, PKCE e revogação. A pessoa entra com o login do painel e autoriza na tela.
 
@@ -48,11 +48,12 @@ Ideal para:
 
 🔘 **Limite:** até 120 chamadas por minuto por token. Passou disso, a resposta é HTTP 429: espere o minuto virar e tente de novo.
 
-## Os erros do MCP                                              
+## Os erros do MCP                                                   
 
 | HTTP | Código | Quando acontece |
 |---|---|---|
-| 401 | -32001 | Sem token, ou token inválido, revogado ou de usuário desativado. O cabeçalho `WWW-Authenticate` aponta a descoberta do login (OAuth). |
+| 401 | -32001 | Sem token, ou token inválido, revogado ou de usuário desativado, ou a empresa só aceita o MCP conectado com login. O cabeçalho `WWW-Authenticate` aponta a descoberta do login (OAuth). |
+| 403 | -32001 | O token não vale a partir deste endereço de rede: a chamada veio de fora dos **Endereços de rede permitidos** do token. |
 | 403 | -32002 | O MCP não está no plano da empresa. |
 | 429 | -32003 | Chamadas demais no minuto, para o mesmo token. |
 | 400 | -32700 | O corpo não é um JSON válido (*Parse error*): o pedido nem chegou à ferramenta. |
@@ -130,5 +131,7 @@ Troque `SEU_TOKEN` pelo token gerado para o usuário. O endereço é o **Endere�
 > **O meu sistema recebeu o erro -32602 do MCP. O que é?** A ferramenta ou o atalho pedido não existe para esse acesso, ou falta um argumento num atalho (`prompts/get`). Confira com `tools/list` as ferramentas que o token tem. O argumento que falta numa ferramenta não volta como -32602: volta na resposta com `isError: true` e o texto *"Pedido inválido — …"*.
 >
 > **O MCP respondeu HTTP 400 com o código -32700. O que houve?** O corpo enviado não é um JSON válido, como um JSON cortado no meio: o servidor responde *Parse error* e o pedido nem chega à ferramenta. Confira o corpo antes de enviar de novo.
+>
+> **O MCP respondeu HTTP 403 com o código -32001. O que é?** O token tem **Endereços de rede permitidos**, e a chamada veio de um endereço fora da lista: a resposta diz *"Não autorizado: este token não vale a partir deste endereço de rede."* Peça ao administrador para acrescentar o endereço do seu sistema nos limites do token.
 >
 > **O n8n consegue usar o MCP?** Sim, pelo token: o manual técnico do **Guia do MCP** é para ligar um agente próprio, o n8n ou outro sistema direto no servidor.

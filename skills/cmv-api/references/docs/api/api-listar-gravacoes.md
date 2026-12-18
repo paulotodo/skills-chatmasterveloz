@@ -52,6 +52,8 @@ Bearer {seutokenaqui}
 
 ◽ Filtro deixado vazio, ou com um valor fora dos aceitos, é ignorado — a lista vem sem aquele filtro.
 
+◽ As gravações que estão na lixeira da página **Gravações** não vêm na lista; restauradas, voltam.
+
 ◽ Cada gravação vem com o **id**, a duração em segundos, quem gravou, os participantes e a **origem**: com `tipo` `atendimento`, o `ticketId` e o contato; com `tipo` `chat`, o `chatId` e o título da conversa; com `tipo` `sala`, o `chamadaId` e o `titulo` da videochamada.
 
 ◽ A lista não traz a transcrição. Em **ia**, `temTranscricao` e `temAnalise` dizem se a gravação tem cada uma, e `estado` mostra em que ponto a IA está: `pendente`, `processando`, `pronta` ou `falhou`.

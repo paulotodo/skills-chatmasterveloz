@@ -56,7 +56,7 @@ Abaixo da descrição, o **Tempo dedicado** mostra quanto tempo a equipe trabalh
 
 🔘 **Agenda do dia de quem é responsável:** logo abaixo de **Horários**, os compromissos da pessoa responsável no dia da tarefa, um por linha, com o horário e o título; com **Outros responsáveis**, cada linha traz também o nome da pessoa. A própria tarefa que você está editando fica fora da caixa. Com os **Horários** preenchidos, o compromisso que bate ganha o selo **No mesmo horário** ou **Intervalo curto**, e a caixa acompanha cada troca de dia, de horário ou de responsável. O compromisso de uma tarefa que você não pode abrir aparece como *Compromisso*, sem o título.
 
-🔘 **Notificar antes (minutos):** o lembrete — **Sem lembrete**, **5**, **15** ou **30 minutos antes**, **1 hora**, **2 horas** ou **1 dia antes**. O lembrete vai para os responsáveis pela tarefa, os de **Atribuir para** e os de **Outros responsáveis**. Quem criou a tarefa só recebe o lembrete quando também é responsável, ou quando a tarefa não tem responsável. Embaixo do campo, a tela diz para quem ele vai: com outra pessoa responsável, *"O lembrete vai para os responsáveis pela tarefa, não para quem a criou"*; sem responsável, ou só com você, *"Você receberá uma notificação antes da tarefa"*.
+🔘 **Notificar antes (minutos):** o lembrete — **Sem lembrete**, **5**, **15** ou **30 minutos antes**, **1 hora**, **2 horas** ou **1 dia antes**, contados do término da tarefa (sem término, do início). O lembrete vai para os responsáveis pela tarefa, os de **Atribuir para** e os de **Outros responsáveis**. Quem criou a tarefa só recebe o lembrete quando também é responsável, ou quando a tarefa não tem responsável. Embaixo do campo, a tela diz para quem ele vai: com outra pessoa responsável, *"O lembrete vai para os responsáveis pela tarefa, não para quem a criou, antes do término (sem término, antes do início)"*; sem responsável, ou só com você, *"Você receberá uma notificação antes do término da tarefa (sem término, antes do início)"*.
 
 🔘 **Repetir:** a frequência com que a tarefa se repete, no **Padrão de Recorrência**: **Diariamente**, **Semanalmente** (com os **Dias da semana**), **Mensalmente** ou **Anualmente**. Ao concluir uma tarefa que se repete, a próxima já nasce na data seguinte.
 
@@ -121,6 +121,8 @@ A tarefa criada antes de o **Histórico** existir mostra *"Nenhum registro ainda
 > **Ao editar a tarefa, onde vejo a agenda do responsável naquele dia?** Abaixo de **Horários**, na **Agenda do dia de quem é responsável**, que já deixa a própria tarefa de fora. Ao mudar o horário, o compromisso que bate ganha **No mesmo horário** ou **Intervalo curto**.
 >
 > **Quem recebe o lembrete da tarefa?** Os responsáveis, em **Atribuir para** e em **Outros responsáveis**. Quem criou a tarefa só recebe quando também é responsável, ou quando ela não tem responsável.
+>
+> **O lembrete da tarefa chegou depois que ela já tinha começado. Por quê?** O **Notificar antes (minutos)** conta a partir do término da tarefa: numa tarefa das 9h às 10h com lembrete de 15 minutos, o aviso chega por volta das 9h45. Na tarefa sem término, conta a partir do início.
 >
 > **Criei a tarefa sem tipo. Consigo classificar depois?** Sim: abra **Editar**, escolha o **Tipo** e clique em **Atualizar**. O caminho inverso também vale — **Nenhum** tira o tipo.
 >

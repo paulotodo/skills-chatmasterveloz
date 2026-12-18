@@ -60,7 +60,7 @@ A página mostra o selo **AO VIVO**, o vídeo, as reações, o chat e os botões
 
 🔘 **Botão de interesse:** o texto da aba **Geral**, ou o da oferta no ar. Apertado, ele vira *"Pronto! Vamos falar com você pelo WhatsApp."* e fica desativado, o chat da live mostra *"… demonstrou interesse"*, e a mensagem da aba **WhatsApp** chega em segundos, com o nome trocado.
 
-🔘 **Oferta que vende por ordem de pagamento:** na oferta com preço e quantidade, a página mostra o preço e quantas peças restam, como *"R$ 19,90 · Restam 1"*, junto com o botão. O toque põe a pessoa na fila: o botão passa a **Você está na fila** e, quando chega a vez dela, a página avisa *"Sua vez! O link de pagamento está chegando pelo WhatsApp."*
+🔘 **Oferta que vende por ordem de pagamento:** na oferta com preço e quantidade, a página mostra o preço e quantas peças restam, como *"R$ 19,90 · Restam 1"*, junto com o botão. O toque põe a pessoa na fila: o botão passa a **Você está na fila** e a página avisa *"Estamos gerando o seu link…"*. Com o link pronto, ele chega pelo WhatsApp e a página mostra até que horas pagar. Se o link não sai, a página avisa *"Não deu certo desta vez: não conseguimos gerar o seu link. Toque no botão para tentar de novo."*, o botão vira **Tentar de novo** e a peça continua livre.
 
 🔘 **Segundo botão:** quando a live tem um, abre o link dele numa aba nova. O estúdio conta os toques.
 

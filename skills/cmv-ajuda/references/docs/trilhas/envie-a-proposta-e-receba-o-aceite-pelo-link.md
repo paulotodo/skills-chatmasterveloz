@@ -26,7 +26,7 @@
 
 Abra a oportunidade — duplo clique no card do Board —, confira os itens e clique em **GERAR PROPOSTA**. Escolha a observação que vai no PDF: a padrão da empresa, as informações adicionais desta oportunidade ou uma observação pronta. Ajuste o texto se quiser e clique em **GERAR**.
 
-🔘 **Agrupar os itens por cobrança (Única, Mensal, Anual):** separa no PDF o que se paga uma vez do que se paga por mês ou por ano.
+🔘 **Agrupar os itens por cobrança (Única, Mensal, Anual):** separa no PDF o que se paga uma vez do que se paga por mês, por trimestre, por semestre ou por ano.
 
 Aparece *"Proposta gerada: PROP-…"* e o PDF abre em outra aba. A proposta nasce como **Rascunho** e fica listada em **Propostas desta oportunidade**, dentro da própria oportunidade.
 
